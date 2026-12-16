@@ -1,0 +1,250 @@
+{
+"from": "2024-12-16",
+"to": "2026-12-15",
+"events_tested": 153,
+"method": "Financial Astrology Desk - event study v0.4 (2026-12-16)\nTests the calendar's \"expected effect\" on stored NSE history. For each past sign change, station\n(Mercury excluded: zero weight) and combustion change, the isolated score change per index\n(same method as the calendar) predicts a direction. Outcome: index return minus Nifty 50 return\nfrom the last close before the event to the close 5 and 20 trading days later.\nA hit is a predicted rise followed by outperformance, or a predicted fall by underperformance.\nBaseline 50%. Two-sided binomial p-value. Overlapping windows and few events: read as a first look only.\nUsage: /home/user/venv/bin/python scripts/eventstudy.py data/eventstudy.json",
+"overall": {
+"5": {
+"n": 1249,
+"events": 126,
+"hits": 618,
+"rate": 49.5,
+"p": 0.7342,
+"avg_up": 0.1,
+"avg_down": 0.17
+},
+"20": {
+"n": 1208,
+"events": 121,
+"hits": 633,
+"rate": 52.4,
+"p": 0.101,
+"avg_up": 0.43,
+"avg_down": -0.14
+}
+},
+"by_kind": {
+"ingress": {
+"5": {
+"n": 906,
+"events": 95,
+"hits": 458,
+"rate": 50.6,
+"p": 0.765,
+"avg_up": 0.2,
+"avg_down": 0.24
+},
+"20": {
+"n": 876,
+"events": 91,
+"hits": 458,
+"rate": 52.3,
+"p": 0.1876,
+"avg_up": 0.5,
+"avg_down": 0.1
+}
+},
+"station": {
+"5": {
+"n": 116,
+"events": 11,
+"hits": 45,
+"rate": 38.8,
+"p": 0.0199,
+"avg_up": -0.16,
+"avg_down": 0.01
+},
+"20": {
+"n": 116,
+"events": 11,
+"hits": 65,
+"rate": 56.0,
+"p": 0.2273,
+"avg_up": 0.12,
+"avg_down": -1.06
+}
+},
+"combustion": {
+"5": {
+"n": 227,
+"events": 20,
+"hits": 115,
+"rate": 50.7,
+"p": 0.8944,
+"avg_up": -0.13,
+"avg_down": -0.05
+},
+"20": {
+"n": 216,
+"events": 19,
+"hits": 110,
+"rate": 50.9,
+"p": 0.8383,
+"avg_up": 0.33,
+"avg_down": -0.7
+}
+}
+},
+"by_planet": {
+"Sun": {
+"5": {
+"n": 198,
+"events": 23,
+"hits": 86,
+"rate": 43.4,
+"p": 0.0754,
+"avg_up": -0.01,
+"avg_down": 0.83
+},
+"20": {
+"n": 198,
+"events": 23,
+"hits": 90,
+"rate": 45.5,
+"p": 0.2269,
+"avg_up": 1.06,
+"avg_down": 0.34
+}
+},
+"Mars": {
+"5": {
+"n": 191,
+"events": 17,
+"hits": 84,
+"rate": 44.0,
+"p": 0.1112,
+"avg_up": -0.41,
+"avg_down": -0.05
+},
+"20": {
+"n": 191,
+"events": 17,
+"hits": 102,
+"rate": 53.4,
+"p": 0.3853,
+"avg_up": 0.63,
+"avg_down": 0.1
+}
+},
+"Mercury": {
+"5": {
+"n": 409,
+"events": 41,
+"hits": 217,
+"rate": 53.1,
+"p": 0.2353,
+"avg_up": 0.24,
+"avg_down": 0.05
+},
+"20": {
+"n": 387,
+"events": 39,
+"hits": 194,
+"rate": 50.1,
+"p": 1.0,
+"avg_up": 0.1,
+"avg_down": -0.23
+}
+},
+"Jupiter": {
+"5": {
+"n": 54,
+"events": 8,
+"hits": 25,
+"rate": 46.3,
+"p": 0.6835,
+"avg_up": 0.21,
+"avg_down": -0.17
+},
+"20": {
+"n": 54,
+"events": 8,
+"hits": 31,
+"rate": 57.4,
+"p": 0.3409,
+"avg_up": 2.03,
+"avg_down": 0.86
+}
+},
+"Venus": {
+"5": {
+"n": 319,
+"events": 28,
+"hits": 165,
+"rate": 51.7,
+"p": 0.5756,
+"avg_up": 0.34,
+"avg_down": 0.23
+},
+"20": {
+"n": 307,
+"events": 27,
+"hits": 176,
+"rate": 57.3,
+"p": 0.0119,
+"avg_up": -0.01,
+"avg_down": -0.34
+}
+},
+"Saturn": {
+"5": {
+"n": 64,
+"events": 5,
+"hits": 35,
+"rate": 54.7,
+"p": 0.5323,
+"avg_up": -0.82,
+"avg_down": -0.67
+},
+"20": {
+"n": 64,
+"events": 5,
+"hits": 37,
+"rate": 57.8,
+"p": 0.2604,
+"avg_up": 0.09,
+"avg_down": -0.85
+}
+},
+"Rahu": {
+"5": {
+"n": 11,
+"events": 2,
+"hits": 4,
+"rate": 36.4,
+"p": 0.5488,
+"avg_up": 2.09,
+"avg_down": 1.91
+},
+"20": {
+"n": 5,
+"events": 1,
+"hits": 3,
+"rate": 60.0,
+"p": 1.0,
+"avg_up": 1.99,
+"avg_down": null
+}
+},
+"Ketu": {
+"5": {
+"n": 3,
+"events": 2,
+"hits": 2,
+"rate": 66.7,
+"p": 1.0,
+"avg_up": 0.64,
+"avg_down": 2.83
+},
+"20": {
+"n": 2,
+"events": 1,
+"hits": 0,
+"rate": 0.0,
+"p": 0.5,
+"avg_up": -1.23,
+"avg_down": null
+}
+}
+}
+}

@@ -1,0 +1,46 @@
+name: DaamDasha daily refresh
+# Runs the whole desk on GitHub, free for public repos. Times are UTC: 14:50 = 20:20 IST, 16:30 = 22:00 IST (retry).
+on:
+  schedule:
+    - cron: "50 14 * * 1-5"
+    - cron: "30 16 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Run date YYYY-MM-DD (blank = today in IST)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: daily
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyswisseph==2.10.3.2
+      - name: Run the desk
+        id: run
+        env:
+          LAST_TRY: ${{ github.event.schedule == '30 16 * * 1-5' && '1' || '0' }}
+        run: |
+          set +e
+          python scripts/daily.py "${{ github.event.inputs.date }}"
+          rc=$?
+          if [ "$rc" = "3" ]; then echo "::warning::NSE file not published yet"; rc=0; fi
+          exit $rc
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "DaamDasha bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Daily refresh $(TZ=Asia/Kolkata date +%F)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done

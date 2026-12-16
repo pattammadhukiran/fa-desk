@@ -1,0 +1,5 @@
+raw/hist/
+raw/stocks/
+site/archive/
+__pycache__/
+*.pyc

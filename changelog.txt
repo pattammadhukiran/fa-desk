@@ -1,0 +1,215 @@
+FINANCIAL ASTROLOGY DESK - CHANGELOG
+Each entry: version, date, what changed, why, what is still missing.
+
+======================================================================
+v0.2  2026-12-16  (manual build, data to NSE close of 2026-12-15)
+======================================================================
+WHAT CHANGED
+- Horizons: 7 instead of 5. Tomorrow, next week (7 days), next month (30 days),
+  next 12 months, year 2, year 3, years 4-5. Each call now has a start date,
+  end date, next astro trigger and generated caveats.
+  Why: requested in the v0.2 brief.
+- Themes added (9): India Consumption, CPSE, Commodities, India Digital, Mobility,
+  Housing, India Manufacturing, India Railways PSU, India Tourism.
+  Ruler weights are NEW and provisional (blended from the v0.1 sector maps),
+  labelled untested on the page. Why: brief asks for sectors and themes.
+- Index key "Nifty Healthcare" renamed "Nifty Healthcare Index" to match the
+  NSE connector's name. Weights unchanged.
+- Node setting: engine reads FA_NODE (true/mean). Default stays TRUE node, as in
+  v0.1, until you choose; the brief says mean node. No scoring change made.
+- Price confirmation: v0.1 price_engine rules copied unchanged. Mapping to the
+  new horizons: tomorrow=day, week=week, month=month, next 12 months=year state;
+  year 2 and later = "No price view" (same as v0.1 "beyond a year").
+- Combination rule: v0.1 combine.py copied unchanged.
+- Volume confirmation (NEW): turnover vs its 20-day average shown as evidence
+  (>=1.2x strong, <=0.8x thin). Adds a caveat when a confirmed directional call
+  has thin turnover. Carries NO weight and changes no label until the journal
+  tests it. Why: brief asks for it; adding weight would change scoring rules.
+- Period returns and 52-week high/low are computed from stored NSE daily
+  history with the same base-date rule as get_index_performance (last trading
+  day on or before the period start). Checked against get_index_performance for
+  Nifty IT on 2026-12-15: 1W, 1M, 3M, 6M, 1Y and every base close match exactly.
+  Why: one history pull per index replaces 30 separate performance calls.
+  52-week high/low use intraday highs and lows from the same history.
+- Forecast journal (NEW): journal/calls/<date>.json stores every call;
+  journal/outcomes.json records, when a window closes, index return minus
+  Nifty 50 return from call-day close to last close in the window. Page shows
+  hit rate by horizon (astro and confirmed), hit rate per factor category
+  (baseline 50%) and Brier score with p = 0.5 + 0.5*tanh(score/2)
+  (baseline 0.25). Only horizons up to 12 months are scored.
+- Gann dates (NEW): 45/90/180 days from each index's 12-month closing high and
+  low. 90-day dates are watch points (your backtest 58.4% vs 45%); 45 and 180
+  are untested. Anchors default to the past year's closing swing high/low.
+- "What changed since yesterday" panel, stale-data banner, trade board
+  (paper mode), calendar, sector detail, column toggle (works without scripts).
+- Tomorrow = the next weekday after the run date (17 Dec 2026 for this build).
+
+DATA
+- 30 indices from the NSE India connector (Bhavcopy), daily history
+  16 Dec 2024 to 15 Dec 2026. Breadth (advances 1673, declines 1948) and
+  India VIX 14.25 for 15 Dec 2026.
+
+STILL MISSING / KNOWN GAPS
+- 2Y return blank for every index: stored history starts after the 2-year base.
+- Nifty Chemicals and Nifty India Railways PSU: only 1 year of history (older
+  chunk not saved); their 1Y return is blank and 200DMA parts count 0.
+- Power and Capital Goods themes dropped: connector returned 6 months only.
+- NSE holiday calendar not loaded; daily run treats a missing close as a
+  holiday/stale day.
+- Daily scheduled run not yet created (set up from the main channel).
+- Stock layer (Phase 3) waits for 5 trading days of daily runs.
+- (done) Published to the v0.1 link on 2026-12-16.
+
+PUBLISHED 2026-12-16 15:15 IST: v0.2 replaced v0.1 on the same Sector bias table page
+(same link; earlier v0.1 version kept in the page's version history). You confirmed the page.
+
+======================================================================
+v0.2.1  2026-12-16  (manual update, same data)
+======================================================================
+WHAT CHANGED
+- New "Sectors to watch next week" section (top of nav): groups the next-week
+  column into both columns up, chart up but price not yet confirming,
+  price up with chart neutral, and weak or stay away. Display only; no scoring change.
+- Fixed the page jumping to the top when a button or section link is pressed
+  (hidden toggle inputs pinned in place; in-page links scroll to their section).
+- Page also pushed to GitHub (pattammadhukiran/fa-desk) for GitHub Pages.
+- RUN.md: daily run now also pushes the page to the GitHub repository.
+STILL MISSING
+- GitHub Pages must be switched on in the repository settings (yours to do).
+- Daily scheduled run not yet created.
+
+======================================================================
+v0.3  2026-12-16  (manual update, same NSE data to 15 Dec 2026)
+======================================================================
+WHAT CHANGED
+- Calendar now runs to 31 Dec 2030 (357 events) and every event shows its
+  expected effect: the planet's score before and after, which indices it lifts
+  or weighs on, score change per index, label changes other things equal, and
+  the Nifty 50 / Bank Nifty score change. Eclipses list which indices they put
+  into Stay away. Method: day-before sky vs the same sky with only that planet
+  moved, so the Moon and other planets don't blur the effect. Uses the
+  unchanged v0.1 scoring; display only. Grouped by year.
+- New "Nifty 50 and Bank Nifty" section: close, 20/50/200DMA distance, TRL,
+  52-week range, P/E, turnover, breadth and VIX; price state by horizon with
+  components; astro and confirmed bias for the next 10 trading days, next 13
+  weeks and every month to Dec 2030; main planetary drivers; the dates that
+  move each index most in the next 12 months; Gann dates.
+- NEW RULE, provisional and untested: Nifty 50 astro score = equal-weight
+  average of the 19 v0.1 sector scores (no Nifty 50 rulers existed before).
+  Why: you asked for a dedicated Nifty 50 bias; this reuses existing rules
+  without inventing new planet weights. Existing sector scores are unchanged.
+- NEW MAPPING for these two indices' confirmed column: day rows use the day
+  price state; weeks 1-4 the week state, weeks 5-13 the month state; month 1
+  the month state, months 2-12 the year state; later months "No price view".
+- RUN.md: daily run now also runs scripts/extras.py.
+STILL MISSING
+- Effects and the Nifty 50 composite are untested until the journal scores them
+  (Nifty 50 and Bank Nifty calls are not yet journalled; planned).
+- GitHub Pages must be switched on in the repository settings.
+
+======================================================================
+v0.4  2026-12-16  (manual update, same NSE data to 15 Dec 2026)
+======================================================================
+WHAT CHANGED
+- Daily run moved to 20:20 IST, Monday to Friday (you asked for about 8:30 PM;
+  it starts a few minutes early so server load doesn't push it late). RUN.md
+  rewritten as the complete, self-contained instructions each run follows.
+- NSE holiday calendar: config/holidays.json from official NSE circulars only
+  (2026 list: NSE/FAOP/71777 and the 15 Jan 2026 addition, NSE/FAOP/72262).
+  "Tomorrow", week windows and the Nifty/Bank daily rows now skip holidays
+  (e.g. 25 Dec 2026). NSE hasn't published the 2027 list yet; each run looks
+  for the official circular after 1 Dec and adds it. Not a scoring change.
+- Journal updates automatically every run: stores the day's calls and scores
+  every call whose window has closed. Nifty 50 calls are now journalled too
+  (scored on its own direction); Nifty Bank was already in as a sector.
+  Journal page shows a Nifty 50 / Bank Nifty table.
+- Event study (NEW, scripts/eventstudy.py, reruns every Friday): tests the
+  calendar's expected effect on NSE history 16 Dec 2024 to 15 Dec 2026,
+  126 past events. Result: no overall edge (5 days 49.5%, 20 days 52.4%
+  vs 50%, p 0.73 and 0.10). Venus events at 20 days 57.3% (p 0.012) and
+  stations at 5 days 38.8% (p 0.02) stand out, but p-values are optimistic
+  (correlated sectors, overlapping windows, many groups tested), so nothing
+  is promoted. Shown on the Method and validation page.
+- Daily brief: alerts for any event in the next 7 days that flips a label,
+  and a weekly journal report on Fridays (hit rates, Brier, factor hit rates,
+  Nifty 50 and Bank Nifty).
+- Stock layer (NEW, scripts/stocks.py; rules provisional and untested):
+  for sectors where both columns agree next week, up to 12 constituents each,
+  with trend vs 50/200DMA, entry zone (20DMA to close), invalidation (daily
+  close through the 50DMA), review date (end of the week window), 52-week,
+  volume and corporate-action notes. Starts on the 5th logged trading day
+  (per your plan), then every Friday. New "Stocks" section on the page.
+STILL MISSING
+- Constituent lists need niftyindices.com, which this environment can't reach
+  yet; without it the stock layer reports "constituent list unavailable".
+- 2027 NSE holiday list (not yet published).
+- GitHub Pages must be switched on in the repository settings.
+
+v0.5 | 2026-12-16 | manual update at Madhu's request
+WHAT CHANGED
+- Page renamed: header is now "DaamDasha". New, consistent design (one colour
+  scheme, one card and table style, light and dark mode) and tab navigation,
+  so a tap never jumps the page to the top.
+- All horizons (sectors and themes): the Bullish, Bearish, Neutral and
+  Stay away filters now work, and a Horizon picker shows one column at a
+  time, including Year 2, Year 3 and Years 4-5. Each table has its own
+  controls, which fixes the Themes buttons.
+- Nifty 50 and Bank Nifty: every driver is explained in words (the planet's
+  sign and the factors behind its score, and which sectors it rules).
+  A display-only "leans up / leans down" note marks a Neutral score of
+  +/-0.3 or more. It is NOT scored and changes no call; the +/-0.6
+  thresholds are unchanged.
+- Label fix (no rule change): the Nifty 50 score is the equal-weight average
+  of the 20 v0.1 sector scores (Nifty Bank included), not 19 as labelled.
+- Key levels (NEW, provisional, display and journal only) for Nifty 50 and
+  Bank Nifty, next day / next week / next month: classic pivots from the
+  last 1 / 5 / 21 sessions, Gann Square of Nine levels from the last close,
+  typical range (close +/- ATR14 x sqrt(trading days)), Gann time dates and
+  astro triggers in the window. New script scripts/levels.py (runs after
+  build.py); RUN.md updated.
+- Levels journal (NEW): each run saves journal/levels/<date>.json; when a
+  window closes it records high, low, close, levels touched, and whether
+  price stayed inside S1-R1, S2-R2 and the typical range. A backtest of the
+  same rules on stored history (Dec 2024 to Dec 2026) is shown beside it.
+  Nifty 50 next day: inside S1-R1 14%, inside S2-R2 55%, inside the typical
+  range 69% of 478 days. The +/-45 deg Square of Nine levels were touched
+  83-100% of the time, so they carry little information on their own.
+WHY
+- Madhu asked for a clearer, consistent page, working filters, year views,
+  readable drivers, and Gann and key levels tracked in the journal.
+SCORING RULES
+- Unchanged. Levels and the lean note never change a call.
+STILL MISSING
+- Constituent lists (niftyindices.com unreachable here) for the stock layer.
+- 2027 NSE holiday list (not yet published).
+- GitHub Pages must be switched on in the repository settings.
+
+v0.6 (2026-12-16) - The desk runs on its own on GitHub
+WHAT CHANGED
+- New scripts/fetch_nse.py: downloads NSE's official end-of-day files from
+  nsearchives.nseindia.com (index bhavcopy ind_close_all_DDMMYYYY.csv for every
+  tracked index and India VIX; equity bhavcopy sec_bhavdata_full for breadth).
+  No login or key. Rows are appended to data/<index>.csv by date; a missing
+  value stays blank. India VIX history now lives in data/vix/india_vix.csv.
+- New scripts/daily.py: runs fetch, engine, extras, event study (Fridays),
+  build, levels and render in order, checks the data date, copies the page to
+  index.html at the repo root and writes the daily changelog entry.
+- New .github/workflows/daily.yml: GitHub Actions runs daily.py Monday to
+  Friday at 20:20 IST, with a retry at 22:00 IST if NSE is late, and commits
+  the results. Free for a public repository. Can also be started by hand.
+- RUN.md: the Claude run no longer computes. It checks that the GitHub run
+  happened, copies its page to the Claude page and posts the brief.
+WHY
+- Madhu asked on 16 Dec 2026 for the desk to run independently from GitHub,
+  free, with all astro and price calculations done automatically.
+PRICE SOURCE CHANGE (approved by Madhu, 16 Dec 2026)
+- The GitHub run takes prices from NSE's official bhavcopy files directly,
+  in place of the NSE India MCP connector (which reads the same bhavcopy
+  files but cannot be reached from GitHub). Nothing is estimated.
+SCORING RULES
+- Unchanged. daily.py only calls the existing scripts.
+KNOWN LIMITS
+- Breadth now counts EQ, BE and BZ series from the equity bhavcopy, so its
+  totals can differ slightly from the connector's figure. Display only.
+- GitHub can start scheduled runs late on busy days.
+- The stock layer still waits for constituent lists.
