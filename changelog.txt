@@ -351,3 +351,5 @@ v0.9 Market tab (2026-12-16, asked by Madhu: "integrate here in this DaamDasha p
 - Not built (no source or no rule in the spec): bid-ask spread and depth, market-cap breadth, candlestick patterns, support and
   resistance zones, VWAP and volume profile, RBI and earnings calendar, options strategy hints, login and cloud sync
   (plans and the journal save in the browser, with CSV export and import).
+
+DAILY 2026-12-16: FAILED, NSE download blocked or failed (exit 4). Page keeps the last good run.
