@@ -1,8 +1,9 @@
-"""DaamDasha (Financial Astrology Desk) - render v0.7: site/site.json + data/levels.json -> site/index.html.
+"""DaamDasha (Financial Astrology Desk) - render v0.8: site/site.json + data/levels.json -> site/index.html.
 Self-contained page: tabs, filters and column views run on a small script; without the script every section shows in order.
 v0.5 (2026-12-16): new header and one design system; tab navigation (no jumps); working label and horizon filters;
 Year 2 / Year 3 / Years 4-5 views; plain-words drivers and a display-only lean for Nifty 50 and Bank Nifty;
-key levels (pivots, Gann Square of Nine, typical range) with a levels journal. No scoring rule changed."""
+key levels (pivots, Gann Square of Nine, typical range) with a levels journal. No scoring rule changed.
+v0.8 (2026-12-16): What to watch summary (week, month, year, with planet events), Refresh now link, run guide. Display only."""
 import json, os, html, re, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 s = json.load(open(os.path.join(ROOT, "site", "site.json")))
@@ -395,6 +396,8 @@ thead th{font-size:12.5px;font-weight:600;color:var(--mut);background:var(--pan2
 .sbt th[data-dir=a]::after{content:" ▲"} .sbt th[data-dir=d]::after{content:" ▼"}
 .sbt tbody th small{display:block;font-weight:400}
 .sc{margin:8px 0} a.dl{font-size:11px;color:var(--mut);margin-left:4px} small.fx{display:block;color:var(--mut);font-weight:400}
+.btn{display:inline-block;padding:6px 12px;border-radius:var(--r);background:var(--acc);color:#fff;font-weight:600;text-decoration:none;margin-right:8px}
+h4{margin:12px 0 4px;font-size:14px}
 .chip{display:inline-block;min-width:74px;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;text-align:center;border:1px solid transparent;white-space:nowrap;line-height:1.5}
 .chip.bu{background:color-mix(in srgb,var(--bu) 16%,transparent);color:var(--bu);border-color:color-mix(in srgb,var(--bu) 40%,transparent)}
 .chip.be{background:color-mix(in srgb,var(--be) 14%,transparent);color:var(--be);border-color:color-mix(in srgb,var(--be) 40%,transparent)}
@@ -520,6 +523,78 @@ route(location.hash);
 })();
 """
 
+# ---- v0.8: "What to watch" summary (display only; built from the calls and the event list already computed, no new scoring)
+REPO_URL = "https://github.com/pattammadhukiran/fa-desk"
+RUN_URL = REPO_URL + "/actions/workflows/daily.yml"
+IMP = X.get("impacts", [])
+def _top_reason(c):
+    t = c.get("top") or []
+    return t[0][0] if t else ""
+def _wl(h, sign):
+    out = []
+    for n in R:
+        c = R[n]["horizons"].get(h)
+        if not c or c.get("astro") is None: continue
+        lab = c.get("conf") or c["astro"]
+        if lab == "Stay away": continue
+        if sign > 0 and (c["astro"] == "Bullish" or lab == "Bullish"): out.append((n, c, lab))
+        if sign < 0 and (c["astro"] == "Bearish" or lab == "Bearish"): out.append((n, c, lab))
+    want = "Bullish" if sign > 0 else "Bearish"
+    def bucket(x):  # 0 astro and price agree, 1 astro only, 2 price only
+        c, lab = x[1], x[2]
+        return 0 if (c["astro"] == want and lab == want) else 1 if c["astro"] == want else 2
+    out.sort(key=lambda x: (bucket(x), -sign * x[1]["score"]))
+    return out
+def _li(n, c, lab):
+    tag = ' <span class="mut">(theme)</span>' if R[n].get("kind") == "theme" else ""
+    agree = "astro and price agree" if c.get("conf") == c["astro"] else (f'astro {c["astro"]}, after price {lab}')
+    r = _top_reason(c)
+    return (f'<li><a href="#stocks/{ss(n)}"><b>{E(short(n))}</b></a>{tag} {chip(lab)} '
+            f'<span class="mut">astro score {c["score"]:+.2f}, {E(agree)}{"; main factor: " + E(r) if r else ""}</span></li>')
+def _events(h, cap):
+    hz = HZ.get(h) or {}
+    a, b = hz.get("from"), hz.get("to")
+    if not a: return []
+    ev = [e for e in IMP if a <= e["date"] <= b]
+    if h == "12m":  # a year: the slow planets, eclipses and Mars stations set the tone; the fast ingresses are in the Calendar tab
+        ev = [e for e in ev if e["planet"] in ("Jupiter", "Saturn", "Rahu", "Ketu") or e["kind"] == "eclipse" or (e["planet"] == "Mars" and e["kind"] == "station")]
+    if len(ev) > cap:  # keep the ones that move a label, then eclipses and stations, then the rest by date
+        rank = lambda e: (0 if e.get("flips") else 1 if e.get("kind") in ("eclipse", "station") else 2)
+        ev = sorted(sorted(ev, key=rank)[:cap], key=lambda e: e["date"])
+    return ev
+def _ev_li(e):
+    fl = ("; changes " + E(", ".join(e["flips"]))) if e.get("flips") else ""
+    return f'<li><b>{fd(e["date"])}</b> {E(e["text"])}. <span class="mut">{E(e.get("effect", ""))}{fl}</span></li>'
+def _block(h, title, cap_list, cap_ev):
+    hz = HZ.get(h)
+    if not hz: return ""
+    up, dn = _wl(h, 1)[:cap_list], _wl(h, -1)[:cap_list]
+    sa = [n for n in R if R[n]["horizons"].get(h, {}).get("conf") == "Stay away"]
+    ev = _events(h, cap_ev)
+    # most common main factor among all calls in this window (a fact about the scores, not a forecast)
+    cnt = {}
+    for n in R:
+        c = R[n]["horizons"].get(h)
+        if c and _top_reason(c): cnt[_top_reason(c)] = cnt.get(_top_reason(c), 0) + 1
+    common = sorted(cnt.items(), key=lambda x: -x[1])[:2]
+    cm = "; ".join(f"{E(k)} ({v} of {len(R)})" for k, v in common)
+    fx = (" interim call" if hz.get("interim") else f' fixed {fd(hz["fixed_on"])}') if hz.get("fixed_on") else ""
+    return (f'<div class="card"><h3>{E(title)} <span class="mut">{fd(hz["from"])} to {fd(hz["to"])},{fx}</span></h3>'
+            + (f'<p class="small"><b>Most common main factor:</b> {cm}.</p>' if cm else "")
+            + '<div class="cols"><div><h4>Strongest up</h4>' + (f'<ul class="small">{"".join(_li(*x) for x in up)}</ul>' if up else '<p class="mut small">No sector or theme leans up.</p>')
+            + '<h4>Weakest</h4>' + (f'<ul class="small">{"".join(_li(*x) for x in dn)}</ul>' if dn else '<p class="mut small">No sector or theme leans down.</p>')
+            + (f'<p class="small"><b>Stay away:</b> {E(sh(sa))}</p>' if sa else "")
+            + '</div><div><h4>Planet events in this window</h4>' + ('<p class="mut small">For a year: Jupiter, Saturn, Rahu and Ketu, eclipses and Mars stations. Every event is in the Calendar tab.</p>' if h == "12m" else "")
+            + (f'<ul class="small">{"".join(_ev_li(e) for e in ev)}</ul>' if ev else '<p class="mut small">No sign change, station or eclipse in this window.</p>')
+            + '</div></div></div>')
+watch = ('<h2 style="margin-top:28px">What to watch</h2>'
+         '<p class="mut small">Built only from the calls and the planet events on this page: sectors and themes where astro and price agree come first, then astro-only, then price-only calls. '
+         'Untested research signals, not trade recommendations.</p>'
+         + _block("week", "Next week", 5, 6) + _block("month", "Next month", 5, 8) + _block("12m", "Next year", 6, 10))
+refresh = (f'<p class="small"><a class="btn" href="{RUN_URL}" target="_blank" rel="noopener">Refresh now on GitHub</a> '
+           '<span class="mut">Opens the refresh job on GitHub. Sign in as the repo owner, press Run workflow, leave the date blank for today. '
+           'The GitHub page updates about 10 minutes later. Full guide: DEBUG.md in the repo, and the Method tab.</span></p>')
+
 page = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -534,11 +609,13 @@ page = f'''<!DOCTYPE html>
 
 <section class="view" id="overview">
 <p class="note">Research signals for study and paper trading only. This is not investment advice and nothing here is a trade recommendation: the desk stays in paper mode until the forecast journal shows a factor beating its baseline. Astro calls are untested.</p>
-{stale}
+{stale}{refresh if M["stale"] else ""}
 <p class="lead">{lead}</p>
 <p class="mut small">Built {fd(M["run_date"])}. Engine v{E(M["version"])}, sidereal Lahiri, {E(M["node"])} node. Beyond a year there is no price view, so Year 2 to Years 4-5 are astro only and untested.</p>
 <div class="figs">{figs}</div>
 {sched}
+{refresh}
+{watch}
 <h2 style="margin-top:28px">Sectors to watch next week</h2><p class="mut small">{fd(HZ["week"]["from"])} to {fd(HZ["week"]["to"])}, {"interim call from" if HZ["week"].get("interim") else "fixed on"} {fd(HZ["week"].get("fixed_on") or M["run_date"])}. Groups come from the next-week column only.</p>
 {nextweek}
 <h2 style="margin-top:28px">What changed since yesterday</h2>{changes}
@@ -619,6 +696,13 @@ page = f'''<!DOCTYPE html>
 <li>The price part uses data up to the fixing day. The journal logs each fixed call once and scores it when its window ends; week, month and year records from before 17 Dec 2026 were overlapping rolling windows and are left out of the hit rates.</li>
 <li>Until a horizon's first fixing date its call is the last rolling call, marked interim.</li>
 <li>Turnover against its 20-day average is evidence and a caveat only, with no weight.</li></ul>
+<h3>If a refresh didn't run (v0.8)</h3>
+<ul><li>The refresh runs on GitHub at 8:20 PM IST on weekdays and tries again at 10:00 PM IST. The header shows the newest NSE close on the page.</li>
+<li>To run it by hand, use Refresh now on the Overview tab, or open Actions, then DaamDasha daily refresh, then Run workflow. For a missed day, type its date as YYYY-MM-DD.</li>
+<li>To see why a run failed, open Actions, click the red run, open the refresh job and the step with the red mark. The last lines say what failed.</li>
+<li>NSE file not published yet: a yellow warning, not a failure. NSE posts late on some days; the 10:00 PM try picks it up.</li>
+<li>Every run writes a DAILY line to changelog.txt: a holiday, a missing NSE file, or FAILED with the step that stopped. A failed run never overwrites the last good page.</li>
+<li>Check NSE download runs the download alone, without saving anything, to test whether NSE can be reached.</li></ul>
 <h3>Key levels (new in v0.5, display and journal only)</h3>
 <ul><li>Classic pivots from the high, low and close of the last session (next day), the week just closed (next week) and the month just closed (next month). Week and month levels are fixed on the same dates as the calls.</li>
 <li>Gann Square of Nine: (√close ± k)², k = 0.25, 0.5, 1 and 2 for 45°, 90°, 180° and 360°.</li>
@@ -634,7 +718,7 @@ page = f'''<!DOCTYPE html>
 <li>NSE holidays come from official NSE circulars. The 2027 list isn't published yet.</li>
 <li>The page is rebuilt with its data embedded each run; it does not fetch live prices.</li></ul>
 </div></div>
-<p class="mut small">Data: NSE Bhavcopy through the NSE India connector. Ephemeris: Swiss Ephemeris (Moshier), positions at 09:15 IST. Changelog: changelog.txt in the desk folder.</p>
+<p class="mut small">Data: official NSE Bhavcopy files, fetched on GitHub each evening. Ephemeris: Swiss Ephemeris (Moshier), positions at 09:15 IST. Changelog: changelog.txt in the desk folder.</p>
 </section>
 </div>
 </main>

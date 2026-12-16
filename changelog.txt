@@ -293,3 +293,8 @@ SCORING RULES
 - Point values, thresholds and the existing sector and theme weights are
   unchanged. The Nifty 50 composite still averages the 20 sectors only.
   The new weights are provisional and untested.
+
+2026-12-16 v0.8 (display only, no scoring change), asked for by Madhu:
+- Overview: "What to watch" summary for next week, next month and next year. Lists the strongest up and weakest sectors and themes (astro and price agreeing first, then astro only, then price only), the stay-away list, the most common main planet factor, and the planet events inside each window (for a year: Jupiter, Saturn, Rahu, Ketu, eclipses and Mars stations). Everything comes from the calls and events already computed.
+- Overview: "Refresh now on GitHub" link to the daily refresh job (needs the repo owner signed in to GitHub). Also shown in the stale-data warning.
+- Method tab and DEBUG.md: how to rerun a day and how to read a failed run.
