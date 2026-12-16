@@ -320,3 +320,16 @@ DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day f
 
 DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
 - No label changes.
+
+2026-12-16 v0.8b this-period horizons (asked for by Madhu, 16 Dec 2026). No point value, weight or threshold changed.
+- New horizons This week, This month and This year: from the next trading day to the end of the week, month or year
+  that holds it. Each is fixed when the period before it closes and kept until it closes itself, so from Monday
+  21 Dec to Thursday 24 Dec "This week" still shows the 21-24 Dec call.
+- Next week, Next month and Next year are now the whole period after the "this" one. They roll forward on the same
+  fixing days: after Friday 18 Dec's close, This week = 21-24 Dec and Next week = 28 Dec-1 Jan.
+- Price confirmation for "this" horizons uses the same week, month and year price states as the "next" ones.
+- Journal logs and scores the "this" calls on their fixing days too.
+- Key levels for week and month now cover This week and This month (the levels for the period now running).
+- Nifty 50 / Bank Nifty week-by-week and month-by-month tables start at this week and this month again.
+- Overview adds This week and This month cards to What to watch; the stock board compares stocks with the sector's
+  This week call. Matrix headers show years as years (2027, 2030 to 2031) and months as month names.

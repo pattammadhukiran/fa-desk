@@ -100,7 +100,7 @@ def main():
     for n, rows in data.items():
         cur[n] = {}; fresh[n] = {}
         for h, look in LOOK.items():
-            w = HZ[h]
+            w = HZ.get({"week": "thisweek", "month": "thismonth"}.get(h, h)) or HZ[h]   # v0.8: levels for the week and month now running
             if h != "tomorrow" and not FX.due(h, run):
                 old = next((r["levels"][n][h] for r in saved if h in r["levels"].get(n, {}) and r["levels"][n][h]["from"] == w["from"]), None)
                 if old: cur[n][h] = old; continue

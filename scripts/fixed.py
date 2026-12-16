@@ -9,8 +9,11 @@ v0.8: the first calls for the next calendar periods were fixed on 16 Dec 2026 (n
 import os, json, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
-FIXED_H = ["week", "month", "12m", "year2", "year3", "years4_5"]
-RULE = {"week": "fixed after the last trading day of each week", "month": "fixed after the last trading day of each month",
+FIXED_H = ["thisweek", "week", "thismonth", "month", "thisyear", "12m", "year2", "year3", "years4_5"]
+RULE = {"thisweek": "fixed after the last trading day of the week before; kept until this week closes",
+        "thismonth": "fixed after the last trading day of the month before; kept until this month closes",
+        "thisyear": "fixed after the last trading day of the year before; kept until this year closes",
+        "week": "fixed after the last trading day of each week", "month": "fixed after the last trading day of each month",
         "12m": "fixed after the last trading day of each year", "year2": "fixed after the last trading day of each year",
         "year3": "fixed after the last trading day of each year", "years4_5": "fixed after the last trading day of each year"}
 START = "2026-12-16"   # first run under fixed dates; earlier week/month/12m journal records were rolling windows
@@ -29,12 +32,12 @@ def due(h, run):
     if isinstance(run, str): run = dt.date.fromisoformat(run)
     n = next_trading(run)
     if h == "tomorrow": return True
-    if h == "week": return n.isocalendar()[:2] != run.isocalendar()[:2]
-    if h == "month": return (n.year, n.month) != (run.year, run.month)
+    if kind(h) == "week": return n.isocalendar()[:2] != run.isocalendar()[:2]
+    if kind(h) == "month": return (n.year, n.month) != (run.year, run.month)
     return n.year != run.year
 
 def kind(h):
-    return "week" if h == "week" else ("month" if h == "month" else "year")
+    return "week" if h in ("week", "thisweek") else ("month" if h in ("month", "thismonth") else "year")
 
 def load():
     f = P("data", "frozen.json")

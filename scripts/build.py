@@ -12,8 +12,8 @@ import fixed as FX
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
 def slug(n): return re.sub(r"[^a-z0-9]+", "_", n.lower()).strip("_")
-PRICE_H = {"tomorrow":"day","week":"week","month":"month","12m":"year"}   # year2+ -> no price view
-SCORED_H = ["tomorrow","week","month","12m"]
+PRICE_H = {"tomorrow":"day","thisweek":"week","week":"week","thismonth":"month","month":"month","thisyear":"year","12m":"year"}   # year2+ -> no price view
+SCORED_H = ["tomorrow","week","month","12m","thisweek","thismonth","thisyear"]   # v0.8: keep the first three in this order (index journal)
 
 def combine(astro, pstate, P_):
     if astro == "Stay away": return "Stay away", "astro Stay away"
@@ -229,8 +229,8 @@ def main():
                 out[g] = rows_
             fi = fr.setdefault("idx", {}).setdefault(n, {})
             for g, h in (("weekly", "week"), ("monthly", "month")):
-                if FX.due(h, run) or g not in fi or fi[g].get("interim"):
-                    fi[g] = {"fixed_on": run.isoformat(), "interim": False, "rows": out[g]}
+                if FX.due(h, run) or g not in fi or fi[g].get("interim") or fi[g].get("ver") != 8:   # v0.8 tables start at this week / month
+                    fi[g] = {"fixed_on": run.isoformat(), "interim": False, "ver": 8, "rows": out[g]}
                 else:
                     out[g] = [w for w in fi[g]["rows"] if w["to"] >= astro["first_trading_day"]] or out[g]
                 out[g + "_fixed_on"] = fi[g]["fixed_on"]

@@ -65,8 +65,9 @@ ALL = {**SECTORS, **THEMES}
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 # v0.7 (2026-12-16, approved by Madhu): calendar windows, fixed on set dates (see scripts/fixed.py).
 # name: sampling step in days (unchanged from v0.1-v0.6)
-HORIZONS = {"tomorrow":1, "week":1, "month":1, "12m":7, "year2":14, "year3":14, "years4_5":21}
-HLABEL = {"tomorrow":"Tomorrow","week":"Next week","month":"Next month","12m":"Next year",
+# v0.8: "this" horizons = the period that holds the next trading day (kept until it closes); "next" = the period after it
+HORIZONS = {"tomorrow":1, "thisweek":1, "week":1, "thismonth":1, "month":1, "thisyear":7, "12m":7, "year2":14, "year3":14, "years4_5":21}
+HLABEL = {"tomorrow":"Tomorrow","thisweek":"This week","thismonth":"This month","thisyear":"This year","week":"Next week","month":"Next month","12m":"Next year",
           "year2":"Year 2","year3":"Year 3","years4_5":"Years 4-5"}
 
 def calendar_window(h, d1):
@@ -80,16 +81,20 @@ def calendar_window(h, d1):
     y = d1.year + {"12m": 0, "year2": 1, "year3": 2, "years4_5": 3}[h]
     return dt.date(y, 1, 1), dt.date(y + (1 if h == "years4_5" else 0), 12, 31)
 def target_window(h, asof):
-    """v0.8 (Madhu, 16 Dec 2026): each horizon is the NEXT whole calendar period after the one holding the run date.
-    week: the Monday-Friday week after this one; month: next calendar month; 12m: next calendar year;
-    year2 / year3: the years after that; years4_5: the two years after year3. tomorrow: the next trading day."""
-    if h == "tomorrow": d1 = next_weekday(asof); return d1, d1
-    if h == "week":
-        mon = asof - dt.timedelta(days=asof.weekday()) + dt.timedelta(days=7); return mon, mon + dt.timedelta(days=4)
+    """v0.8 (Madhu, 16 Dec 2026). d1 = next trading day.
+    thisweek / thismonth / thisyear: from d1 to the end of the week, month or year that holds d1 (kept until it closes).
+    week / month / 12m: the whole week, month or year after that. year2, year3: the years after; years4_5: the two after year3."""
+    d1 = next_weekday(asof)
+    if h == "tomorrow": return d1, d1
+    mon = d1 - dt.timedelta(days=d1.weekday())
+    if h == "thisweek": return d1, mon + dt.timedelta(days=4)
+    if h == "week": return mon + dt.timedelta(days=7), mon + dt.timedelta(days=11)
+    nm = dt.date(d1.year + (d1.month == 12), d1.month % 12 + 1, 1)
+    if h == "thismonth": return d1, nm - dt.timedelta(days=1)
     if h == "month":
-        m0 = dt.date(asof.year + (asof.month == 12), asof.month % 12 + 1, 1)
-        nm = dt.date(m0.year + (m0.month == 12), m0.month % 12 + 1, 1); return m0, nm - dt.timedelta(days=1)
-    y = asof.year + {"12m": 1, "year2": 2, "year3": 3, "years4_5": 4}[h]
+        nn = dt.date(nm.year + (nm.month == 12), nm.month % 12 + 1, 1); return nm, nn - dt.timedelta(days=1)
+    if h == "thisyear": return d1, dt.date(d1.year, 12, 31)
+    y = d1.year + {"12m": 1, "year2": 2, "year3": 3, "years4_5": 4}[h]
     return dt.date(y, 1, 1), dt.date(y + (1 if h == "years4_5" else 0), 12, 31)
 SLOW = {"Jupiter","Saturn","Rahu","Ketu"}
 
@@ -201,7 +206,7 @@ def run(asof):
         start, end = target_window(h, asof)
         dates = [start + dt.timedelta(days=i) for i in range(0,(end-start).days+1,step)]
         if h == "tomorrow": dates = [d1]
-        if h == "week":
+        if h in ("week", "thisweek"):
             dates = [d for d in dates if d.weekday()<5 and d.isoformat() not in holidays()] or [d1]
             start, end = dates[0], dates[-1]
         ecl_in = [e for e in ecl if start <= jd_to_date(e[1]) <= end]

@@ -12,7 +12,7 @@ LV = json.load(open(LVF)) if os.path.exists(LVF) else None
 M, R, HZ = s["meta"], s["rows"], s["horizons"]
 X = s.get("extra", {}); J = s["journal"]
 E = lambda x: html.escape(str(x), quote=True)
-HK = list(HZ.keys()); SHORT = ["tomorrow", "week", "month", "12m"]
+HK = list(HZ.keys()); SHORT = [h for h in ["tomorrow", "thisweek", "week", "thismonth", "month", "12m"] if h in HZ]
 slug = lambda n: "d-" + re.sub(r"[^a-z0-9]+", "-", n.lower())
 ss = lambda n: re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
 short = lambda n: "Bank Nifty" if n == "Nifty Bank" else n.replace("Nifty ", "").replace(" Index", "")
@@ -49,6 +49,11 @@ def sofar(c):
     x = c.get("since")
     return f'So far {x["pct"]:+.2f}%, {x["excess"]:+.2f} points against Nifty 50 (to {fd(x["asof"])})' if x else ""
 
+def span(h):
+    a, b = HZ[h]["from"], HZ[h]["to"]
+    if a[5:] == "01-01" and b[5:] == "12-31": return a[:4] if a[:4] == b[:4] else f"{a[:4]} to {b[:4]}"
+    if a[5:] == "01-01" and b[5:] == "01-31" or (a[8:] == "01" and a[:7] == b[:7] and int(b[8:]) >= 28): return dt.date.fromisoformat(a).strftime("%B %Y")
+    return fds(a) if a == b else f"{fds(a)} to {fds(b)}"
 def matrix(names, label):
     hb = "".join(f'<button type="button" data-k="h" data-v="{h}">{E(HZ[h]["label"])}</button>' for h in HK)
     fb = "".join(f'<button type="button" data-k="f" data-v="{l}">{l}</button>' for l in ("Bullish", "Bearish", "Neutral", "Stay away"))
@@ -59,7 +64,7 @@ def matrix(names, label):
            f'<div class="seg" role="group" aria-label="Horizon"><span>Horizon</span><button type="button" data-k="h" data-v="all" class="on">All</button>{hb}</div>'
            f'<div class="seg" role="group" aria-label="Call"><span>Call</span><button type="button" data-k="f" data-v="all" class="on">All</button>{fb}</div>'
            '<p class="count mut small" aria-live="polite"></p></div>')
-    head = "".join(f'<th class="h" data-h="{h}">{E(HZ[h]["label"])}<small>{fds(HZ[h]["from"])} to {fds(HZ[h]["to"])}</small>{fixtag(h)}</th>' for h in HK)
+    head = "".join(f'<th class="h" data-h="{h}">{E(HZ[h]["label"])}<small>{span(h)}</small>{fixtag(h)}</th>' for h in HK)
     body = ""
     for n in names:
         cells = ""
@@ -94,7 +99,7 @@ FXI = s["extra"].get("fixed") or {}
 def _nx(k): return fd(FXI["next"][k]) if FXI.get("next", {}).get(k) else "n/a"
 sched = (f'<p class="mut small"><b>Refresh dates.</b> Tomorrow refreshes after every close. Next week is fixed after the week\'s last trading day '
          f'(next: {_nx("week")}), next month after the month\'s last trading day (next: {_nx("month")}), and the year calls after December\'s last trading day '
-         f'(next: {_nx("year")}). Each call covers the next whole calendar period: next week is the coming Monday to Friday, next month the coming calendar month, next year the coming calendar year.</p>')
+         f'(next: {_nx("year")}). This week, This month and This year hold the period now running until it closes; Next week, Next month and Next year are the whole period after it.</p>')
 stale = (f'<p class="note warn"><b>Data is stale.</b> The newest NSE close here is {fd(M["data_date"])}, but the last trading day was {fd(M["expected_data_date"])}.</p>' if M["stale"] else "")
 lead = (f'<b>{E(sh(up))}</b>: chart and price agree on up over the next week or month.' if up
         else "No sector has chart and price agreeing on up over the next week or month.")
@@ -260,15 +265,15 @@ if SB and SB.get("stocks"):
     cards = ""
     for n in ORDER:
         if not cnt.get(n): continue
-        w, m_ = R[n]["horizons"]["week"], R[n]["horizons"]["month"]
+        w, m_ = R[n]["horizons"].get("thisweek") or R[n]["horizons"]["week"], R[n]["horizons"]["week"]
         cards += (f'<div class="sc card" data-for="{ss(n)}" data-call="{E(w["conf"])}" hidden><b>{E(short(n))}</b> · {cnt[n]} stocks · '
-                  f'next week <span class="cc">{chip(w["conf"])}</span> <span class="mut small">astro only</span> {chip(w["astro"])} · next month {chip(m_["conf"])} '
+                  f'this week <span class="cc">{chip(w["conf"])}</span> <span class="mut small">astro only</span> {chip(w["astro"])} · next week {chip(m_["conf"])} '
                   f'· <a href="#{slug(n)}">sector details</a></div>')
     trs = []
     for sym, v in sorted(stk.items()):
         idxs = [n for n in ORDER if n in v["idx"]]
         prim = idxs[0] if idxs else None
-        call = R[prim]["horizons"]["week"]["conf"] if prim else None
+        call = (R[prim]["horizons"].get("thisweek") or R[prim]["horizons"]["week"])["conf"] if prim else None
         wk = v.get("week") or {}; st = wk.get("state")
         hi = v.get("hi52"); fh = round((v["close"] / hi - 1) * 100, 2) if hi else None
         trs.append(f'<tr data-idx="{" ".join(ss(n) for n in idxs)}" data-ind="{ss(v["industry"])}" data-t="{st or ""}" data-q="{E((sym + " " + v["name"]).lower())}" data-w="{st or ""}">'
@@ -279,7 +284,7 @@ if SB and SB.get("stocks"):
                    f'<td data-v="{wk.get("P", "")}">{E(st or "short history")}{f"<small>P {wk[chr(80)]:+g}</small>" if wk else ""}</td>'
                    f'<td class="call" data-def="{E(call or "")}">{chip(call) if call else "<span class=mut>no sector index</span>"}</td>'
                    f'<td class="ag">{agree(call, st) if call else ""}</td></tr>')
-    heads = ["Stock", "Close", "1D", "1W", "1M", "3M", "vs 50DMA", "vs 200DMA", "From 52w high", "Volume vs 20d", "Week trend", "Sector call next week", "Stock vs sector"]
+    heads = ["Stock", "Close", "1D", "1W", "1M", "3M", "vs 50DMA", "vs 200DMA", "From 52w high", "Volume vs 20d", "Week trend", "Sector call this week", "Stock vs sector"]
     th = "".join(f'<th data-sort="{i}" role="button" tabindex="0">{h}</th>' for i, h in enumerate(heads))
     board = (f'<p class="mut small">{SB["n"]} stocks from NSE\'s official index constituent lists, prices from NSE\'s equity end-of-day file of {fd(SB["date"])}. '
              'A stock takes its sector\'s astro call; it has no chart of its own. "Stock vs sector" compares the stock\'s own week trend (the same price score P the sectors use) '
@@ -590,7 +595,8 @@ def _block(h, title, cap_list, cap_ev):
 watch = ('<h2 style="margin-top:28px">What to watch</h2>'
          '<p class="mut small">Built only from the calls and the planet events on this page: sectors and themes where astro and price agree come first, then astro-only, then price-only calls. '
          'Untested research signals, not trade recommendations.</p>'
-         + _block("week", "Next week", 5, 6) + _block("month", "Next month", 5, 8) + _block("12m", "Next year", 6, 10))
+         + _block("thisweek", "This week", 5, 6) + _block("week", "Next week", 5, 6) + _block("thismonth", "This month", 5, 8)
+         + _block("month", "Next month", 5, 8) + _block("12m", "Next year", 6, 10))
 refresh = (f'<p class="small"><a class="btn" href="{RUN_URL}" target="_blank" rel="noopener">Refresh now on GitHub</a> '
            '<span class="mut">Opens the refresh job on GitHub. Sign in as the repo owner, press Run workflow, leave the date blank for today. '
            'The GitHub page updates about 10 minutes later. Full guide: DEBUG.md in the repo, and the Method tab.</span></p>')
@@ -694,7 +700,7 @@ page = f'''<!DOCTYPE html>
 <li>Next month (calendar month): fixed after the close of the month's last trading day.</li>
 <li>Next year, Year 2, Year 3 and Years 4-5 (calendar years): fixed after the close of December's last trading day.</li>
 <li>The price part uses data up to the fixing day. The journal logs each fixed call once and scores it when its window ends; week, month and year records from before 17 Dec 2026 were overlapping rolling windows and are left out of the hit rates.</li>
-<li>Each call covers the next whole calendar period after the run date (v0.8): on Wednesday 16 Dec, next week is 21 to 25 Dec, next month is January 2027, next year is 2027, Year 2 is 2028, Year 3 is 2029 and Years 4-5 are 2030 to 2031. The first calls on these windows were fixed on 16 Dec 2026.</li>
+<li>This week, This month and This year (v0.8) cover the period that holds the next trading day, from that day to the period's end. Each is fixed when the period before it closes and kept until it closes itself, so on Monday 21 Dec This week is still 21 to 24 Dec.</li><li>Next week, Next month and Next year are the whole period after that. On Wednesday 16 Dec: This week 17 to 18 Dec, Next week 21 to 24 Dec, This month the rest of December, Next month January 2027, Next year 2027, Year 2 2028, Year 3 2029, Years 4-5 2030 to 2031. After Friday 18 Dec's close: This week 21 to 24 Dec, Next week 28 Dec to 1 Jan.</li>
 <li>Turnover against its 20-day average is evidence and a caveat only, with no weight.</li></ul>
 <h3>If a refresh didn't run (v0.8)</h3>
 <ul><li>The refresh runs on GitHub at 8:20 PM IST on weekdays and tries again at 10:00 PM IST. The header shows the newest NSE close on the page.</li>
