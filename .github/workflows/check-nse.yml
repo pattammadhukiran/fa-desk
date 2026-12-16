@@ -15,6 +15,6 @@ jobs:
           python-version: "3.11"
       - run: |
           python scripts/fetch_nse.py "${{ github.event.inputs.date }}"
-          tail -n 3 data/nifty_50.csv data/nifty_bank.csv data/vix/india_vix.csv
-          cat raw/daily/${{ github.event.inputs.date }}.json
-          git diff --stat
+          D=$(date -d "${{ github.event.inputs.date }}" +%d%m%Y)
+          curl -s -A "Mozilla/5.0" -e https://www.nseindia.com/ "https://nsearchives.nseindia.com/content/indices/ind_close_all_$D.csv" | cut -d, -f1 | sort
+          python scripts/constituents.py --probe
