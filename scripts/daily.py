@@ -28,7 +28,7 @@ def main():
         if f"DAILY {today}" not in open(P("changelog.txt")).read(): log(f"DAILY {today}: NSE holiday ({hol[today] if isinstance(hol, dict) else ''}), no run.")
         return 0
     try:
-        if json.load(open(P("site", "site.json")))["meta"].get("data_date") == today and os.path.exists(P("journal", "calls", today + ".json")):
+        if os.environ.get("FORCE") != "1" and json.load(open(P("site", "site.json")))["meta"].get("data_date") == today and os.path.exists(P("journal", "calls", today + ".json")):
             print("already done for", today); return 0
     except Exception: pass
     rc = run("scripts/fetch_nse.py", today)

@@ -115,9 +115,9 @@ def main():
     fns = {"Nifty 50": (nifty_day, None), "Nifty Bank": (lambda pos: day_score(bankw, pos), bankw)}
     tdays = []; d = d1
     while len(tdays) < 10: tdays.append(d); d = E.next_weekday(d)
-    wk0 = d1 - dt.timedelta(days=d1.weekday())
+    wk0 = run - dt.timedelta(days=run.weekday()) + dt.timedelta(days=7)   # v0.8: from the next Mon-Fri week
     weeks = [[x for x in (wk0 + dt.timedelta(days=7*i + k) for k in range(5)) if x >= d1 and x.isoformat() not in E.holidays()] for i in range(13)]
-    months = []; m = dt.date(d1.year, d1.month, 1)
+    months = []; m = dt.date(run.year + (run.month == 12), run.month % 12 + 1, 1)   # v0.8: from the next calendar month
     while m <= END:
         nm = dt.date(m.year + (m.month == 12), m.month % 12 + 1, 1)
         ds = [x for x in (m + dt.timedelta(days=i) for i in range(0, (nm - m).days, 2)) if x >= d1]

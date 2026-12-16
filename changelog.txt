@@ -301,3 +301,19 @@ SCORING RULES
 
 DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
 - No label changes.
+
+2026-12-16 v0.8 calendar windows (asked for by Madhu, 16 Dec 2026). No point value, weight or threshold changed.
+- Every horizon now covers the NEXT whole calendar period after the run date: next week = the coming Monday to Friday
+  (trading days only), next month = the coming calendar month, next year = the coming calendar year, Year 2 and Year 3
+  = the years after, Years 4-5 = the two years after Year 3. On 16 Dec 2026: 21-24 Dec (25 Dec is an NSE holiday),
+  Jan 2027, 2027, 2028, 2029, 2030-2031.
+- Before this, calls between today and the first fixing date were the old rolling windows (17 Dec to 23 Dec,
+  17 Dec to 15 Jan, 17 Dec to 16 Dec 2027), marked interim. Those are gone: the first calls on the calendar windows
+  were fixed on 16 Dec 2026 and logged in the journal. Journal hit rates count week, month and year calls from 16 Dec.
+- Fixing days are unchanged: the week call is refreshed after the week's last trading day (next 18 Dec, same 21-24 Dec
+  window, with Friday's close), month and year calls after December's last trading day (31 Dec).
+- Nifty 50 and Bank Nifty "week by week" and "month by month" tables now start at the next week and next month.
+- fetch_nse.py loads history for desk indices even when today's NSE index file lacks the name. Ten new themes
+  (Capital Goods, Power, Construction, Telecommunications, Insurance, NBFC, Housing Finance, Hospitals, Retail,
+  Sugar & Ethanol) had no price data in the 16 Dec run for that reason.
+- The refresh job has a "force" box to rebuild a day that is already done.

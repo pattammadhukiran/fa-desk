@@ -79,6 +79,18 @@ def calendar_window(h, d1):
         nm = dt.date(d1.year + (d1.month == 12), d1.month % 12 + 1, 1); return dt.date(d1.year, d1.month, 1), nm - dt.timedelta(days=1)
     y = d1.year + {"12m": 0, "year2": 1, "year3": 2, "years4_5": 3}[h]
     return dt.date(y, 1, 1), dt.date(y + (1 if h == "years4_5" else 0), 12, 31)
+def target_window(h, asof):
+    """v0.8 (Madhu, 16 Dec 2026): each horizon is the NEXT whole calendar period after the one holding the run date.
+    week: the Monday-Friday week after this one; month: next calendar month; 12m: next calendar year;
+    year2 / year3: the years after that; years4_5: the two years after year3. tomorrow: the next trading day."""
+    if h == "tomorrow": d1 = next_weekday(asof); return d1, d1
+    if h == "week":
+        mon = asof - dt.timedelta(days=asof.weekday()) + dt.timedelta(days=7); return mon, mon + dt.timedelta(days=4)
+    if h == "month":
+        m0 = dt.date(asof.year + (asof.month == 12), asof.month % 12 + 1, 1)
+        nm = dt.date(m0.year + (m0.month == 12), m0.month % 12 + 1, 1); return m0, nm - dt.timedelta(days=1)
+    y = asof.year + {"12m": 1, "year2": 2, "year3": 3, "years4_5": 4}[h]
+    return dt.date(y, 1, 1), dt.date(y + (1 if h == "years4_5" else 0), 12, 31)
 SLOW = {"Jupiter","Saturn","Rahu","Ketu"}
 
 def jd_of(d): u = d.astimezone(dt.timezone.utc); return swe.julday(u.year,u.month,u.day,u.hour+u.minute/60.0)
@@ -177,7 +189,7 @@ def events(start, days):
 
 def run(asof):
     d1 = next_weekday(asof)
-    span = (calendar_window("years4_5", d1)[1] - d1).days + 7
+    span = (target_window("years4_5", asof)[1] - d1).days + 7
     ecl = eclipses(jd_of(dt.datetime(d1.year,d1.month,d1.day,tzinfo=IST)), jd_of(dt.datetime(d1.year,d1.month,d1.day,tzinfo=IST))+span)
     ecl_list = [{"date":jd_to_date(j).isoformat(),"kind":"eclipse","planet":"Sun" if t=="solar" else "Moon",
                  "text":f"{t.capitalize()} eclipse in {SIGNS[int(l//30)]} {l%30:.1f} deg","lon":round(l,2),"type":t} for t,j,l in ecl]
@@ -186,7 +198,7 @@ def run(asof):
            "ephemeris":"Swiss Ephemeris (Moshier), positions at 09:15 IST","horizons":{},
            "eclipses":ecl_list,"events":[e for e in ev if e["planet"]!="Moon"],"moon_ingress":[e for e in ev if e["planet"]=="Moon"][:12]}
     for h,step in HORIZONS.items():
-        start, end = calendar_window(h, d1)
+        start, end = target_window(h, asof)
         dates = [start + dt.timedelta(days=i) for i in range(0,(end-start).days+1,step)]
         if h == "tomorrow": dates = [d1]
         if h == "week":

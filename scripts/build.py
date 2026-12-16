@@ -98,18 +98,11 @@ def main():
     nclose = prices["Nifty 50"]["a"]["close"]
     fixed_today = []
     for h in FX.FIXED_H:
-        if FX.due(h, run):
+        if FX.due(h, run) or h not in fr or fr[h].get("interim"):   # v0.8: first fix happens at once, no interim calls
             fr[h] = {"fixed_on": run.isoformat(), "data_date": data_date, "interim": False, "meta": hz_meta[h],
                      "rows": {n: r["horizons"][h] for n, r in rows.items()},
                      "close": {n: r["price"]["close"] for n, r in rows.items() if "price" in r}, "bench_close": nclose}
             fixed_today.append(h)
-        elif h not in fr and prev_site and h in prev_site.get("horizons", {}):
-            pm = prev_site["horizons"][h]
-            fr[h] = {"fixed_on": prev_site["meta"]["run_date"], "data_date": prev_site["meta"]["data_date"], "interim": True,
-                     "meta": {"label": pm["label"], "from": pm["from"], "to": pm["to"]},
-                     "rows": {n: pr["horizons"][h] for n, pr in prev_site["rows"].items() if h in pr["horizons"]},
-                     "close": {n: pr["price"]["close"] for n, pr in prev_site["rows"].items() if "price" in pr},
-                     "bench_close": prev_site["meta"]["nifty"]["close"]}
         F = fr.get(h)
         if not F: continue
         hz_meta[h] = {**F["meta"], "fixed_on": F["fixed_on"], "interim": F["interim"], "rule": FX.RULE[h]}
@@ -236,8 +229,8 @@ def main():
                 out[g] = rows_
             fi = fr.setdefault("idx", {}).setdefault(n, {})
             for g, h in (("weekly", "week"), ("monthly", "month")):
-                if FX.due(h, run) or g not in fi:
-                    fi[g] = {"fixed_on": run.isoformat(), "interim": not FX.due(h, run), "rows": out[g]}
+                if FX.due(h, run) or g not in fi or fi[g].get("interim"):
+                    fi[g] = {"fixed_on": run.isoformat(), "interim": False, "rows": out[g]}
                 else:
                     out[g] = [w for w in fi[g]["rows"] if w["to"] >= astro["first_trading_day"]] or out[g]
                 out[g + "_fixed_on"] = fi[g]["fixed_on"]

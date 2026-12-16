@@ -43,7 +43,7 @@ def pcx(x): return "none yet" if x is None else f"{x}%"
 def fixtag(h):
     m = HZ[h]
     if h == "tomorrow" or not m.get("fixed_on"): return ""
-    return f'<small class="fx">{"interim, " if m.get("interim") else ""}fixed {fds(m["fixed_on"])}</small>'
+    return f'<small class="fx">fixed {fds(m["fixed_on"])}</small>'
 
 def sofar(c):
     x = c.get("since")
@@ -94,7 +94,7 @@ FXI = s["extra"].get("fixed") or {}
 def _nx(k): return fd(FXI["next"][k]) if FXI.get("next", {}).get(k) else "n/a"
 sched = (f'<p class="mut small"><b>Refresh dates.</b> Tomorrow refreshes after every close. Next week is fixed after the week\'s last trading day '
          f'(next: {_nx("week")}), next month after the month\'s last trading day (next: {_nx("month")}), and the year calls after December\'s last trading day '
-         f'(next: {_nx("year")}). Calls marked interim are the last rolling calls, kept until their first fixing date.</p>')
+         f'(next: {_nx("year")}). Each call covers the next whole calendar period: next week is the coming Monday to Friday, next month the coming calendar month, next year the coming calendar year.</p>')
 stale = (f'<p class="note warn"><b>Data is stale.</b> The newest NSE close here is {fd(M["data_date"])}, but the last trading day was {fd(M["expected_data_date"])}.</p>' if M["stale"] else "")
 lead = (f'<b>{E(sh(up))}</b>: chart and price agree on up over the next week or month.' if up
         else "No sector has chart and price agreeing on up over the next week or month.")
@@ -578,7 +578,7 @@ def _block(h, title, cap_list, cap_ev):
         if c and _top_reason(c): cnt[_top_reason(c)] = cnt.get(_top_reason(c), 0) + 1
     common = sorted(cnt.items(), key=lambda x: -x[1])[:2]
     cm = "; ".join(f"{E(k)} ({v} of {len(R)})" for k, v in common)
-    fx = (" interim call" if hz.get("interim") else f' fixed {fd(hz["fixed_on"])}') if hz.get("fixed_on") else ""
+    fx = f' fixed {fd(hz["fixed_on"])}' if hz.get("fixed_on") else ""
     return (f'<div class="card"><h3>{E(title)} <span class="mut">{fd(hz["from"])} to {fd(hz["to"])},{fx}</span></h3>'
             + (f'<p class="small"><b>Most common main factor:</b> {cm}.</p>' if cm else "")
             + '<div class="cols"><div><h4>Strongest up</h4>' + (f'<ul class="small">{"".join(_li(*x) for x in up)}</ul>' if up else '<p class="mut small">No sector or theme leans up.</p>')
@@ -616,7 +616,7 @@ page = f'''<!DOCTYPE html>
 {sched}
 {refresh}
 {watch}
-<h2 style="margin-top:28px">Sectors to watch next week</h2><p class="mut small">{fd(HZ["week"]["from"])} to {fd(HZ["week"]["to"])}, {"interim call from" if HZ["week"].get("interim") else "fixed on"} {fd(HZ["week"].get("fixed_on") or M["run_date"])}. Groups come from the next-week column only.</p>
+<h2 style="margin-top:28px">Sectors to watch next week</h2><p class="mut small">{fd(HZ["week"]["from"])} to {fd(HZ["week"]["to"])}, fixed on {fd(HZ["week"].get("fixed_on") or M["run_date"])}. Groups come from the next-week column only.</p>
 {nextweek}
 <h2 style="margin-top:28px">What changed since yesterday</h2>{changes}
 </section>
@@ -694,7 +694,7 @@ page = f'''<!DOCTYPE html>
 <li>Next month (calendar month): fixed after the close of the month's last trading day.</li>
 <li>Next year, Year 2, Year 3 and Years 4-5 (calendar years): fixed after the close of December's last trading day.</li>
 <li>The price part uses data up to the fixing day. The journal logs each fixed call once and scores it when its window ends; week, month and year records from before 17 Dec 2026 were overlapping rolling windows and are left out of the hit rates.</li>
-<li>Until a horizon's first fixing date its call is the last rolling call, marked interim.</li>
+<li>Each call covers the next whole calendar period after the run date (v0.8): on Wednesday 16 Dec, next week is 21 to 25 Dec, next month is January 2027, next year is 2027, Year 2 is 2028, Year 3 is 2029 and Years 4-5 are 2030 to 2031. The first calls on these windows were fixed on 16 Dec 2026.</li>
 <li>Turnover against its 20-day average is evidence and a caveat only, with no weight.</li></ul>
 <h3>If a refresh didn't run (v0.8)</h3>
 <ul><li>The refresh runs on GitHub at 8:20 PM IST on weekdays and tries again at 10:00 PM IST. The header shows the newest NSE close on the page.</li>

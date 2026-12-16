@@ -137,7 +137,8 @@ def main():
         fp = P("data", slug(n) + ".csv")
         if slug(n) in done_bf: continue   # history already loaded once; a young index simply has a short file
         if not os.path.exists(fp) or sum(1 for _ in open(fp)) < 400:
-            if slug(n) in rows: short.append(slug(n))
+            short.append(slug(n))   # v0.8: backfill even when today's file lacks the name (it may appear only in some files)
+            if slug(n) not in rows: print("not in today's NSE index file:", n)
             if slug(n) in rows and rows[slug(n)]["close"] != "": upsert(fp, rows[slug(n)])
     vf0 = P("data", "vix", "india_vix.csv")
     if "--backfill-vix" in sys.argv or not os.path.exists(vf0) or sum(1 for _ in open(vf0)) < 200: short.append("india_vix")

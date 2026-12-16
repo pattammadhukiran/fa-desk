@@ -4,7 +4,7 @@ DaamDasha - fixed.py v0.7 (2026-12-16). When each horizon's call is fixed, appro
   week                           : close of the week's last trading day (usually Friday)  -> next Mon-Fri week
   month                          : close of the month's last trading day                 -> next calendar month
   12m, year2, year3, years4_5    : close of December's last trading day                  -> next calendar years
-Between those dates the stored call (data/frozen.json) is shown unchanged. Nothing here changes how a call is scored.
+v0.8: the first calls for the next calendar periods were fixed on 16 Dec 2026 (no interim calls).\nBetween those dates the stored call (data/frozen.json) is shown unchanged. Nothing here changes how a call is scored.
 """
 import os, json, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -13,7 +13,7 @@ FIXED_H = ["week", "month", "12m", "year2", "year3", "years4_5"]
 RULE = {"week": "fixed after the last trading day of each week", "month": "fixed after the last trading day of each month",
         "12m": "fixed after the last trading day of each year", "year2": "fixed after the last trading day of each year",
         "year3": "fixed after the last trading day of each year", "years4_5": "fixed after the last trading day of each year"}
-START = "2026-12-17"   # first run under fixed dates; earlier week/month/12m journal records were rolling windows
+START = "2026-12-16"   # first run under fixed dates; earlier week/month/12m journal records were rolling windows
 
 def _hol():
     f = P("config", "holidays.json")
