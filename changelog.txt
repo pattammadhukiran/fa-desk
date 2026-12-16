@@ -367,3 +367,6 @@ v0.9.1 Mean node (2026-12-17, approved by Madhu: "Switch to mean node", then "Us
   Some Rahu/Ketu trigger dates move, some scores move by about 0.01, and some top factors swap order.
 - The calls fixed on 16 Dec 2026 were fixed again with the mean node (data/frozen.json rebuilt; the old file is in git history).
   No fixed period had been scored yet. Set FA_NODE=true in the workflow to go back.
+
+DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
+- No label changes.

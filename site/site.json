@@ -25842,8 +25842,8 @@
 {
 "name": "Nifty Realty",
 "w": 0.5,
-"before": 0.55,
-"after": -0.97,
+"before": 0.33,
+"after": -1.2,
 "delta": -1.52,
 "l0": "Neutral",
 "l1": "Bearish"
@@ -25878,17 +25878,17 @@
 {
 "name": "Nifty Housing Finance",
 "w": 0.3,
-"before": 0.75,
-"after": -0.52,
+"before": 0.53,
+"after": -0.75,
 "delta": -1.27,
-"l0": "Bullish",
-"l1": "Stay away"
+"l0": "Stay away",
+"l1": "Bearish"
 },
 {
 "name": "Nifty Housing",
 "w": 0.4,
-"before": 0.55,
-"after": -0.65,
+"before": 0.33,
+"after": -0.88,
 "delta": -1.2,
 "l0": "Neutral",
 "l1": "Bearish"
@@ -25909,13 +25909,13 @@
 "Metal: Neutral to Bearish",
 "Capital Goods: Neutral to Bearish",
 "Infrastructure: Neutral to Bearish",
-"Housing Finance: Bullish to Stay away",
+"Housing Finance: Stay away to Bearish",
 "Housing: Neutral to Bearish",
 "India Manufacturing: Neutral to Bearish",
 "Commodities: Neutral to Bearish",
-"Mobility: Bullish to Stay away",
-"EV & New Age Automotive: Bullish to Stay away",
-"Auto: Bullish to Stay away",
+"EV & New Age Automotive: Neutral to Bearish",
+"Mobility: Neutral to Bearish",
+"Auto: Neutral to Bearish",
 "Transportation & Logistics: Neutral to Bearish",
 "Cement: Neutral to Bearish",
 "Energy: Neutral to Bearish",
@@ -31110,42 +31110,42 @@
 "kind": "ingress",
 "text": "Venus enters Capricorn",
 "planet_before": -1.25,
-"planet_after": 0.5,
-"effect": "Venus score -1.25 to +0.50. Lifts Consumer Durables, Auto, Mobility, Bank, Media.",
+"planet_after": 1.25,
+"effect": "Venus score -1.25 to +1.25. Lifts Consumer Durables, Auto, Mobility, Bank, Media.",
 "sectors": [
 {
 "name": "Nifty Consumer Durables",
 "w": 0.6,
 "before": -0.95,
-"after": 0.1,
-"delta": 1.05,
+"after": 0.55,
+"delta": 1.5,
 "l0": "Bearish",
-"l1": "Stay away"
+"l1": "Neutral"
 },
 {
 "name": "Nifty Auto",
 "w": 0.5,
 "before": -0.6,
-"after": 0.28,
-"delta": 0.88,
+"after": 0.65,
+"delta": 1.25,
 "l0": "Bearish",
-"l1": "Neutral"
+"l1": "Bullish"
 },
 {
 "name": "Nifty Mobility",
 "w": 0.5,
 "before": -0.85,
-"after": 0.02,
-"delta": 0.88,
+"after": 0.4,
+"delta": 1.25,
 "l0": "Bearish",
-"l1": "Stay away"
+"l1": "Neutral"
 },
 {
 "name": "Nifty Bank",
 "w": 0.4,
 "before": -1.25,
-"after": -0.55,
-"delta": 0.7,
+"after": -0.25,
+"delta": 1.0,
 "l0": "Bearish",
 "l1": "Neutral"
 },
@@ -31153,8 +31153,8 @@
 "name": "Nifty Media",
 "w": 0.4,
 "before": -1.0,
-"after": -0.3,
-"delta": 0.7,
+"after": -0.0,
+"delta": 1.0,
 "l0": "Bearish",
 "l1": "Neutral"
 },
@@ -31162,8 +31162,8 @@
 "name": "Nifty India Consumption",
 "w": 0.4,
 "before": -0.6,
-"after": 0.1,
-"delta": 0.7,
+"after": 0.4,
+"delta": 1.0,
 "l0": "Bearish",
 "l1": "Neutral"
 },
@@ -31171,8 +31171,8 @@
 "name": "Nifty India Tourism",
 "w": 0.4,
 "before": -0.72,
-"after": -0.02,
-"delta": 0.7,
+"after": 0.28,
+"delta": 1.0,
 "l0": "Bearish",
 "l1": "Neutral"
 },
@@ -31180,25 +31180,27 @@
 "name": "Nifty Retail",
 "w": 0.4,
 "before": -0.6,
-"after": 0.1,
-"delta": 0.7,
+"after": 0.4,
+"delta": 1.0,
 "l0": "Bearish",
 "l1": "Neutral"
 }
 ],
 "flips": [
-"Consumer Durables: Bearish to Stay away",
-"Auto: Bearish to Neutral",
-"Mobility: Bearish to Stay away",
+"Consumer Durables: Bearish to Neutral",
+"Auto: Bearish to Bullish",
+"Mobility: Bearish to Neutral",
 "Bank: Bearish to Neutral",
 "Media: Bearish to Neutral",
 "India Consumption: Bearish to Neutral",
 "India Tourism: Bearish to Neutral",
 "Retail: Bearish to Neutral",
+"EV & New Age Automotive: Neutral to Bullish",
+"Private Bank: Bearish to Neutral",
 "Housing Finance: Bearish to Neutral"
 ],
-"nifty_delta": 0.26,
-"bank_delta": 0.7
+"nifty_delta": 0.37,
+"bank_delta": 1.0
 },
 {
 "date": "2027-12-17",
@@ -32285,8 +32287,8 @@
 {
 "name": "Nifty India Manufacturing",
 "w": 0.4,
-"before": 0.25,
-"after": -0.75,
+"before": 0.4,
+"after": -0.6,
 "delta": -1.0,
 "l0": "Stay away",
 "l1": "Bearish"
@@ -32302,9 +32304,8 @@
 "India Manufacturing: Stay away to Bearish",
 "Housing Finance: Stay away to Neutral",
 "Oil & Gas: Bullish to Neutral",
-"Mobility: Bullish to Stay away",
 "Construction: Bullish to Neutral",
-"Transportation & Logistics: Stay away to Bearish",
+"Transportation & Logistics: Stay away to Neutral",
 "Chemicals: Bullish to Neutral"
 ],
 "nifty_delta": -0.4,
@@ -34079,143 +34080,6 @@
 "bank_delta": 0.0
 },
 {
-"date": "2028-05-25",
-"planet": "Rahu",
-"kind": "ingress",
-"text": "Rahu enters Sagittarius",
-"planet_before": -0.5,
-"planet_after": 0.5,
-"effect": "Rahu score -0.50 to +0.50. Lifts Chemicals, MNC, India Internet, IT, India Digital.",
-"sectors": [
-{
-"name": "Nifty Chemicals",
-"w": 0.5,
-"before": -0.6,
-"after": -0.1,
-"delta": 0.5,
-"l0": "Bearish",
-"l1": "Stay away"
-},
-{
-"name": "Nifty MNC",
-"w": 0.5,
-"before": 0.2,
-"after": 0.7,
-"delta": 0.5,
-"l0": "Neutral",
-"l1": "Bullish"
-},
-{
-"name": "Nifty India Internet",
-"w": 0.5,
-"before": 0.12,
-"after": 0.62,
-"delta": 0.5,
-"l0": "Neutral",
-"l1": "Bullish"
-},
-{
-"name": "Nifty IT",
-"w": 0.4,
-"before": 0.25,
-"after": 0.65,
-"delta": 0.4,
-"l0": "Neutral",
-"l1": "Bullish"
-},
-{
-"name": "Nifty India Digital",
-"w": 0.4,
-"before": 0.25,
-"after": 0.65,
-"delta": 0.4,
-"l0": "Neutral",
-"l1": "Bullish"
-},
-{
-"name": "Nifty Telecommunications",
-"w": 0.3,
-"before": 0.33,
-"after": 0.62,
-"delta": 0.3,
-"l0": "Neutral",
-"l1": "Bullish"
-},
-{
-"name": "Nifty EV & New Age Automotive",
-"w": 0.3,
-"before": 0.4,
-"after": 0.7,
-"delta": 0.3,
-"l0": "Neutral",
-"l1": "Bullish"
-},
-{
-"name": "Nifty Capital Markets",
-"w": 0.2,
-"before": 0.5,
-"after": 0.7,
-"delta": 0.2,
-"l0": "Neutral",
-"l1": "Bullish"
-}
-],
-"flips": [
-"Chemicals: Bearish to Stay away",
-"MNC: Neutral to Bullish",
-"India Internet: Neutral to Bullish",
-"IT: Neutral to Bullish",
-"India Digital: Neutral to Bullish",
-"Telecommunications: Neutral to Bullish",
-"EV & New Age Automotive: Neutral to Bullish",
-"Capital Markets: Neutral to Bullish",
-"Oil & Gas: Bearish to Stay away"
-],
-"nifty_delta": 0.01,
-"bank_delta": 0.0
-},
-{
-"date": "2028-05-25",
-"planet": "Ketu",
-"kind": "ingress",
-"text": "Ketu enters Gemini",
-"planet_before": 0.5,
-"planet_after": -1.25,
-"effect": "Ketu score +0.50 to -1.25. Weighs on Pharma, Healthcare Index, Hospitals.",
-"sectors": [
-{
-"name": "Nifty Pharma",
-"w": 0.4,
-"before": 0.13,
-"after": -0.57,
-"delta": -0.7,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Healthcare Index",
-"w": 0.3,
-"before": 0.07,
-"after": -0.45,
-"delta": -0.53,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Hospitals",
-"w": 0.3,
-"before": 0.07,
-"after": -0.45,
-"delta": -0.53,
-"l0": "Neutral",
-"l1": "Neutral"
-}
-],
-"flips": [],
-"nifty_delta": 0.01,
-"bank_delta": 0.0
-},
-{
 "date": "2028-05-28",
 "planet": "Venus",
 "kind": "combustion",
@@ -34263,11 +34127,11 @@
 {
 "name": "Nifty Media",
 "w": 0.4,
-"before": 0.2,
-"after": -0.4,
+"before": -0.0,
+"after": -0.6,
 "delta": -0.6,
 "l0": "Stay away",
-"l1": "Stay away"
+"l1": "Bearish"
 },
 {
 "name": "Nifty India Consumption",
@@ -34300,14 +34164,14 @@
 "flips": [
 "Consumer Durables: Neutral to Stay away",
 "Bank: Bullish to Stay away",
+"Media: Stay away to Bearish",
 "India Consumption: Neutral to Stay away",
 "India Tourism: Bullish to Stay away",
 "Retail: Neutral to Stay away",
-"EV & New Age Automotive: Bullish to Stay away",
+"EV & New Age Automotive: Neutral to Stay away",
 "Private Bank: Neutral to Stay away",
 "FMCG: Neutral to Stay away",
 "Housing Finance: Bullish to Stay away",
-"MNC: Neutral to Stay away",
 "Financial Services: Neutral to Stay away",
 "Construction: Stay away to Bearish",
 "NBFC: Neutral to Stay away"
@@ -34407,14 +34271,12 @@
 "Housing: Stay away to Bearish",
 "India Manufacturing: Stay away to Bearish",
 "Housing Finance: Stay away to Neutral",
-"EV & New Age Automotive: Stay away to Neutral",
-"Oil & Gas: Stay away to Bearish",
 "Auto: Stay away to Bearish",
 "Mobility: Stay away to Bearish",
-"Cement: Stay away to Bearish",
-"Chemicals: Stay away to Bearish"
+"EV & New Age Automotive: Stay away to Bearish",
+"Cement: Stay away to Bearish"
 ],
-"nifty_delta": -0.35,
+"nifty_delta": -0.32,
 "bank_delta": -0.15
 },
 {
@@ -34478,8 +34340,8 @@
 {
 "name": "Nifty Media",
 "w": 0.4,
-"before": -0.75,
-"after": -0.15,
+"before": -0.9,
+"after": -0.3,
 "delta": 0.6,
 "l0": "Bearish",
 "l1": "Stay away"
@@ -34519,8 +34381,10 @@
 "Bank: Stay away to Neutral",
 "Media: Bearish to Stay away",
 "India Tourism: Bearish to Stay away",
+"EV & New Age Automotive: Bearish to Neutral",
 "Realty: Bearish to Neutral",
-"Housing: Bearish to Neutral"
+"Housing: Bearish to Neutral",
+"MNC: Bearish to Neutral"
 ],
 "nifty_delta": 0.22,
 "bank_delta": 0.6
@@ -34545,7 +34409,7 @@
 "text": "Sun enters Gemini",
 "planet_before": -0.75,
 "planet_after": -0.5,
-"effect": "Sun score -0.75 to -0.50. Lifts PSE, CPSE, Energy, Power, Metal.",
+"effect": "Sun score -0.75 to -0.50. Lifts PSE, CPSE, Energy, Power, Healthcare Index.",
 "sectors": [
 {
 "name": "Nifty PSE",
@@ -34582,6 +34446,24 @@
 "delta": 0.12,
 "l0": "Bearish",
 "l1": "Bearish"
+},
+{
+"name": "Nifty Healthcare Index",
+"w": 0.4,
+"before": 0.07,
+"after": 0.17,
+"delta": 0.1,
+"l0": "Neutral",
+"l1": "Neutral"
+},
+{
+"name": "Nifty Hospitals",
+"w": 0.4,
+"before": 0.07,
+"after": 0.17,
+"delta": 0.1,
+"l0": "Neutral",
+"l1": "Neutral"
 },
 {
 "name": "Nifty Metal",
@@ -34670,8 +34552,8 @@
 {
 "name": "Nifty Media",
 "w": 0.4,
-"before": 0.15,
-"after": 0.35,
+"before": 0.0,
+"after": 0.2,
 "delta": 0.2,
 "l0": "Stay away",
 "l1": "Neutral"
@@ -34710,8 +34592,139 @@
 "Media: Stay away to Neutral",
 "India Tourism: Stay away to Bullish"
 ],
-"nifty_delta": 0.07,
+"nifty_delta": 0.08,
 "bank_delta": 0.2
+},
+{
+"date": "2028-06-24",
+"planet": "Rahu",
+"kind": "ingress",
+"text": "Rahu enters Sagittarius",
+"planet_before": -0.5,
+"planet_after": 0.25,
+"effect": "Rahu score -0.50 to +0.25. Lifts Chemicals, MNC, India Internet, IT, India Digital.",
+"sectors": [
+{
+"name": "Nifty Chemicals",
+"w": 0.5,
+"before": -0.7,
+"after": -0.32,
+"delta": 0.38,
+"l0": "Bearish",
+"l1": "Neutral"
+},
+{
+"name": "Nifty MNC",
+"w": 0.5,
+"before": -0.03,
+"after": 0.35,
+"delta": 0.38,
+"l0": "Neutral",
+"l1": "Neutral"
+},
+{
+"name": "Nifty India Internet",
+"w": 0.5,
+"before": -0.25,
+"after": 0.12,
+"delta": 0.38,
+"l0": "Neutral",
+"l1": "Neutral"
+},
+{
+"name": "Nifty IT",
+"w": 0.4,
+"before": -0.2,
+"after": 0.1,
+"delta": 0.3,
+"l0": "Neutral",
+"l1": "Neutral"
+},
+{
+"name": "Nifty India Digital",
+"w": 0.4,
+"before": -0.2,
+"after": 0.1,
+"delta": 0.3,
+"l0": "Neutral",
+"l1": "Neutral"
+},
+{
+"name": "Nifty Telecommunications",
+"w": 0.3,
+"before": -0.4,
+"after": -0.17,
+"delta": 0.23,
+"l0": "Neutral",
+"l1": "Neutral"
+},
+{
+"name": "Nifty EV & New Age Automotive",
+"w": 0.3,
+"before": 0.15,
+"after": 0.38,
+"delta": 0.23,
+"l0": "Neutral",
+"l1": "Neutral"
+},
+{
+"name": "Nifty Capital Markets",
+"w": 0.2,
+"before": 0.05,
+"after": 0.2,
+"delta": 0.15,
+"l0": "Neutral",
+"l1": "Neutral"
+}
+],
+"flips": [
+"Chemicals: Bearish to Neutral"
+],
+"nifty_delta": -0.01,
+"bank_delta": 0.0
+},
+{
+"date": "2028-06-24",
+"planet": "Ketu",
+"kind": "ingress",
+"text": "Ketu enters Gemini",
+"planet_before": 0.75,
+"planet_after": -1.25,
+"effect": "Ketu score +0.75 to -1.25. Weighs on Pharma, Healthcare Index, Hospitals.",
+"sectors": [
+{
+"name": "Nifty Pharma",
+"w": 0.4,
+"before": -0.22,
+"after": -1.02,
+"delta": -0.8,
+"l0": "Neutral",
+"l1": "Bearish"
+},
+{
+"name": "Nifty Healthcare Index",
+"w": 0.3,
+"before": 0.17,
+"after": -0.43,
+"delta": -0.6,
+"l0": "Neutral",
+"l1": "Neutral"
+},
+{
+"name": "Nifty Hospitals",
+"w": 0.3,
+"before": 0.17,
+"after": -0.43,
+"delta": -0.6,
+"l0": "Neutral",
+"l1": "Neutral"
+}
+],
+"flips": [
+"Pharma: Neutral to Bearish"
+],
+"nifty_delta": -0.01,
+"bank_delta": 0.0
 },
 {
 "date": "2028-07-06",
@@ -34817,26 +34830,20 @@
 "planet": "Moon",
 "kind": "eclipse",
 "text": "Lunar eclipse in Sagittarius 21.0 deg",
-"effect": "Falls within 8 degrees of a main ruler of IT (Rahu), FMCG (Moon), Pharma (Ketu), Healthcare Index (Sun), Energy (Sun), PSE (Sun), Chemicals (Rahu), India Consumption (Moon), CPSE (Sun), India Digital (Rahu), Power (Sun), Hospitals (Sun), Retail (Moon), Rural (Moon), MNC (Rahu), India Internet (Rahu), Sugar & Ethanol (Moon): those indices go to Stay away for any day, week or month window containing this date.",
+"effect": "Falls within 8 degrees of a main ruler of FMCG (Moon), Healthcare Index (Sun), Energy (Sun), PSE (Sun), India Consumption (Moon), CPSE (Sun), Power (Sun), Hospitals (Sun), Retail (Moon), Rural (Moon), Sugar & Ethanol (Moon): those indices go to Stay away for any day, week or month window containing this date.",
 "sectors": [],
 "flips": [],
 "eclipse_hits": [
-"IT (Rahu)",
 "FMCG (Moon)",
-"Pharma (Ketu)",
 "Healthcare Index (Sun)",
 "Energy (Sun)",
 "PSE (Sun)",
-"Chemicals (Rahu)",
 "India Consumption (Moon)",
 "CPSE (Sun)",
-"India Digital (Rahu)",
 "Power (Sun)",
 "Hospitals (Sun)",
 "Retail (Moon)",
 "Rural (Moon)",
-"MNC (Rahu)",
-"India Internet (Rahu)",
 "Sugar & Ethanol (Moon)"
 ],
 "nifty_delta": null,
@@ -35631,7 +35638,8 @@
 "Capital Markets: Bearish to Neutral",
 "Services Sector: Bearish to Neutral",
 "Financial Services: Bearish to Neutral",
-"NBFC: Bearish to Neutral"
+"NBFC: Bearish to Neutral",
+"Mobility: Bearish to Neutral"
 ],
 "nifty_delta": 0.18,
 "bank_delta": 0.0
@@ -38282,95 +38290,90 @@
 "planet": "Venus",
 "kind": "ingress",
 "text": "Venus enters Capricorn",
-"planet_before": -1.0,
+"planet_before": -0.25,
 "planet_after": 0.25,
-"effect": "Venus score -1.00 to +0.25. Lifts Consumer Durables, Auto, Mobility, Bank, Media.",
+"effect": "Venus score -0.25 to +0.25. Lifts Consumer Durables, Auto, Mobility, Bank, Media.",
 "sectors": [
 {
 "name": "Nifty Consumer Durables",
 "w": 0.6,
-"before": -0.65,
+"before": -0.2,
 "after": 0.1,
-"delta": 0.75,
-"l0": "Bearish",
+"delta": 0.3,
+"l0": "Neutral",
 "l1": "Neutral"
 },
 {
 "name": "Nifty Auto",
 "w": 0.5,
-"before": -1.07,
+"before": -0.7,
 "after": -0.45,
-"delta": 0.62,
+"delta": 0.25,
 "l0": "Bearish",
 "l1": "Neutral"
 },
 {
 "name": "Nifty Mobility",
 "w": 0.5,
-"before": -0.93,
+"before": -0.55,
 "after": -0.3,
-"delta": 0.62,
-"l0": "Bearish",
+"delta": 0.25,
+"l0": "Neutral",
 "l1": "Neutral"
 },
 {
 "name": "Nifty Bank",
 "w": 0.4,
-"before": -1.15,
+"before": -0.85,
 "after": -0.65,
-"delta": 0.5,
+"delta": 0.2,
 "l0": "Bearish",
 "l1": "Bearish"
 },
 {
 "name": "Nifty Media",
 "w": 0.4,
-"before": -0.85,
+"before": -0.55,
 "after": -0.35,
-"delta": 0.5,
-"l0": "Bearish",
+"delta": 0.2,
+"l0": "Neutral",
 "l1": "Neutral"
 },
 {
 "name": "Nifty India Consumption",
 "w": 0.4,
-"before": -0.3,
+"before": 0.0,
 "after": 0.2,
-"delta": 0.5,
+"delta": 0.2,
 "l0": "Neutral",
 "l1": "Neutral"
 },
 {
 "name": "Nifty India Tourism",
 "w": 0.4,
-"before": -0.55,
+"before": -0.25,
 "after": -0.05,
-"delta": 0.5,
+"delta": 0.2,
 "l0": "Neutral",
 "l1": "Neutral"
 },
 {
 "name": "Nifty Retail",
 "w": 0.4,
-"before": -0.3,
+"before": 0.0,
 "after": 0.2,
-"delta": 0.5,
+"delta": 0.2,
 "l0": "Neutral",
 "l1": "Neutral"
 }
 ],
 "flips": [
-"Consumer Durables: Bearish to Neutral",
 "Auto: Bearish to Neutral",
-"Mobility: Bearish to Neutral",
-"Media: Bearish to Neutral",
-"EV & New Age Automotive: Bearish to Neutral",
 "Rural: Neutral to Stay away",
-"MNC: Bearish to Neutral",
 "Sugar & Ethanol: Neutral to Stay away"
 ],
-"nifty_delta": 0.19,
-"bank_delta": 0.5
+"nifty_delta": 0.07,
+"bank_delta": 0.2
 },
 {
 "date": "2029-02-09",
@@ -40053,8 +40056,8 @@
 {
 "name": "Nifty Consumer Durables",
 "w": 0.6,
-"before": -0.4,
-"after": 1.4,
+"before": -0.55,
+"after": 1.25,
 "delta": 1.8,
 "l0": "Neutral",
 "l1": "Bullish"
@@ -40098,8 +40101,8 @@
 {
 "name": "Nifty India Consumption",
 "w": 0.4,
-"before": -0.25,
-"after": 0.95,
+"before": -0.55,
+"after": 0.65,
 "delta": 1.2,
 "l0": "Neutral",
 "l1": "Bullish"
@@ -40107,8 +40110,8 @@
 {
 "name": "Nifty India Tourism",
 "w": 0.4,
-"before": -0.85,
-"after": 0.35,
+"before": -1.07,
+"after": 0.13,
 "delta": 1.2,
 "l0": "Bearish",
 "l1": "Neutral"
@@ -40116,8 +40119,8 @@
 {
 "name": "Nifty Retail",
 "w": 0.4,
-"before": -0.25,
-"after": 0.95,
+"before": -0.55,
+"after": 0.65,
 "delta": 1.2,
 "l0": "Neutral",
 "l1": "Bullish"
@@ -40134,10 +40137,8 @@
 "Retail: Neutral to Bullish",
 "EV & New Age Automotive: Bearish to Neutral",
 "Private Bank: Bearish to Neutral",
-"FMCG: Neutral to Bullish",
 "Realty: Bearish to Stay away",
 "Housing Finance: Bearish to Neutral",
-"Rural: Bearish to Neutral",
 "MNC: Neutral to Bullish",
 "Services Sector: Neutral to Bullish"
 ],
@@ -40480,33 +40481,33 @@
 "kind": "ingress",
 "text": "Venus enters Gemini",
 "planet_before": 2.0,
-"planet_after": -0.5,
-"effect": "Venus score +2.00 to -0.50. Weighs on Consumer Durables, Auto, Mobility, Bank, Media.",
+"planet_after": 0.25,
+"effect": "Venus score +2.00 to +0.25. Weighs on Consumer Durables, Auto, Mobility, Bank, Media.",
 "sectors": [
 {
 "name": "Nifty Consumer Durables",
 "w": 0.6,
 "before": 0.6,
-"after": -0.9,
-"delta": -1.5,
+"after": -0.45,
+"delta": -1.05,
 "l0": "Bullish",
-"l1": "Bearish"
+"l1": "Neutral"
 },
 {
 "name": "Nifty Auto",
 "w": 0.5,
 "before": 0.48,
-"after": -0.78,
-"delta": -1.25,
+"after": -0.4,
+"delta": -0.88,
 "l0": "Neutral",
-"l1": "Bearish"
+"l1": "Neutral"
 },
 {
 "name": "Nifty Mobility",
 "w": 0.5,
 "before": 0.73,
-"after": -0.53,
-"delta": -1.25,
+"after": -0.15,
+"delta": -0.88,
 "l0": "Bullish",
 "l1": "Neutral"
 },
@@ -40514,8 +40515,8 @@
 "name": "Nifty Bank",
 "w": 0.4,
 "before": 0.05,
-"after": -0.95,
-"delta": -1.0,
+"after": -0.65,
+"delta": -0.7,
 "l0": "Neutral",
 "l1": "Bearish"
 },
@@ -40523,17 +40524,17 @@
 "name": "Nifty Media",
 "w": 0.4,
 "before": 0.35,
-"after": -0.65,
-"delta": -1.0,
+"after": -0.35,
+"delta": -0.7,
 "l0": "Neutral",
-"l1": "Bearish"
+"l1": "Neutral"
 },
 {
 "name": "Nifty India Consumption",
 "w": 0.4,
 "before": -0.2,
-"after": -1.2,
-"delta": -1.0,
+"after": -0.9,
+"delta": -0.7,
 "l0": "Stay away",
 "l1": "Bearish"
 },
@@ -40541,8 +40542,8 @@
 "name": "Nifty India Tourism",
 "w": 0.4,
 "before": -0.17,
-"after": -1.17,
-"delta": -1.0,
+"after": -0.88,
+"delta": -0.7,
 "l0": "Stay away",
 "l1": "Bearish"
 },
@@ -40550,32 +40551,29 @@
 "name": "Nifty Retail",
 "w": 0.4,
 "before": -0.2,
-"after": -1.2,
-"delta": -1.0,
+"after": -0.9,
+"delta": -0.7,
 "l0": "Stay away",
 "l1": "Bearish"
 }
 ],
 "flips": [
-"Consumer Durables: Bullish to Bearish",
-"Auto: Neutral to Bearish",
+"Consumer Durables: Bullish to Neutral",
 "Mobility: Bullish to Neutral",
 "Bank: Neutral to Bearish",
-"Media: Neutral to Bearish",
 "India Consumption: Stay away to Bearish",
 "India Tourism: Stay away to Bearish",
 "Retail: Stay away to Bearish",
 "EV & New Age Automotive: Bullish to Neutral",
-"Private Bank: Neutral to Bearish",
-"Realty: Stay away to Bearish",
 "Housing: Neutral to Bearish",
-"Housing Finance: Neutral to Bearish",
+"Private Bank: Neutral to Bearish",
+"Realty: Stay away to Neutral",
 "Financial Services: Neutral to Bearish",
 "NBFC: Neutral to Bearish",
 "Services Sector: Neutral to Bearish"
 ],
-"nifty_delta": -0.38,
-"bank_delta": -1.0
+"nifty_delta": -0.26,
+"bank_delta": -0.7
 },
 {
 "date": "2029-06-09",
@@ -44335,12 +44333,149 @@
 "bank_delta": 0.0
 },
 {
+"date": "2030-01-11",
+"planet": "Rahu",
+"kind": "ingress",
+"text": "Rahu enters Scorpio",
+"planet_before": 0,
+"planet_after": -2.0,
+"effect": "Rahu score +0.00 to -2.00. Weighs on Chemicals, MNC, India Internet, EV & New Age Automotive, Oil & Gas.",
+"sectors": [
+{
+"name": "Nifty Chemicals",
+"w": 0.5,
+"before": -0.37,
+"after": -1.37,
+"delta": -1.0,
+"l0": "Neutral",
+"l1": "Bearish"
+},
+{
+"name": "Nifty MNC",
+"w": 0.5,
+"before": -0.75,
+"after": -1.6,
+"delta": -0.85,
+"l0": "Bearish",
+"l1": "Bearish"
+},
+{
+"name": "Nifty India Internet",
+"w": 0.5,
+"before": -0.38,
+"after": -1.0,
+"delta": -0.62,
+"l0": "Neutral",
+"l1": "Bearish"
+},
+{
+"name": "Nifty EV & New Age Automotive",
+"w": 0.3,
+"before": -0.35,
+"after": -0.95,
+"delta": -0.6,
+"l0": "Neutral",
+"l1": "Bearish"
+},
+{
+"name": "Nifty Oil & Gas",
+"w": 0.2,
+"before": -0.68,
+"after": -1.08,
+"delta": -0.4,
+"l0": "Bearish",
+"l1": "Bearish"
+},
+{
+"name": "Nifty IT",
+"w": 0.4,
+"before": -0.45,
+"after": -0.8,
+"delta": -0.35,
+"l0": "Neutral",
+"l1": "Bearish"
+},
+{
+"name": "Nifty India Digital",
+"w": 0.4,
+"before": -0.45,
+"after": -0.8,
+"delta": -0.35,
+"l0": "Neutral",
+"l1": "Bearish"
+},
+{
+"name": "Nifty Telecommunications",
+"w": 0.3,
+"before": -0.38,
+"after": -0.6,
+"delta": -0.22,
+"l0": "Neutral",
+"l1": "Bearish"
+}
+],
+"flips": [
+"Chemicals: Neutral to Bearish",
+"India Internet: Neutral to Bearish",
+"EV & New Age Automotive: Neutral to Bearish",
+"IT: Neutral to Bearish",
+"India Digital: Neutral to Bearish",
+"Telecommunications: Neutral to Bearish"
+],
+"nifty_delta": -0.1,
+"bank_delta": 0.0
+},
+{
+"date": "2030-01-11",
+"planet": "Ketu",
+"kind": "ingress",
+"text": "Ketu enters Taurus",
+"planet_before": -0.75,
+"planet_after": -2.0,
+"effect": "Ketu score -0.75 to -2.00. Weighs on Pharma, Healthcare Index, Hospitals.",
+"sectors": [
+{
+"name": "Nifty Pharma",
+"w": 0.4,
+"before": -0.08,
+"after": -0.58,
+"delta": -0.5,
+"l0": "Neutral",
+"l1": "Neutral"
+},
+{
+"name": "Nifty Healthcare Index",
+"w": 0.3,
+"before": -0.3,
+"after": -0.67,
+"delta": -0.38,
+"l0": "Neutral",
+"l1": "Bearish"
+},
+{
+"name": "Nifty Hospitals",
+"w": 0.3,
+"before": -0.3,
+"after": -0.67,
+"delta": -0.38,
+"l0": "Neutral",
+"l1": "Bearish"
+}
+],
+"flips": [
+"Healthcare Index: Neutral to Bearish",
+"Hospitals: Neutral to Bearish"
+],
+"nifty_delta": -0.1,
+"bank_delta": 0.0
+},
+{
 "date": "2030-01-12",
 "planet": "Mercury",
 "kind": "station",
 "text": "Mercury turns direct (zero weight for Mercury)",
-"planet_before": -0.75,
-"planet_after": -0.75,
+"planet_before": 0,
+"planet_after": 0,
 "effect": "Mercury retrograde carries zero weight (no edge in your backtest, p = 0.94); no score change.",
 "sectors": [],
 "flips": [],
@@ -44435,8 +44570,8 @@
 {
 "name": "Nifty Mobility",
 "w": 0.3,
-"before": 0.05,
-"after": -0.25,
+"before": 0.2,
+"after": -0.1,
 "delta": -0.3,
 "l0": "Neutral",
 "l1": "Neutral"
@@ -44451,10 +44586,12 @@
 "Housing: Stay away to Neutral",
 "Commodities: Stay away to Neutral",
 "India Manufacturing: Stay away to Bearish",
+"EV & New Age Automotive: Neutral to Bearish",
+"Transportation & Logistics: Stay away to Bearish",
 "Energy: Stay away to Neutral",
 "Power: Stay away to Neutral"
 ],
-"nifty_delta": -0.1,
+"nifty_delta": -0.11,
 "bank_delta": 0.0
 },
 {
@@ -44505,19 +44642,19 @@
 {
 "name": "Nifty Healthcare Index",
 "w": 0.4,
-"before": -0.3,
-"after": -1.1,
+"before": -0.75,
+"after": -1.55,
 "delta": -0.8,
-"l0": "Neutral",
+"l0": "Bearish",
 "l1": "Bearish"
 },
 {
 "name": "Nifty Hospitals",
 "w": 0.4,
-"before": -0.3,
-"after": -1.1,
+"before": -0.75,
+"after": -1.55,
 "delta": -0.8,
-"l0": "Neutral",
+"l0": "Bearish",
 "l1": "Bearish"
 },
 {
@@ -44532,10 +44669,10 @@
 {
 "name": "Nifty Pharma",
 "w": 0.3,
-"before": -0.15,
-"after": -0.75,
+"before": -0.75,
+"after": -1.35,
 "delta": -0.6,
-"l0": "Neutral",
+"l0": "Bearish",
 "l1": "Bearish"
 }
 ],
@@ -44544,9 +44681,6 @@
 "CPSE: Neutral to Bearish",
 "Energy: Neutral to Bearish",
 "Power: Neutral to Bearish",
-"Healthcare Index: Neutral to Bearish",
-"Hospitals: Neutral to Bearish",
-"Pharma: Neutral to Bearish",
 "Metal: Neutral to Bearish",
 "Commodities: Neutral to Bearish",
 "Capital Goods: Neutral to Bearish"
@@ -44566,8 +44700,8 @@
 {
 "name": "Nifty Oil & Gas",
 "w": 0.5,
-"before": -0.85,
-"after": -0.6,
+"before": -1.25,
+"after": -1.0,
 "delta": 0.25,
 "l0": "Bearish",
 "l1": "Bearish"
@@ -44640,6 +44774,7 @@
 "Infrastructure: Bearish to Neutral",
 "Cement: Bearish to Neutral",
 "India Manufacturing: Bearish to Neutral",
+"Transportation & Logistics: Bearish to Neutral",
 "Metal: Bearish to Neutral",
 "Capital Goods: Bearish to Neutral"
 ],
@@ -44710,22 +44845,22 @@
 "l1": "Neutral"
 },
 {
-"name": "Nifty Housing Finance",
-"w": 0.4,
-"before": -0.5,
-"after": 0.15,
-"delta": 0.65,
-"l0": "Neutral",
-"l1": "Neutral"
+"name": "Nifty Healthcare Index",
+"w": 0.3,
+"before": -1.55,
+"after": -0.8,
+"delta": 0.75,
+"l0": "Bearish",
+"l1": "Bearish"
 },
 {
-"name": "Nifty Capital Markets",
+"name": "Nifty Hospitals",
 "w": 0.3,
-"before": -0.38,
-"after": 0.22,
-"delta": 0.6,
-"l0": "Neutral",
-"l1": "Neutral"
+"before": -1.55,
+"after": -0.8,
+"delta": 0.75,
+"l0": "Bearish",
+"l1": "Bearish"
 }
 ],
 "flips": [
@@ -44734,9 +44869,10 @@
 "Financial Services: Bearish to Neutral",
 "NBFC: Bearish to Neutral",
 "PSU Bank: Bearish to Neutral",
-"Insurance: Bearish to Neutral"
+"Insurance: Bearish to Neutral",
+"Capital Markets: Bearish to Neutral"
 ],
-"nifty_delta": 0.1,
+"nifty_delta": 0.17,
 "bank_delta": 1.2
 },
 {
@@ -44787,8 +44923,8 @@
 {
 "name": "Nifty Media",
 "w": 0.4,
-"before": -0.2,
-"after": 0.0,
+"before": -0.5,
+"after": -0.3,
 "delta": 0.2,
 "l0": "Neutral",
 "l1": "Neutral"
@@ -44822,7 +44958,8 @@
 }
 ],
 "flips": [
-"Auto: Bearish to Neutral"
+"Auto: Bearish to Neutral",
+"EV & New Age Automotive: Bearish to Neutral"
 ],
 "nifty_delta": 0.07,
 "bank_delta": 0.2
@@ -44839,26 +44976,26 @@
 {
 "name": "Nifty IT",
 "w": 0.6,
-"before": 0.0,
-"after": -0.3,
+"before": -0.6,
+"after": -0.9,
 "delta": -0.3,
-"l0": "Neutral",
-"l1": "Neutral"
+"l0": "Bearish",
+"l1": "Bearish"
 },
 {
 "name": "Nifty India Digital",
 "w": 0.6,
-"before": 0.0,
-"after": -0.3,
+"before": -0.6,
+"after": -0.9,
 "delta": -0.3,
-"l0": "Neutral",
-"l1": "Neutral"
+"l0": "Bearish",
+"l1": "Bearish"
 },
 {
 "name": "Nifty Capital Markets",
 "w": 0.5,
-"before": 0.22,
-"after": -0.03,
+"before": -0.08,
+"after": -0.33,
 "delta": -0.25,
 "l0": "Neutral",
 "l1": "Neutral"
@@ -44866,20 +45003,20 @@
 {
 "name": "Nifty Telecommunications",
 "w": 0.5,
-"before": -0.15,
-"after": -0.4,
+"before": -0.6,
+"after": -0.85,
 "delta": -0.25,
-"l0": "Neutral",
-"l1": "Neutral"
+"l0": "Bearish",
+"l1": "Bearish"
 },
 {
 "name": "Nifty India Internet",
 "w": 0.5,
-"before": 0.0,
-"after": -0.25,
+"before": -0.75,
+"after": -1.0,
 "delta": -0.25,
-"l0": "Neutral",
-"l1": "Neutral"
+"l0": "Bearish",
+"l1": "Bearish"
 },
 {
 "name": "Nifty Services Sector",
@@ -44893,8 +45030,8 @@
 {
 "name": "Nifty Media",
 "w": 0.4,
-"before": 0.0,
-"after": -0.2,
+"before": -0.3,
+"after": -0.5,
 "delta": -0.2,
 "l0": "Neutral",
 "l1": "Neutral"
@@ -44911,139 +45048,6 @@
 ],
 "flips": [],
 "nifty_delta": -0.06,
-"bank_delta": 0.0
-},
-{
-"date": "2030-02-05",
-"planet": "Rahu",
-"kind": "ingress",
-"text": "Rahu enters Scorpio",
-"planet_before": 0,
-"planet_after": -1.5,
-"effect": "Rahu score +0.00 to -1.50. Weighs on Chemicals, MNC, India Internet, IT, India Digital.",
-"sectors": [
-{
-"name": "Nifty Chemicals",
-"w": 0.5,
-"before": -0.6,
-"after": -1.35,
-"delta": -0.75,
-"l0": "Bearish",
-"l1": "Bearish"
-},
-{
-"name": "Nifty MNC",
-"w": 0.5,
-"before": 0.0,
-"after": -0.75,
-"delta": -0.75,
-"l0": "Neutral",
-"l1": "Bearish"
-},
-{
-"name": "Nifty India Internet",
-"w": 0.5,
-"before": 0.0,
-"after": -0.75,
-"delta": -0.75,
-"l0": "Neutral",
-"l1": "Bearish"
-},
-{
-"name": "Nifty IT",
-"w": 0.4,
-"before": 0.0,
-"after": -0.6,
-"delta": -0.6,
-"l0": "Neutral",
-"l1": "Bearish"
-},
-{
-"name": "Nifty India Digital",
-"w": 0.4,
-"before": 0.0,
-"after": -0.6,
-"delta": -0.6,
-"l0": "Neutral",
-"l1": "Bearish"
-},
-{
-"name": "Nifty Telecommunications",
-"w": 0.3,
-"before": -0.15,
-"after": -0.6,
-"delta": -0.45,
-"l0": "Neutral",
-"l1": "Bearish"
-},
-{
-"name": "Nifty EV & New Age Automotive",
-"w": 0.3,
-"before": 0.0,
-"after": -0.45,
-"delta": -0.45,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Capital Markets",
-"w": 0.2,
-"before": 0.22,
-"after": -0.08,
-"delta": -0.3,
-"l0": "Neutral",
-"l1": "Neutral"
-}
-],
-"flips": [
-"MNC: Neutral to Bearish",
-"India Internet: Neutral to Bearish",
-"IT: Neutral to Bearish",
-"India Digital: Neutral to Bearish",
-"Telecommunications: Neutral to Bearish"
-],
-"nifty_delta": -0.13,
-"bank_delta": 0.0
-},
-{
-"date": "2030-02-05",
-"planet": "Ketu",
-"kind": "ingress",
-"text": "Ketu enters Taurus",
-"planet_before": -1.25,
-"planet_after": -1.75,
-"effect": "Ketu score -1.25 to -1.75. Weighs on Pharma, Healthcare Index, Hospitals.",
-"sectors": [
-{
-"name": "Nifty Pharma",
-"w": 0.4,
-"before": -1.1,
-"after": -1.3,
-"delta": -0.2,
-"l0": "Bearish",
-"l1": "Bearish"
-},
-{
-"name": "Nifty Healthcare Index",
-"w": 0.3,
-"before": -0.65,
-"after": -0.8,
-"delta": -0.15,
-"l0": "Bearish",
-"l1": "Bearish"
-},
-{
-"name": "Nifty Hospitals",
-"w": 0.3,
-"before": -0.65,
-"after": -0.8,
-"delta": -0.15,
-"l0": "Bearish",
-"l1": "Bearish"
-}
-],
-"flips": [],
-"nifty_delta": -0.13,
 "bank_delta": 0.0
 },
 {
@@ -47693,11 +47697,11 @@
 {
 "name": "Nifty Auto",
 "w": 0.5,
-"before": 0.0,
-"after": 0.25,
+"before": -0.15,
+"after": 0.1,
 "delta": 0.25,
 "l0": "Stay away",
-"l1": "Neutral"
+"l1": "Stay away"
 },
 {
 "name": "Nifty Mobility",
@@ -47756,11 +47760,10 @@
 ],
 "flips": [
 "Consumer Durables: Stay away to Neutral",
-"Auto: Stay away to Neutral",
 "Mobility: Stay away to Neutral",
 "Media: Bearish to Neutral",
 "Private Bank: Bearish to Neutral",
-"Realty: Stay away to Neutral",
+"Realty: Bearish to Neutral",
 "Housing: Stay away to Neutral",
 "Construction: Stay away to Neutral"
 ],
@@ -47788,8 +47791,8 @@
 {
 "name": "Nifty PSU Bank",
 "w": 0.5,
-"before": -0.32,
-"after": -0.07,
+"before": -0.47,
+"after": -0.23,
 "delta": 0.25,
 "l0": "Neutral",
 "l1": "Neutral"
@@ -47815,10 +47818,10 @@
 {
 "name": "Nifty Insurance",
 "w": 0.5,
-"before": -0.55,
-"after": -0.3,
+"before": -0.7,
+"after": -0.45,
 "delta": 0.25,
-"l0": "Neutral",
+"l0": "Bearish",
 "l1": "Neutral"
 },
 {
@@ -47851,6 +47854,7 @@
 ],
 "flips": [
 "Financial Services: Bearish to Neutral",
+"Insurance: Bearish to Neutral",
 "NBFC: Bearish to Neutral",
 "Housing Finance: Bearish to Neutral"
 ],
@@ -47864,31 +47868,31 @@
 "text": "Sun enters Cancer",
 "planet_before": 0.5,
 "planet_after": 0.25,
-"effect": "Sun score +0.50 to +0.25. Weighs on PSE, CPSE, Energy, Power, Metal.",
+"effect": "Sun score +0.50 to +0.25. Weighs on PSE, CPSE, Energy, Power.",
 "sectors": [
 {
 "name": "Nifty PSE",
 "w": 0.6,
-"before": 0.6,
-"after": 0.45,
+"before": 0.3,
+"after": 0.15,
 "delta": -0.15,
-"l0": "Bullish",
+"l0": "Neutral",
 "l1": "Neutral"
 },
 {
 "name": "Nifty CPSE",
 "w": 0.6,
-"before": 0.6,
-"after": 0.45,
+"before": 0.3,
+"after": 0.15,
 "delta": -0.15,
-"l0": "Bullish",
+"l0": "Neutral",
 "l1": "Neutral"
 },
 {
 "name": "Nifty Energy",
 "w": 0.5,
-"before": 0.12,
-"after": -0.0,
+"before": -0.1,
+"after": -0.23,
 "delta": -0.12,
 "l0": "Neutral",
 "l1": "Neutral"
@@ -47896,37 +47900,14 @@
 {
 "name": "Nifty Power",
 "w": 0.5,
-"before": 0.12,
-"after": -0.0,
+"before": -0.1,
+"after": -0.23,
 "delta": -0.12,
 "l0": "Neutral",
 "l1": "Neutral"
-},
-{
-"name": "Nifty Metal",
-"w": 0.2,
-"before": -0.55,
-"after": -0.6,
-"delta": -0.05,
-"l0": "Neutral",
-"l1": "Bearish"
-},
-{
-"name": "Nifty Capital Goods",
-"w": 0.2,
-"before": -0.55,
-"after": -0.6,
-"delta": -0.05,
-"l0": "Neutral",
-"l1": "Bearish"
 }
 ],
-"flips": [
-"PSE: Bullish to Neutral",
-"CPSE: Bullish to Neutral",
-"Metal: Neutral to Bearish",
-"Capital Goods: Neutral to Bearish"
-],
+"flips": [],
 "nifty_delta": -0.03,
 "bank_delta": 0.0
 },
@@ -48377,8 +48358,8 @@
 {
 "name": "Nifty Telecommunications",
 "w": 0.5,
-"before": -0.12,
-"after": -0.88,
+"before": 0.03,
+"after": -0.72,
 "delta": -0.75,
 "l0": "Neutral",
 "l1": "Bearish"
@@ -48429,8 +48410,9 @@
 "Financial Services: Neutral to Bearish",
 "NBFC: Neutral to Bearish",
 "Transportation & Logistics: Neutral to Bearish",
-"FMCG: Neutral to Stay away",
-"Consumer Durables: Neutral to Bearish"
+"FMCG: Bullish to Neutral",
+"India Consumption: Neutral to Stay away",
+"Retail: Neutral to Stay away"
 ],
 "nifty_delta": -0.18,
 "bank_delta": 0.0
@@ -49316,7 +49298,7 @@
 "text": "Mercury enters Libra",
 "planet_before": 0.5,
 "planet_after": -0.75,
-"effect": "Mercury score +0.50 to -0.75. Weighs on IT, India Digital, Capital Markets, Telecommunications, India Internet.",
+"effect": "Mercury score +0.50 to -0.75. Weighs on IT, India Digital, Services Sector, Capital Markets, Telecommunications.",
 "sectors": [
 {
 "name": "Nifty IT",
@@ -49337,10 +49319,19 @@
 "l1": "Bearish"
 },
 {
+"name": "Nifty Services Sector",
+"w": 0.5,
+"before": -0.45,
+"after": -1.08,
+"delta": -0.63,
+"l0": "Stay away",
+"l1": "Bearish"
+},
+{
 "name": "Nifty Capital Markets",
 "w": 0.5,
-"before": -0.42,
-"after": -1.05,
+"before": -0.2,
+"after": -0.82,
 "delta": -0.62,
 "l0": "Stay away",
 "l1": "Bearish"
@@ -49364,15 +49355,6 @@
 "l1": "Bearish"
 },
 {
-"name": "Nifty Services Sector",
-"w": 0.5,
-"before": -0.68,
-"after": -1.3,
-"delta": -0.62,
-"l0": "Bearish",
-"l1": "Bearish"
-},
-{
 "name": "Nifty Media",
 "w": 0.4,
 "before": -1.65,
@@ -49384,16 +49366,19 @@
 {
 "name": "Nifty Financial Services",
 "w": 0.3,
-"before": -0.93,
-"after": -1.3,
+"before": -0.55,
+"after": -0.93,
 "delta": -0.38,
-"l0": "Bearish",
+"l0": "Stay away",
 "l1": "Bearish"
 }
 ],
 "flips": [
+"Services Sector: Stay away to Bearish",
 "Capital Markets: Stay away to Bearish",
 "Telecommunications: Stay away to Bearish",
+"Financial Services: Stay away to Bearish",
+"NBFC: Stay away to Bearish",
 "FMCG: Stay away to Bearish"
 ],
 "nifty_delta": -0.15,
@@ -49447,26 +49432,26 @@
 {
 "name": "Nifty Healthcare Index",
 "w": 0.4,
-"before": -0.67,
-"after": -1.47,
+"before": -0.45,
+"after": -1.25,
 "delta": -0.8,
-"l0": "Bearish",
+"l0": "Neutral",
 "l1": "Bearish"
 },
 {
 "name": "Nifty Hospitals",
 "w": 0.4,
-"before": -0.67,
-"after": -1.47,
+"before": -0.45,
+"after": -1.25,
 "delta": -0.8,
-"l0": "Bearish",
+"l0": "Neutral",
 "l1": "Bearish"
 },
 {
 "name": "Nifty PSU Bank",
 "w": 0.3,
-"before": -0.38,
-"after": -0.97,
+"before": 0.0,
+"after": -0.6,
 "delta": -0.6,
 "l0": "Neutral",
 "l1": "Bearish"
@@ -49486,6 +49471,8 @@
 "CPSE: Neutral to Bearish",
 "Energy: Neutral to Bearish",
 "Power: Neutral to Bearish",
+"Healthcare Index: Neutral to Bearish",
+"Hospitals: Neutral to Bearish",
 "PSU Bank: Neutral to Bearish",
 "Pharma: Neutral to Bearish",
 "Commodities: Neutral to Stay away"
@@ -49532,8 +49519,8 @@
 {
 "name": "Nifty Bank",
 "w": 0.4,
-"before": -1.85,
-"after": -0.45,
+"before": -1.4,
+"after": 0.0,
 "delta": 1.4,
 "l0": "Bearish",
 "l1": "Stay away"
@@ -49559,8 +49546,8 @@
 {
 "name": "Nifty India Tourism",
 "w": 0.4,
-"before": -1.4,
-"after": 0.0,
+"before": -1.18,
+"after": 0.22,
 "delta": 1.4,
 "l0": "Bearish",
 "l1": "Stay away"
@@ -49588,11 +49575,14 @@
 "FMCG: Bearish to Neutral",
 "Realty: Bearish to Neutral",
 "Housing: Bearish to Stay away",
-"Housing Finance: Bearish to Stay away",
+"Housing Finance: Bearish to Neutral",
 "Rural: Bearish to Neutral",
-"Sugar & Ethanol: Bearish to Stay away"
+"Sugar & Ethanol: Bearish to Stay away",
+"Financial Services: Bearish to Stay away",
+"NBFC: Bearish to Stay away",
+"Services Sector: Bearish to Stay away"
 ],
-"nifty_delta": 0.53,
+"nifty_delta": 0.52,
 "bank_delta": 1.4
 },
 {
@@ -50691,15 +50681,15 @@
 "kind": "combustion",
 "text": "Mercury leaves combustion",
 "planet_before": -1.5,
-"planet_after": -0.75,
-"effect": "Mercury score -1.50 to -0.75. Lifts IT, India Digital, Capital Markets, Telecommunications, India Internet.",
+"planet_after": 0.0,
+"effect": "Mercury score -1.50 to +0.00. Lifts IT, India Digital, Capital Markets, Telecommunications, India Internet.",
 "sectors": [
 {
 "name": "Nifty IT",
 "w": 0.6,
 "before": -1.7,
-"after": -1.25,
-"delta": 0.45,
+"after": -0.8,
+"delta": 0.9,
 "l0": "Bearish",
 "l1": "Bearish"
 },
@@ -50707,8 +50697,8 @@
 "name": "Nifty India Digital",
 "w": 0.6,
 "before": -1.7,
-"after": -1.25,
-"delta": 0.45,
+"after": -0.8,
+"delta": 0.9,
 "l0": "Bearish",
 "l1": "Bearish"
 },
@@ -50716,17 +50706,17 @@
 "name": "Nifty Capital Markets",
 "w": 0.5,
 "before": -1.3,
-"after": -0.93,
-"delta": 0.38,
+"after": -0.55,
+"delta": 0.75,
 "l0": "Bearish",
-"l1": "Bearish"
+"l1": "Neutral"
 },
 {
 "name": "Nifty Telecommunications",
 "w": 0.5,
 "before": -1.35,
-"after": -0.97,
-"delta": 0.38,
+"after": -0.6,
+"delta": 0.75,
 "l0": "Bearish",
 "l1": "Bearish"
 },
@@ -50734,8 +50724,8 @@
 "name": "Nifty India Internet",
 "w": 0.5,
 "before": -1.75,
-"after": -1.38,
-"delta": 0.38,
+"after": -1.0,
+"delta": 0.75,
 "l0": "Bearish",
 "l1": "Bearish"
 },
@@ -50743,8 +50733,8 @@
 "name": "Nifty Services Sector",
 "w": 0.5,
 "before": -0.95,
-"after": -0.58,
-"delta": 0.38,
+"after": -0.2,
+"delta": 0.75,
 "l0": "Bearish",
 "l1": "Neutral"
 },
@@ -50752,23 +50742,25 @@
 "name": "Nifty Media",
 "w": 0.4,
 "before": -1.1,
-"after": -0.8,
-"delta": 0.3,
+"after": -0.5,
+"delta": 0.6,
 "l0": "Bearish",
-"l1": "Bearish"
+"l1": "Neutral"
 },
 {
 "name": "Nifty Financial Services",
 "w": 0.3,
 "before": -0.75,
-"after": -0.53,
-"delta": 0.22,
+"after": -0.3,
+"delta": 0.45,
 "l0": "Bearish",
 "l1": "Neutral"
 }
 ],
 "flips": [
+"Capital Markets: Bearish to Neutral",
 "Services Sector: Bearish to Neutral",
+"Media: Bearish to Neutral",
 "Financial Services: Bearish to Neutral",
 "NBFC: Bearish to Neutral",
 "Transportation & Logistics: Bearish to Neutral",
@@ -50776,7 +50768,7 @@
 "Mobility: Bearish to Neutral",
 "India Manufacturing: Bearish to Neutral"
 ],
-"nifty_delta": 0.09,
+"nifty_delta": 0.18,
 "bank_delta": 0.0
 },
 {
@@ -50804,8 +50796,8 @@
 {
 "name": "Nifty Consumer Durables",
 "w": 0.6,
-"before": -0.3,
-"after": 0.3,
+"before": -0.15,
+"after": 0.45,
 "delta": 0.6,
 "l0": "Neutral",
 "l1": "Neutral"
@@ -50822,8 +50814,8 @@
 {
 "name": "Nifty Mobility",
 "w": 0.5,
-"before": -0.5,
-"after": 0.0,
+"before": -0.35,
+"after": 0.15,
 "delta": 0.5,
 "l0": "Neutral",
 "l1": "Neutral"
@@ -50840,17 +50832,17 @@
 {
 "name": "Nifty Media",
 "w": 0.4,
-"before": -0.8,
-"after": -0.4,
+"before": -0.5,
+"after": -0.1,
 "delta": 0.4,
-"l0": "Bearish",
+"l0": "Neutral",
 "l1": "Neutral"
 },
 {
 "name": "Nifty India Consumption",
 "w": 0.4,
-"before": -0.25,
-"after": 0.15,
+"before": -0.1,
+"after": 0.3,
 "delta": 0.4,
 "l0": "Neutral",
 "l1": "Neutral"
@@ -50867,15 +50859,14 @@
 {
 "name": "Nifty Retail",
 "w": 0.4,
-"before": -0.25,
-"after": 0.15,
+"before": -0.1,
+"after": 0.3,
 "delta": 0.4,
 "l0": "Neutral",
 "l1": "Neutral"
 }
 ],
 "flips": [
-"Media: Bearish to Neutral",
 "EV & New Age Automotive: Bearish to Neutral"
 ],
 "nifty_delta": 0.15,
@@ -51842,14 +51833,14 @@
 {
 "from": "2027-01-18",
 "to": "2027-01-22",
-"score": -0.17,
+"score": -0.15,
 "pos": 0.39,
-"neg": 0.56,
+"neg": 0.54,
 "bias": "Neutral",
 "drivers": [
 [
 "Mercury",
--0.23
+-0.22
 ],
 [
 "Mars",
@@ -51863,10 +51854,10 @@
 "reasons": [
 {
 "p": "Mercury",
-"v": -0.23,
-"planet": -2.25,
+"v": -0.22,
+"planet": -1.5,
 "sign": "Capricorn",
-"state": "combust -1.5; conjunct Rahu -0.75",
+"state": "combust -1.5",
 "role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
 },
 {
@@ -52220,9 +52211,9 @@
 {
 "from": "2027-03-08",
 "to": "2027-03-12",
-"score": -0.17,
+"score": -0.19,
 "pos": 0.77,
-"neg": 0.94,
+"neg": 0.97,
 "bias": "Neutral",
 "drivers": [
 [
@@ -52235,7 +52226,7 @@
 ],
 [
 "Venus",
-0.1
+0.07
 ]
 ],
 "reasons": [
@@ -52257,7 +52248,7 @@
 },
 {
 "p": "Venus",
-"v": 0.1,
+"v": 0.07,
 "planet": 0.25,
 "sign": "Capricorn",
 "state": "friend's sign Capricorn +0.75; conjunct Rahu -0.75; Jupiter aspect/conjunction +0.5; Mars aspect -0.25",
@@ -52330,7 +52321,7 @@
 {
 "from": "2027-01-01",
 "to": "2027-01-31",
-"score": 0.02,
+"score": 0.03,
 "pos": 0.54,
 "neg": 0.52,
 "bias": "Neutral",
@@ -52449,7 +52440,7 @@
 ],
 [
 "Venus",
-0.1
+0.09
 ],
 [
 "Ketu",
@@ -52467,7 +52458,7 @@
 },
 {
 "p": "Venus",
-"v": 0.1,
+"v": 0.09,
 "planet": 0.25,
 "sign": "Capricorn",
 "state": "friend's sign Capricorn +0.75; conjunct Rahu -0.75; Jupiter aspect/conjunction +0.5; Mars aspect -0.25",
@@ -52600,9 +52591,9 @@
 {
 "from": "2027-06-01",
 "to": "2027-06-29",
-"score": 0.2,
+"score": 0.18,
 "pos": 0.86,
-"neg": 0.65,
+"neg": 0.67,
 "bias": "Neutral",
 "drivers": [
 [
@@ -52610,12 +52601,12 @@
 -0.28
 ],
 [
-"Jupiter",
-0.19
-],
-[
 "Venus",
 0.18
+],
+[
+"Jupiter",
+0.17
 ]
 ],
 "reasons": [
@@ -52628,20 +52619,20 @@
 "role": "rules part of 10 of 20 sectors (PSU Bank, Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, PSE, India Defence, Chemicals)"
 },
 {
-"p": "Jupiter",
-"v": 0.19,
-"planet": 1.25,
-"sign": "Cancer",
-"state": "exalted in Cancer +2; conjunct Ketu -0.75",
-"role": "rules part of 6 of 20 sectors (Bank, PSU Bank, Private Bank, Financial Services, Capital Markets, Healthcare)"
-},
-{
 "p": "Venus",
 "v": 0.18,
 "planet": 1.5,
 "sign": "Taurus",
 "state": "own sign Taurus +1.5",
 "role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
+},
+{
+"p": "Jupiter",
+"v": 0.17,
+"planet": 1.25,
+"sign": "Cancer",
+"state": "exalted in Cancer +2; conjunct Ketu -0.75",
+"role": "rules part of 6 of 20 sectors (Bank, PSU Bank, Private Bank, Financial Services, Capital Markets, Healthcare)"
 }
 ],
 "eclipse": [],
@@ -52654,9 +52645,9 @@
 {
 "from": "2027-07-01",
 "to": "2027-07-31",
-"score": -0.37,
+"score": -0.36,
 "pos": 0.56,
-"neg": 0.93,
+"neg": 0.92,
 "bias": "Neutral",
 "drivers": [
 [
@@ -52924,9 +52915,9 @@
 {
 "from": "2027-12-01",
 "to": "2027-12-31",
-"score": -0.25,
+"score": -0.24,
 "pos": 0.52,
-"neg": 0.77,
+"neg": 0.76,
 "bias": "Neutral",
 "drivers": [
 [
@@ -53032,9 +53023,9 @@
 {
 "from": "2028-02-01",
 "to": "2028-02-29",
-"score": -0.25,
+"score": -0.24,
 "pos": 0.65,
-"neg": 0.9,
+"neg": 0.89,
 "bias": "Neutral",
 "drivers": [
 [
@@ -53248,9 +53239,9 @@
 {
 "from": "2028-06-01",
 "to": "2028-06-29",
-"score": -0.3,
-"pos": 0.57,
-"neg": 0.86,
+"score": -0.29,
+"pos": 0.56,
+"neg": 0.84,
 "bias": "Neutral",
 "drivers": [
 [
@@ -53302,9 +53293,9 @@
 {
 "from": "2028-07-01",
 "to": "2028-07-31",
-"score": -0.25,
+"score": -0.24,
 "pos": 0.59,
-"neg": 0.84,
+"neg": 0.83,
 "bias": "Neutral",
 "drivers": [
 [
@@ -53356,9 +53347,9 @@
 {
 "from": "2028-08-01",
 "to": "2028-08-31",
-"score": -0.62,
+"score": -0.63,
 "pos": 0.42,
-"neg": 1.04,
+"neg": 1.05,
 "bias": "Bearish",
 "drivers": [
 [
@@ -53367,7 +53358,7 @@
 ],
 [
 "Mars",
--0.27
+-0.28
 ],
 [
 "Sun",
@@ -53385,7 +53376,7 @@
 },
 {
 "p": "Mars",
-"v": -0.27,
+"v": -0.28,
 "planet": -2.0,
 "sign": "Gemini",
 "state": "enemy's sign Gemini -0.75; conjunct Ketu -0.75; Saturn aspect -0.5",
@@ -53572,7 +53563,7 @@
 {
 "from": "2028-12-01",
 "to": "2028-12-31",
-"score": -0.64,
+"score": -0.63,
 "pos": 0.29,
 "neg": 0.93,
 "bias": "Bearish",
@@ -53680,9 +53671,9 @@
 {
 "from": "2029-02-01",
 "to": "2029-02-27",
-"score": -0.89,
+"score": -0.88,
 "pos": 0.3,
-"neg": 1.19,
+"neg": 1.18,
 "bias": "Bearish",
 "drivers": [
 [
@@ -53788,7 +53779,7 @@
 {
 "from": "2029-04-01",
 "to": "2029-04-29",
-"score": -0.97,
+"score": -0.96,
 "pos": 0.48,
 "neg": 1.44,
 "bias": "Bearish",
@@ -53842,7 +53833,7 @@
 {
 "from": "2029-05-01",
 "to": "2029-05-31",
-"score": -0.71,
+"score": -0.7,
 "pos": 0.54,
 "neg": 1.24,
 "bias": "Bearish",
@@ -53853,7 +53844,7 @@
 ],
 [
 "Venus",
-0.18
+0.19
 ],
 [
 "Jupiter",
@@ -53871,7 +53862,7 @@
 },
 {
 "p": "Venus",
-"v": 0.18,
+"v": 0.19,
 "planet": 2.0,
 "sign": "Taurus",
 "state": "own sign Taurus +1.5; Jupiter aspect/conjunction +0.5",
@@ -54166,9 +54157,9 @@
 {
 "from": "2029-11-01",
 "to": "2029-11-29",
-"score": -0.9,
+"score": -0.91,
 "pos": 0.37,
-"neg": 1.27,
+"neg": 1.29,
 "bias": "Bearish",
 "drivers": [
 [
@@ -54274,10 +54265,10 @@
 {
 "from": "2030-01-01",
 "to": "2030-01-31",
-"score": -0.58,
+"score": -0.67,
 "pos": 0.33,
-"neg": 0.91,
-"bias": "Neutral",
+"neg": 1.0,
+"bias": "Bearish",
 "drivers": [
 [
 "Saturn",
@@ -54328,9 +54319,9 @@
 {
 "from": "2030-02-01",
 "to": "2030-02-27",
-"score": -0.51,
-"pos": 0.24,
-"neg": 0.75,
+"score": -0.53,
+"pos": 0.25,
+"neg": 0.78,
 "bias": "Neutral",
 "drivers": [
 [
@@ -54342,8 +54333,8 @@
 -0.12
 ],
 [
-"Jupiter",
-0.1
+"Rahu",
+-0.11
 ]
 ],
 "reasons": [
@@ -54364,12 +54355,12 @@
 "role": "rules part of 7 of 20 sectors (PSU Bank, Pharma, Healthcare, Metal, Energy, PSE, India Defence)"
 },
 {
-"p": "Jupiter",
-"v": 0.1,
-"planet": 0.75,
+"p": "Rahu",
+"v": -0.11,
+"planet": -1.5,
 "sign": "Scorpio",
-"state": "friend's sign Scorpio +0.75",
-"role": "rules part of 6 of 20 sectors (Bank, PSU Bank, Private Bank, Financial Services, Capital Markets, Healthcare)"
+"state": "debilitated in Scorpio -2; Jupiter aspect/conjunction +0.5",
+"role": "rules part of 5 of 20 sectors (Capital Markets, IT, Media, Oil & Gas, Chemicals)"
 }
 ],
 "eclipse": [],
@@ -54492,7 +54483,7 @@
 "to": "2030-05-31",
 "score": -0.58,
 "pos": 0.71,
-"neg": 1.3,
+"neg": 1.29,
 "bias": "Neutral",
 "drivers": [
 [
@@ -54500,11 +54491,11 @@
 0.25
 ],
 [
-"Mars",
--0.21
+"Rahu",
+-0.2
 ],
 [
-"Rahu",
+"Mars",
 -0.2
 ]
 ],
@@ -54518,20 +54509,20 @@
 "role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
 },
 {
-"p": "Mars",
-"v": -0.21,
-"planet": -2.25,
-"sign": "Taurus",
-"state": "combust -1.5; conjunct Saturn -0.75",
-"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
-},
-{
 "p": "Rahu",
 "v": -0.2,
 "planet": -2.75,
 "sign": "Scorpio",
 "state": "debilitated in Scorpio -2; Saturn aspect -0.5; Mars aspect -0.25",
 "role": "rules part of 5 of 20 sectors (Capital Markets, IT, Media, Oil & Gas, Chemicals)"
+},
+{
+"p": "Mars",
+"v": -0.2,
+"planet": -2.25,
+"sign": "Taurus",
+"state": "combust -1.5; conjunct Saturn -0.75",
+"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
 }
 ],
 "eclipse": [],
@@ -54544,9 +54535,9 @@
 {
 "from": "2030-06-01",
 "to": "2030-06-29",
-"score": -0.82,
+"score": -0.83,
 "pos": 0.48,
-"neg": 1.3,
+"neg": 1.31,
 "bias": "Bearish",
 "drivers": [
 [
@@ -54598,9 +54589,9 @@
 {
 "from": "2030-07-01",
 "to": "2030-07-31",
-"score": -0.47,
+"score": -0.5,
 "pos": 0.57,
-"neg": 1.04,
+"neg": 1.07,
 "bias": "Neutral",
 "drivers": [
 [
@@ -54760,9 +54751,9 @@
 {
 "from": "2030-10-01",
 "to": "2030-10-31",
-"score": -0.59,
+"score": -0.57,
 "pos": 0.76,
-"neg": 1.35,
+"neg": 1.33,
 "bias": "Neutral",
 "drivers": [
 [
@@ -54868,9 +54859,9 @@
 {
 "from": "2030-12-01",
 "to": "2030-12-31",
-"score": -0.54,
+"score": -0.53,
 "pos": 0.56,
-"neg": 1.11,
+"neg": 1.09,
 "bias": "Neutral",
 "drivers": [
 [
@@ -55997,14 +55988,14 @@
 {
 "from": "2027-03-08",
 "to": "2027-03-12",
-"score": 0.44,
+"score": 0.38,
 "pos": 1.7,
-"neg": 1.26,
+"neg": 1.32,
 "bias": "Stay away",
 "drivers": [
 [
 "Venus",
-0.26
+0.2
 ],
 [
 "Jupiter",
@@ -56014,7 +56005,7 @@
 "reasons": [
 {
 "p": "Venus",
-"v": 0.26,
+"v": 0.2,
 "planet": 0.25,
 "sign": "Capricorn",
 "state": "friend's sign Capricorn +0.75; conjunct Rahu -0.75; Jupiter aspect/conjunction +0.5; Mars aspect -0.25",
@@ -56169,14 +56160,14 @@
 {
 "from": "2027-03-01",
 "to": "2027-03-31",
-"score": 0.4,
+"score": 0.38,
 "pos": 1.64,
-"neg": 1.24,
+"neg": 1.26,
 "bias": "Stay away",
 "drivers": [
 [
 "Venus",
-0.26
+0.24
 ],
 [
 "Jupiter",
@@ -56186,7 +56177,7 @@
 "reasons": [
 {
 "p": "Venus",
-"v": 0.26,
+"v": 0.24,
 "planet": 0.25,
 "sign": "Capricorn",
 "state": "friend's sign Capricorn +0.75; conjunct Rahu -0.75; Jupiter aspect/conjunction +0.5; Mars aspect -0.25",
@@ -56295,14 +56286,14 @@
 {
 "from": "2027-06-01",
 "to": "2027-06-29",
-"score": 1.35,
+"score": 1.26,
 "pos": 1.6,
-"neg": 0.25,
+"neg": 0.34,
 "bias": "Bullish",
 "drivers": [
 [
 "Jupiter",
-0.86
+0.77
 ],
 [
 "Venus",
@@ -56312,7 +56303,7 @@
 "reasons": [
 {
 "p": "Jupiter",
-"v": 0.86,
+"v": 0.77,
 "planet": 1.25,
 "sign": "Cancer",
 "state": "exalted in Cancer +2; conjunct Ketu -0.75",
@@ -56552,9 +56543,9 @@
 {
 "from": "2027-12-01",
 "to": "2027-12-31",
-"score": -0.84,
+"score": -0.82,
 "pos": 0.28,
-"neg": 1.12,
+"neg": 1.1,
 "bias": "Bearish",
 "drivers": [
 [
@@ -56563,7 +56554,7 @@
 ],
 [
 "Venus",
--0.09
+-0.07
 ]
 ],
 "reasons": [
@@ -56577,7 +56568,7 @@
 },
 {
 "p": "Venus",
-"v": -0.09,
+"v": -0.07,
 "planet": 0.5,
 "sign": "Capricorn",
 "state": "friend's sign Capricorn +0.75; conjunct Rahu -0.75; Jupiter aspect/conjunction +0.5",
@@ -57266,9 +57257,9 @@
 {
 "from": "2029-05-01",
 "to": "2029-05-31",
-"score": -0.26,
+"score": -0.24,
 "pos": 0.64,
-"neg": 0.9,
+"neg": 0.88,
 "bias": "Neutral",
 "drivers": [
 [
@@ -57277,7 +57268,7 @@
 ],
 [
 "Venus",
-0.49
+0.51
 ]
 ],
 "reasons": [
@@ -57291,7 +57282,7 @@
 },
 {
 "p": "Venus",
-"v": 0.49,
+"v": 0.51,
 "planet": 2.0,
 "sign": "Taurus",
 "state": "own sign Taurus +1.5; Jupiter aspect/conjunction +0.5",
@@ -57518,9 +57509,9 @@
 {
 "from": "2029-11-01",
 "to": "2029-11-29",
-"score": -1.59,
+"score": -1.61,
 "pos": 0.0,
-"neg": 1.59,
+"neg": 1.61,
 "bias": "Bearish",
 "drivers": [
 [
@@ -57529,7 +57520,7 @@
 ],
 [
 "Venus",
--0.42
+-0.44
 ]
 ],
 "reasons": [
@@ -57543,7 +57534,7 @@
 },
 {
 "p": "Venus",
-"v": -0.42,
+"v": -0.44,
 "planet": -0.75,
 "sign": "Sagittarius",
 "state": "conjunct Mars -0.75",
@@ -57812,9 +57803,9 @@
 {
 "from": "2030-06-01",
 "to": "2030-06-29",
-"score": -0.53,
+"score": -0.55,
 "pos": 0.36,
-"neg": 0.89,
+"neg": 0.91,
 "bias": "Neutral",
 "drivers": [
 [
@@ -57823,7 +57814,7 @@
 ],
 [
 "Venus",
-0.22
+0.2
 ]
 ],
 "reasons": [
@@ -57837,7 +57828,7 @@
 },
 {
 "p": "Venus",
-"v": 0.22,
+"v": 0.2,
 "planet": 0.5,
 "sign": "Aries",
 "state": "Jupiter aspect/conjunction +0.5",
@@ -57980,9 +57971,9 @@
 {
 "from": "2030-10-01",
 "to": "2030-10-31",
-"score": -1.04,
+"score": -0.96,
 "pos": 0.71,
-"neg": 1.75,
+"neg": 1.67,
 "bias": "Bearish",
 "drivers": [
 [
@@ -57991,7 +57982,7 @@
 ],
 [
 "Jupiter",
--0.25
+-0.17
 ]
 ],
 "reasons": [
@@ -58005,10 +57996,10 @@
 },
 {
 "p": "Jupiter",
-"v": -0.25,
-"planet": -0.75,
+"v": -0.17,
+"planet": 0.0,
 "sign": "Scorpio",
-"state": "friend's sign Scorpio +0.75; conjunct Rahu -0.75; Saturn aspect -0.5; Mars aspect -0.25",
+"state": "friend's sign Scorpio +0.75; Saturn aspect -0.5; Mars aspect -0.25",
 "role": "weight 0.6 in Bank Nifty"
 }
 ],
@@ -58119,7 +58110,17 @@
 "month": "2026-12-31",
 "year": "2026-12-31"
 },
-"today": []
+"today": [
+"thisweek",
+"week",
+"thismonth",
+"month",
+"thisyear",
+"12m",
+"year2",
+"year3",
+"years4_5"
+]
 }
 },
 "meta": {
@@ -58131,9 +58132,9 @@
 "stale": false,
 "stale_names": [],
 "missing": [],
-"node": "true",
+"node": "mean",
 "ayanamsa": "Lahiri",
-"built_utc": "2026-12-16 19:29",
+"built_utc": "2026-12-16 19:41",
 "nifty": {
 "asof": "2026-12-16",
 "close": 25666.7,
@@ -58782,7 +58783,7 @@
 "astro": "Stay away",
 "score": 0.18,
 "pos": 1.0,
-"neg": 0.82,
+"neg": 0.83,
 "conf": "Stay away",
 "why": "astro Stay away",
 "P": 3.0,
@@ -58822,7 +58823,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.17
+-0.18
 ],
 [
 "Venus: combust",
@@ -58837,7 +58838,7 @@
 "dignity": 0.801,
 "retrograde": -0.085,
 "Mars aspect": -0.021,
-"malefic conjunction": -0.308,
+"malefic conjunction": -0.317,
 "Jupiter aspect": 0.06,
 "Saturn aspect": -0.07,
 "combustion": -0.192
@@ -58911,7 +58912,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -58971,7 +58972,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -59029,7 +59030,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -59379,7 +59380,7 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": 0.16,
+"score": 0.17,
 "pos": 0.74,
 "neg": 0.58,
 "conf": "Neutral",
@@ -59442,7 +59443,7 @@
 "Jupiter aspect": 0.124,
 "Saturn aspect": -0.068,
 "Mars aspect": -0.05,
-"malefic conjunction": -0.092
+"malefic conjunction": -0.085
 },
 "trigger": {
 "date": "2027-01-15",
@@ -59531,12 +59532,12 @@
 "12m": {
 "from": "2027-01-01",
 "to": "2027-12-31",
-"astro": "Neutral",
-"score": 0.09,
+"astro": "Stay away",
+"score": 0.08,
 "pos": 0.88,
-"neg": 0.79,
-"conf": "Bullish",
-"why": "price-led",
+"neg": 0.8,
+"conf": "Stay away",
+"why": "astro Stay away",
 "P": 2.5,
 "pstate": "up",
 "pcomp": [
@@ -59578,7 +59579,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.14
+-0.15
 ],
 [
 "Saturn: Jupiter aspect/conjunction",
@@ -59591,7 +59592,7 @@
 "Jupiter aspect": 0.113,
 "Saturn aspect": -0.058,
 "Mars aspect": -0.038,
-"malefic conjunction": -0.221,
+"malefic conjunction": -0.228,
 "combustion": -0.085
 },
 "trigger": {
@@ -59602,8 +59603,8 @@
 },
 "ecl": [],
 "caveats": [
-"Long-range astro call: untested, and it cannot be scored for a long time.",
-"Price-led: astro was Neutral, the label comes from price alone"
+"Strong positive and negative factors cancel each other.",
+"Long-range astro call: untested, and it cannot be scored for a long time."
 ]
 },
 "year2": {
@@ -59664,7 +59665,7 @@
 "caveats": [
 "Score -0.74 is only just past the 0.6 line.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -59722,14 +59723,14 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.07,
+"score": -0.06,
 "pos": 0.74,
 "neg": 0.81,
 "conf": "No price view",
@@ -59768,7 +59769,7 @@
 "retrograde": -0.117,
 "Jupiter aspect": 0.077,
 "Mars aspect": -0.052,
-"malefic conjunction": -0.176,
+"malefic conjunction": -0.169,
 "combustion": -0.056
 },
 "trigger": {
@@ -59780,7 +59781,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -60127,9 +60128,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.12,
+"score": -0.11,
 "pos": 0.59,
-"neg": 0.71,
+"neg": 0.7,
 "conf": "Bullish",
 "why": "price-led",
 "P": 2.5,
@@ -60191,7 +60192,7 @@
 "Jupiter aspect": 0.063,
 "Saturn aspect": -0.039,
 "Mars aspect": -0.074,
-"malefic conjunction": -0.123
+"malefic conjunction": -0.119
 },
 "trigger": {
 "date": "2027-01-02",
@@ -60287,7 +60288,7 @@
 "from": "2027-01-01",
 "to": "2027-12-31",
 "astro": "Stay away",
-"score": 0.09,
+"score": 0.08,
 "pos": 0.96,
 "neg": 0.88,
 "conf": "Stay away",
@@ -60329,7 +60330,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.14
+-0.15
 ],
 [
 "Mercury: combust",
@@ -60347,7 +60348,7 @@
 "Jupiter aspect": 0.06,
 "Saturn aspect": -0.1,
 "Mars aspect": -0.023,
-"malefic conjunction": -0.265
+"malefic conjunction": -0.272
 },
 "trigger": {
 "date": "2027-01-25",
@@ -60420,7 +60421,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -60481,7 +60482,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -60540,7 +60541,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -60890,9 +60891,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.23,
+"score": -0.22,
 "pos": 0.6,
-"neg": 0.83,
+"neg": 0.82,
 "conf": "Bullish",
 "why": "price-led",
 "P": 2.5,
@@ -60954,7 +60955,7 @@
 "Jupiter aspect": 0.074,
 "Saturn aspect": -0.05,
 "Mars aspect": -0.055,
-"malefic conjunction": -0.143
+"malefic conjunction": -0.135
 },
 "trigger": {
 "date": "2027-01-02",
@@ -61050,7 +61051,7 @@
 "from": "2027-01-01",
 "to": "2027-12-31",
 "astro": "Stay away",
-"score": 0.07,
+"score": 0.06,
 "pos": 0.96,
 "neg": 0.9,
 "conf": "Stay away",
@@ -61096,7 +61097,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.14
+-0.15
 ],
 [
 "Mercury: own sign Gemini",
@@ -61110,7 +61111,7 @@
 "Jupiter aspect": 0.053,
 "Saturn aspect": -0.112,
 "Mars aspect": -0.022,
-"malefic conjunction": -0.252
+"malefic conjunction": -0.259
 },
 "trigger": {
 "date": "2027-01-25",
@@ -61183,7 +61184,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -61244,7 +61245,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -61303,7 +61304,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -61643,9 +61644,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.51,
+"score": -0.5,
 "pos": 0.43,
-"neg": 0.94,
+"neg": 0.93,
 "conf": "Bullish",
 "why": "price-led",
 "P": 3.5,
@@ -61706,7 +61707,7 @@
 "Saturn aspect": -0.073,
 "dignity": 0.31,
 "retrograde": -0.15,
-"malefic conjunction": -0.148,
+"malefic conjunction": -0.135,
 "Mars aspect": -0.016
 },
 "trigger": {
@@ -61717,7 +61718,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.51 sits just inside Neutral; a small shift would flip it.",
+"Score -0.50 sits just inside Neutral; a small shift would flip it.",
 "4 ruler events inside the window, so the average hides swings.",
 "Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
@@ -61803,7 +61804,7 @@
 "from": "2027-01-01",
 "to": "2027-12-31",
 "astro": "Neutral",
-"score": -0.05,
+"score": -0.06,
 "pos": 0.78,
 "neg": 0.84,
 "conf": "Bullish",
@@ -61862,7 +61863,7 @@
 "Saturn aspect": -0.165,
 "dignity": 0.619,
 "retrograde": -0.042,
-"malefic conjunction": -0.15,
+"malefic conjunction": -0.154,
 "Mars aspect": -0.031
 },
 "trigger": {
@@ -61883,9 +61884,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": -0.31,
-"pos": 0.54,
-"neg": 0.85,
+"score": -0.33,
+"pos": 0.53,
+"neg": 0.86,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -61918,12 +61919,12 @@
 ],
 "cats": {
 "combustion": -0.339,
-"Saturn aspect": -0.1,
+"Saturn aspect": -0.107,
 "dignity": 0.201,
-"Jupiter aspect": 0.144,
+"Jupiter aspect": 0.137,
 "malefic conjunction": -0.111,
 "retrograde": -0.05,
-"Mars aspect": -0.06
+"Mars aspect": -0.056
 },
 "trigger": {
 "date": "2028-01-12",
@@ -61937,7 +61938,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -61999,16 +62000,16 @@
 "Score -0.69 is only just past the 0.6 line.",
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Bearish",
-"score": -0.73,
+"score": -0.74,
 "pos": 0.5,
-"neg": 1.22,
+"neg": 1.24,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -62019,11 +62020,11 @@
 "vol": null,
 "top": [
 [
-"Mercury: combust",
--0.3
+"Rahu: debilitated in Scorpio",
+-0.31
 ],
 [
-"Rahu: debilitated in Scorpio",
+"Mercury: combust",
 -0.3
 ],
 [
@@ -62041,7 +62042,7 @@
 ],
 "cats": {
 "combustion": -0.313,
-"dignity": -0.114,
+"dignity": -0.126,
 "Saturn aspect": -0.206,
 "Jupiter aspect": 0.101,
 "malefic conjunction": -0.107,
@@ -62049,17 +62050,17 @@
 "Mars aspect": -0.036
 },
 "trigger": {
-"date": "2030-01-25",
-"planet": "Jupiter",
+"date": "2030-01-11",
+"planet": "Rahu",
 "kind": "ingress",
-"text": "Jupiter enters Scorpio"
+"text": "Rahu enters Scorpio"
 },
 "ecl": [],
 "caveats": [
-"Score -0.73 is only just past the 0.6 line.",
+"Score -0.74 is only just past the 0.6 line.",
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -62363,9 +62364,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Bearish",
-"score": -0.73,
+"score": -0.71,
 "pos": 0.16,
-"neg": 0.89,
+"neg": 0.88,
 "conf": "Stay away",
 "why": "astro against the price trend",
 "P": 1.5,
@@ -62404,12 +62405,12 @@
 -0.67
 ],
 [
-"Mercury: conjunct Rahu",
--0.12
-],
-[
 "Mercury: Jupiter aspect/conjunction",
 0.12
+],
+[
+"Mercury: conjunct Rahu",
+-0.1
 ],
 [
 "Mercury: Saturn aspect",
@@ -62424,7 +62425,7 @@
 "combustion": -0.668,
 "Jupiter aspect": 0.161,
 "Saturn aspect": -0.087,
-"malefic conjunction": -0.116,
+"malefic conjunction": -0.102,
 "Mars aspect": -0.019
 },
 "trigger": {
@@ -62435,7 +62436,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.73 is only just past the 0.6 line.",
+"Score -0.71 is only just past the 0.6 line.",
 "3 ruler events inside the window, so the average hides swings."
 ]
 },
@@ -62590,9 +62591,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": -0.15,
-"pos": 0.57,
-"neg": 0.72,
+"score": -0.17,
+"pos": 0.56,
+"neg": 0.73,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -62625,11 +62626,11 @@
 ],
 "cats": {
 "combustion": -0.367,
-"Saturn aspect": -0.107,
-"Jupiter aspect": 0.2,
+"Saturn aspect": -0.122,
+"Jupiter aspect": 0.185,
 "malefic conjunction": -0.133,
 "dignity": 0.311,
-"Mars aspect": -0.056
+"Mars aspect": -0.048
 },
 "trigger": {
 "date": "2028-01-12",
@@ -62643,7 +62644,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -62703,16 +62704,16 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Bearish",
-"score": -1.1,
+"score": -1.13,
 "pos": 0.38,
-"neg": 1.49,
+"neg": 1.51,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -62724,7 +62725,7 @@
 "top": [
 [
 "Rahu: debilitated in Scorpio",
--0.59
+-0.62
 ],
 [
 "Mercury: combust",
@@ -62745,14 +62746,14 @@
 ],
 "cats": {
 "combustion": -0.36,
+"dignity": -0.574,
 "Saturn aspect": -0.22,
-"dignity": -0.551,
 "Jupiter aspect": 0.151,
 "malefic conjunction": -0.09,
 "Mars aspect": -0.034
 },
 "trigger": {
-"date": "2030-02-05",
+"date": "2030-01-11",
 "planet": "Rahu",
 "kind": "ingress",
 "text": "Rahu enters Scorpio"
@@ -62761,7 +62762,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -63093,9 +63094,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.55,
+"score": -0.54,
 "pos": 0.15,
-"neg": 0.7,
+"neg": 0.69,
 "conf": "Bearish",
 "why": "price-led",
 "P": -2.5,
@@ -63138,12 +63139,12 @@
 -0.09
 ],
 [
-"Mercury: conjunct Rahu",
--0.08
-],
-[
 "Mercury: Jupiter aspect/conjunction",
 0.08
+],
+[
+"Mercury: conjunct Rahu",
+-0.07
 ],
 [
 "Mercury: Saturn aspect",
@@ -63156,7 +63157,7 @@
 "Jupiter aspect": 0.132,
 "Saturn aspect": -0.071,
 "Mars aspect": -0.103,
-"malefic conjunction": -0.077
+"malefic conjunction": -0.068
 },
 "trigger": {
 "date": "2027-01-02",
@@ -63166,7 +63167,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.55 sits just inside Neutral; a small shift would flip it.",
+"Score -0.54 sits just inside Neutral; a small shift would flip it.",
 "5 ruler events inside the window, so the average hides swings.",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
@@ -63330,9 +63331,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": 0.11,
-"pos": 0.78,
-"neg": 0.67,
+"score": 0.1,
+"pos": 0.77,
+"neg": 0.68,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -63365,12 +63366,12 @@
 ],
 "cats": {
 "dignity": 0.493,
-"Jupiter aspect": 0.174,
+"Jupiter aspect": 0.167,
 "combustion": -0.267,
-"Saturn aspect": -0.093,
+"Saturn aspect": -0.1,
 "malefic conjunction": -0.144,
 "retrograde": -0.022,
-"Mars aspect": -0.031
+"Mars aspect": -0.028
 },
 "trigger": {
 "date": "2028-01-12",
@@ -63384,7 +63385,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -63445,16 +63446,16 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Bearish",
-"score": -0.74,
+"score": -0.76,
 "pos": 0.5,
-"neg": 1.24,
+"neg": 1.25,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -63466,7 +63467,7 @@
 "top": [
 [
 "Rahu: debilitated in Scorpio",
--0.3
+-0.31
 ],
 [
 "Mercury: combust",
@@ -63488,24 +63489,23 @@
 "cats": {
 "retrograde": -0.023,
 "combustion": -0.309,
+"dignity": -0.227,
 "Saturn aspect": -0.189,
-"dignity": -0.216,
 "Jupiter aspect": 0.146,
 "malefic conjunction": -0.12,
 "Mars aspect": -0.034
 },
 "trigger": {
-"date": "2030-02-05",
+"date": "2030-01-11",
 "planet": "Rahu",
 "kind": "ingress",
 "text": "Rahu enters Scorpio"
 },
 "ecl": [],
 "caveats": [
-"Score -0.74 is only just past the 0.6 line.",
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -64105,7 +64105,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -64164,7 +64164,7 @@
 "caveats": [
 "Score -0.52 sits just inside Neutral; a small shift would flip it.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -64222,7 +64222,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -64571,7 +64571,7 @@
 "astro": "Neutral",
 "score": -0.32,
 "pos": 0.36,
-"neg": 0.68,
+"neg": 0.67,
 "conf": "Bullish",
 "why": "price-led",
 "P": 2.5,
@@ -64632,7 +64632,7 @@
 "Jupiter aspect": 0.144,
 "Saturn aspect": -0.103,
 "Mars aspect": -0.106,
-"malefic conjunction": -0.099
+"malefic conjunction": -0.094
 },
 "trigger": {
 "date": "2027-01-02",
@@ -64852,7 +64852,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -64911,7 +64911,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -64970,7 +64970,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -65318,7 +65318,7 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.35,
+"score": -0.34,
 "pos": 0.23,
 "neg": 0.57,
 "conf": "Neutral",
@@ -65371,8 +65371,8 @@
 -0.04
 ],
 [
-"Mercury: conjunct Rahu",
--0.04
+"Mercury: Jupiter aspect/conjunction",
+0.04
 ]
 ],
 "cats": {
@@ -65381,7 +65381,7 @@
 "Jupiter aspect": 0.119,
 "Saturn aspect": -0.074,
 "Mars aspect": -0.155,
-"malefic conjunction": -0.063
+"malefic conjunction": -0.058
 },
 "trigger": {
 "date": "2027-01-02",
@@ -65605,7 +65605,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -65664,7 +65664,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -65723,7 +65723,7 @@
 "caveats": [
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -66074,7 +66074,7 @@
 "astro": "Neutral",
 "score": 0.34,
 "pos": 0.72,
-"neg": 0.38,
+"neg": 0.37,
 "conf": "Bullish",
 "why": "price-led",
 "P": 3.5,
@@ -66135,7 +66135,7 @@
 "Saturn aspect": -0.106,
 "Mars aspect": -0.019,
 "combustion": -0.029,
-"malefic conjunction": -0.044
+"malefic conjunction": -0.036
 },
 "trigger": {
 "date": "2027-01-15",
@@ -66305,9 +66305,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": -0.26,
-"pos": 0.47,
-"neg": 0.74,
+"score": -0.2,
+"pos": 0.49,
+"neg": 0.7,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -66319,15 +66319,15 @@
 "top": [
 [
 "Ketu: enemy's sign Gemini",
--0.18
+-0.16
 ],
 [
 "Ketu: friend's sign Cancer",
-0.12
+0.14
 ],
 [
 "Ketu: Saturn aspect",
--0.12
+-0.1
 ],
 [
 "Moon: debilitated in Scorpio",
@@ -66339,9 +66339,9 @@
 ]
 ],
 "cats": {
-"dignity": 0.044,
+"dignity": 0.089,
 "Mars aspect": -0.053,
-"Saturn aspect": -0.169,
+"Saturn aspect": -0.154,
 "malefic conjunction": -0.117,
 "Jupiter aspect": 0.08,
 "combustion": -0.05
@@ -66357,7 +66357,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -66416,16 +66416,16 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.55,
+"score": -0.56,
 "pos": 0.51,
-"neg": 1.06,
+"neg": 1.07,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -66437,7 +66437,7 @@
 "top": [
 [
 "Ketu: debilitated in Taurus",
--0.59
+-0.62
 ],
 [
 "Ketu: Jupiter aspect/conjunction",
@@ -66457,24 +66457,24 @@
 ]
 ],
 "cats": {
-"dignity": -0.474,
-"Jupiter aspect": 0.206,
-"Saturn aspect": -0.08,
-"Mars aspect": -0.072,
+"dignity": -0.489,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.074,
+"Mars aspect": -0.075,
 "combustion": -0.039,
-"malefic conjunction": -0.09
+"malefic conjunction": -0.084
 },
 "trigger": {
-"date": "2030-02-05",
+"date": "2030-01-11",
 "planet": "Ketu",
 "kind": "ingress",
 "text": "Ketu enters Taurus"
 },
 "ecl": [],
 "caveats": [
-"Score -0.55 sits just inside Neutral; a small shift would flip it.",
+"Score -0.56 sits just inside Neutral; a small shift would flip it.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -66823,9 +66823,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": 0.37,
+"score": 0.38,
 "pos": 0.84,
-"neg": 0.47,
+"neg": 0.46,
 "conf": "Bullish",
 "why": "price-led",
 "P": 3.5,
@@ -66885,7 +66885,7 @@
 "Jupiter aspect": 0.169,
 "Saturn aspect": -0.09,
 "retrograde": -0.15,
-"malefic conjunction": -0.06
+"malefic conjunction": -0.051
 },
 "trigger": {
 "date": "2027-01-15",
@@ -66976,9 +66976,9 @@
 "from": "2027-01-01",
 "to": "2027-12-31",
 "astro": "Neutral",
-"score": 0.47,
+"score": 0.46,
 "pos": 0.93,
-"neg": 0.46,
+"neg": 0.47,
 "conf": "Bullish",
 "why": "price-led",
 "P": 3.0,
@@ -67022,7 +67022,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.08
+-0.09
 ],
 [
 "Sun: exalted in Aries",
@@ -67034,7 +67034,7 @@
 "Jupiter aspect": 0.115,
 "Saturn aspect": -0.059,
 "retrograde": -0.042,
-"malefic conjunction": -0.154,
+"malefic conjunction": -0.158,
 "Mars aspect": -0.017,
 "combustion": -0.034
 },
@@ -67046,7 +67046,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score +0.47 sits just inside Neutral; a small shift would flip it.",
+"Score +0.46 sits just inside Neutral; a small shift would flip it.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
@@ -67055,9 +67055,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": -0.39,
-"pos": 0.44,
-"neg": 0.84,
+"score": -0.35,
+"pos": 0.46,
+"neg": 0.81,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -67073,24 +67073,24 @@
 ],
 [
 "Ketu: enemy's sign Gemini",
--0.13
+-0.12
 ],
 [
 "Ketu: friend's sign Cancer",
-0.09
-],
-[
-"Ketu: Saturn aspect",
--0.09
+0.11
 ],
 [
 "Jupiter: friend's sign Leo",
 0.08
+],
+[
+"Ketu: Saturn aspect",
+-0.08
 ]
 ],
 "cats": {
-"dignity": -0.033,
-"Saturn aspect": -0.161,
+"dignity": 0.0,
+"Saturn aspect": -0.15,
 "Mars aspect": -0.056,
 "malefic conjunction": -0.122,
 "Jupiter aspect": 0.065,
@@ -67108,7 +67108,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -67169,7 +67169,7 @@
 "caveats": [
 "Score -0.71 is only just past the 0.6 line.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -67190,7 +67190,7 @@
 "top": [
 [
 "Ketu: debilitated in Taurus",
--0.45
+-0.46
 ],
 [
 "Jupiter: own sign Sagittarius",
@@ -67202,7 +67202,7 @@
 ],
 [
 "Ketu: Jupiter aspect/conjunction",
-0.08
+0.07
 ],
 [
 "Sun: exalted in Aries",
@@ -67210,24 +67210,24 @@
 ]
 ],
 "cats": {
-"dignity": -0.206,
-"Saturn aspect": -0.124,
-"Jupiter aspect": 0.123,
-"Mars aspect": -0.057,
+"dignity": -0.216,
+"Saturn aspect": -0.12,
+"Jupiter aspect": 0.119,
+"Mars aspect": -0.059,
 "retrograde": -0.051,
-"malefic conjunction": -0.109,
+"malefic conjunction": -0.101,
 "combustion": -0.013
 },
 "trigger": {
-"date": "2030-01-25",
-"planet": "Jupiter",
+"date": "2030-01-11",
+"planet": "Ketu",
 "kind": "ingress",
-"text": "Jupiter enters Scorpio"
+"text": "Ketu enters Taurus"
 },
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -67575,9 +67575,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": 0.36,
+"score": 0.37,
 "pos": 0.74,
-"neg": 0.38,
+"neg": 0.37,
 "conf": "Bearish",
 "why": "price-led",
 "P": -3.5,
@@ -67637,8 +67637,7 @@
 "Jupiter aspect": 0.295,
 "Mars aspect": -0.075,
 "Saturn aspect": -0.045,
-"retrograde": -0.169,
-"malefic conjunction": -0.005
+"retrograde": -0.169
 },
 "trigger": {
 "date": "2027-01-11",
@@ -67862,7 +67861,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -67921,14 +67920,14 @@
 "caveats": [
 "Score -0.59 sits just inside Neutral; a small shift would flip it.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.12,
+"score": -0.11,
 "pos": 0.69,
 "neg": 0.8,
 "conf": "No price view",
@@ -67968,7 +67967,7 @@
 "Jupiter aspect": 0.151,
 "Mars aspect": -0.037,
 "combustion": -0.18,
-"malefic conjunction": -0.167
+"malefic conjunction": -0.163
 },
 "trigger": {
 "date": "2030-01-20",
@@ -67979,7 +67978,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -68335,9 +68334,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": 0.13,
+"score": 0.14,
 "pos": 0.6,
-"neg": 0.47,
+"neg": 0.46,
 "conf": "Bearish",
 "why": "price-led",
 "P": -3.0,
@@ -68397,8 +68396,7 @@
 "Jupiter aspect": 0.281,
 "Saturn aspect": -0.113,
 "Mars aspect": -0.075,
-"retrograde": -0.068,
-"malefic conjunction": -0.012
+"retrograde": -0.068
 },
 "trigger": {
 "date": "2027-01-11",
@@ -68623,7 +68621,7 @@
 "caveats": [
 "Score -0.73 is only just past the 0.6 line.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -68682,16 +68680,16 @@
 "caveats": [
 "Score -0.61 is only just past the 0.6 line.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.11,
+"score": -0.1,
 "pos": 0.71,
-"neg": 0.81,
+"neg": 0.8,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -68729,7 +68727,7 @@
 "Mars aspect": -0.048,
 "Saturn aspect": -0.079,
 "combustion": -0.103,
-"malefic conjunction": -0.206
+"malefic conjunction": -0.195
 },
 "trigger": {
 "date": "2030-01-20",
@@ -68740,7 +68738,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -69282,7 +69280,7 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Bearish",
-"score": -1.1,
+"score": -1.11,
 "pos": 0.38,
 "neg": 1.48,
 "conf": "No price view",
@@ -69316,12 +69314,12 @@
 ]
 ],
 "cats": {
-"Jupiter aspect": 0.217,
+"Jupiter aspect": 0.209,
 "dignity": -0.802,
 "malefic conjunction": -0.078,
 "combustion": -0.267,
-"Saturn aspect": -0.048,
-"Mars aspect": -0.026,
+"Saturn aspect": -0.056,
+"Mars aspect": -0.022,
 "retrograde": -0.093
 },
 "trigger": {
@@ -69335,7 +69333,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -69393,16 +69391,16 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.45,
+"score": -0.46,
 "pos": 0.66,
-"neg": 1.12,
+"neg": 1.13,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -69418,7 +69416,7 @@
 ],
 [
 "Rahu: debilitated in Scorpio",
--0.3
+-0.31
 ],
 [
 "Saturn: debilitated in Aries",
@@ -69434,7 +69432,7 @@
 ]
 ],
 "cats": {
-"dignity": -0.053,
+"dignity": -0.064,
 "retrograde": -0.096,
 "Jupiter aspect": 0.183,
 "Mars aspect": -0.059,
@@ -69443,16 +69441,16 @@
 "malefic conjunction": -0.18
 },
 "trigger": {
-"date": "2030-01-20",
-"planet": "Saturn",
-"kind": "station",
-"text": "Saturn turns direct"
+"date": "2030-01-11",
+"planet": "Rahu",
+"kind": "ingress",
+"text": "Rahu enters Scorpio"
 },
 "ecl": [],
 "caveats": [
-"Score -0.45 sits just inside Neutral; a small shift would flip it.",
+"Score -0.46 sits just inside Neutral; a small shift would flip it.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -70059,7 +70057,7 @@
 "caveats": [
 "Score -0.48 sits just inside Neutral; a small shift would flip it.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -70118,7 +70116,7 @@
 "caveats": [
 "Score -0.47 sits just inside Neutral; a small shift would flip it.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -70176,7 +70174,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -70767,7 +70765,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -70825,7 +70823,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -70883,7 +70881,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -71213,9 +71211,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.05,
+"score": -0.03,
 "pos": 0.45,
-"neg": 0.5,
+"neg": 0.48,
 "conf": "Neutral",
 "why": "neither side strong",
 "P": 1.5,
@@ -71274,8 +71272,7 @@
 "dignity": -0.044,
 "Jupiter aspect": 0.248,
 "Saturn aspect": -0.135,
-"Mars aspect": -0.1,
-"malefic conjunction": -0.015
+"Mars aspect": -0.1
 },
 "trigger": {
 "date": "2027-01-15",
@@ -71493,7 +71490,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -71551,16 +71548,16 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.12,
+"score": -0.11,
 "pos": 0.74,
-"neg": 0.86,
+"neg": 0.84,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -71597,7 +71594,7 @@
 "Jupiter aspect": 0.154,
 "Mars aspect": -0.061,
 "Saturn aspect": -0.077,
-"malefic conjunction": -0.244,
+"malefic conjunction": -0.231,
 "combustion": -0.069
 },
 "trigger": {
@@ -71609,7 +71606,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -71949,9 +71946,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": 0.45,
+"score": 0.46,
 "pos": 0.84,
-"neg": 0.39,
+"neg": 0.38,
 "conf": "Bullish",
 "why": "price-led",
 "P": 3.5,
@@ -72011,8 +72008,7 @@
 "Jupiter aspect": 0.323,
 "Saturn aspect": -0.045,
 "Mars aspect": -0.05,
-"retrograde": -0.203,
-"malefic conjunction": -0.005
+"retrograde": -0.203
 },
 "trigger": {
 "date": "2027-01-11",
@@ -72022,7 +72018,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score +0.45 sits just inside Neutral; a small shift would flip it.",
+"Score +0.46 sits just inside Neutral; a small shift would flip it.",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -72236,7 +72232,7 @@
 "caveats": [
 "Score -0.72 is only just past the 0.6 line.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -72294,7 +72290,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -72341,7 +72337,7 @@
 "Jupiter aspect": 0.143,
 "Mars aspect": -0.027,
 "combustion": -0.189,
-"malefic conjunction": -0.141
+"malefic conjunction": -0.137
 },
 "trigger": {
 "date": "2030-01-20",
@@ -72352,7 +72348,7 @@
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -72886,9 +72882,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Bearish",
-"score": -0.69,
-"pos": 0.31,
-"neg": 0.99,
+"score": -0.71,
+"pos": 0.29,
+"neg": 1.0,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -72907,25 +72903,25 @@
 -0.12
 ],
 [
-"Rahu: Jupiter aspect/conjunction",
-0.08
+"Rahu: Saturn aspect",
+-0.08
 ],
 [
 "Saturn: Jupiter aspect/conjunction",
 0.08
 ],
 [
-"Rahu: Saturn aspect",
--0.06
+"Rahu: Jupiter aspect/conjunction",
+0.06
 ]
 ],
 "cats": {
-"Jupiter aspect": 0.196,
+"Jupiter aspect": 0.178,
 "dignity": -0.478,
 "malefic conjunction": -0.05,
 "combustion": -0.172,
-"Saturn aspect": -0.08,
-"Mars aspect": -0.047,
+"Saturn aspect": -0.098,
+"Mars aspect": -0.038,
 "retrograde": -0.056
 },
 "trigger": {
@@ -72938,9 +72934,9 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.69 is only just past the 0.6 line.",
+"Score -0.71 is only just past the 0.6 line.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -72999,16 +72995,16 @@
 "caveats": [
 "Score -0.64 is only just past the 0.6 line.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Bearish",
-"score": -0.84,
+"score": -0.87,
 "pos": 0.54,
-"neg": 1.38,
+"neg": 1.41,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -73020,7 +73016,7 @@
 "top": [
 [
 "Rahu: debilitated in Scorpio",
--0.74
+-0.77
 ],
 [
 "Saturn: friend's sign Taurus",
@@ -73040,7 +73036,7 @@
 ]
 ],
 "cats": {
-"dignity": -0.534,
+"dignity": -0.563,
 "retrograde": -0.059,
 "Jupiter aspect": 0.183,
 "Mars aspect": -0.051,
@@ -73049,15 +73045,15 @@
 "malefic conjunction": -0.109
 },
 "trigger": {
-"date": "2030-01-20",
-"planet": "Saturn",
-"kind": "station",
-"text": "Saturn turns direct"
+"date": "2030-01-11",
+"planet": "Rahu",
+"kind": "ingress",
+"text": "Rahu enters Scorpio"
 },
 "ecl": [],
 "caveats": [
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -73408,7 +73404,7 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.33,
+"score": -0.32,
 "pos": 0.31,
 "neg": 0.64,
 "conf": "Bullish",
@@ -73471,7 +73467,7 @@
 "Jupiter aspect": 0.135,
 "Saturn aspect": -0.094,
 "Mars aspect": -0.123,
-"malefic conjunction": -0.087
+"malefic conjunction": -0.082
 },
 "trigger": {
 "date": "2027-01-02",
@@ -73701,7 +73697,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -73761,7 +73757,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -73821,7 +73817,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -74159,9 +74155,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.05,
+"score": -0.03,
 "pos": 0.45,
-"neg": 0.5,
+"neg": 0.48,
 "conf": "Neutral",
 "why": "neither side strong",
 "P": 0.5,
@@ -74220,8 +74216,7 @@
 "dignity": -0.044,
 "Jupiter aspect": 0.248,
 "Saturn aspect": -0.135,
-"Mars aspect": -0.1,
-"malefic conjunction": -0.015
+"Mars aspect": -0.1
 },
 "trigger": {
 "date": "2027-01-15",
@@ -74446,7 +74441,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -74505,16 +74500,16 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.12,
+"score": -0.11,
 "pos": 0.74,
-"neg": 0.86,
+"neg": 0.84,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -74551,7 +74546,7 @@
 "Jupiter aspect": 0.154,
 "Mars aspect": -0.061,
 "Saturn aspect": -0.077,
-"malefic conjunction": -0.244,
+"malefic conjunction": -0.231,
 "combustion": -0.069
 },
 "trigger": {
@@ -74564,7 +74559,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -74926,7 +74921,7 @@
 "astro": "Neutral",
 "score": 0.27,
 "pos": 0.64,
-"neg": 0.37,
+"neg": 0.36,
 "conf": "Bearish",
 "why": "price-led",
 "P": -3.0,
@@ -74986,8 +74981,7 @@
 "dignity": 0.285,
 "Jupiter aspect": 0.268,
 "Saturn aspect": -0.045,
-"retrograde": -0.135,
-"malefic conjunction": -0.005
+"retrograde": -0.135
 },
 "trigger": {
 "date": "2027-01-11",
@@ -75219,7 +75213,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -75278,16 +75272,16 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.14,
+"score": -0.13,
 "pos": 0.71,
-"neg": 0.85,
+"neg": 0.84,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -75325,7 +75319,7 @@
 "Mars aspect": -0.047,
 "Saturn aspect": -0.054,
 "combustion": -0.171,
-"malefic conjunction": -0.193
+"malefic conjunction": -0.189
 },
 "trigger": {
 "date": "2030-01-20",
@@ -75337,7 +75331,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -75649,9 +75643,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Bearish",
-"score": -0.73,
+"score": -0.71,
 "pos": 0.16,
-"neg": 0.89,
+"neg": 0.88,
 "conf": "Stay away",
 "why": "astro against the price trend",
 "P": 3.0,
@@ -75690,12 +75684,12 @@
 -0.67
 ],
 [
-"Mercury: conjunct Rahu",
--0.12
-],
-[
 "Mercury: Jupiter aspect/conjunction",
 0.12
+],
+[
+"Mercury: conjunct Rahu",
+-0.1
 ],
 [
 "Mercury: Saturn aspect",
@@ -75710,7 +75704,7 @@
 "combustion": -0.668,
 "Jupiter aspect": 0.161,
 "Saturn aspect": -0.087,
-"malefic conjunction": -0.116,
+"malefic conjunction": -0.102,
 "Mars aspect": -0.019
 },
 "trigger": {
@@ -75721,7 +75715,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.73 is only just past the 0.6 line.",
+"Score -0.71 is only just past the 0.6 line.",
 "3 ruler events inside the window, so the average hides swings.",
 "Theme ruler map is new in v0.2 and untested."
 ]
@@ -75881,9 +75875,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": -0.15,
-"pos": 0.57,
-"neg": 0.72,
+"score": -0.17,
+"pos": 0.56,
+"neg": 0.73,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -75916,11 +75910,11 @@
 ],
 "cats": {
 "combustion": -0.367,
-"Saturn aspect": -0.107,
-"Jupiter aspect": 0.2,
+"Saturn aspect": -0.122,
+"Jupiter aspect": 0.185,
 "malefic conjunction": -0.133,
 "dignity": 0.311,
-"Mars aspect": -0.056
+"Mars aspect": -0.048
 },
 "trigger": {
 "date": "2028-01-12",
@@ -75935,7 +75929,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -75996,16 +75990,16 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Bearish",
-"score": -1.1,
+"score": -1.13,
 "pos": 0.38,
-"neg": 1.49,
+"neg": 1.51,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -76017,7 +76011,7 @@
 "top": [
 [
 "Rahu: debilitated in Scorpio",
--0.59
+-0.62
 ],
 [
 "Mercury: combust",
@@ -76038,14 +76032,14 @@
 ],
 "cats": {
 "combustion": -0.36,
+"dignity": -0.574,
 "Saturn aspect": -0.22,
-"dignity": -0.551,
 "Jupiter aspect": 0.151,
 "malefic conjunction": -0.09,
 "Mars aspect": -0.034
 },
 "trigger": {
-"date": "2030-02-05",
+"date": "2030-01-11",
 "planet": "Rahu",
 "kind": "ingress",
 "text": "Rahu enters Scorpio"
@@ -76055,7 +76049,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -76407,7 +76401,7 @@
 "astro": "Neutral",
 "score": -0.08,
 "pos": 0.44,
-"neg": 0.53,
+"neg": 0.52,
 "conf": "Bullish",
 "why": "price-led",
 "P": 2.5,
@@ -76469,7 +76463,7 @@
 "Saturn aspect": -0.045,
 "Mars aspect": -0.119,
 "retrograde": -0.102,
-"malefic conjunction": -0.039
+"malefic conjunction": -0.034
 },
 "trigger": {
 "date": "2027-01-02",
@@ -76697,7 +76691,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -76757,7 +76751,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -76817,7 +76811,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -77432,7 +77426,7 @@
 "Score -0.61 is only just past the 0.6 line.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -77492,7 +77486,7 @@
 "Score -0.66 is only just past the 0.6 line.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -77551,7 +77545,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -77968,7 +77962,7 @@
 "combustion": -0.223,
 "Saturn aspect": -0.029,
 "retrograde": -0.135,
-"malefic conjunction": -0.039
+"malefic conjunction": -0.034
 },
 "trigger": {
 "date": "2027-01-10",
@@ -78200,7 +78194,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -78260,7 +78254,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -78320,7 +78314,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -78674,7 +78668,7 @@
 "astro": "Neutral",
 "score": 0.1,
 "pos": 0.49,
-"neg": 0.39,
+"neg": 0.38,
 "conf": "Bearish",
 "why": "price-led",
 "P": -3.5,
@@ -78734,8 +78728,7 @@
 "dignity": 0.128,
 "Jupiter aspect": 0.235,
 "Saturn aspect": -0.068,
-"retrograde": -0.068,
-"malefic conjunction": -0.007
+"retrograde": -0.068
 },
 "trigger": {
 "date": "2027-01-11",
@@ -78963,7 +78956,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -79022,7 +79015,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -79031,7 +79024,7 @@
 "astro": "Neutral",
 "score": -0.15,
 "pos": 0.74,
-"neg": 0.89,
+"neg": 0.88,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -79069,7 +79062,7 @@
 "Mars aspect": -0.061,
 "Saturn aspect": -0.053,
 "combustion": -0.137,
-"malefic conjunction": -0.231
+"malefic conjunction": -0.225
 },
 "trigger": {
 "date": "2030-01-20",
@@ -79081,7 +79074,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -79631,7 +79624,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.08
+-0.09
 ],
 [
 "Venus: Jupiter aspect/conjunction",
@@ -79645,7 +79638,7 @@
 "combustion": -0.192,
 "Jupiter aspect": 0.111,
 "Saturn aspect": -0.067,
-"malefic conjunction": -0.249
+"malefic conjunction": -0.253
 },
 "trigger": {
 "date": "2027-01-25",
@@ -79718,7 +79711,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -79779,7 +79772,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -79838,7 +79831,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -80061,11 +80054,11 @@
 -0.5
 ]
 ],
-"updown": 0.4594,
-"rs": -0.0182,
+"updown": 0.7113,
+"rs": -0.0133,
 "vol": {
-"ratio": 0.6324,
-"label": "thin"
+"ratio": 0.9807,
+"label": "normal"
 },
 "top": [
 [
@@ -80190,12 +80183,12 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": 0.36,
+"score": 0.37,
 "pos": 0.74,
-"neg": 0.38,
+"neg": 0.37,
 "conf": "Bearish",
 "why": "price-led",
-"P": -2.5,
+"P": -2.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -80212,18 +80205,18 @@
 ],
 [
 "up/down vol 20d",
--0.5
+0.0
 ],
 [
 "RS 1m",
 -0.5
 ]
 ],
-"updown": 0.7241,
-"rs": -0.0473,
+"updown": 0.8818,
+"rs": -0.0183,
 "vol": {
-"ratio": 0.6324,
-"label": "thin"
+"ratio": 0.9807,
+"label": "normal"
 },
 "top": [
 [
@@ -80252,8 +80245,7 @@
 "Jupiter aspect": 0.295,
 "Mars aspect": -0.075,
 "Saturn aspect": -0.045,
-"retrograde": -0.169,
-"malefic conjunction": -0.005
+"retrograde": -0.169
 },
 "trigger": {
 "date": "2027-01-11",
@@ -80264,7 +80256,6 @@
 "ecl": [],
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -80353,7 +80344,7 @@
 "neg": 0.83,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": 0.0,
+"P": -0.5,
 "pstate": "mixed",
 "pcomp": [
 [
@@ -80366,18 +80357,18 @@
 ],
 [
 "RS 6m",
-0.0
+-0.5
 ],
 [
 "up/down vol 3m",
 0.0
 ]
 ],
-"updown": 0.9763,
-"rs": 0.0,
+"updown": 1.0282,
+"rs": -0.1444,
 "vol": {
-"ratio": 0.6324,
-"label": "thin"
+"ratio": 0.9807,
+"label": "normal"
 },
 "top": [
 [
@@ -80483,7 +80474,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -80543,14 +80534,14 @@
 "Score -0.59 sits just inside Neutral; a small shift would flip it.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.12,
+"score": -0.11,
 "pos": 0.69,
 "neg": 0.8,
 "conf": "No price view",
@@ -80590,7 +80581,7 @@
 "Jupiter aspect": 0.151,
 "Mars aspect": -0.037,
 "combustion": -0.18,
-"malefic conjunction": -0.167
+"malefic conjunction": -0.163
 },
 "trigger": {
 "date": "2030-01-20",
@@ -80602,7 +80593,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -80825,10 +80816,10 @@
 -0.5
 ]
 ],
-"updown": 0.2202,
-"rs": -0.0294,
+"updown": 0.2181,
+"rs": -0.0225,
 "vol": {
-"ratio": 0.7429,
+"ratio": 0.417,
 "label": "thin"
 },
 "top": [
@@ -80958,9 +80949,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": 0.13,
+"score": 0.14,
 "pos": 0.6,
-"neg": 0.47,
+"neg": 0.46,
 "conf": "Bearish",
 "why": "price-led",
 "P": -2.5,
@@ -80987,10 +80978,10 @@
 -0.5
 ]
 ],
-"updown": 0.4109,
-"rs": -0.0689,
+"updown": 0.3533,
+"rs": -0.0586,
 "vol": {
-"ratio": 0.7429,
+"ratio": 0.417,
 "label": "thin"
 },
 "top": [
@@ -81020,8 +81011,7 @@
 "Jupiter aspect": 0.281,
 "Saturn aspect": -0.113,
 "Mars aspect": -0.075,
-"retrograde": -0.068,
-"malefic conjunction": -0.012
+"retrograde": -0.068
 },
 "trigger": {
 "date": "2027-01-11",
@@ -81121,7 +81111,7 @@
 "neg": 0.79,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": 0.0,
+"P": -0.5,
 "pstate": "mixed",
 "pcomp": [
 [
@@ -81134,17 +81124,17 @@
 ],
 [
 "RS 6m",
-0.0
+-0.5
 ],
 [
 "up/down vol 3m",
 0.0
 ]
 ],
-"updown": 0.9817,
-"rs": 0.0,
+"updown": 0.9794,
+"rs": -0.2075,
 "vol": {
-"ratio": 0.7429,
+"ratio": 0.417,
 "label": "thin"
 },
 "top": [
@@ -81252,7 +81242,7 @@
 "Score -0.73 is only just past the 0.6 line.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -81312,16 +81302,16 @@
 "Score -0.61 is only just past the 0.6 line.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.11,
+"score": -0.1,
 "pos": 0.71,
-"neg": 0.81,
+"neg": 0.8,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -81359,7 +81349,7 @@
 "Mars aspect": -0.048,
 "Saturn aspect": -0.079,
 "combustion": -0.103,
-"malefic conjunction": -0.206
+"malefic conjunction": -0.195
 },
 "trigger": {
 "date": "2030-01-20",
@@ -81371,7 +81361,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -82015,7 +82005,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -82074,7 +82064,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -82133,7 +82123,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -82345,11 +82335,11 @@
 -0.5
 ]
 ],
-"updown": 0.3708,
-"rs": -0.0242,
+"updown": 0.4053,
+"rs": -0.0208,
 "vol": {
-"ratio": 1.1959,
-"label": "normal"
+"ratio": 1.2509,
+"label": "strong"
 },
 "top": [
 [
@@ -82471,7 +82461,7 @@
 "neg": 0.28,
 "conf": "Bearish",
 "why": "price-led",
-"P": -2.0,
+"P": -2.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -82488,18 +82478,18 @@
 ],
 [
 "up/down vol 20d",
-0.0
+-0.5
 ],
 [
 "RS 1m",
 -0.5
 ]
 ],
-"updown": 0.8932,
-"rs": -0.075,
+"updown": 0.778,
+"rs": -0.054,
 "vol": {
-"ratio": 1.1959,
-"label": "normal"
+"ratio": 1.2509,
+"label": "strong"
 },
 "top": [
 [
@@ -82623,7 +82613,7 @@
 "neg": 1.01,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": 0.0,
+"P": -0.5,
 "pstate": "mixed",
 "pcomp": [
 [
@@ -82636,18 +82626,18 @@
 ],
 [
 "RS 6m",
-0.0
+-0.5
 ],
 [
 "up/down vol 3m",
 0.0
 ]
 ],
-"updown": 0.9387,
-"rs": 0.0,
+"updown": 0.9447,
+"rs": -0.2148,
 "vol": {
-"ratio": 1.1959,
-"label": "normal"
+"ratio": 1.2509,
+"label": "strong"
 },
 "top": [
 [
@@ -82754,7 +82744,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -82813,7 +82803,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -82872,7 +82862,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -83078,11 +83068,11 @@
 -0.5
 ]
 ],
-"updown": 0.555,
-"rs": -0.029,
+"updown": 0.5649,
+"rs": -0.0242,
 "vol": {
-"ratio": 0.986,
-"label": "normal"
+"ratio": 0.5864,
+"label": "thin"
 },
 "top": [
 [
@@ -83123,6 +83113,7 @@
 "caveats": [
 "Score -0.57 sits just inside Neutral; a small shift would flip it.",
 "Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -83212,9 +83203,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Bearish",
-"score": -0.62,
+"score": -0.61,
 "pos": 0.24,
-"neg": 0.86,
+"neg": 0.85,
 "conf": "Bearish",
 "why": "astro and price agree",
 "P": -2.5,
@@ -83241,11 +83232,11 @@
 -0.5
 ]
 ],
-"updown": 0.4688,
-"rs": -0.1003,
+"updown": 0.4689,
+"rs": -0.0913,
 "vol": {
-"ratio": 0.986,
-"label": "normal"
+"ratio": 0.5864,
+"label": "thin"
 },
 "top": [
 [
@@ -83258,7 +83249,7 @@
 ],
 [
 "Mercury: conjunct Rahu",
--0.1
+-0.08
 ],
 [
 "Mercury: Saturn aspect",
@@ -83275,7 +83266,7 @@
 "Saturn aspect": -0.098,
 "dignity": 0.04,
 "Mars aspect": -0.029,
-"malefic conjunction": -0.121
+"malefic conjunction": -0.109
 },
 "trigger": {
 "date": "2027-01-10",
@@ -83285,9 +83276,10 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.62 is only just past the 0.6 line.",
+"Score -0.61 is only just past the 0.6 line.",
 "3 ruler events inside the window, so the average hides swings.",
-"Theme ruler map is new in v0.2 and untested."
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation"
 ]
 },
 "thisyear": {
@@ -83376,7 +83368,7 @@
 "neg": 0.74,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": 0.0,
+"P": -0.5,
 "pstate": "mixed",
 "pcomp": [
 [
@@ -83389,18 +83381,18 @@
 ],
 [
 "RS 6m",
-0.0
+-0.5
 ],
 [
 "up/down vol 3m",
 0.0
 ]
 ],
-"updown": 1.0392,
-"rs": 0.0,
+"updown": 0.9677,
+"rs": -0.1283,
 "vol": {
-"ratio": 0.986,
-"label": "normal"
+"ratio": 0.5864,
+"label": "thin"
 },
 "top": [
 [
@@ -83452,9 +83444,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": -0.15,
-"pos": 0.57,
-"neg": 0.71,
+"score": -0.16,
+"pos": 0.56,
+"neg": 0.72,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -83487,11 +83479,11 @@
 ],
 "cats": {
 "combustion": -0.339,
-"Saturn aspect": -0.096,
-"Jupiter aspect": 0.18,
+"Saturn aspect": -0.107,
+"Jupiter aspect": 0.169,
 "malefic conjunction": -0.128,
 "dignity": 0.293,
-"Mars aspect": -0.056
+"Mars aspect": -0.051
 },
 "trigger": {
 "date": "2028-01-12",
@@ -83506,7 +83498,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -83567,16 +83559,16 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Bearish",
-"score": -0.86,
+"score": -0.87,
 "pos": 0.45,
-"neg": 1.3,
+"neg": 1.32,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -83588,7 +83580,7 @@
 "top": [
 [
 "Rahu: debilitated in Scorpio",
--0.45
+-0.46
 ],
 [
 "Mercury: combust",
@@ -83609,14 +83601,14 @@
 ],
 "cats": {
 "combustion": -0.326,
-"dignity": -0.366,
+"dignity": -0.384,
 "Mars aspect": -0.041,
 "Saturn aspect": -0.193,
 "Jupiter aspect": 0.166,
 "malefic conjunction": -0.096
 },
 "trigger": {
-"date": "2030-02-05",
+"date": "2030-01-11",
 "planet": "Rahu",
 "kind": "ingress",
 "text": "Rahu enters Scorpio"
@@ -83626,7 +83618,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -83823,9 +83815,9 @@
 "score": 0.39,
 "pos": 0.77,
 "neg": 0.38,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": 1.0,
+"conf": "Bullish",
+"why": "price-led",
+"P": 2.0,
 "pstate": "up",
 "pcomp": [
 [
@@ -83842,13 +83834,13 @@
 ],
 [
 "RS 10d",
--0.5
+0.5
 ]
 ],
-"updown": 1.5695,
-"rs": -0.0088,
+"updown": 2.1951,
+"rs": 0.0085,
 "vol": {
-"ratio": 0.7744,
+"ratio": 0.499,
 "label": "thin"
 },
 "top": [
@@ -83888,7 +83880,9 @@
 },
 "ecl": [],
 "caveats": [
-"Theme ruler map is new in v0.2 and untested."
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
 "thismonth": {
@@ -84004,10 +83998,10 @@
 -0.5
 ]
 ],
-"updown": 1.8603,
-"rs": -0.016,
+"updown": 2.1421,
+"rs": -0.0117,
 "vol": {
-"ratio": 0.7744,
+"ratio": 0.499,
 "label": "thin"
 },
 "top": [
@@ -84131,12 +84125,12 @@
 "from": "2027-01-01",
 "to": "2027-12-31",
 "astro": "Neutral",
-"score": 0.08,
+"score": 0.07,
 "pos": 0.85,
 "neg": 0.78,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": 0.5,
+"P": 0.0,
 "pstate": "mixed",
 "pcomp": [
 [
@@ -84149,17 +84143,17 @@
 ],
 [
 "RS 6m",
-0.0
+-0.5
 ],
 [
 "up/down vol 3m",
 0.5
 ]
 ],
-"updown": 1.3996,
-"rs": 0.0,
+"updown": 1.4673,
+"rs": -0.0919,
 "vol": {
-"ratio": 0.7744,
+"ratio": 0.499,
 "label": "thin"
 },
 "top": [
@@ -84177,7 +84171,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.14
+-0.15
 ],
 [
 "Saturn: Jupiter aspect/conjunction",
@@ -84191,7 +84185,7 @@
 "combustion": -0.119,
 "Jupiter aspect": 0.125,
 "Saturn aspect": -0.035,
-"malefic conjunction": -0.246
+"malefic conjunction": -0.253
 },
 "trigger": {
 "date": "2027-01-25",
@@ -84265,7 +84259,7 @@
 "Score -0.73 is only just past the 0.6 line.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -84324,7 +84318,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -84383,7 +84377,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -84606,10 +84600,10 @@
 -0.5
 ]
 ],
-"updown": 0.6982,
-"rs": -0.0179,
+"updown": 0.7154,
+"rs": -0.0162,
 "vol": {
-"ratio": 0.7144,
+"ratio": 0.6875,
 "label": "thin"
 },
 "top": [
@@ -84741,12 +84735,12 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.23,
+"score": -0.22,
 "pos": 0.6,
-"neg": 0.83,
+"neg": 0.82,
 "conf": "Bearish",
 "why": "price-led",
-"P": -2.0,
+"P": -2.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -84763,17 +84757,17 @@
 ],
 [
 "up/down vol 20d",
-0.0
+-0.5
 ],
 [
 "RS 1m",
 -0.5
 ]
 ],
-"updown": 0.8421,
-"rs": -0.0906,
+"updown": 0.7246,
+"rs": -0.0801,
 "vol": {
-"ratio": 0.7144,
+"ratio": 0.6875,
 "label": "thin"
 },
 "top": [
@@ -84805,7 +84799,7 @@
 "Jupiter aspect": 0.074,
 "Saturn aspect": -0.05,
 "Mars aspect": -0.055,
-"malefic conjunction": -0.143
+"malefic conjunction": -0.135
 },
 "trigger": {
 "date": "2027-01-02",
@@ -84902,12 +84896,12 @@
 "from": "2027-01-01",
 "to": "2027-12-31",
 "astro": "Stay away",
-"score": 0.07,
+"score": 0.06,
 "pos": 0.96,
 "neg": 0.9,
 "conf": "Stay away",
 "why": "astro Stay away",
-"P": 0.0,
+"P": -0.5,
 "pstate": "mixed",
 "pcomp": [
 [
@@ -84920,17 +84914,17 @@
 ],
 [
 "RS 6m",
-0.0
+-0.5
 ],
 [
 "up/down vol 3m",
 0.0
 ]
 ],
-"updown": 0.8693,
-"rs": 0.0,
+"updown": 0.8671,
+"rs": -0.1053,
 "vol": {
-"ratio": 0.7144,
+"ratio": 0.6875,
 "label": "thin"
 },
 "top": [
@@ -84948,7 +84942,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.14
+-0.15
 ],
 [
 "Mercury: own sign Gemini",
@@ -84962,7 +84956,7 @@
 "Jupiter aspect": 0.053,
 "Saturn aspect": -0.112,
 "Mars aspect": -0.022,
-"malefic conjunction": -0.252
+"malefic conjunction": -0.259
 },
 "trigger": {
 "date": "2027-01-25",
@@ -85038,7 +85032,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -85100,7 +85094,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -85160,7 +85154,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -85377,10 +85371,10 @@
 -0.5
 ]
 ],
-"updown": 1.3361,
-"rs": -0.0445,
+"updown": 1.3455,
+"rs": -0.0333,
 "vol": {
-"ratio": 0.6919,
+"ratio": 0.5605,
 "label": "thin"
 },
 "top": [
@@ -85505,9 +85499,9 @@
 "score": 0.35,
 "pos": 0.79,
 "neg": 0.45,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": -1.5,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -85524,17 +85518,17 @@
 ],
 [
 "up/down vol 20d",
-0.5
+0.0
 ],
 [
 "RS 1m",
 -0.5
 ]
 ],
-"updown": 1.271,
-"rs": -0.0808,
+"updown": 0.9364,
+"rs": -0.073,
 "vol": {
-"ratio": 0.6919,
+"ratio": 0.5605,
 "label": "thin"
 },
 "top": [
@@ -85576,7 +85570,9 @@
 "ecl": [],
 "caveats": [
 "4 ruler events inside the window, so the average hides swings.",
-"Theme ruler map is new in v0.2 and untested."
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
 "thisyear": {
@@ -85659,10 +85655,10 @@
 "astro": "Neutral",
 "score": 0.12,
 "pos": 0.91,
-"neg": 0.78,
+"neg": 0.79,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": 0.0,
+"P": -0.5,
 "pstate": "mixed",
 "pcomp": [
 [
@@ -85675,17 +85671,17 @@
 ],
 [
 "RS 6m",
-0.0
+-0.5
 ],
 [
 "up/down vol 3m",
 0.0
 ]
 ],
-"updown": 1.113,
-"rs": 0.0,
+"updown": 1.1364,
+"rs": -0.2062,
 "vol": {
-"ratio": 0.6919,
+"ratio": 0.5605,
 "label": "thin"
 },
 "top": [
@@ -85699,7 +85695,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.11
+-0.12
 ],
 [
 "Venus: combust",
@@ -85715,7 +85711,7 @@
 "retrograde": -0.088,
 "Jupiter aspect": 0.088,
 "Mars aspect": -0.016,
-"malefic conjunction": -0.246,
+"malefic conjunction": -0.252,
 "Saturn aspect": -0.084,
 "combustion": -0.139
 },
@@ -85790,7 +85786,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -85852,7 +85848,7 @@
 "Score -0.63 is only just past the 0.6 line.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -85911,7 +85907,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -86132,10 +86128,10 @@
 0.5
 ]
 ],
-"updown": 3.6505,
-"rs": 0.0521,
+"updown": 5.9544,
+"rs": 0.0599,
 "vol": {
-"ratio": 0.9442,
+"ratio": 0.9042,
 "label": "normal"
 },
 "top": [
@@ -86262,9 +86258,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": 0.37,
+"score": 0.38,
 "pos": 0.84,
-"neg": 0.47,
+"neg": 0.46,
 "conf": "Bullish",
 "why": "price-led",
 "P": 2.5,
@@ -86291,10 +86287,10 @@
 0.5
 ]
 ],
-"updown": 2.3952,
-"rs": 0.0885,
+"updown": 2.3271,
+"rs": 0.0675,
 "vol": {
-"ratio": 0.9442,
+"ratio": 0.9042,
 "label": "normal"
 },
 "top": [
@@ -86324,7 +86320,7 @@
 "Jupiter aspect": 0.169,
 "Saturn aspect": -0.09,
 "retrograde": -0.15,
-"malefic conjunction": -0.06
+"malefic conjunction": -0.051
 },
 "trigger": {
 "date": "2027-01-15",
@@ -86418,12 +86414,12 @@
 "from": "2027-01-01",
 "to": "2027-12-31",
 "astro": "Neutral",
-"score": 0.47,
+"score": 0.46,
 "pos": 0.93,
-"neg": 0.46,
+"neg": 0.47,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": 0.5,
+"P": 0.0,
 "pstate": "mixed",
 "pcomp": [
 [
@@ -86436,17 +86432,17 @@
 ],
 [
 "RS 6m",
-0.0
+-0.5
 ],
 [
 "up/down vol 3m",
 0.5
 ]
 ],
-"updown": 1.465,
-"rs": 0.0,
+"updown": 1.5301,
+"rs": -0.0265,
 "vol": {
-"ratio": 0.9442,
+"ratio": 0.9042,
 "label": "normal"
 },
 "top": [
@@ -86464,7 +86460,7 @@
 ],
 [
 "Jupiter: conjunct Ketu",
--0.08
+-0.09
 ],
 [
 "Sun: exalted in Aries",
@@ -86476,7 +86472,7 @@
 "Jupiter aspect": 0.115,
 "Saturn aspect": -0.059,
 "retrograde": -0.042,
-"malefic conjunction": -0.154,
+"malefic conjunction": -0.158,
 "Mars aspect": -0.017,
 "combustion": -0.034
 },
@@ -86488,7 +86484,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score +0.47 sits just inside Neutral; a small shift would flip it.",
+"Score +0.46 sits just inside Neutral; a small shift would flip it.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
 "Only about 1 year of NSE history: 200DMA parts count 0"
@@ -86498,9 +86494,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": -0.39,
-"pos": 0.44,
-"neg": 0.84,
+"score": -0.35,
+"pos": 0.46,
+"neg": 0.81,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -86516,24 +86512,24 @@
 ],
 [
 "Ketu: enemy's sign Gemini",
--0.13
+-0.12
 ],
 [
 "Ketu: friend's sign Cancer",
-0.09
-],
-[
-"Ketu: Saturn aspect",
--0.09
+0.11
 ],
 [
 "Jupiter: friend's sign Leo",
 0.08
+],
+[
+"Ketu: Saturn aspect",
+-0.08
 ]
 ],
 "cats": {
-"dignity": -0.033,
-"Saturn aspect": -0.161,
+"dignity": 0.0,
+"Saturn aspect": -0.15,
 "Mars aspect": -0.056,
 "malefic conjunction": -0.122,
 "Jupiter aspect": 0.065,
@@ -86552,7 +86548,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -86614,7 +86610,7 @@
 "Score -0.71 is only just past the 0.6 line.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -86635,7 +86631,7 @@
 "top": [
 [
 "Ketu: debilitated in Taurus",
--0.45
+-0.46
 ],
 [
 "Jupiter: own sign Sagittarius",
@@ -86647,7 +86643,7 @@
 ],
 [
 "Ketu: Jupiter aspect/conjunction",
-0.08
+0.07
 ],
 [
 "Sun: exalted in Aries",
@@ -86655,25 +86651,25 @@
 ]
 ],
 "cats": {
-"dignity": -0.206,
-"Saturn aspect": -0.124,
-"Jupiter aspect": 0.123,
-"Mars aspect": -0.057,
+"dignity": -0.216,
+"Saturn aspect": -0.12,
+"Jupiter aspect": 0.119,
+"Mars aspect": -0.059,
 "retrograde": -0.051,
-"malefic conjunction": -0.109,
+"malefic conjunction": -0.101,
 "combustion": -0.013
 },
 "trigger": {
-"date": "2030-01-25",
-"planet": "Jupiter",
+"date": "2030-01-11",
+"planet": "Ketu",
 "kind": "ingress",
-"text": "Jupiter enters Scorpio"
+"text": "Ketu enters Taurus"
 },
 "ecl": [],
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -86889,10 +86885,10 @@
 0.5
 ]
 ],
-"updown": 1.6465,
-"rs": 0.0144,
+"updown": 1.2047,
+"rs": 0.0088,
 "vol": {
-"ratio": 1.1033,
+"ratio": 0.8914,
 "label": "normal"
 },
 "top": [
@@ -87022,12 +87018,12 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.33,
+"score": -0.32,
 "pos": 0.31,
 "neg": 0.64,
 "conf": "Bullish",
 "why": "price-led",
-"P": 2.0,
+"P": 2.5,
 "pstate": "up",
 "pcomp": [
 [
@@ -87048,13 +87044,13 @@
 ],
 [
 "RS 1m",
-0.0
+0.5
 ]
 ],
-"updown": 1.2896,
-"rs": 0.0072,
+"updown": 1.3932,
+"rs": 0.0135,
 "vol": {
-"ratio": 1.1033,
+"ratio": 0.8914,
 "label": "normal"
 },
 "top": [
@@ -87085,7 +87081,7 @@
 "Jupiter aspect": 0.135,
 "Saturn aspect": -0.094,
 "Mars aspect": -0.123,
-"malefic conjunction": -0.087
+"malefic conjunction": -0.082
 },
 "trigger": {
 "date": "2027-01-02",
@@ -87185,7 +87181,7 @@
 "neg": 0.79,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": 0.0,
+"P": 0.5,
 "pstate": "mixed",
 "pcomp": [
 [
@@ -87198,17 +87194,17 @@
 ],
 [
 "RS 6m",
-0.0
+0.5
 ],
 [
 "up/down vol 3m",
 0.0
 ]
 ],
-"updown": 1.1889,
-"rs": 0.0,
+"updown": 1.1748,
+"rs": 0.0737,
 "vol": {
-"ratio": 1.1033,
+"ratio": 0.8914,
 "label": "normal"
 },
 "top": [
@@ -87312,7 +87308,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -87372,7 +87368,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -87432,7 +87428,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -88058,7 +88054,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -88117,7 +88113,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -88176,7 +88172,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -88558,12 +88554,12 @@
 0.06
 ],
 [
-"Mercury: conjunct Rahu",
--0.04
-],
-[
 "Mercury: Jupiter aspect/conjunction",
 0.04
+],
+[
+"Mercury: conjunct Rahu",
+-0.03
 ]
 ],
 "cats": {
@@ -88572,7 +88568,7 @@
 "Jupiter aspect": 0.119,
 "Saturn aspect": -0.039,
 "Mars aspect": -0.074,
-"malefic conjunction": -0.039
+"malefic conjunction": -0.034
 },
 "trigger": {
 "date": "2027-01-02",
@@ -88746,9 +88742,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": 0.09,
-"pos": 0.56,
-"neg": 0.47,
+"score": 0.06,
+"pos": 0.54,
+"neg": 0.48,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -88767,26 +88763,26 @@
 -0.12
 ],
 [
-"Rahu: Jupiter aspect/conjunction",
-0.08
+"Rahu: Saturn aspect",
+-0.08
 ],
 [
 "Mercury: exalted in Virgo",
 0.07
 ],
 [
-"Rahu: Saturn aspect",
--0.06
+"Rahu: Jupiter aspect/conjunction",
+0.06
 ]
 ],
 "cats": {
-"Jupiter aspect": 0.167,
+"Jupiter aspect": 0.148,
 "dignity": 0.318,
 "combustion": -0.139,
-"Saturn aspect": -0.106,
+"Saturn aspect": -0.124,
 "malefic conjunction": -0.086,
 "retrograde": -0.017,
-"Mars aspect": -0.049
+"Mars aspect": -0.04
 },
 "trigger": {
 "date": "2028-01-12",
@@ -88801,7 +88797,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -88863,16 +88859,16 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Bearish",
-"score": -1.0,
+"score": -1.03,
 "pos": 0.45,
-"neg": 1.45,
+"neg": 1.48,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -88884,7 +88880,7 @@
 "top": [
 [
 "Rahu: debilitated in Scorpio",
--0.74
+-0.77
 ],
 [
 "Rahu: Saturn aspect",
@@ -88906,14 +88902,14 @@
 "cats": {
 "retrograde": -0.017,
 "combustion": -0.171,
-"dignity": -0.626,
+"dignity": -0.655,
 "Jupiter aspect": 0.161,
 "Saturn aspect": -0.236,
 "malefic conjunction": -0.075,
 "Mars aspect": -0.038
 },
 "trigger": {
-"date": "2030-02-05",
+"date": "2030-01-11",
 "planet": "Rahu",
 "kind": "ingress",
 "text": "Rahu enters Scorpio"
@@ -88923,7 +88919,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -89461,9 +89457,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": 0.03,
-"pos": 0.67,
-"neg": 0.64,
+"score": 0.02,
+"pos": 0.66,
+"neg": 0.65,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -89496,12 +89492,12 @@
 ],
 "cats": {
 "dignity": 0.335,
-"Jupiter aspect": 0.146,
+"Jupiter aspect": 0.135,
 "malefic conjunction": -0.106,
 "combustion": -0.206,
-"Saturn aspect": -0.091,
+"Saturn aspect": -0.102,
 "retrograde": -0.022,
-"Mars aspect": -0.025
+"Mars aspect": -0.019
 },
 "trigger": {
 "date": "2028-01-12",
@@ -89515,7 +89511,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -89576,16 +89572,16 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Neutral",
-"score": -0.58,
+"score": -0.6,
 "pos": 0.55,
-"neg": 1.13,
+"neg": 1.15,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -89597,7 +89593,7 @@
 "top": [
 [
 "Rahu: debilitated in Scorpio",
--0.45
+-0.46
 ],
 [
 "Rahu: Saturn aspect",
@@ -89618,7 +89614,7 @@
 ],
 "cats": {
 "retrograde": -0.04,
-"dignity": -0.263,
+"dignity": -0.28,
 "Saturn aspect": -0.179,
 "Jupiter aspect": 0.151,
 "combustion": -0.146,
@@ -89626,17 +89622,17 @@
 "malefic conjunction": -0.079
 },
 "trigger": {
-"date": "2030-02-05",
+"date": "2030-01-11",
 "planet": "Rahu",
 "kind": "ingress",
 "text": "Rahu enters Scorpio"
 },
 "ecl": [],
 "caveats": [
-"Score -0.58 sits just inside Neutral; a small shift would flip it.",
+"Score -0.60 sits just inside Neutral; a small shift would flip it.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -89991,7 +89987,7 @@
 "astro": "Neutral",
 "score": -0.2,
 "pos": 0.44,
-"neg": 0.65,
+"neg": 0.64,
 "conf": "Bullish",
 "why": "price-led",
 "P": 3.0,
@@ -90053,7 +90049,7 @@
 "Saturn aspect": -0.044,
 "dignity": 0.225,
 "retrograde": -0.102,
-"malefic conjunction": -0.058
+"malefic conjunction": -0.051
 },
 "trigger": {
 "date": "2027-01-10",
@@ -90286,7 +90282,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -90346,7 +90342,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -90406,7 +90402,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -90718,9 +90714,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.59,
+"score": -0.58,
 "pos": 0.15,
-"neg": 0.74,
+"neg": 0.73,
 "conf": "Bullish",
 "why": "price-led",
 "P": 3.5,
@@ -90764,7 +90760,7 @@
 ],
 [
 "Mercury: conjunct Rahu",
--0.1
+-0.08
 ],
 [
 "Mercury: Saturn aspect",
@@ -90779,7 +90775,7 @@
 "combustion": -0.556,
 "Jupiter aspect": 0.153,
 "Saturn aspect": -0.073,
-"malefic conjunction": -0.097,
+"malefic conjunction": -0.085,
 "Mars aspect": -0.016
 },
 "trigger": {
@@ -90790,7 +90786,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.59 sits just inside Neutral; a small shift would flip it.",
+"Score -0.58 sits just inside Neutral; a small shift would flip it.",
 "3 ruler events inside the window, so the average hides swings.",
 "Theme ruler map is new in v0.2 and untested.",
 "Turnover thin (below 0.8x its 20-day average): weak confirmation",
@@ -90953,9 +90949,9 @@
 "from": "2028-01-01",
 "to": "2028-12-31",
 "astro": "Neutral",
-"score": -0.13,
-"pos": 0.5,
-"neg": 0.64,
+"score": -0.16,
+"pos": 0.49,
+"neg": 0.65,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -90978,8 +90974,8 @@
 0.11
 ],
 [
-"Rahu: Jupiter aspect/conjunction",
-0.08
+"Rahu: Saturn aspect",
+-0.08
 ],
 [
 "Mercury: conjunct Mars",
@@ -90988,11 +90984,11 @@
 ],
 "cats": {
 "combustion": -0.306,
-"Saturn aspect": -0.111,
-"Jupiter aspect": 0.194,
+"Saturn aspect": -0.13,
+"Jupiter aspect": 0.176,
 "malefic conjunction": -0.111,
 "dignity": 0.259,
-"Mars aspect": -0.06
+"Mars aspect": -0.051
 },
 "trigger": {
 "date": "2028-01-12",
@@ -91007,7 +91003,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -91068,16 +91064,16 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
 "from": "2030-01-01",
 "to": "2031-12-31",
 "astro": "Bearish",
-"score": -1.17,
+"score": -1.2,
 "pos": 0.38,
-"neg": 1.55,
+"neg": 1.57,
 "conf": "No price view",
 "why": "beyond a year",
 "P": null,
@@ -91089,7 +91085,7 @@
 "top": [
 [
 "Rahu: debilitated in Scorpio",
--0.74
+-0.77
 ],
 [
 "Mercury: combust",
@@ -91110,14 +91106,14 @@
 ],
 "cats": {
 "combustion": -0.3,
+"dignity": -0.711,
 "Saturn aspect": -0.236,
-"dignity": -0.682,
 "Jupiter aspect": 0.157,
 "malefic conjunction": -0.075,
 "Mars aspect": -0.036
 },
 "trigger": {
-"date": "2030-02-05",
+"date": "2030-01-11",
 "planet": "Rahu",
 "kind": "ingress",
 "text": "Rahu enters Scorpio"
@@ -91127,7 +91123,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -91337,10 +91333,10 @@
 -0.5
 ]
 ],
-"updown": 0.6108,
-"rs": -0.0334,
+"updown": 0.6421,
+"rs": -0.037,
 "vol": {
-"ratio": 0.7862,
+"ratio": 0.3321,
 "label": "thin"
 },
 "top": [
@@ -91495,10 +91491,10 @@
 -0.5
 ]
 ],
-"updown": 1.6108,
-"rs": -0.0693,
+"updown": 1.6135,
+"rs": -0.0519,
 "vol": {
-"ratio": 0.7862,
+"ratio": 0.3321,
 "label": "thin"
 },
 "top": [
@@ -91646,10 +91642,10 @@
 0.0
 ]
 ],
-"updown": 1.1376,
+"updown": 1.1794,
 "rs": 0.0,
 "vol": {
-"ratio": 0.7862,
+"ratio": 0.3321,
 "label": "thin"
 },
 "top": [
@@ -91756,7 +91752,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -91816,7 +91812,7 @@
 "Score -0.53 sits just inside Neutral; a small shift would flip it.",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -91875,7 +91871,7 @@
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -92232,9 +92228,9 @@
 "from": "2027-01-01",
 "to": "2027-01-31",
 "astro": "Neutral",
-"score": -0.56,
+"score": -0.55,
 "pos": 0.43,
-"neg": 0.99,
+"neg": 0.98,
 "conf": "Neutral",
 "why": "neither side strong",
 "P": 0.0,
@@ -92296,7 +92292,7 @@
 "dignity": 0.319,
 "retrograde": -0.15,
 "Mars aspect": -0.061,
-"malefic conjunction": -0.148
+"malefic conjunction": -0.135
 },
 "trigger": {
 "date": "2027-01-02",
@@ -92306,7 +92302,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.56 sits just inside Neutral; a small shift would flip it.",
+"Score -0.55 sits just inside Neutral; a small shift would flip it.",
 "6 ruler events inside the window, so the average hides swings.",
 "Theme ruler map is new in v0.2 and untested."
 ]
@@ -92453,7 +92449,7 @@
 "dignity": 0.681,
 "retrograde": -0.042,
 "Mars aspect": -0.029,
-"malefic conjunction": -0.19
+"malefic conjunction": -0.194
 },
 "trigger": {
 "date": "2027-01-25",
@@ -92528,7 +92524,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "year3": {
@@ -92591,7 +92587,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 },
 "years4_5": {
@@ -92652,7 +92648,7 @@
 "Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).",
 "Theme ruler map is new in v0.2 and untested.",
 "Long-range astro call: untested, and it cannot be scored for a long time.",
-"True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
+"Mean node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates."
 ]
 }
 },
@@ -93967,14 +93963,14 @@
 },
 "Rahu": {
 "sign": "Capricorn",
-"deg": 28.0,
+"deg": 29.39,
 "retro": false,
 "combust": false,
 "score": 0
 },
 "Ketu": {
 "sign": "Cancer",
-"deg": 28.0,
+"deg": 29.39,
 "retro": false,
 "combust": false,
 "score": 0.75
