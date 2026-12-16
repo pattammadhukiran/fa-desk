@@ -333,3 +333,6 @@ DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day f
 - Nifty 50 / Bank Nifty week-by-week and month-by-month tables start at this week and this month again.
 - Overview adds This week and This month cards to What to watch; the stock board compares stocks with the sector's
   This week call. Matrix headers show years as years (2027, 2030 to 2031) and months as month names.
+
+DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
+- No label changes.
