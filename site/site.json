@@ -58119,11 +58119,7 @@
 "month": "2026-12-31",
 "year": "2026-12-31"
 },
-"today": [
-"thisweek",
-"thismonth",
-"thisyear"
-]
+"today": []
 }
 },
 "meta": {
@@ -58137,7 +58133,7 @@
 "missing": [],
 "node": "true",
 "ayanamsa": "Lahiri",
-"built_utc": "2026-12-16 18:01",
+"built_utc": "2026-12-16 19:27",
 "nifty": {
 "asof": "2026-12-16",
 "close": 25666.7,
