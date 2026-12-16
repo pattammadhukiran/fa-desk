@@ -243,3 +243,27 @@ SCORING RULES
   confirmation rule are unchanged. Sampling inside a window is unchanged
   (week and month every day, next year weekly, Year 2 and 3 every 14 days,
   Years 4-5 every 21 days). Only the window dates and refresh times changed.
+
+v0.7 (2026-12-16) - Stock board by sector
+WHAT CHANGED
+- New scripts/constituents.py: downloads NSE Indices' official constituent
+  lists for all 29 sector and theme indices plus Nifty Total Market (about
+  750 stocks with NSE's industry label) into config/constituents.json,
+  refreshed every 30 days. A list that fails keeps its last good copy.
+- New scripts/stockdata.py: keeps NSE's equity end-of-day file (filtered to
+  these stocks) for the last 400 days in raw/eq/, adjusts for splits and
+  bonuses using NSE's previous-close column, and writes data/stockboard.json:
+  close, 1D/1W/1M/3M/1Y change, distance from the 50 and 200-day averages and
+  the 52-week high, volume against its 20-day average, delivery %, and the
+  existing price score P (price.py, unchanged) for the week and month.
+- Stocks tab: every stock, filterable by sector or theme, NSE industry, week
+  trend and name, sortable by any column. Clicking a sector or theme name on
+  the Sectors or Themes tab opens its stocks; "details" opens the sector
+  detail. Each stock shows its sector's next-week call and whether its own
+  week trend agrees. Stocks outside every list are not shown (no free NSE
+  file gives their sector).
+WHY
+- Madhu asked on 16 Dec 2026 for all NSE stocks grouped by sector, reachable
+  from the sector page.
+SCORING RULES
+- Unchanged. Stocks take their sector's call and get no astro score.
