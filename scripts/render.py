@@ -726,7 +726,7 @@ page = f'''<!DOCTYPE html>
 {table(["Factor", "Status"], ev, "stack")}
 <h3>Event study</h3>{es_html}
 <h3>Known limits</h3>
-<ul><li>The engine uses the true node; the spec says mean node. It stays true until you choose.</li>
+<ul><li>Rahu and Ketu use the mean node, as the spec says (switched from the true node on 17 Dec 2026). The two differ by up to about 1.5°.</li>
 <li>2-year returns are blank: stored NSE history starts 16 Dec 2024. Chemicals and Railways PSU have about one year of history.</li>
 <li>NSE holidays come from official NSE circulars. The 2027 list isn't published yet.</li>
 <li>The page is rebuilt with its data embedded each run; it does not fetch live prices.</li></ul>

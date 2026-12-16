@@ -4,7 +4,7 @@ Built on astro_engine.py v0.1. The per-planet scoring, sector weights, bias
 thresholds and Stay-away rules are unchanged from v0.1 (see changelog.txt).
 v0.2 additions, all logged in changelog.txt:
   - 7 horizons: tomorrow, week, month, 12 months, year 2, year 3, years 4-5
-  - node choice is a setting (NODE = "true" | "mean"); default stays "true" as in v0.1
+  - node choice is a setting (NODE = "true" | "mean"); default "mean" from v0.9.1 (17 Dec 2026, Madhu), was "true" in v0.1
   - theme ruler maps (provisional, untested)
   - event list (ingress, station, combustion, eclipse), next trigger per call, caveats
 Sidereal Lahiri, Moshier ephemeris, positions at 09:15 IST.
@@ -12,7 +12,7 @@ Sidereal Lahiri, Moshier ephemeris, positions at 09:15 IST.
 import datetime as dt, json, os, sys
 import swisseph as swe
 
-NODE = os.environ.get("FA_NODE", "true")      # "true" (v0.1) or "mean"
+NODE = os.environ.get("FA_NODE", "mean")      # "mean" (default from v0.9.1, approved by Madhu 17 Dec 2026) or "true" (v0.1)
 swe.set_sid_mode(swe.SIDM_LAHIRI)
 FLAGS = swe.FLG_SIDEREAL | swe.FLG_SPEED | swe.FLG_MOSEPH
 PLANETS = {"Sun": swe.SUN, "Moon": swe.MOON, "Mars": swe.MARS, "Mercury": swe.MERCURY,
@@ -256,7 +256,7 @@ def run(asof):
             if len(in_window) >= 3 and h in ("week","month"): cav.append(f"{len(in_window)} ruler events inside the window, so the average hides swings.")
             if name in THEMES: cav.append("Theme ruler map is new in v0.2 and untested.")
             if h in ("12m","year2","year3","years4_5"): cav.append("Long-range astro call: untested, and it cannot be scored for a long time.")
-            if h in ("year2","year3","years4_5") and NODE=="true": cav.append("True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates.")
+            if h in ("year2","year3","years4_5"): cav.append(("True" if NODE=="true" else "Mean")+" node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates.")
             top = sorted(tally.items(),key=lambda kv:-abs(kv[1]))[:5]
             hres["calls"][name] = {"bias":label,"score":round(net,2),"positive":round(pp,2),"negative":round(npart,2),
                 "rulers":w,"eclipse_hits":hit,"top_factors":[[k,round(v/n,2)] for k,v in top],
