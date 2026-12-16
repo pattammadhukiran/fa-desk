@@ -132,14 +132,18 @@ def main():
     os.makedirs(P("data", "vix"), exist_ok=True)
     if "india_vix" in rows: upsert(P("data", "vix", "india_vix.csv"), rows["india_vix"])
     short = []
+    bff = P("data", "backfilled.json"); done_bf = set(json.load(open(bff))) if os.path.exists(bff) else set()
     for n in desk_names():
         fp = P("data", slug(n) + ".csv")
+        if slug(n) in done_bf: continue   # history already loaded once; a young index simply has a short file
         if not os.path.exists(fp) or sum(1 for _ in open(fp)) < 400:
             if slug(n) in rows: short.append(slug(n))
             if slug(n) in rows and rows[slug(n)]["close"] != "": upsert(fp, rows[slug(n)])
     vf0 = P("data", "vix", "india_vix.csv")
     if "--backfill-vix" in sys.argv or not os.path.exists(vf0) or sum(1 for _ in open(vf0)) < 200: short.append("india_vix")
-    if short: backfill(d, short, 760 if any(s != "india_vix" for s in short) else 380)
+    if short:
+        backfill(d, short, 760 if any(s != "india_vix" for s in short) else 380)
+        json.dump(sorted(done_bf | set(short)), open(bff, "w"))
     missing = [m for m in missing if m not in short]
     vix = {}
     vf = P("data", "vix", "india_vix.csv")
