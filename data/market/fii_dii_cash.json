@@ -1,0 +1,22 @@
+{
+"days": {
+"2026-12-16": {
+"DII": {
+"buy": 16890.94,
+"net": -426.36,
+"sell": 17317.3
+},
+"FII": {
+"buy": 15165.96,
+"net": 1984.41,
+"sell": 13181.55
+},
+"fetched": "2026-12-16T19:13:12Z",
+"source": "NSE FII/DII report (nseindia.in)",
+"status": "provisional"
+}
+},
+"log": [
+"2026-12-16T19:13:12Z ok ['2026-12-16']"
+]
+}
