@@ -51,7 +51,7 @@ def index_rows(d):
         name = (col(r, "index name") or "").strip()
         if not name: continue
         out[slug(name)] = {"name": name, "date": d.isoformat(), "open": num(col(r, "open index")), "high": num(col(r, "high index")),
-                           "low": num(col(r, "low index")), "close": num(col(r, "closing index")), "volume": num(col(r, "volume")),
+                           "low": num(col(r, "low index")), "close": num(col(r, "closing index")), "volume": (lambda v: int(v) if v != "" else "")(num(col(r, "volume"))),
                            "turnover_cr": num(col(r, "turnover")), "pe": num(col(r, "p/e")), "pct_change": num(col(r, "change(%)", "change (%)"))}
     return out
 
