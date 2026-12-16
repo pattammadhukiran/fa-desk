@@ -121,19 +121,14 @@
 }
 ],
 "range": [
-24966.706905600753,
-26366.69309439925
+25040.607142857145,
+26292.792857142857
 ],
-"from": "2026-12-17",
-"to": "2026-12-23",
+"from": "2026-12-21",
+"to": "2026-12-24",
 "label": "Next week",
 "gann_dates": [],
 "triggers": [
-{
-"date": "2026-12-17",
-"text": "Sun enters Sagittarius",
-"delta": 0.03
-},
 {
 "date": "2026-12-22",
 "text": "Mercury enters Sagittarius",
@@ -196,8 +191,8 @@
 24232.141045035845,
 27101.258954964156
 ],
-"from": "2026-12-17",
-"to": "2027-01-15",
+"from": "2027-01-01",
+"to": "2027-01-31",
 "label": "Next month",
 "gann_dates": [
 {
@@ -210,16 +205,6 @@
 }
 ],
 "triggers": [
-{
-"date": "2026-12-17",
-"text": "Sun enters Sagittarius",
-"delta": 0.03
-},
-{
-"date": "2026-12-22",
-"text": "Mercury enters Sagittarius",
-"delta": 0.03
-},
 {
 "date": "2027-01-02",
 "text": "Venus enters Scorpio",
@@ -234,6 +219,21 @@
 "date": "2027-01-15",
 "text": "Sun enters Capricorn",
 "delta": -0.19
+},
+{
+"date": "2027-01-24",
+"text": "Mercury leaves combustion",
+"delta": 0.18
+},
+{
+"date": "2027-01-25",
+"text": "Jupiter enters Cancer",
+"delta": 0.3
+},
+{
+"date": "2027-01-30",
+"text": "Venus enters Sagittarius",
+"delta": -0.11
 }
 ],
 "fixed_on": "2026-12-16"
@@ -352,11 +352,11 @@
 }
 ],
 "range": [
-61067.828917824576,
-65434.07108217542
+61298.30714285714,
+65203.59285714285
 ],
-"from": "2026-12-17",
-"to": "2026-12-23",
+"from": "2026-12-21",
+"to": "2026-12-24",
 "label": "Next week",
 "gann_dates": [],
 "triggers": [],
@@ -416,8 +416,8 @@
 58776.88315096401,
 67725.016849036
 ],
-"from": "2026-12-17",
-"to": "2027-01-15",
+"from": "2027-01-01",
+"to": "2027-01-31",
 "label": "Next month",
 "gann_dates": [
 {
@@ -434,6 +434,16 @@
 "date": "2027-01-02",
 "text": "Venus enters Scorpio",
 "delta": -0.7
+},
+{
+"date": "2027-01-25",
+"text": "Jupiter enters Cancer",
+"delta": 0.5
+},
+{
+"date": "2027-01-30",
+"text": "Venus enters Sagittarius",
+"delta": -0.3
 }
 ],
 "fixed_on": "2026-12-16"

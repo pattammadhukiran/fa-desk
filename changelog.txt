@@ -317,3 +317,6 @@ DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day f
   (Capital Goods, Power, Construction, Telecommunications, Insurance, NBFC, Housing Finance, Hospitals, Retail,
   Sugar & Ethanol) had no price data in the 16 Dec run for that reason.
 - The refresh job has a "force" box to rebuild a day that is already done.
+
+DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
+- No label changes.
