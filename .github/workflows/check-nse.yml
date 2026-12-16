@@ -15,6 +15,6 @@ jobs:
           python-version: "3.11"
       - run: |
           python scripts/fetch_nse.py "${{ github.event.inputs.date }}"
-          tail -3 data/nifty_50.csv data/nifty_bank.csv data/vix/india_vix.csv
+          tail -n 3 data/nifty_50.csv data/nifty_bank.csv data/vix/india_vix.csv
           cat raw/daily/${{ github.event.inputs.date }}.json
           git diff --stat
