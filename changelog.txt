@@ -298,3 +298,6 @@ SCORING RULES
 - Overview: "What to watch" summary for next week, next month and next year. Lists the strongest up and weakest sectors and themes (astro and price agreeing first, then astro only, then price only), the stay-away list, the most common main planet factor, and the planet events inside each window (for a year: Jupiter, Saturn, Rahu, Ketu, eclipses and Mars stations). Everything comes from the calls and events already computed.
 - Overview: "Refresh now on GitHub" link to the daily refresh job (needs the repo owner signed in to GitHub). Also shown in the stale-data warning.
 - Method tab and DEBUG.md: how to rerun a day and how to read a failed run.
+
+DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
+- No label changes.
