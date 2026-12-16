@@ -53,11 +53,22 @@ THEMES = {
 }
 ALL = {**SECTORS, **THEMES}
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-# name: (start offset days from first trading day, length days, step days)
-HORIZONS = {"tomorrow":(0,1,1), "week":(0,7,1), "month":(0,30,1), "12m":(0,365,7),
-            "year2":(365,365,14), "year3":(730,365,14), "years4_5":(1095,730,21)}
-HLABEL = {"tomorrow":"Tomorrow","week":"Next week","month":"Next month","12m":"Next 12 months",
+# v0.7 (2026-12-16, approved by Madhu): calendar windows, fixed on set dates (see scripts/fixed.py).
+# name: sampling step in days (unchanged from v0.1-v0.6)
+HORIZONS = {"tomorrow":1, "week":1, "month":1, "12m":7, "year2":14, "year3":14, "years4_5":21}
+HLABEL = {"tomorrow":"Tomorrow","week":"Next week","month":"Next month","12m":"Next year",
           "year2":"Year 2","year3":"Year 3","years4_5":"Years 4-5"}
+
+def calendar_window(h, d1):
+    """Calendar window that contains the next trading day d1 (week: Mon-Fri, month: calendar month,
+    12m: calendar year, year2/year3: the following calendar years, years4_5: the two years after)."""
+    if h == "tomorrow": return d1, d1
+    if h == "week":
+        mon = d1 - dt.timedelta(days=d1.weekday()); return mon, mon + dt.timedelta(days=4)
+    if h == "month":
+        nm = dt.date(d1.year + (d1.month == 12), d1.month % 12 + 1, 1); return dt.date(d1.year, d1.month, 1), nm - dt.timedelta(days=1)
+    y = d1.year + {"12m": 0, "year2": 1, "year3": 2, "years4_5": 3}[h]
+    return dt.date(y, 1, 1), dt.date(y + (1 if h == "years4_5" else 0), 12, 31)
 SLOW = {"Jupiter","Saturn","Rahu","Ketu"}
 
 def jd_of(d): u = d.astimezone(dt.timezone.utc); return swe.julday(u.year,u.month,u.day,u.hour+u.minute/60.0)
@@ -156,7 +167,7 @@ def events(start, days):
 
 def run(asof):
     d1 = next_weekday(asof)
-    span = 1095+730+7
+    span = (calendar_window("years4_5", d1)[1] - d1).days + 7
     ecl = eclipses(jd_of(dt.datetime(d1.year,d1.month,d1.day,tzinfo=IST)), jd_of(dt.datetime(d1.year,d1.month,d1.day,tzinfo=IST))+span)
     ecl_list = [{"date":jd_to_date(j).isoformat(),"kind":"eclipse","planet":"Sun" if t=="solar" else "Moon",
                  "text":f"{t.capitalize()} eclipse in {SIGNS[int(l//30)]} {l%30:.1f} deg","lon":round(l,2),"type":t} for t,j,l in ecl]
@@ -164,12 +175,13 @@ def run(asof):
     res = {"asof":asof.isoformat(),"first_trading_day":d1.isoformat(),"ayanamsa":"Lahiri","node":NODE,
            "ephemeris":"Swiss Ephemeris (Moshier), positions at 09:15 IST","horizons":{},
            "eclipses":ecl_list,"events":[e for e in ev if e["planet"]!="Moon"],"moon_ingress":[e for e in ev if e["planet"]=="Moon"][:12]}
-    for h,(off,length,step) in HORIZONS.items():
-        start = d1 + dt.timedelta(days=off)
-        dates = [start + dt.timedelta(days=i) for i in range(0,length,step)]
+    for h,step in HORIZONS.items():
+        start, end = calendar_window(h, d1)
+        dates = [start + dt.timedelta(days=i) for i in range(0,(end-start).days+1,step)]
         if h == "tomorrow": dates = [d1]
-        if h == "week": dates = [d for d in dates if d.weekday()<5 and d.isoformat() not in holidays()]
-        end = (start + dt.timedelta(days=length-1)) if h!="tomorrow" else d1
+        if h == "week":
+            dates = [d for d in dates if d.weekday()<5 and d.isoformat() not in holidays()] or [d1]
+            start, end = dates[0], dates[-1]
         ecl_in = [e for e in ecl if start <= jd_to_date(e[1]) <= end]
         hres = {"label":HLABEL[h],"from":start.isoformat(),"to":end.isoformat(),"samples":len(dates),"calls":{}}
         for name,w in ALL.items():
@@ -216,7 +228,7 @@ def run(asof):
                 cav.append("Mercury stations in this window; Mercury retrograde has zero weight (your backtest p = 0.94).")
             if len(in_window) >= 3 and h in ("week","month"): cav.append(f"{len(in_window)} ruler events inside the window, so the average hides swings.")
             if name in THEMES: cav.append("Theme ruler map is new in v0.2 and untested.")
-            if h in ("12m","year2","year3","years4_5"): cav.append("Long-range astro call: untested, and it cannot be scored inside the 30-day paper window.")
+            if h in ("12m","year2","year3","years4_5"): cav.append("Long-range astro call: untested, and it cannot be scored for a long time.")
             if h in ("year2","year3","years4_5") and NODE=="true": cav.append("True node used; true and mean node differ by up to about 1.5 deg, which can move Rahu/Ketu ingress dates.")
             top = sorted(tally.items(),key=lambda kv:-abs(kv[1]))[:5]
             hres["calls"][name] = {"bias":label,"score":round(net,2),"positive":round(pp,2),"negative":round(npart,2),

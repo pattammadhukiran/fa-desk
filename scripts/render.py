@@ -38,6 +38,15 @@ def trig(t):
 def pcx(x): return "none yet" if x is None else f"{x}%"
 
 # ------------------------------------------------------------------ matrix with filters
+def fixtag(h):
+    m = HZ[h]
+    if h == "tomorrow" or not m.get("fixed_on"): return ""
+    return f'<small class="fx">{"interim, " if m.get("interim") else ""}fixed {fds(m["fixed_on"])}</small>'
+
+def sofar(c):
+    x = c.get("since")
+    return f'So far {x["pct"]:+.2f}%, {x["excess"]:+.2f} points against Nifty 50 (to {fd(x["asof"])})' if x else ""
+
 def matrix(names, label):
     hb = "".join(f'<button type="button" data-k="h" data-v="{h}">{E(HZ[h]["label"])}</button>' for h in HK)
     fb = "".join(f'<button type="button" data-k="f" data-v="{l}">{l}</button>' for l in ("Bullish", "Bearish", "Neutral", "Stay away"))
@@ -48,7 +57,7 @@ def matrix(names, label):
            f'<div class="seg" role="group" aria-label="Horizon"><span>Horizon</span><button type="button" data-k="h" data-v="all" class="on">All</button>{hb}</div>'
            f'<div class="seg" role="group" aria-label="Call"><span>Call</span><button type="button" data-k="f" data-v="all" class="on">All</button>{fb}</div>'
            '<p class="count mut small" aria-live="polite"></p></div>')
-    head = "".join(f'<th class="h" data-h="{h}">{E(HZ[h]["label"])}<small>{fds(HZ[h]["from"])} to {fds(HZ[h]["to"])}</small></th>' for h in HK)
+    head = "".join(f'<th class="h" data-h="{h}">{E(HZ[h]["label"])}<small>{fds(HZ[h]["from"])} to {fds(HZ[h]["to"])}</small>{fixtag(h)}</th>' for h in HK)
     body = ""
     for n in names:
         cells = ""
@@ -79,6 +88,11 @@ figs = (f'<div><b>{num(nf["close"])}</b><span>Nifty 50, {fd(M["data_date"])}</sp
         + (f'<div><b>{br.get("advances")} / {br.get("declines")}</b><span>Advances / declines</span></div>' if br else "")
         + (f'<div><b>{num(vx.get("close"))}</b><span>India VIX</span></div>' if vx else "")
         + f'<div><b>{len(board)}</b><span>Calls where both columns agree (12 months or less)</span></div>')
+FXI = s["extra"].get("fixed") or {}
+def _nx(k): return fd(FXI["next"][k]) if FXI.get("next", {}).get(k) else "n/a"
+sched = (f'<p class="mut small"><b>Refresh dates.</b> Tomorrow refreshes after every close. Next week is fixed after the week\'s last trading day '
+         f'(next: {_nx("week")}), next month after the month\'s last trading day (next: {_nx("month")}), and the year calls after December\'s last trading day '
+         f'(next: {_nx("year")}). Calls marked interim are the last rolling calls, kept until their first fixing date.</p>')
 stale = (f'<p class="note warn"><b>Data is stale.</b> The newest NSE close here is {fd(M["data_date"])}, but the last trading day was {fd(M["expected_data_date"])}.</p>' if M["stale"] else "")
 lead = (f'<b>{E(sh(up))}</b>: chart and price agree on up over the next week or month.' if up
         else "No sector has chart and price agreeing on up over the next week or month.")
@@ -171,8 +185,8 @@ def idx_section(n, intro):
 <p class="mut small">A call needs a score of +0.6 or more (Bullish) or −0.6 or less (Bearish), the same rule as every sector. "Leans up" or "leans down" marks a Neutral score of ±0.3 or more; it helps reading and is not scored.</p></div>
 <h3>Key levels</h3>{lv_block(n)}
 <h3>Next 10 trading days</h3>{wtable(d["daily"], lambda r: dt.date.fromisoformat(r["from"]).strftime("%a %d %b"))}
-<h3>Next 13 weeks</h3>{wtable(d["weekly"], lambda r: fds(r["from"]) + " to " + fds(r["to"]))}
-<h3>Month by month to December 2030</h3>{mon}
+<h3>Week by week</h3><p class="mut small">Fixed {fd(d.get("weekly_fixed_on"))}; refreshed after each week's last trading day.</p>{wtable(d["weekly"], lambda r: fds(r["from"]) + " to " + fds(r["to"]))}
+<h3>Month by month to December 2030</h3><p class="mut small">Fixed {fd(d.get("monthly_fixed_on"))}; refreshed after each month's last trading day.</p>{mon}
 <div class="cols"><div><h3>Dates that move it most in the next 12 months</h3><ul>{keyl}</ul></div>
 <div><h3>Price state behind the confirmed column</h3>{hz}</div></div></section>'''
 
@@ -196,7 +210,8 @@ def detail(n):
         c = r["horizons"][h]
         facs = "; ".join(f'{E(k)} {v:+.2f}' for k, v in c["top"]) or "none above zero"
         cav = "".join(f"<li>{E(x)}</li>" for x in c["caveats"]) or "<li>none</li>"
-        rows.append(f'<tr><td>{E(HZ[h]["label"])}<small>{fd(c["from"])} to {fd(c["to"])}</small></td><td>{chip(c["astro"])}<small>score {c["score"]:+.2f}</small></td>'
+        sf = sofar(c); sf = f"<small>{E(sf)}</small>" if sf else ""
+        rows.append(f'<tr><td>{E(HZ[h]["label"])}<small>{fd(c["from"])} to {fd(c["to"])}</small>{fixtag(h)}{sf}</td><td>{chip(c["astro"])}<small>score {c["score"]:+.2f}</small></td>'
                     f'<td>{chip(c["conf"])}<small>{E(c["why"])}</small></td><td>{trig(c["trigger"])}</td>'
                     f'<td class="w"><b>Astro:</b> {facs}<br><b>Price:</b> {evidence(c)}<br><b>Volume:</b> {volev(c, p)}<ul class="cav">{cav}</ul></td></tr>')
     pf = p["perf"] if p else {}
@@ -432,7 +447,8 @@ page = f'''<!DOCTYPE html>
 <p class="lead">{lead}</p>
 <p class="mut small">Built {fd(M["run_date"])}. Engine v{E(M["version"])}, sidereal Lahiri, {E(M["node"])} node. Beyond a year there is no price view, so Year 2 to Years 4-5 are astro only and untested.</p>
 <div class="figs">{figs}</div>
-<h2 style="margin-top:28px">Sectors to watch next week</h2><p class="mut small">{fd(HZ["week"]["from"])} to {fd(HZ["week"]["to"])}. Groups come from the next-week column only.</p>
+{sched}
+<h2 style="margin-top:28px">Sectors to watch next week</h2><p class="mut small">{fd(HZ["week"]["from"])} to {fd(HZ["week"]["to"])}, {"interim call from" if HZ["week"].get("interim") else "fixed on"} {fd(HZ["week"].get("fixed_on") or M["run_date"])}. Groups come from the next-week column only.</p>
 {nextweek}
 <h2 style="margin-top:28px">What changed since yesterday</h2>{changes}
 </section>
@@ -503,10 +519,17 @@ page = f'''<!DOCTYPE html>
 <h3>Confirmation rule (unchanged from v0.1)</h3>
 <ul><li>Price score P per horizon from 20/50/200-day averages, the TRL line, up/down volume and strength against Nifty 50. P ≥ 1 is up, P ≤ −1 is down.</li>
 <li>Astro and price agree: keep the call. Astro against the trend: Stay away. Price mixed: Neutral. Astro Neutral and |P| ≥ 2: price-led call.</li>
-<li>Next 12 months uses the year price state. Year 2 onward has no price view.</li>
+<li>Next year uses the year price state. Year 2 onward has no price view.</li></ul>
+<h3>When calls are refreshed (v0.7)</h3>
+<ul><li>Tomorrow: after every trading day's close.</li>
+<li>Next week (Monday to Friday): fixed after the close of the week's last trading day, usually Friday, and kept all week.</li>
+<li>Next month (calendar month): fixed after the close of the month's last trading day.</li>
+<li>Next year, Year 2, Year 3 and Years 4-5 (calendar years): fixed after the close of December's last trading day.</li>
+<li>The price part uses data up to the fixing day. The journal logs each fixed call once and scores it when its window ends; week, month and year records from before 17 Dec 2026 were overlapping rolling windows and are left out of the hit rates.</li>
+<li>Until a horizon's first fixing date its call is the last rolling call, marked interim.</li>
 <li>Turnover against its 20-day average is evidence and a caveat only, with no weight.</li></ul>
 <h3>Key levels (new in v0.5, display and journal only)</h3>
-<ul><li>Classic pivots from the high, low and close of the last session (next day), last 5 sessions (next week) and last 21 sessions (next month).</li>
+<ul><li>Classic pivots from the high, low and close of the last session (next day), the week just closed (next week) and the month just closed (next month). Week and month levels are fixed on the same dates as the calls.</li>
 <li>Gann Square of Nine: (√close ± k)², k = 0.25, 0.5, 1 and 2 for 45°, 90°, 180° and 360°.</li>
 <li>Typical range: close ± ATR(14) × √(trading days in the window). Recent volatility, not a forecast.</li>
 <li>Levels never change a call.</li></ul>

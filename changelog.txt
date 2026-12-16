@@ -213,3 +213,33 @@ KNOWN LIMITS
   totals can differ slightly from the connector's figure. Display only.
 - GitHub can start scheduled runs late on busy days.
 - The stock layer still waits for constituent lists.
+
+v0.7 (2026-12-16) - Fixed refresh dates for week, month and year calls
+WHAT CHANGED
+- Windows are now calendar periods: next week = Monday to Friday, next month =
+  the calendar month, next year = the calendar year, Year 2 and Year 3 = the
+  following calendar years, Years 4-5 = the two years after. Before, they were
+  rolling windows from the next trading day (7, 30 and 365 days).
+- Calls are fixed on set dates and kept unchanged until the next one
+  (new scripts/fixed.py, stored in data/frozen.json):
+  tomorrow after every close; next week after the week's last trading day;
+  next month after the month's last trading day; the year calls after
+  December's last trading day. The page shows each call's fixing date and,
+  once its window starts, how the index has done so far against Nifty 50.
+- Nifty 50 and Bank Nifty week-by-week and month-by-month tables follow the
+  same dates. Week and month key levels are now classic weekly and monthly
+  pivots from the week or month just closed, fixed on the same dates.
+- Journal: each fixed call is logged once on its fixing day and scored when
+  its window ends. Week, month and year records from before 17 Dec 2026 were
+  overlapping rolling windows; they stay on file and are left out of the hit
+  rates. Key-level backtest now uses calendar weeks and months.
+- Until each first fixing date (week: 18 Dec 2026; month and years:
+  31 Dec 2026) the last rolling calls stay on the page, marked interim.
+WHY
+- Madhu asked on 16 Dec 2026 for week, month and year projections to refresh
+  only at the end of the week, month and year, and approved this plan.
+SCORING RULES
+- Point values, weights, thresholds, Stay away rules and the price
+  confirmation rule are unchanged. Sampling inside a window is unchanged
+  (week and month every day, next year weekly, Year 2 and 3 every 14 days,
+  Years 4-5 every 21 days). Only the window dates and refresh times changed.

@@ -2,7 +2,8 @@
 Financial Astrology Desk - key levels v0.5 (2026-12-16). NEW, provisional, display and journal only: no effect on any bias call.
 For Nifty 50 and Nifty Bank, for the next day, next week and next month windows (the desk's own windows from site/site.json):
   - Classic floor pivots P, R1-R3, S1-S3 from the high, low and close of the matching look-back:
-    day = last session, week = last 5 sessions, month = last 21 sessions (the desk's windows are rolling, so the look-back is too).
+    day = last session; v0.7: week = the calendar week just closed, month = the calendar month just closed (classic weekly and
+    monthly pivots), worked out on the fixing day and kept unchanged until the next one, like the calls.
   - Gann Square of Nine price levels from the last close: (sqrt(close) +/- k)^2, k = 0.25 (45 deg), 0.5 (90), 1 (180), 2 (360).
   - Typical range: last close +/- ATR(14) x sqrt(trading days in the window). Recent volatility, not a forecast.
   - Gann time dates and astro trigger dates that fall inside the window.
@@ -12,6 +13,8 @@ A backtest of the same rules on stored NSE history is shown beside the forward j
 Usage: python scripts/levels.py <run_date>   (after build.py, before render.py)
 """
 import sys, os, json, csv, glob, math, datetime as dt
+sys.path.insert(0, os.path.dirname(__file__))
+import fixed as FX
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
 IDX = {"Nifty 50": "nifty_50.csv", "Nifty Bank": "nifty_bank.csv"}
@@ -60,10 +63,23 @@ def stats(outs):
     return {"n": n, "in_r1s1": f("in_r1s1"), "in_r2s2": f("in_r2s2"), "in_range": f("in_range"), "touched_p": f("touched_p"),
             "sq45": f("sq45"), "close_above_p": f("close_above_p")}
 
-def backtest(rows, look):
-    outs = []; step = look
-    for i in range(max(look, 15), len(rows) - look + 1, step):
-        L = levels(rows[:i], look, look); outs.append(outcome(L, rows[i:i + look]))
+def period_key(h, date):
+    d = dt.date.fromisoformat(date)
+    return d.isocalendar()[:2] if h == "week" else (d.year, d.month)
+
+def backtest(rows, h):
+    if h == "tomorrow":
+        return stats([outcome(levels(rows[:i], 1, 1), rows[i:i + 1]) for i in range(15, len(rows))])
+    groups = []
+    for r in rows:
+        k = period_key(h, r["date"])
+        if not groups or groups[-1][0] != k: groups.append((k, []))
+        groups[-1][1].append(r)
+    outs = []; i0 = 0
+    for g, nxt in zip(groups[:-1], groups[1:]):
+        i0 += len(g[1])
+        if i0 < 15: continue
+        L = levels(rows[:i0], len(g[1]), len(nxt[1])); outs.append(outcome(L, nxt[1]))
     return stats(outs)
 
 def main():
@@ -77,18 +93,28 @@ def main():
         return max(n, 1)
     data = {n: [r for r in load(f) if r["date"] <= data_date] for n, f in IDX.items()}
     imp = s.get("extra", {}).get("impacts", [])
-    cur = {}
+    saved = []
+    for f in sorted(glob.glob(P("journal", "levels", "*.json")), reverse=True):
+        if os.path.basename(f)[:10] < run: saved.append(json.load(open(f)))
+    cur = {}; fresh = {}
     for n, rows in data.items():
-        cur[n] = {}
+        cur[n] = {}; fresh[n] = {}
         for h, look in LOOK.items():
-            w = HZ[h]; L = levels(rows, look, tdays(w["from"], w["to"]))
+            w = HZ[h]
+            if h != "tomorrow" and not FX.due(h, run):
+                old = next((r["levels"][n][h] for r in saved if h in r["levels"].get(n, {}) and r["levels"][n][h]["from"] == w["from"]), None)
+                if old: cur[n][h] = old; continue
+            if h != "tomorrow" and FX.due(h, run):
+                k = period_key(h, rows[-1]["date"]); look = sum(1 for r in rows if period_key(h, r["date"]) == k)
+            L = levels(rows, look, tdays(w["from"], w["to"]))
             L.update({"from": w["from"], "to": w["to"], "label": w["label"]})
             L["gann_dates"] = [g for g in s["gann"] if g["name"] == n and w["from"] <= g["date"] <= w["to"]]
             key = "nifty_delta" if n == "Nifty 50" else "bank_delta"
             L["triggers"] = [{"date": e["date"], "text": e["text"], "delta": e[key]} for e in imp
                              if w["from"] <= e["date"] <= w["to"] and (e.get(key) or e["kind"] == "eclipse")][:6]
-            cur[n][h] = L
-    json.dump({"run": run, "data_date": data_date, "levels": cur}, open(P("journal", "levels", run + ".json"), "w"), indent=0)
+            L["fixed_on"] = run
+            cur[n][h] = L; fresh[n][h] = L
+    json.dump({"run": run, "data_date": data_date, "levels": fresh}, open(P("journal", "levels", run + ".json"), "w"), indent=0)
     # resolve every saved record whose window has closed in the data
     hist = []
     for f in sorted(glob.glob(P("journal", "levels", "*.json"))):
@@ -101,7 +127,7 @@ def main():
                     if win: item["outcome"] = outcome(L, win)
                 hist.append(item)
     fwd = {n: {h: stats([x["outcome"] for x in hist if x["name"] == n and x["h"] == h and "outcome" in x]) for h in LOOK} for n in IDX}
-    bt = {n: {h: backtest(data[n], look) for h, look in LOOK.items()} for n in IDX}
+    bt = {n: {h: backtest(data[n], h) for h in LOOK} for n in IDX}
     json.dump({"run": run, "data_date": data_date, "current": cur, "history": [x for x in hist if "outcome" in x][-60:],
                "forward": fwd, "backtest": bt, "bt_from": data["Nifty 50"][0]["date"]}, open(P("data", "levels.json"), "w"), indent=0)
     # brief lines

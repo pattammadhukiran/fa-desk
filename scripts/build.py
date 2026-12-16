@@ -8,6 +8,7 @@ Combination rule copied unchanged from combine.py v0.1.
 import json, os, sys, glob, math, re, datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
 import price
+import fixed as FX
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
 def slug(n): return re.sub(r"[^a-z0-9]+", "_", n.lower()).strip("_")
@@ -90,6 +91,39 @@ def main():
                 "top": c["top_factors"], "cats": c["factor_cats"], "trigger": c["next_trigger"], "ecl": c["eclipse_hits"], "caveats": cav}
         rows[n] = r
 
+    # ---- v0.7 fixed refresh dates (scripts/fixed.py): store the call on its fixing day, show the stored one in between
+    fr = FX.load(); prevf0 = P("site","site.json")
+    prev_site = json.load(open(prevf0)) if os.path.exists(prevf0) else None
+    hz_meta = {h: {"label": H["label"], "from": H["from"], "to": H["to"]} for h, H in astro["horizons"].items()}
+    nclose = prices["Nifty 50"]["a"]["close"]
+    fixed_today = []
+    for h in FX.FIXED_H:
+        if FX.due(h, run):
+            fr[h] = {"fixed_on": run.isoformat(), "data_date": data_date, "interim": False, "meta": hz_meta[h],
+                     "rows": {n: r["horizons"][h] for n, r in rows.items()},
+                     "close": {n: r["price"]["close"] for n, r in rows.items() if "price" in r}, "bench_close": nclose}
+            fixed_today.append(h)
+        elif h not in fr and prev_site and h in prev_site.get("horizons", {}):
+            pm = prev_site["horizons"][h]
+            fr[h] = {"fixed_on": prev_site["meta"]["run_date"], "data_date": prev_site["meta"]["data_date"], "interim": True,
+                     "meta": {"label": pm["label"], "from": pm["from"], "to": pm["to"]},
+                     "rows": {n: pr["horizons"][h] for n, pr in prev_site["rows"].items() if h in pr["horizons"]},
+                     "close": {n: pr["price"]["close"] for n, pr in prev_site["rows"].items() if "price" in pr},
+                     "bench_close": prev_site["meta"]["nifty"]["close"]}
+        F = fr.get(h)
+        if not F: continue
+        hz_meta[h] = {**F["meta"], "fixed_on": F["fixed_on"], "interim": F["interim"], "rule": FX.RULE[h]}
+        started = data_date >= F["meta"]["from"]
+        for n, r in rows.items():
+            if n not in F["rows"]: continue
+            e = dict(F["rows"][n]); c0 = F["close"].get(n)
+            if started and c0 and "price" in r and F.get("bench_close"):
+                pct = (r["price"]["close"]/c0 - 1)*100; bp = (nclose/F["bench_close"] - 1)*100
+                e["since"] = {"pct": round(pct, 2), "excess": round(pct - bp, 2), "asof": data_date}
+            else: e.pop("since", None)
+            r["horizons"][h] = e
+    hz_meta["tomorrow"].update({"fixed_on": run.isoformat(), "interim": False, "rule": "fixed after every trading day"})
+
     # ---- calendar
     end = run + dt.timedelta(days=200)
     cal = [dict(e, kind=e["kind"]) for e in astro["events"] if e["date"] <= end.isoformat()]
@@ -111,14 +145,15 @@ def main():
     jc = {"run": run.isoformat(), "data_date": data_date, "bench_close": prices["Nifty 50"]["a"]["close"], "calls": {}}
     for n, r in rows.items():
         if "price" not in r: continue
-        jc["calls"][n] = {"close": r["price"]["close"], **{h: {k: r["horizons"][h][k] for k in ("from","to","astro","score","conf","cats")} for h in SCORED_H}}
+        jc["calls"][n] = {"close": r["price"]["close"], **{h: {k: r["horizons"][h][k] for k in ("from","to","astro","score","conf","cats")} for h in SCORED_H if h == "tomorrow" or h in fixed_today}}
     if ex and "Nifty 50" in prices:   # v0.4: Nifty 50 composite calls journalled too (outcome = absolute return)
         nx = ex["index"]["Nifty 50"]; H = prices["Nifty 50"]["a"]["horizons"]
         ent = {"close": prices["Nifty 50"]["a"]["close"]}
         for h, w, ph in (("tomorrow", nx["daily"][0], "day"), ("week", nx["weekly"][0], "week"), ("month", nx["monthly"][0], "month")):
+            if h != "tomorrow" and h not in fixed_today: continue
             conf, _ = combine(w["bias"], H[ph]["state"], H[ph]["P"])
             ent[h] = {"from": w["from"], "to": w["to"], "astro": w["bias"], "score": w["score"], "conf": conf, "cats": {}}
-        ent["12m"] = {"from": nx["monthly"][0]["from"], "to": (dt.date.fromisoformat(nx["monthly"][0]["from"]) + dt.timedelta(days=364)).isoformat(),
+        if False: ent["12m"] = {"from": nx["monthly"][0]["from"], "to": (dt.date.fromisoformat(nx["monthly"][0]["from"]) + dt.timedelta(days=364)).isoformat(),
                       "astro": "Neutral", "score": 0.0, "conf": "Neutral", "cats": {}, "skip": True}
         jc["calls"]["Nifty 50"] = ent
     json.dump(jc, open(P("journal","calls", run.isoformat()+".json"), "w"), indent=0)
@@ -133,6 +168,7 @@ def main():
         for n, c in j["calls"].items():
             for h in SCORED_H:
                 key = f'{j["run"]}|{n}|{h}'
+                if h not in c: continue
                 if key in outcomes or c[h].get("skip") or c[h]["to"] > data_date or n not in series: continue
                 ed, ec = close_on_or_before(n, c[h]["to"]); _, bc = close_on_or_before("Nifty 50", c[h]["to"])
                 if ed is None or ed <= j["data_date"]: continue
@@ -142,7 +178,8 @@ def main():
     json.dump(outcomes, open(of, "w"), indent=0)
 
     def stats(sel):
-        o = [x for x in outcomes.values() if sel(x)]
+        # v0.7: week, month and year records before START were overlapping rolling windows; kept on file, left out of the stats
+        o = [x for x in outcomes.values() if sel(x) and (x["h"] == "tomorrow" or x["run"] >= FX.START)]
         def hit(lbl, ex): return (lbl == "Bullish" and ex > 0) or (lbl == "Bearish" and ex < 0)
         da = [x for x in o if x["astro"] in ("Bullish","Bearish")]; dc = [x for x in o if x["conf"] in ("Bullish","Bearish")]
         cat = {}
@@ -194,6 +231,13 @@ def main():
                     conf, why = combine(w["bias"], ps["state"] if ps else None, ps["P"] if ps else 0)
                     rows_.append({**w, "conf": conf, "why": why, "pstate": ps["state"] if ps else None, "P": ps["P"] if ps else None, "ph": ph})
                 out[g] = rows_
+            fi = fr.setdefault("idx", {}).setdefault(n, {})
+            for g, h in (("weekly", "week"), ("monthly", "month")):
+                if FX.due(h, run) or g not in fi:
+                    fi[g] = {"fixed_on": run.isoformat(), "interim": not FX.due(h, run), "rows": out[g]}
+                else:
+                    out[g] = [w for w in fi[g]["rows"] if w["to"] >= astro["first_trading_day"]] or out[g]
+                out[g + "_fixed_on"] = fi[g]["fixed_on"]
             idx[n] = out
     esf = P("data","eventstudy.json")
     site_extra_es = json.load(open(esf)) if os.path.exists(esf) else None
@@ -201,11 +245,13 @@ def main():
     site_extra_st = json.load(open(sf)) if os.path.exists(sf) else None
     site_extra = {"eventstudy": site_extra_es, "stocks": site_extra_st, "impacts": ex["impacts"] if ex else [], "idx": idx, "cal_end": ex["end"] if ex else None}
 
+    FX.save(fr)
+    site_extra["fixed"] = {"next": FX.next_dates(run), "today": fixed_today}
     site = {"extra": site_extra, "meta": {"version": "0.2", "run_date": run.isoformat(), "first_trading_day": astro["first_trading_day"],
                      "data_date": data_date, "expected_data_date": expected.isoformat(), "stale": stale, "stale_names": stale_names,
                      "missing": missing, "node": astro["node"], "ayanamsa": astro.get("ayanamsa"), "built_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M"),
                      "nifty": prices["Nifty 50"]["a"], "market": mkt},
-            "horizons": {h: {"label": H["label"], "from": H["from"], "to": H["to"]} for h, H in astro["horizons"].items()},
+            "horizons": hz_meta,
             "rows": rows, "sectors": sorted(sectors), "themes": sorted(themes),
             "calendar": sorted(cal, key=lambda e: e["date"]), "gann": gann, "snapshot": astro["snapshot"],
             "journal": journal, "changes": changes}
@@ -218,6 +264,8 @@ def main():
         out = [(n, r["horizons"][h]) for n, r in rows.items() if r["horizons"][h]["astro"] == lbl and r["horizons"][h]["conf"] == lbl]
         return sorted(out, key=lambda x: -abs(x[1]["score"])*(abs(x[1]["P"] or 0)+1))[:3]
     L = [f"Financial Astrology Desk, {run.isoformat()} (NSE data to {data_date}){' - DATA IS STALE' if stale else ''}"]
+    for h in fixed_today:
+        L.append(f'{hz_meta[h]["label"]} calls fixed today for {hz_meta[h]["from"]} to {hz_meta[h]["to"]}; they stay as they are until the next fixing date.')
     for lbl in ("Bullish", "Bearish"):
         for h in ("week", "month"):
             b = both(lbl, h); L.append(f"Both columns {lbl}, {h}: " + (", ".join(n for n, _ in b) if b else "none"))
