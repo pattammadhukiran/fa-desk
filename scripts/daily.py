@@ -42,6 +42,12 @@ def main():
     vf = P("data", "vix", "india_vix.csv")
     if not os.path.exists(vf) or sum(1 for _ in open(vf)) < 200:
         run("scripts/fetch_nse.py", today, "--backfill-vix")
+    notes = []
+    cf = P("config", "constituents.json")
+    age = (d - dt.date.fromisoformat(json.load(open(cf)).get("_date", "2000-01-01"))).days if os.path.exists(cf) else 999
+    if age > 30 and run("scripts/constituents.py") != 0: notes.append("constituent lists could not be refreshed; the last good copy is kept")
+    if os.path.exists(cf):
+        if run("scripts/stockdata.py", today) != 0: notes.append("stock board not updated today (NSE equity file unavailable); the last board is kept")
     steps = [("scripts/engine.py", today, "data/astro.json"), ("scripts/extras.py", today, "data/extras.json")]
     if d.weekday() == 4: steps.append(("scripts/eventstudy.py", "data/eventstudy.json"))
     steps += [("scripts/build.py", today, "--expected", today), ("scripts/levels.py", today), ("scripts/render.py",)]
@@ -60,6 +66,7 @@ def main():
         lines.append(f"- {c['name']}, {c['h']}, {'Astro only' if c['col'] == 'astro' else 'Astro + price'}: {c['old']} -> {c['new']}")
     if not items: lines.append("- No label changes.")
     if raw.get("missing"): lines.append("- Missing from today's NSE file (left blank): " + ", ".join(raw["missing"]))
+    for x in notes: lines.append("- " + x[0].upper() + x[1:] + ".")
     if not raw.get("breadth"): lines.append("- Breadth unavailable today (left blank).")
     if not (raw.get("vix") or {}).get("close"): lines.append("- India VIX unavailable today (left blank).")
     log("\n".join(lines))

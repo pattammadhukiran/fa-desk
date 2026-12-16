@@ -1,4 +1,4 @@
-"""DaamDasha (Financial Astrology Desk) - render v0.5: site/site.json + data/levels.json -> site/index.html.
+"""DaamDasha (Financial Astrology Desk) - render v0.7: site/site.json + data/levels.json -> site/index.html.
 Self-contained page: tabs, filters and column views run on a small script; without the script every section shows in order.
 v0.5 (2026-12-16): new header and one design system; tab navigation (no jumps); working label and horizon filters;
 Year 2 / Year 3 / Years 4-5 views; plain-words drivers and a display-only lean for Nifty 50 and Bank Nifty;
@@ -13,6 +13,7 @@ X = s.get("extra", {}); J = s["journal"]
 E = lambda x: html.escape(str(x), quote=True)
 HK = list(HZ.keys()); SHORT = ["tomorrow", "week", "month", "12m"]
 slug = lambda n: "d-" + re.sub(r"[^a-z0-9]+", "-", n.lower())
+ss = lambda n: re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
 short = lambda n: "Bank Nifty" if n == "Nifty Bank" else n.replace("Nifty ", "").replace(" Index", "")
 
 def fd(d):
@@ -66,7 +67,7 @@ def matrix(names, label):
             pl = '<small>price-led</small>' if c["why"] == "price-led" else ""
             cells += (f'<td class="c" data-h="{h}" data-a="{E(c["astro"])}" data-b="{E(c["conf"])}">'
                       f'<span class="a"><i>A</i>{chip(c["astro"])}</span><span class="b"><i>P</i>{chip(c["conf"])}{pl}</span></td>')
-        body += f'<tr><th scope="row"><a href="#{slug(n)}">{E(short(n))}</a></th>{cells}</tr>'
+        body += f'<tr><th scope="row"><a href="#stocks/{ss(n)}" title="Stocks in {E(short(n))}">{E(short(n))}</a> <a class="dl" href="#{slug(n)}">details</a></th>{cells}</tr>'
     return (f'<div class="mx" data-view="both" data-h="all" data-f="all">{ctl}'
             f'<div class="tw"><table class="grid"><thead><tr><th>{label}</th>{head}</tr></thead><tbody>{body}</tbody></table></div>'
             '<p class="empty mut" hidden></p></div>')
@@ -236,6 +237,62 @@ else:
     stocks = ('<p>The stock list starts on the fifth daily run, as in the plan, and then refreshes every Friday. It covers the largest stocks in each sector where both columns agree next week, '
               'with entry zone, invalidation level, review date and a corporate-action check.</p>')
 
+# ------------------------------------------------------------------ v0.7 stock board: every stock in NSE's constituent lists, by sector
+ss = lambda n: re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
+SB = X.get("stockboard")
+ORDER = [n for n in s["sectors"]] + [n for n in s["themes"]]
+def pctc(x):
+    if x is None: return '<td data-v="">blank</td>'
+    return f'<td data-v="{x}" class="{"up" if x > 0 else ("dn" if x < 0 else "")}">{x:+.2f}%</td>'
+def vsma(c, m):
+    return pctc(round((c / m - 1) * 100, 2) if m else None)
+def agree(call, st):
+    if call in ("Bullish", "Bearish") and st in ("up", "down"):
+        return "Agrees" if (call == "Bullish") == (st == "up") else "Against"
+    return "No signal"
+if SB and SB.get("stocks"):
+    stk = SB["stocks"]
+    cnt = {n: sum(1 for v in stk.values() if n in v["idx"]) for n in ORDER}
+    inds = sorted({v["industry"] for v in stk.values() if v["industry"]})
+    opts = "".join(f'<option value="{ss(n)}">{E(short(n))} ({cnt[n]})</option>' for n in ORDER if cnt.get(n))
+    iopts = "".join(f'<option value="{ss(i)}">{E(i)}</option>' for i in inds)
+    cards = ""
+    for n in ORDER:
+        if not cnt.get(n): continue
+        w, m_ = R[n]["horizons"]["week"], R[n]["horizons"]["month"]
+        cards += (f'<div class="sc card" data-for="{ss(n)}" data-call="{E(w["conf"])}" hidden><b>{E(short(n))}</b> · {cnt[n]} stocks · '
+                  f'next week <span class="cc">{chip(w["conf"])}</span> <span class="mut small">astro only</span> {chip(w["astro"])} · next month {chip(m_["conf"])} '
+                  f'· <a href="#{slug(n)}">sector details</a></div>')
+    trs = []
+    for sym, v in sorted(stk.items()):
+        idxs = [n for n in ORDER if n in v["idx"]]
+        prim = idxs[0] if idxs else None
+        call = R[prim]["horizons"]["week"]["conf"] if prim else None
+        wk = v.get("week") or {}; st = wk.get("state")
+        hi = v.get("hi52"); fh = round((v["close"] / hi - 1) * 100, 2) if hi else None
+        trs.append(f'<tr data-idx="{" ".join(ss(n) for n in idxs)}" data-ind="{ss(v["industry"])}" data-t="{st or ""}" data-q="{E((sym + " " + v["name"]).lower())}" data-w="{st or ""}">'
+                   f'<th scope="row"><b>{E(sym)}</b><small>{E(v["name"])}</small><small class="mut">{E(", ".join(short(n) for n in idxs) or v["industry"])}</small></th>'
+                   f'<td data-v="{v["close"]}">{num(v["close"])}</td>{pctc(v["chg"]["1D"])}{pctc(v["chg"]["1W"])}{pctc(v["chg"]["1M"])}{pctc(v["chg"]["3M"])}'
+                   f'{vsma(v["close"], v.get("ma50"))}{vsma(v["close"], v.get("ma200"))}{pctc(fh)}'
+                   f'<td data-v="{v.get("vratio") or ""}">{num(v.get("vratio"), 2, "×") or "blank"}</td>'
+                   f'<td data-v="{wk.get("P", "")}">{E(st or "short history")}{f"<small>P {wk[chr(80)]:+g}</small>" if wk else ""}</td>'
+                   f'<td class="call" data-def="{E(call or "")}">{chip(call) if call else "<span class=mut>no sector index</span>"}</td>'
+                   f'<td class="ag">{agree(call, st) if call else ""}</td></tr>')
+    heads = ["Stock", "Close", "1D", "1W", "1M", "3M", "vs 50DMA", "vs 200DMA", "From 52w high", "Volume vs 20d", "Week trend", "Sector call next week", "Stock vs sector"]
+    th = "".join(f'<th data-sort="{i}" role="button" tabindex="0">{h}</th>' for i, h in enumerate(heads))
+    board = (f'<p class="mut small">{SB["n"]} stocks from NSE\'s official index constituent lists, prices from NSE\'s equity end-of-day file of {fd(SB["date"])}. '
+             'A stock takes its sector\'s astro call; it has no chart of its own. "Stock vs sector" compares the stock\'s own week trend (the same price score P the sectors use) '
+             'with the sector\'s next-week Astro + price call. Research for paper trading only, not a recommendation.</p>'
+             f'<div class="sb" data-sec="all" data-ind="all" data-t="all"><div class="ctl sbc">'
+             f'<label>Sector or theme <select data-k="sec"><option value="all">All stocks ({SB["n"]})</option>{opts}</select></label>'
+             f'<label>NSE industry <select data-k="ind"><option value="all">All</option>{iopts}</select></label>'
+             '<label>Week trend <select data-k="t"><option value="all">All</option><option value="up">Up</option><option value="mixed">Mixed</option><option value="down">Down</option></select></label>'
+             '<label>Find <input type="search" data-k="q" placeholder="Symbol or name"></label><p class="count mut small" aria-live="polite"></p></div>'
+             f'{cards}<div class="tw"><table class="grid sbt"><thead><tr>{th}</tr></thead><tbody>{"".join(trs)}</tbody></table></div></div>')
+    if SB.get("missing"): board += f'<p class="mut small">No price today for: {E(", ".join(SB["missing"][:40]))}{" and more" if len(SB["missing"]) > 40 else ""}.</p>'
+else:
+    board = '<p>The stock board fills after the first GitHub run that downloads NSE\'s constituent lists and a year of equity end-of-day files.</p>'
+
 # ------------------------------------------------------------------ calendar
 KN = {"ingress": "Sign change", "station": "Station", "combustion": "Combustion", "eclipse": "Eclipse"}
 def imp_row(e):
@@ -332,6 +389,12 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
 tbody tr:last-child>*{border-bottom:0}
 thead th{font-size:12.5px;font-weight:600;color:var(--mut);background:var(--pan2)}
+.sbc label{display:inline-flex;gap:6px;align-items:center;font-size:13px;margin:0 12px 8px 0}
+.sbc select,.sbc input{font:inherit;font-size:13px;padding:4px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--pan);color:inherit}
+.sbt td.up{color:var(--bu)} .sbt td.dn{color:var(--be)} .sbt th[data-sort]{cursor:pointer;white-space:nowrap}
+.sbt th[data-dir=a]::after{content:" ▲"} .sbt th[data-dir=d]::after{content:" ▼"}
+.sbt tbody th small{display:block;font-weight:400}
+.sc{margin:8px 0} a.dl{font-size:11px;color:var(--mut);margin-left:4px} small.fx{display:block;color:var(--mut);font-weight:400}
 .chip{display:inline-block;min-width:74px;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;text-align:center;border:1px solid transparent;white-space:nowrap;line-height:1.5}
 .chip.bu{background:color-mix(in srgb,var(--bu) 16%,transparent);color:var(--bu);border-color:color-mix(in srgb,var(--bu) 40%,transparent)}
 .chip.be{background:color-mix(in srgb,var(--be) 14%,transparent);color:var(--be);border-color:color-mix(in srgb,var(--be) 40%,transparent)}
@@ -391,6 +454,9 @@ function show(id,keep){
 }
 function route(h,push){
   h=(h||'').replace('#','');
+  if(h.indexOf('stocks/')===0){var sb=document.querySelector('.sb');show('stocks');
+    if(sb){var sel=sb.querySelector('select[data-k=sec]');sel.value=h.slice(7);if(sel.value!==h.slice(7))sel.value='all';sb.dataset.sec=sel.value;sbApply(sb)}
+    if(push){try{history.replaceState(null,'','#'+h)}catch(e){}} return}
   var t=h?document.getElementById(h):null;
   if(t&&!t.classList.contains('view')){
     var v=t.closest('.view'); show(v?v.id:'overview',true);
@@ -424,6 +490,31 @@ function apply(m){
   else e.hidden=true;
 }
 [].forEach.call(document.querySelectorAll('.mx'),apply);
+function sbApply(sb){
+  var sec=sb.dataset.sec,ind=sb.dataset.ind,t=sb.dataset.t,q=(sb.dataset.q||'').toLowerCase(),n=0,rows=sb.querySelectorAll('tbody tr'),card=null;
+  [].forEach.call(sb.querySelectorAll('.sc'),function(c){var on=c.dataset.for===sec;c.hidden=!on;if(on)card=c});
+  var cc=card?card.querySelector('.cc').innerHTML:null,call=card?card.dataset.call:null;
+  [].forEach.call(rows,function(r){
+    var ok=(sec==='all'||(' '+r.dataset.idx+' ').indexOf(' '+sec+' ')>=0)&&(ind==='all'||r.dataset.ind===ind)&&(t==='all'||r.dataset.t===t)&&(!q||r.dataset.q.indexOf(q)>=0);
+    r.hidden=!ok;if(!ok)return;n++;
+    var c=r.querySelector('td.call'),a=r.querySelector('td.ag'),cl=call||c.dataset.def,w=r.dataset.w;
+    if(!c.dataset.html)c.dataset.html=c.innerHTML;
+    c.innerHTML=cc||c.dataset.html;
+    a.textContent=(cl==='Bullish'||cl==='Bearish')&&(w==='up'||w==='down')?(((cl==='Bullish')===(w==='up'))?'Agrees':'Against'):(cl?'No signal':'')});
+  sb.querySelector('.count').textContent=n+' of '+rows.length+' stocks shown';
+}
+[].forEach.call(document.querySelectorAll('.sb'),function(sb){
+  sb.addEventListener('change',function(e){var k=e.target.dataset.k;if(!k)return;sb.dataset[k]=e.target.value;sbApply(sb);
+    if(k==='sec'){try{history.replaceState(null,'','#'+(e.target.value==='all'?'stocks':'stocks/'+e.target.value))}catch(x){}}});
+  sb.addEventListener('input',function(e){if(e.target.dataset.k==='q'){sb.dataset.q=e.target.value;sbApply(sb)}});
+  sb.querySelector('thead').addEventListener('click',function(e){var th=e.target.closest('th[data-sort]');if(!th)return;
+    var i=+th.dataset.sort,dir=th.dataset.dir==='d'?'a':'d',tb=sb.querySelector('tbody'),rs=[].slice.call(tb.rows);
+    [].forEach.call(th.parentNode.children,function(x){delete x.dataset.dir});th.dataset.dir=dir;
+    rs.sort(function(a,b){var x=a.cells[i],y=b.cells[i];var u=x.dataset.v,v=y.dataset.v;
+      if(i===0){u=x.textContent;v=y.textContent;return dir==='a'?u.localeCompare(v):v.localeCompare(u)}
+      u=u===''||u===undefined?-1e18:+u;v=v===''||v===undefined?-1e18:+v;return dir==='a'?u-v:v-u});
+    rs.forEach(function(r){tb.appendChild(r)})});
+  sbApply(sb)});
 window.addEventListener('hashchange',function(){route(location.hash)});
 route(location.hash);
 })();
@@ -476,7 +567,7 @@ page = f'''<!DOCTYPE html>
 {table(["Horizon", "Index", "Call", "Window", "Next trigger", "Turnover", "Caveats"], board_rows, "stack")}
 </section>
 
-<section class="view" id="stocks"><h2>Stock layer</h2>{stocks}</section>
+<section class="view" id="stocks"><h2>Stocks by sector</h2>{board}<h3 style="margin-top:28px">Shortlist (from the original plan)</h3>{stocks}</section>
 
 <section class="view" id="detail">
 <h2>Sector and theme detail</h2>

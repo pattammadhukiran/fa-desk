@@ -243,7 +243,9 @@ def main():
     site_extra_es = json.load(open(esf)) if os.path.exists(esf) else None
     sf = P("data","stocks.json")
     site_extra_st = json.load(open(sf)) if os.path.exists(sf) else None
-    site_extra = {"eventstudy": site_extra_es, "stocks": site_extra_st, "impacts": ex["impacts"] if ex else [], "idx": idx, "cal_end": ex["end"] if ex else None}
+    sbf = P("data","stockboard.json")
+    site_extra_sb = json.load(open(sbf)) if os.path.exists(sbf) else None
+    site_extra = {"stockboard": site_extra_sb, "eventstudy": site_extra_es, "stocks": site_extra_st, "impacts": ex["impacts"] if ex else [], "idx": idx, "cal_end": ex["end"] if ex else None}
 
     FX.save(fr)
     site_extra["fixed"] = {"next": FX.next_dates(run), "today": fixed_today}

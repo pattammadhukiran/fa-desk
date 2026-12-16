@@ -17,4 +17,7 @@ jobs:
           python scripts/fetch_nse.py "${{ github.event.inputs.date }}"
           D=$(date -d "${{ github.event.inputs.date }}" +%d%m%Y)
           curl -s -A "Mozilla/5.0" -e https://www.nseindia.com/ "https://nsearchives.nseindia.com/content/indices/ind_close_all_$D.csv" | cut -d, -f1 | sort
-          python scripts/constituents.py --probe
+          python scripts/constituents.py
+          time python scripts/stockdata.py "${{ github.event.inputs.date }}"
+          python -c "import json;b=json.load(open('data/stockboard.json'));print(b['n'],len(b['missing']),b['missing'][:20]);import itertools;[print(k,json.dumps(v)[:400]) for k,v in itertools.islice(b['stocks'].items(),3)];print('TCS',json.dumps(b['stocks'].get('TCS'))[:400])"
+          ls raw/eq | wc -l
