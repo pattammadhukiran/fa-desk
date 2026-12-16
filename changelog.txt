@@ -355,3 +355,6 @@ v0.9 Market tab (2026-12-16, asked by Madhu: "integrate here in this DaamDasha p
 DAILY 2026-12-16: FAILED, NSE download blocked or failed (exit 4). Page keeps the last good run.
 
 DAILY 2026-12-16: FAILED at scripts/render.py. Page keeps the last good run.
+
+DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
+- No label changes.
