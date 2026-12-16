@@ -157,8 +157,9 @@ def build():
             x = O["symbols"].get(sym)
             if not x: oh += f'<p class="mut">No {lbl} options in the F&O file.</p>'; continue
             e = x["expiries"][0]; fu = x["futures"][0] if x["futures"] else None
+            fut = (", future " + n(fu["close"])) if fu else ""
             oh += (f'<div class="card"><h3>{lbl} options, nearest expiry {fd(e["expiry"])} ({e["dte"]} days)</h3><div class="figs">'
-                   f'<div><span>Spot / forward</span><b>{n(x["spot"])}</b><span>forward {n(e["forward"])}{f", future {n(fu["close"])}" if fu else ""}</span></div>'
+                   f'<div><span>Spot / forward</span><b>{n(x["spot"])}</b><span>forward {n(e["forward"])}{fut}</span></div>'
                    f'<div><span>ATM IV ({n(e["atm"], 0)} strike)</span><b>{n(e["atm_iv"], 1, "%")}</b><span>IV rank {n(x["iv_rank"], 0)} over {x["iv_sessions"]} sessions</span></div>'
                    f'<div><span>PCR (OI)</span><b>{n(e["pcr"])}</b><span>all expiries {n(x["pcr_all"])}</span></div>'
                    f'<div><span>Max pain</span><b>{n(e["max_pain"], 0)}</b><span>call wall {n(e["max_call_oi"], 0)}, put wall {n(e["max_put_oi"], 0)}</span></div></div>'
@@ -176,9 +177,11 @@ def build():
             "sess5": [h["date"] for h in M["regime_history"]["Nifty 50"][-5:]], "cash": cash, "chain": {k: {"spot": v["spot"], "expiries": v["expiries"]} for k, v in (O.get("symbols") or {}).items()}, "calc": M["calc_version"],
             "inst_rules": next(c for c in S50["components"] if c["component"] == "institutional")["rules"],
             "fut": [[p["date"], p["FII"]["Future Index Long"] - p["FII"]["Future Index Short"]] for p in poi if "FII" in p]}
+    subnav = "".join(f'<button data-m="{k}"' + (' class="on"' if k == "pulse" else "") + f'>{v}</button>' for k, v in [("pulse", "Market pulse"), ("nvb", "Nifty vs Bank"), ("bas", "Breadth & strength"), ("flows", "Flows"), ("scan", "Swing scanner"), ("stock", "Stock analysis"), ("opt", "Options"), ("plan", "Trade plan"), ("log", "Signal log"), ("set", "Settings")])
+    djson = json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
     body = f'''<section class="view" id="market">
 <h2>Market <span class="mut small" style="font-weight:400">(regime, breadth, flows, options, scanner, plans)</span></h2>
-<div class="seg msub" role="tablist">{"".join(f'<button data-m="{k}"{" class=on" if k == "pulse" else ""}>{v}</button>' for k, v in [("pulse", "Market pulse"), ("nvb", "Nifty vs Bank"), ("bas", "Breadth & strength"), ("flows", "Flows"), ("scan", "Swing scanner"), ("stock", "Stock analysis"), ("opt", "Options"), ("plan", "Trade plan"), ("log", "Signal log"), ("set", "Settings")])}</div>
+<div class="seg msub" role="tablist">{subnav}</div>
 <div class="mp" data-m="pulse">{pulse}</div>
 <div class="mp" data-m="nvb"><h3>Nifty 50 vs Bank Nifty</h3>{nvb}</div>
 <div class="mp" data-m="bas"><h3>Breadth and strength</h3>{bas}</div>
@@ -190,7 +193,7 @@ def build():
 <div class="mp" data-m="log"><h3>Signal log and trade journal</h3><p class="mut small">Your paper trades with the regime at entry. Saved only in this browser; export and import as CSV to move them to another device.</p><div id="mk-log"></div></div>
 <div class="mp" data-m="set"><h3>Settings</h3><div id="mk-set"></div></div>
 <p class="note small">{E(COMPLY)}</p>
-<script type="application/json" id="mk-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>
+<script type="application/json" id="mk-data">{djson}</script>
 </section>'''
     return body, CSS, JS, M
 
