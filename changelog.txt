@@ -336,3 +336,18 @@ DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day f
 
 DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
 - No label changes.
+
+v0.9 Market tab (2026-12-16, asked by Madhu: "integrate here in this DaamDasha project not as a separate project", "all features can go in html file", "take backup to revert")
+- Backup first: branch backup-v0.8b (commit 8f185b8) and backup/index-v0.8b.html. Undo steps in DEBUG.md; config/market_off hides the tab.
+- New Market tab with the Dariya features from STEP1_PRODUCT_SPEC.md and STEP2_TECHNICAL_BUILD_PLAN.md: market pulse with a 0-100
+  regime score (Risk-On / Neutral / Risk-Off) for Nifty 50 and Bank Nifty, rule by rule; divergence alerts; Nifty vs Bank Nifty;
+  breadth and sector strength; FII/DII cash and participant-wise OI; swing scanner; stock analysis; options dashboard with chain,
+  IV and Greeks; trade plan builder; signal log; settings. Calculation dd-regime-1.0.
+- New scoring rules, separate from the astro desk (no astro or price rule changed). Points follow STEP2 section 4 and weights STEP1
+  section 6. Where the spec gives no threshold, the choice is listed on the page under "where the spec had to be interpreted".
+- Data: all official NSE end-of-day files fetched on GitHub. FII/DII cash from NSE's daily report via nseindia.in (nseindia.com
+  refuses the GitHub runner); NSE serves one session a day, so history starts 16 Dec 2026. Participant OI backfilled 130
+  sessions; F&O bhavcopy kept 30 sessions; Nifty 500 index history added for relative strength.
+- Not built (no source or no rule in the spec): bid-ask spread and depth, market-cap breadth, candlestick patterns, support and
+  resistance zones, VWAP and volume profile, RBI and earnings calendar, options strategy hints, login and cloud sync
+  (plans and the journal save in the browser, with CSV export and import).

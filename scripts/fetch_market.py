@@ -61,14 +61,14 @@ def fii_dii():
             if not k: continue
             d = dt.datetime.strptime(x["date"], "%d-%b-%Y").date().isoformat()
             day.setdefault(d, {})[k] = {"buy": float(x["buyValue"]), "sell": float(x["sellValue"]), "net": float(x["netValue"])}
-        now = dt.datetime.utcnow().isoformat(timespec="seconds") + "Z"
+        now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         for d, v in day.items():
             if "FII" in v and "DII" in v:
                 db["days"][d] = {**v, "source": "NSE FII/DII report (nseindia.in)", "status": "provisional", "fetched": now}
         db["log"] = (db.get("log", []) + [f"{now} ok {sorted(day)}"])[-30:]
         print("FII/DII cash:", {d: (v["FII"]["net"], v["DII"]["net"]) for d, v in day.items() if "FII" in v and "DII" in v})
     except Exception as e:
-        db["log"] = (db.get("log", []) + [f"{dt.datetime.utcnow().isoformat(timespec='seconds')}Z failed: {e}"])[-30:]
+        db["log"] = (db.get("log", []) + [f"{dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')} failed: {e}"])[-30:]
         print("FII/DII cash unavailable:", e)
     jsave(f, db)
 

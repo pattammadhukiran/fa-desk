@@ -28,3 +28,18 @@ The header of the page shows the newest NSE close it holds ("data to ...").
 - `changelog.txt` gets a DAILY line for every run: done (with label changes), holiday, missing NSE file, or FAILED with the step.
 - A failed run never overwrites the last good page.
 - `site/site.json` holds `data_date`, the newest NSE close used.
+
+## Market tab (v0.9, the Dariya features) and how to undo it
+The Market tab is built by `scripts/fetch_market.py` (NSE F&O bhavcopy, participant-wise OI, FII/DII report, Nifty 500)
+and `scripts/market.py` (regime score, breadth, scanner inputs, options). It never feeds the astro calls. If either step
+fails, the run carries on, the changelog says "market tab not rebuilt today", and the last Market tab is kept.
+
+Three ways back, from lightest to fullest:
+1. **Hide the Market tab only.** In the repo, add an empty file `config/market_off` (Add file > Create new file, commit to main).
+   The next run skips the Market steps and the page is built as before. Delete the file to bring it back.
+2. **Look at the old page.** The v0.8b page as it was before this change is kept at `backup/index-v0.8b.html`
+   (on the site: https://pattammadhukiran.github.io/fa-desk/backup/index-v0.8b.html).
+3. **Restore the code.** Branch `backup-v0.8b` holds the whole repo as it was before the change (commit 8f185b8).
+   To restore the scripts but keep every day's data and journal since, run from a clone:
+   `git checkout backup-v0.8b -- scripts .github/workflows/daily.yml && git rm -r --cached -q scripts/fetch_market.py scripts/market.py scripts/render_market.py; git commit -m "Restore v0.8b scripts" && git push`
+   or ask Claude in DaamDasha to do it.

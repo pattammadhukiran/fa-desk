@@ -3,6 +3,7 @@ Self-contained page: tabs, filters and column views run on a small script; witho
 v0.5 (2026-12-16): new header and one design system; tab navigation (no jumps); working label and horizon filters;
 Year 2 / Year 3 / Years 4-5 views; plain-words drivers and a display-only lean for Nifty 50 and Bank Nifty;
 key levels (pivots, Gann Square of Nine, typical range) with a levels journal. No scoring rule changed.
+v0.9 (2026-12-16): Market tab (Dariya features) from render_market.py, kept apart from the astro calls.
 v0.8 (2026-12-16): What to watch summary (week, month, year, with planet events), Refresh now link, run guide. Display only."""
 import json, os, html, re, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -350,6 +351,10 @@ ev = ["<tr><td>Nakshatra grades</td><td>Zero weight. No edge in your backtest (p
 sectors = [n for n in R if R[n]["kind"] == "sector"]; themes = [n for n in R if R[n]["kind"] == "theme"]
 TABS = [("overview", "Overview"), ("indices", "Nifty & Bank Nifty"), ("sectors", "Sectors"), ("themes", "Themes"), ("board", "Trade board"),
         ("stocks", "Stocks"), ("detail", "Detail"), ("calendar", "Calendar"), ("journal", "Journal"), ("method", "Method")]
+import sys as _sys; _sys.path.insert(0, os.path.dirname(__file__))
+import render_market
+MK_HTML, MK_CSS, MK_JS, MK = render_market.build()
+if MK_HTML: TABS.insert(6, ("market", "Market"))
 nav = "".join(f'<a href="#{k}" data-tab="{k}">{E(v)}</a>' for k, v in TABS)
 desc = ("DaamDasha: a daily-refreshed dashboard of astrology-based bias calls for NSE sector and theme indices, Nifty 50 and Bank Nifty, "
         "each beside a version confirmed by NSE price and turnover, with key levels, triggers, a calendar to 2030, a forecast journal and validation notes.")
@@ -606,7 +611,7 @@ page = f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DaamDasha</title>
 <meta name="claude:search" content="{E(desc)}">
-<style>{CSS}</style></head><body>
+<style>{CSS}{MK_CSS}</style></head><body>
 <header class="top"><div class="wrap">
 <div class="brand"><b>Daam<span>Dasha</span></b><span class="mut">NSE sector and index bias, astro and price · data to {fd(M["data_date"])} · calls from {fd(M["first_trading_day"])}</span></div>
 <nav class="tabs" aria-label="Sections">{nav}</nav></div></header>
@@ -651,6 +656,8 @@ page = f'''<!DOCTYPE html>
 </section>
 
 <section class="view" id="stocks"><h2>Stocks by sector</h2>{board}<h3 style="margin-top:28px">Shortlist (from the original plan)</h3>{stocks}</section>
+
+{MK_HTML}
 
 <section class="view" id="detail">
 <h2>Sector and theme detail</h2>
@@ -729,6 +736,7 @@ page = f'''<!DOCTYPE html>
 </div>
 </main>
 <script>{JS}</script>
+<script>{MK_JS}</script>
 </body></html>'''
 open(os.path.join(ROOT, "site", "index.html"), "w").write(page)
 print("wrote site/index.html", len(page))
