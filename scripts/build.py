@@ -115,7 +115,10 @@ def main():
         hz_meta[h] = {**F["meta"], "fixed_on": F["fixed_on"], "interim": F["interim"], "rule": FX.RULE[h]}
         started = data_date >= F["meta"]["from"]
         for n, r in rows.items():
-            if n not in F["rows"]: continue
+            if n not in F["rows"]:   # index added after this horizon's last fixing date (v0.7 themes): no call until the next one
+                e = dict(r["horizons"][h]); e.update({"astro": "Not fixed yet", "conf": "Not fixed yet", "why": "added after the last fixing date",
+                    "from": F["meta"]["from"], "to": F["meta"]["to"], "caveats": ["Added on " + run.isoformat() + "; its first call is fixed on the next fixing date."]})
+                e.pop("since", None); r["horizons"][h] = e; continue
             e = dict(F["rows"][n]); c0 = F["close"].get(n)
             if started and c0 and "price" in r and F.get("bench_close"):
                 pct = (r["price"]["close"]/c0 - 1)*100; bp = (nclose/F["bench_close"] - 1)*100

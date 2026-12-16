@@ -29,6 +29,17 @@ STEMS = {
     "Nifty India Manufacturing": ["niftyindiamanufacturing_", "niftyindiamanufacturing"],
     "Nifty India Railways PSU": ["niftyindiarailwayspsu_", "niftyindiarailwayspsu"],
     "Nifty India Tourism": ["niftyindiatourism_", "niftyindiatourism"],
+    "Nifty Capital Goods": ["niftycapitalgoods_", "niftycapitalgoods"], "Nifty Power": ["niftypower_", "niftypower"],
+    "Nifty Cement": ["niftycement_", "niftycement"], "Nifty Construction": ["niftyconstruction_", "niftyconstruction"],
+    "Nifty Telecommunications": ["niftytelecommunications_", "niftytelecommunications", "niftytelecom_", "niftytelecom"],
+    "Nifty Insurance": ["niftyinsurance_", "niftyinsurance"], "Nifty NBFC": ["niftynbfc_", "niftynbfc"],
+    "Nifty Housing Finance": ["niftyhousingfinance_", "niftyhousingfinance"], "Nifty Hospitals": ["niftyhospitals_", "niftyhospitals"],
+    "Nifty Retail": ["niftyretail_", "niftyretail"], "Nifty Rural": ["niftyrural_", "niftyrural"], "Nifty MNC": ["niftymnc", "niftymnc_"],
+    "Nifty EV & New Age Automotive": ["niftyevnewageautomotive_", "niftyev&newageautomotive_", "niftyevnewageautomotive", "niftyev_"],
+    "Nifty Transportation & Logistics": ["niftytransportationlogistics_", "niftytransportation&logistics_", "niftytransportationlogistics"],
+    "Nifty India Internet": ["niftyindiainternet_", "niftyindiainternet", "niftyinternet_"],
+    "Nifty Sugar & Ethanol": ["niftysugarethanol_", "niftysugar&ethanol_", "niftysugarethanol"],
+    "Nifty Services Sector": ["niftyservicessector", "niftyservice", "niftyservicessector_", "niftyservices"],
     "Nifty Total Market": ["niftytotalmarket_", "niftytotalmarket"], "Nifty 500": ["nifty500"],
 }
 

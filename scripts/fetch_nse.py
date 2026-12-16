@@ -84,6 +84,25 @@ def holidays():
     f = P("config", "holidays.json")
     return set(json.load(open(f))["holidays"]) if os.path.exists(f) else set()
 
+def desk_names():
+    src = open(P("scripts", "engine.py")).read()
+    return re.findall(r'"(Nifty [^"]+)":\{', src[src.index("SECTORS = {"):src.index("ALL = ")]) + ["Nifty 50"]
+
+def backfill(end, slugs, days=760):
+    """v0.7: load history for indices with a short or missing file (new themes) and for India VIX."""
+    d = end; got = 0
+    while d > end - dt.timedelta(days=days):
+        d -= dt.timedelta(days=1)
+        if d.weekday() >= 5: continue
+        try: rows = index_rows(d)
+        except Exception as e: print("skip", d, e); continue
+        if not rows: continue
+        for s in slugs:
+            if s in rows and rows[s]["close"] != "":
+                upsert(P("data", "vix", "india_vix.csv") if s == "india_vix" else P("data", s + ".csv"), rows[s])
+        got += 1; time.sleep(0.3)
+    print("backfilled", got, "days for", ", ".join(slugs))
+
 def backfill_vix(end):
     d = end; got = 0
     while d > end - dt.timedelta(days=370):
@@ -112,7 +131,16 @@ def main():
         else: missing.append(s)
     os.makedirs(P("data", "vix"), exist_ok=True)
     if "india_vix" in rows: upsert(P("data", "vix", "india_vix.csv"), rows["india_vix"])
-    if "--backfill-vix" in sys.argv: backfill_vix(d)
+    short = []
+    for n in desk_names():
+        fp = P("data", slug(n) + ".csv")
+        if not os.path.exists(fp) or sum(1 for _ in open(fp)) < 400:
+            if slug(n) in rows: short.append(slug(n))
+            if slug(n) in rows and rows[slug(n)]["close"] != "": upsert(fp, rows[slug(n)])
+    vf0 = P("data", "vix", "india_vix.csv")
+    if "--backfill-vix" in sys.argv or not os.path.exists(vf0) or sum(1 for _ in open(vf0)) < 200: short.append("india_vix")
+    if short: backfill(d, short, 760 if any(s != "india_vix" for s in short) else 380)
+    missing = [m for m in missing if m not in short]
     vix = {}
     vf = P("data", "vix", "india_vix.csv")
     if "india_vix" in rows and os.path.exists(vf):

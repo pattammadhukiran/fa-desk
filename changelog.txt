@@ -267,3 +267,29 @@ WHY
   from the sector page.
 SCORING RULES
 - Unchanged. Stocks take their sector's call and get no astro score.
+
+v0.7 (2026-12-16) - 17 new themes
+WHAT CHANGED
+- Added to THEMES in scripts/engine.py, with these ruler weights:
+  Capital Goods (Mars .5, Saturn .3, Sun .2); Power (Sun .5, Saturn .3,
+  Mars .2); Cement (Saturn .5, Mars .3, Moon .2); Construction (Saturn .5,
+  Mars .3, Venus .2); Telecommunications (Mercury .5, Rahu .3, Moon .2);
+  Insurance (Jupiter .5, Moon .3, Saturn .2); NBFC (Jupiter .5, Mercury .3,
+  Venus .2); Housing Finance (Jupiter .4, Mars .3, Venus .3); Hospitals
+  (Sun .4, Jupiter .3, Ketu .3); Retail (Moon .4, Venus .4, Mercury .2);
+  Rural (Moon .5, Venus .3, Saturn .2); MNC (Rahu .5, Venus .3, Mercury .2);
+  EV & New Age Automotive (Venus .4, Mars .3, Rahu .3); Transportation &
+  Logistics (Saturn .4, Mercury .3, Mars .3); India Internet (Mercury .5,
+  Rahu .5); Sugar & Ethanol (Moon .4, Venus .3, Saturn .3); Services Sector
+  (Mercury .5, Jupiter .3, Venus .2).
+- fetch_nse.py loads about two years of NSE index history for any desk index
+  with a short or missing file, so the new themes get a price view.
+- Their stock lists come from NSE Indices' constituent files where available.
+- A theme added between fixing dates shows "Not fixed yet" for week, month
+  and year until that horizon's next fixing date; tomorrow works at once.
+WHY
+- Madhu approved the list and weights on 16 Dec 2026.
+SCORING RULES
+- Point values, thresholds and the existing sector and theme weights are
+  unchanged. The Nifty 50 composite still averages the 20 sectors only.
+  The new weights are provisional and untested.

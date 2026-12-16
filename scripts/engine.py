@@ -50,6 +50,16 @@ THEMES = {
  "Nifty Mobility":{"Venus":.5,"Mars":.3,"Mercury":.2}, "Nifty Housing":{"Mars":.4,"Venus":.3,"Saturn":.3},
  "Nifty India Manufacturing":{"Saturn":.4,"Mars":.4,"Mercury":.2}, "Nifty India Railways PSU":{"Saturn":.5,"Sun":.3,"Mars":.2},
  "Nifty India Tourism":{"Venus":.4,"Jupiter":.3,"Moon":.3},
+ # v0.7 (2026-12-16) additions approved by Madhu: provisional, untested, built from the v0.1 sector maps.
+ "Nifty Capital Goods":{"Mars":.5,"Saturn":.3,"Sun":.2}, "Nifty Power":{"Sun":.5,"Saturn":.3,"Mars":.2},
+ "Nifty Cement":{"Saturn":.5,"Mars":.3,"Moon":.2}, "Nifty Construction":{"Saturn":.5,"Mars":.3,"Venus":.2},
+ "Nifty Telecommunications":{"Mercury":.5,"Rahu":.3,"Moon":.2}, "Nifty Insurance":{"Jupiter":.5,"Moon":.3,"Saturn":.2},
+ "Nifty NBFC":{"Jupiter":.5,"Mercury":.3,"Venus":.2}, "Nifty Housing Finance":{"Jupiter":.4,"Mars":.3,"Venus":.3},
+ "Nifty Hospitals":{"Sun":.4,"Jupiter":.3,"Ketu":.3}, "Nifty Retail":{"Moon":.4,"Venus":.4,"Mercury":.2},
+ "Nifty Rural":{"Moon":.5,"Venus":.3,"Saturn":.2}, "Nifty MNC":{"Rahu":.5,"Venus":.3,"Mercury":.2},
+ "Nifty EV & New Age Automotive":{"Venus":.4,"Mars":.3,"Rahu":.3}, "Nifty Transportation & Logistics":{"Saturn":.4,"Mercury":.3,"Mars":.3},
+ "Nifty India Internet":{"Mercury":.5,"Rahu":.5}, "Nifty Sugar & Ethanol":{"Moon":.4,"Venus":.3,"Saturn":.3},
+ "Nifty Services Sector":{"Mercury":.5,"Jupiter":.3,"Venus":.2},
 }
 ALL = {**SECTORS, **THEMES}
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
