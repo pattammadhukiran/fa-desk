@@ -370,3 +370,5 @@ v0.9.1 Mean node (2026-12-17, approved by Madhu: "Switch to mean node", then "Us
 
 DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
 - No label changes.
+
+DAILY 2026-12-17: no NSE end-of-day file by the last try (holiday or late publish). Page keeps the last close.
