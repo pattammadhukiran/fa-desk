@@ -1,0 +1,20 @@
+name: Check NSE download (no commit)
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Trading date YYYY-MM-DD"
+        required: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          python scripts/fetch_nse.py "${{ github.event.inputs.date }}"
+          tail -3 data/nifty_50.csv data/nifty_bank.csv data/vix/india_vix.csv
+          cat raw/daily/${{ github.event.inputs.date }}.json
+          git diff --stat
