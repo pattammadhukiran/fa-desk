@@ -1,4 +1,4 @@
-# DaamDasha: when a refresh doesn't run
+# Dalal Panchang: when a refresh doesn't run
 
 The page refreshes on GitHub at 8:20 PM IST, Monday to Friday, with a second try at 10:00 PM IST.
 The header of the page shows the newest NSE close it holds ("data to ...").
@@ -42,4 +42,4 @@ Three ways back, from lightest to fullest:
 3. **Restore the code.** Branch `backup-v0.8b` holds the whole repo as it was before the change (commit 8f185b8).
    To restore the scripts but keep every day's data and journal since, run from a clone:
    `git checkout backup-v0.8b -- scripts .github/workflows/daily.yml && git rm -r --cached -q scripts/fetch_market.py scripts/market.py scripts/render_market.py; git commit -m "Restore v0.8b scripts" && git push`
-   or ask Claude in DaamDasha to do it.
+   or ask Claude in Dalal Panchang to do it.

@@ -1,5 +1,5 @@
 """
-DaamDasha - fixed.py v0.7 (2026-12-16). When each horizon's call is fixed, approved by Madhu on 16 Dec 2026.
+Dalal Panchang - fixed.py v0.7 (2026-12-16). When each horizon's call is fixed, approved by Madhu on 16 Dec 2026.
   tomorrow                       : every trading day's close (as before)
   week                           : close of the week's last trading day (usually Friday)  -> next Mon-Fri week
   month                          : close of the month's last trading day                 -> next calendar month

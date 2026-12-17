@@ -441,3 +441,25 @@ v1.1 (2026-12-17) - Calendar tab layout, weekend refresh, historical events. Dis
   beat Nifty 50 over 5 sessions, Bearish if it lagged (journal rule); Neutral and Stay away not scored. Moves now start at
   the session whose 09:15 sky holds the event, so call and outcome line up (an event during market hours counts from the
   next session). First tally: 39 of 71 calls held (55%). Display only; no scoring rule changed.
+
+v1.2 (2026-12-17) - Renamed to Dalal Panchang; Dandaneeti news features added (Madhu: "integrate features present in
+attached Claude.md ... rename it as Dalal Panchang"; plan agreed: keep the GitHub Actions + one-page setup, not FastAPI/React).
+- Backup: branch backup-v1.1 (state before this change).
+- Name: page title, header and texts now say Dalal Panchang. Repo, site address and the browser storage prefix (daamdasha.)
+  are unchanged, so links and saved settings keep working. Older changelog entries keep the old name.
+- New scripts/news.py: free, keyless sources only (config/news_sources.json): 14 RSS feeds (RBI, SEBI, PIB, Fed, ECB, ET,
+  Mint, Business Standard, BusinessLine, Moneycontrol, BBC, CNBC), 4 GDELT queries, 7 FRED series. robots.txt checked before
+  each fetch, 1.5 s between requests per host, clear User-Agent. Stores headline, link, time and a snippet of at most
+  300 characters, never article text. Day files data/news/YYYY-MM-DD.json are kept (never deleted); the page shows the last
+  3 days. Failed sources are marked Failed or Stale; FRED gaps stay gaps; nothing is filled in.
+- Headlines are tagged to sectors and themes by whole-word keywords (config/news_map.json, editable) and deduped (same
+  link, or titles at least 90% alike; the other sources are listed).
+- New News tab: Analysed events (FPA layout: Facts with source, Speculations with who and why it could be wrong, No idea,
+  impact bias, scenarios, what to watch), Macro data with Current or Stale badges, filterable Headlines, Source status.
+- Deep analysis: .claude/commands/analyze.md for Madhu's own Claude Code session; write-ups go to data/analysis/*.json
+  and must pass scripts/analysis_check.py (every Fact has a source URL; no buy/sell orders, sizes or targets) to show.
+  The site never calls an AI service.
+- Runs in the daily run and the Saturday 09:00 IST run (non-fatal: a failure keeps the last headlines).
+- Tests: tests/test_news.py (parsing, IST times, FRED gaps, snippet cap, tags, dedupe, FPA check), recorded fixtures only.
+- Not done: yfinance and FinBERT from the CLAUDE.md stack (not needed for v1.2); docs/01-08 were not provided, so the
+  source list and keyword map are a first version.

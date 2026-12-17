@@ -1,10 +1,10 @@
 """
-DaamDasha - calendar3m.py v1.0 (2026-12-17). Planet events for the next 3 months, with exact IST times.
+Dalal Panchang - calendar3m.py v1.0 (2026-12-17). Planet events for the next 3 months, with exact IST times.
 Adapted from Madhu's planetary event calendar (financial-astrology channel, scripts/event_calendar.py, 16 Dec 2026).
 pyswisseph, Moshier ephemeris, geocentric, sidereal Lahiri, mean node (same settings as engine.py).
 Events: sidereal sign changes (Sun to Saturn, Rahu, Ketu), retrograde and direct stations (Mercury to Pluto), new and full
 moons, solar and lunar eclipses (with India visibility), conjunctions (Sun to Pluto, Rahu, Ketu) and squares and oppositions
-among Mars to Pluto. Tropical sign changes are left out: DaamDasha is sidereal.
+among Mars to Pluto. Tropical sign changes are left out: Dalal Panchang is sidereal.
 Each event carries the traditional NSE sector links (lore, untested) and, where the planetary event backtest covered that
 event type, its Nifty 50 result from config/event_evidence.json. Display only: nothing here feeds a score.
 Usage: python scripts/calendar3m.py [YYYY-MM-DD] [out.json]
@@ -206,11 +206,11 @@ def reaction(events):
         ev["move"] = {n: move(n, st) for n in ("nifty_50", "nifty_bank")}
         ev["sector_move"] = {n: move(sec_file(n), st) for n in ev["lore"]}
 
-# ---- v1.1: what DaamDasha's own (unchanged v0.1) rules expect for each lore sector right after the event
+# ---- v1.1: what Dalal Panchang's own (unchanged v0.1) rules expect for each lore sector right after the event
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import engine as EN, extras as EX
 def expect(ev):
-    """The lore names sectors but no direction. The direction here is DaamDasha's own rule set: the 09:15 IST sky before the
+    """The lore names sectors but no direction. The direction here is Dalal Panchang's own rule set: the 09:15 IST sky before the
     event against the same sky with only the event's planets moved to the first 09:15 after it (as extras.event_impact does).
     label = the desk's own call for that sector in the full 09:15 sky of that morning; push = score change from the event alone. Eclipses follow the
     desk's eclipse rule (a main ruler, weight 0.4 or more, within 8 degrees of the eclipse point: Stay away)."""

@@ -1,5 +1,5 @@
 """
-DaamDasha - constituents.py v0.7 (2026-12-16). Official NSE index constituent lists for the stock layer.
+Dalal Panchang - constituents.py v0.7 (2026-12-16). Official NSE index constituent lists for the stock layer.
 Downloads each index's constituent CSV (Company Name, Industry, Symbol, Series, ISIN) published by NSE Indices,
 plus the Nifty Total Market list (about 750 stocks with NSE's industry label), and writes config/constituents.json:
   {"_source": ..., "_date": ..., "indices": {"Nifty IT": ["TCS", ...]}, "stocks": {"TCS": {"name":..., "industry":..., "isin":...}},

@@ -1,5 +1,5 @@
 """
-DaamDasha - stockdata.py v0.7 (2026-12-16). Stock board for every stock in the NSE constituent lists (config/constituents.json).
+Dalal Panchang - stockdata.py v0.7 (2026-12-16). Stock board for every stock in the NSE constituent lists (config/constituents.json).
 Prices: NSE's official equity bhavcopy (sec_bhavdata_full_DDMMYYYY.csv), one file per trading day, kept filtered to tracked
 symbols in raw/eq/<date>.csv (last 400 days). Split and bonus adjustment: when NSE's PREV_CLOSE on a day differs from the
 previous day's close by more than 2 %, earlier prices are scaled by PREV_CLOSE / previous close (volume the other way).
@@ -46,7 +46,7 @@ def save_day(d, syms, merge=False):
     return True
 
 def refill(syms):
-    """v1.0: when a constituent list adds stocks DaamDasha has never priced, fetch their history once from the same NSE files.
+    """v1.0: when a constituent list adds stocks Dalal Panchang has never priced, fetch their history once from the same NSE files.
     Symbols tried are kept in raw/eq_refilled.json so a stock that has no rows (suspended, renamed) is not retried every day."""
     seen = set()
     for f in glob.glob(P("raw", "eq", "*.csv")):

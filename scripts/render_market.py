@@ -1,4 +1,4 @@
-"""DaamDasha - render_market.py v0.9 (2026-12-16). HTML for the Market tab (the Dariya features), from data/market.json.
+"""Dalal Panchang - render_market.py v0.9 (2026-12-16). HTML for the Market tab (the Dariya features), from data/market.json.
 Kept apart from the astro calls. Static tables are written here; the scanner, stock lookup, option chain, trade plan,
 signal log and settings run on the page's script and save only in the browser (localStorage, prefix daamdasha.)."""
 import json, os, html, math, datetime as dt
@@ -130,7 +130,7 @@ def build():
                  + tbl(["Industry", "Stocks", "Adv / dec", "Today", "> 20-DMA", "> 50-DMA", "> 200-DMA", "New highs / lows"], [irow(r) for r in IB["rows"]]))
     if M.get("gap_days"):
         b500 += f'<p class="mut small">Sessions missing from the stored NSE files before {", ".join(fd(x) for x in M["gap_days"])} (Sunday special sessions). Prices are not split-adjusted across those gaps.</p>'
-    bas = f'''<p class="mut small">Breadth is over the {M["breadth_universe"]} stocks DaamDasha tracks (members of its 46 NSE indices), from NSE's equity bhavcopy, not all of NSE. Market-cap breadth is not built yet: the tracked list has no market-cap tags.</p>
+    bas = f'''<p class="mut small">Breadth is over the {M["breadth_universe"]} stocks Dalal Panchang tracks (members of its 46 NSE indices), from NSE's equity bhavcopy, not all of NSE. Market-cap breadth is not built yet: the tracked list has no market-cap tags.</p>
 {tbl(["Session", "Adv / dec / unch", "A/D ratio", "Cum. A/D line", "% above 20 / 50 / 200-DMA", "New 52w highs / lows", "Up / down turnover, ₹ cr"], brow)}
 <div class="cols"><div><h3>Cumulative A/D line, 60 sessions</h3>{line([[b["date"], b["adl"]] for b in BR], ["l1"], h=110, labels=["A/D line"])}</div>
 <div><h3>% of tracked stocks above 50 and 200-DMA</h3>{line([[b["date"], b["pct50"], b["pct200"]] for b in BR], ["l1", "l3"], h=110, labels=["above 50-DMA", "above 200-DMA"])}</div></div>

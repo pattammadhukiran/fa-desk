@@ -1,4 +1,4 @@
-# DaamDasha - daily run (v0.6, updated 2026-12-16)
+# Dalal Panchang - daily run (v0.6, updated 2026-12-16)
 From v0.6 the calculation runs on GitHub by itself (.github/workflows/daily.yml -> scripts/daily.py) in repo
 pattammadhukiran/fa-desk, Monday to Friday 20:20 IST, retry 22:00 IST, prices from NSE's official end-of-day files.
 The Claude routine below only mirrors the result. If it stops, the GitHub page keeps updating.

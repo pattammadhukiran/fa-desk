@@ -1,10 +1,10 @@
-name: DaamDasha daily refresh
+name: Dalal Panchang daily refresh
 # Runs the whole desk on GitHub, free for public repos. Times are UTC: 14:50 = 20:20 IST, 16:30 = 22:00 IST (retry).
 on:
   schedule:
     - cron: "50 14 * * 1-5"
     - cron: "30 16 * * 1-5"
-    - cron: "30 3 * * 6"   # Saturday 09:00 IST: weekend refresh of the 3-month planet calendar only
+    - cron: "30 3 * * 6"   # Saturday 09:00 IST: weekend refresh of the 3-month planet calendar and the news tab
   workflow_dispatch:
     inputs:
       date:
@@ -17,7 +17,7 @@ on:
         required: false
         default: false
       calendar_only:
-        description: "Only rebuild the 3-month planet calendar and the page"
+        description: "Only collect news and rebuild the 3-month planet calendar and the page (no NSE data)"
         type: boolean
         required: false
         default: false
@@ -51,7 +51,7 @@ jobs:
       - name: Commit results
         if: always()
         run: |
-          git config user.name "DaamDasha bot"
+          git config user.name "Dalal Panchang bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi

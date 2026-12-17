@@ -1,5 +1,5 @@
 """
-DaamDasha - fetch_market.py v0.9 (2026-12-16). Market tab sources (the Dariya features), all official NSE end-of-day data,
+Dalal Panchang - fetch_market.py v0.9 (2026-12-16). Market tab sources (the Dariya features), all official NSE end-of-day data,
 fetched on GitHub. Nothing is estimated: a file that is missing leaves its day blank.
   - FII/DII cash: www.nseindia.in/api/fiidiiTradeReact (NSE's daily FII/DII report, latest session only, no cookies needed
     from GitHub; nseindia.com refuses the runner and redirects the API to nseindia.in). Each run appends the session it

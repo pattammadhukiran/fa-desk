@@ -1,0 +1,34 @@
+{
+"_note": "Keyword tags for headlines (Dalal Panchang v1.2). A headline gets a sector when one of its keywords appears as a whole word or phrase (case-insensitive). Tags are a filing aid, not analysis: a tag says the headline mentions the topic, not that it moves the sector. Edit freely.",
+"sectors": {
+ "Bank": ["bank", "banks", "banking", "lender", "lenders", "npa", "deposit", "deposits", "credit growth", "hdfc bank", "icici bank", "sbi", "kotak", "axis bank"],
+ "PSU Bank": ["psu bank", "public sector bank", "state bank of india", "sbi", "bank of baroda", "canara bank", "punjab national bank", "pnb"],
+ "Financial Services": ["nbfc", "insurance", "insurer", "mutual fund", "amc", "fintech", "bajaj finance", "lic", "brokerage"],
+ "IT": ["it services", "software", "tcs", "infosys", "wipro", "hcltech", "hcl tech", "tech mahindra", "ltimindtree", "h-1b", "h1b", "outsourcing", "artificial intelligence", "ai"],
+ "Pharma": ["pharma", "pharmaceutical", "drug", "drugs", "usfda", "fda", "generic", "generics", "sun pharma", "cipla", "dr reddy", "lupin"],
+ "Healthcare": ["hospital", "hospitals", "healthcare", "diagnostics", "apollo hospitals", "medical"],
+ "Auto": ["auto", "automobile", "car sales", "vehicle", "vehicles", "two-wheeler", "ev", "electric vehicle", "maruti", "tata motors", "mahindra", "hero motocorp", "bajaj auto", "tvs"],
+ "FMCG": ["fmcg", "consumer goods", "hindustan unilever", "hul", "itc", "nestle", "britannia", "dabur", "rural demand"],
+ "Metal": ["metal", "metals", "steel", "aluminium", "aluminum", "copper", "zinc", "iron ore", "tata steel", "jsw steel", "hindalco", "vedanta", "coal india"],
+ "Energy": ["energy", "power", "electricity", "renewable", "solar", "ntpc", "power grid", "adani green", "coal"],
+ "Oil & Gas": ["crude", "oil", "brent", "opec", "natural gas", "lng", "petrol", "diesel", "ongc", "reliance", "ioc", "bpcl", "hpcl", "gail", "refinery", "refiners"],
+ "Realty": ["real estate", "realty", "housing", "property", "home sales", "dlf", "godrej properties"],
+ "Infrastructure": ["infrastructure", "infra", "capex", "roads", "highway", "highways", "railway", "railways", "construction", "l&t", "larsen"],
+ "India Defence": ["defence", "defense", "military", "missile", "hal", "bel", "bharat electronics", "mazagon", "drdo"],
+ "Chemicals": ["chemical", "chemicals", "specialty chemicals", "fertiliser", "fertilizer", "agrochemical"],
+ "Media": ["media", "broadcaster", "ott", "advertising", "zee", "sun tv"],
+ "Consumer Durables": ["consumer durables", "appliances", "electronics", "air conditioner", "titan", "jewellery", "gold jewellery"],
+ "Telecommunications": ["telecom", "tariff hike", "jio", "airtel", "vodafone idea", "spectrum", "5g"],
+ "Cement": ["cement", "ultratech", "ambuja", "acc", "shree cement"],
+ "Capital Markets": ["ipo", "ipos", "sebi", "stock exchange", "demat", "f&o", "derivatives", "fpi", "fii", "fiis", "dii", "diis"]
+},
+"macro": {
+ "Rates and RBI": ["rbi", "repo rate", "monetary policy", "mpc", "rate cut", "rate hike", "inflation", "cpi", "wpi", "bond yield", "yields", "liquidity"],
+ "Fed and global rates": ["federal reserve", "fed", "fomc", "powell", "treasury", "ecb", "bank of japan", "boj", "bank of england"],
+ "Currency": ["rupee", "dollar", "forex", "usd/inr", "currency", "dxy"],
+ "Fiscal and government": ["budget", "gst", "fiscal deficit", "tax", "disinvestment", "pli", "government spending", "finance ministry"],
+ "Trade and geopolitics": ["tariff", "tariffs", "sanction", "sanctions", "trade deal", "trade war", "war", "ceasefire", "china", "russia", "ukraine", "iran", "israel", "middle east"],
+ "Commodities": ["gold", "silver", "commodity", "commodities", "crude", "brent", "opec"],
+ "Growth data": ["gdp", "iip", "pmi", "growth", "recession", "jobs", "payrolls", "unemployment"]
+}
+}

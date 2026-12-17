@@ -1,4 +1,4 @@
-"""DaamDasha (Financial Astrology Desk) - render v0.8: site/site.json + data/levels.json -> site/index.html.
+"""Dalal Panchang (Financial Astrology Desk) - render v0.8: site/site.json + data/levels.json -> site/index.html.
 Self-contained page: tabs, filters and column views run on a small script; without the script every section shows in order.
 v0.5 (2026-12-16): new header and one design system; tab navigation (no jumps); working label and horizon filters;
 Year 2 / Year 3 / Years 4-5 views; plain-words drivers and a display-only lean for Nifty 50 and Bank Nifty;
@@ -352,14 +352,14 @@ KIND3 = {"ingress": "Sign change", "station_retrograde": "Station", "station_dir
          "solar_eclipse": "Eclipse", "lunar_eclipse": "Eclipse", "conjunction": "Conjunction", "square": "Aspect", "opposition": "Aspect"}
 if C3:
     def _exp(x):
-        """v1.1: DaamDasha's call for a lore sector that morning, and the event's own push on its score."""
+        """v1.1: Dalal Panchang's call for a lore sector that morning, and the event's own push on its score."""
         if not x: return '<span class="mut">no desk rule for this sector</span>'
         pu = x["push"]; arrow = (f' <span class="up">&#9650;{pu:+.2f}</span>' if pu >= 0.05 else f' <span class="dn">&#9660;{pu:+.2f}</span>' if pu <= -0.05 else ' <span class="mut">event: no push</span>')
         return chip(x["label"]) + f' <span class="mut">{x["score"]:+.2f}</span>' + arrow + (f' <span class="mut">({E(x["why"])})</span>' if x.get("why") else "")
     def _expcell(e):
         X_ = e.get("expect") or {}
         return "".join(f'<div style="margin-bottom:4px"><b>{E(n)}</b> {_exp(X_.get(n))}</div>' for n in e["lore"]) + \
-            f'<div class="mut">DaamDasha call, {fd(e.get("expect_sky"))} 09:15 sky</div>'
+            f'<div class="mut">Dalal Panchang call, {fd(e.get("expect_sky"))} 09:15 sky</div>'
     c3rows = [f'<tr class="t{e["tier"]}"><td>{fd(e["date"])}<br><span class="small">{e["ist"][11:]} IST</span></td><td>{E(e["text"])}<div class="small mut">{KIND3.get(e["kind"], "")}, tier {e["tier"]}</div></td>'
               f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td class="small">{_expcell(e)}</td>'
               f'<td>{fd(e["first_session"])}<div class="small mut">{E(e["timing"])}</div></td><td class="small">{_ev_note(e.get("evidence"))}</td></tr>' for e in C3["events"]]
@@ -389,14 +389,14 @@ if C3:
              f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td class="small">{_secmv(e)}</td><td>{fd(e["first_session"])}<div class="small mut">{E(e["timing"])}</div></td>'
              + _mv(e.get("move", {}).get("nifty_50")) + _mv(e.get("move", {}).get("nifty_bank")) + '</tr>' for e in H3]
     hist3 = ((f'<p class="mut small">{len(H3)} events from {fd(C3.get("history_from"))} up to {E(C3.get("asof", ""))} IST, newest first, kept for later study. '
-              f'{_valline}Each sector shows DaamDasha&#39;s expected call, its own index move over 1 and 5 sessions, and whether the call held: Bullish holds if the sector beat Nifty 50 over 5 sessions, Bearish if it lagged (the journal&#39;s rule); Neutral and Stay away are not scored. The move is the index close-to-close change from the close before the first session whose 09:15 sky holds the event (for an event during market hours, the next session): 1 session is that session, 5 sessions runs to the fifth. '
+              f'{_valline}Each sector shows Dalal Panchang&#39;s expected call, its own index move over 1 and 5 sessions, and whether the call held: Bullish holds if the sector beat Nifty 50 over 5 sessions, Bearish if it lagged (the journal&#39;s rule); Neutral and Stay away are not scored. The move is the index close-to-close change from the close before the first session whose 09:15 sky holds the event (for an event during market hours, the next session): 1 session is that session, 5 sessions runs to the fifth. '
               'Closes are NSE end-of-day index values. "Not yet" means those sessions have not happened. One event says little; use these with the backtest above, not alone.</p>'
               + '<details><summary><b>Show the past 3 months</b></summary>'
               + table(["IST", "Event", "Position", "Sector links: expected and actual", "First NSE session", "Nifty 50, 1 session", "Nifty 50, 5 sessions", "Bank Nifty, 1 session", "Bank Nifty, 5 sessions"], hrows, "stack") + '</details>')
              if H3 else '<p class="mut">Fills from the next refresh.</p>')
-    cal3 = (f'<p class="mut small">{len(C3["events"])} events from {E(C3.get("asof") or C3["from"])} IST for {C3["days"]} days. Rebuilt on every daily run and every Saturday morning, so it always runs 3 months ahead. {E(C3["settings"])}. Positions are sidereal. Tier is traditional emphasis, not measured impact: tier 1 is eclipses, stations of Mars and slower planets, slow-planet sign changes and node conjunctions with the Sun, Mars, Jupiter or Saturn. A station is a window of days, not a minute. Sector links are traditional lore: the lore names the sectors but gives no direction. The expected call beside each is DaamDasha&#39;s own rule (unchanged v0.1 scoring) for that sector on the first 09:15 IST sky after the event, with the push this event alone gives its score (&#9650; up, &#9660; down). Untested until the journal supports it. The last column is the planetary event backtest (Nifty 50, Dec 2021 to Dec 2026).'
+    cal3 = (f'<p class="mut small">{len(C3["events"])} events from {E(C3.get("asof") or C3["from"])} IST for {C3["days"]} days. Rebuilt on every daily run and every Saturday morning, so it always runs 3 months ahead. {E(C3["settings"])}. Positions are sidereal. Tier is traditional emphasis, not measured impact: tier 1 is eclipses, stations of Mars and slower planets, slow-planet sign changes and node conjunctions with the Sun, Mars, Jupiter or Saturn. A station is a window of days, not a minute. Sector links are traditional lore: the lore names the sectors but gives no direction. The expected call beside each is Dalal Panchang&#39;s own rule (unchanged v0.1 scoring) for that sector on the first 09:15 IST sky after the event, with the push this event alone gives its score (&#9650; up, &#9660; down). Untested until the journal supports it. The last column is the planetary event backtest (Nifty 50, Dec 2021 to Dec 2026).'
             + (f' First NSE session uses weekends only for {", ".join(hm)}: NSE has not published that holiday list yet.' if hm else '') + '</p>'
-            + table(["IST", "Event", "Position", "Sector links: DaamDasha's expected call", "First NSE session", "Backtest"], c3rows, "stack"))
+            + table(["IST", "Event", "Position", "Sector links: Dalal Panchang's expected call", "First NSE session", "Backtest"], c3rows, "stack"))
     EVB = C3["evidence"]; bl = EVB["baseline"]
     def _c(x): return f'{x[0]:+.2f}% <span class="mut">(p {x[1]})</span>'
     bt_rows = [f'<tr><td>{E(r["label"])}</td><td>{r["n"]}</td><td>{_c(r["d1"])}</td><td>{_c(r["d5"])}</td><td>{_c(r["d20"])}</td></tr>' for r in EVB["nifty50"].values()]
@@ -431,8 +431,11 @@ import sys as _sys; _sys.path.insert(0, os.path.dirname(__file__))
 import render_market
 MK_HTML, MK_CSS, MK_JS, MK = render_market.build()
 if MK_HTML: TABS.insert(6, ("market", "Market"))
+import render_news   # v1.2: News tab (the Dandaneeti features)
+NW_HTML, NW_CSS, NW_JS = render_news.build()
+if NW_HTML: TABS.insert([k for k, _ in TABS].index("market") + 1 if MK_HTML else 6, ("news", "News"))
 nav = "".join(f'<a href="#{k}" data-tab="{k}">{E(v)}</a>' for k, v in TABS)
-desc = ("DaamDasha: a daily-refreshed dashboard of astrology-based bias calls for NSE sector and theme indices, Nifty 50 and Bank Nifty, "
+desc = ("Dalal Panchang: a daily-refreshed dashboard of astrology-based bias calls for NSE sector and theme indices, Nifty 50 and Bank Nifty, "
         "each beside a version confirmed by NSE price and turnover, with key levels, triggers, a calendar to 2030, a forecast journal and validation notes.")
 
 CSS = """
@@ -686,11 +689,11 @@ refresh = (f'<p class="small"><a class="btn" href="{RUN_URL}" target="_blank" re
 page = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DaamDasha</title>
+<title>Dalal Panchang</title>
 <meta name="claude:search" content="{E(desc)}">
-<style>{CSS}{MK_CSS}</style></head><body>
+<style>{CSS}{MK_CSS}{NW_CSS}</style></head><body>
 <header class="top"><div class="wrap">
-<div class="brand"><b>Daam<span>Dasha</span></b><span class="mut">NSE sector and index bias, astro and price · data to {fd(M["data_date"])} · calls from {fd(M["first_trading_day"])}</span></div>
+<div class="brand"><b>Dalal <span>Panchang</span></b><span class="mut">NSE sector and index bias: astro, price, market and news · data to {fd(M["data_date"])} · calls from {fd(M["first_trading_day"])}</span></div>
 <nav class="tabs" aria-label="Sections">{nav}</nav></div></header>
 <main>
 <div class="wrap" style="padding:0">
@@ -735,6 +738,7 @@ page = f'''<!DOCTYPE html>
 <section class="view" id="stocks"><h2>Stocks by sector</h2>{board}<h3 style="margin-top:28px">Shortlist (from the original plan)</h3>{stocks}</section>
 
 {MK_HTML}
+{NW_HTML}
 
 <section class="view" id="detail">
 <h2>Sector and theme detail</h2>
@@ -792,7 +796,7 @@ page = f'''<!DOCTYPE html>
 <li>Turnover against its 20-day average is evidence and a caveat only, with no weight.</li></ul>
 <h3>If a refresh didn't run (v0.8)</h3>
 <ul><li>The refresh runs on GitHub at 8:20 PM IST on weekdays and tries again at 10:00 PM IST. The header shows the newest NSE close on the page.</li>
-<li>To run it by hand, use Refresh now on the Overview tab, or open Actions, then DaamDasha daily refresh, then Run workflow. For a missed day, type its date as YYYY-MM-DD.</li>
+<li>To run it by hand, use Refresh now on the Overview tab, or open Actions, then Dalal Panchang daily refresh, then Run workflow. For a missed day, type its date as YYYY-MM-DD.</li>
 <li>To see why a run failed, open Actions, click the red run, open the refresh job and the step with the red mark. The last lines say what failed.</li>
 <li>NSE file not published yet: a yellow warning, not a failure. NSE posts late on some days; the 10:00 PM try picks it up.</li>
 <li>Every run writes a DAILY line to changelog.txt: a holiday, a missing NSE file, or FAILED with the step that stopped. A failed run never overwrites the last good page.</li>
@@ -819,7 +823,7 @@ page = f'''<!DOCTYPE html>
 </div>
 </main>
 <script>{JS}</script>
-<script>{MK_JS}</script>
+<script>{MK_JS}</script><script>{NW_JS}</script>
 </body></html>'''
 open(os.path.join(ROOT, "site", "index.html"), "w").write(page)
 print("wrote site/index.html", len(page))

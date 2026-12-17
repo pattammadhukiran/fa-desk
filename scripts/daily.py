@@ -1,5 +1,5 @@
 """
-DaamDasha - daily.py v0.6 (2026-12-16), v0.9.2 early-run date rule (2026-12-17). One command for the whole end-of-day run, used by GitHub Actions
+Dalal Panchang - daily.py v0.6 (2026-12-16), v0.9.2 early-run date rule (2026-12-17). One command for the whole end-of-day run, used by GitHub Actions
 (.github/workflows/daily.yml) so the desk runs on its own, without Claude.
 Steps: trading-day check -> fetch_nse.py (official NSE end-of-day files) -> engine.py -> extras.py ->
 eventstudy.py (Fridays) -> build.py -> levels.py -> render.py -> checks -> index.html at the repo root -> changelog.
@@ -35,6 +35,7 @@ def main():
     d = dt.date.fromisoformat(today)
     if os.environ.get("CAL_ONLY") == "1":
         # v1.1: weekend refresh. Rebuild only the 3-month planet calendar (anchored on the IST clock) and the page; no NSE data needed.
+        if run("scripts/news.py") != 0: log("NEWS: weekend news collection failed; the page keeps the last headlines.")   # v1.2
         if run("scripts/calendar3m.py") != 0 or run("scripts/render.py") != 0:
             log("CALENDAR: weekend refresh FAILED. Page keeps the last good calendar."); return 1
         shutil.copy(P("site", "index.html"), P("index.html")); print("weekend calendar refresh done"); return 0
@@ -67,6 +68,7 @@ def main():
     if not os.path.exists(P("config", "market_off")):   # v0.9 Market tab; create config/market_off to switch it off
         if run("scripts/fetch_market.py", today) != 0: notes.append("market tab sources (F&O, participant OI, FII/DII) not fully updated")
         if run("scripts/market.py", today) != 0: notes.append("market tab not rebuilt today; the last one is kept")
+    if run("scripts/news.py") != 0: notes.append("news and macro data not collected today; the last headlines are kept")  # v1.2 Dandaneeti
     if run("scripts/calendar3m.py") != 0: notes.append("3-month planet calendar not rebuilt today; the last one is kept")  # v1.0
     steps = [("scripts/engine.py", today, "data/astro.json"), ("scripts/extras.py", today, "data/extras.json")]
     if d.weekday() == 4: steps.append(("scripts/eventstudy.py", "data/eventstudy.json"))

@@ -1,5 +1,5 @@
 """
-DaamDasha - fetch_nse.py v0.6 (2026-12-16). Price source for the independent GitHub run, approved by Madhu on 16 Dec 2026.
+Dalal Panchang - fetch_nse.py v0.6 (2026-12-16). Price source for the independent GitHub run, approved by Madhu on 16 Dec 2026.
 Downloads NSE's official end-of-day files from nsearchives.nseindia.com (no login, no key):
   - Index bhavcopy  content/indices/ind_close_all_DDMMYYYY.csv : open, high, low, close, change %, volume,
     turnover (Rs cr) and P/E for every NSE index, India VIX included. Appended to data/<slug>.csv by date.

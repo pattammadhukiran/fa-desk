@@ -1,5 +1,5 @@
 """
-DaamDasha - market.py v0.9 (2026-12-16). The Market tab (Dariya features): regime score, breadth, Nifty vs Bank Nifty,
+Dalal Panchang - market.py v0.9 (2026-12-16). The Market tab (Dariya features): regime score, breadth, Nifty vs Bank Nifty,
 scanner inputs, options summary, FII/DII cash and participant positioning. Kept apart from the astro calls: nothing here
 feeds engine.py, build.py or any astro or price label.
 Rules: STEP2_TECHNICAL_BUILD_PLAN.md section 4, weights from STEP1 section 6, normalisation and missing-data handling as in
@@ -18,7 +18,7 @@ WEIGHTS = {"trend": 30, "breadth": 25, "volatility": 20, "momentum": 15, "instit
 INTERP = [
     "A moving average is rising when today's value is above its value 5 sessions earlier.",
     "Trend: close above both averages but not both rising, or below both but not both falling, scores 0 on the first rule.",
-    "Breadth: the A/D ratio bands are >1.2, 1.0 to 1.2, 0.8 to 1.0 (exclusive of 1.0) and <0.8. Breadth is over the stocks DaamDasha tracks (members of its 46 NSE indices), not all of NSE.",
+    "Breadth: the A/D ratio bands are >1.2, 1.0 to 1.2, 0.8 to 1.0 (exclusive of 1.0) and <0.8. Breadth is over the stocks Dalal Panchang tracks (members of its 46 NSE indices), not all of NSE.",
     "Percent above 50-DMA, the cumulative A/D line and the index are compared with 5 sessions earlier.",
     "India VIX is falling or stable when its 5-session change is +3% or less, and rising sharply at +15% or more.",
     "Realised volatility is the 20-session standard deviation of Nifty 50 daily log returns, annualised. Stable or declining: at most 5% above its value 5 sessions earlier; rising sharply: 25% or more above.",
