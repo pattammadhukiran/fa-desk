@@ -1,13 +1,4 @@
 Financial Astrology Desk, 2026-12-16 (NSE data to 2026-12-16)
-This week calls fixed today for 2026-12-17 to 2026-12-18; they stay as they are until the next fixing date.
-Next week calls fixed today for 2026-12-21 to 2026-12-24; they stay as they are until the next fixing date.
-This month calls fixed today for 2026-12-17 to 2026-12-31; they stay as they are until the next fixing date.
-Next month calls fixed today for 2027-01-01 to 2027-01-31; they stay as they are until the next fixing date.
-This year calls fixed today for 2026-12-17 to 2026-12-31; they stay as they are until the next fixing date.
-Next year calls fixed today for 2027-01-01 to 2027-12-31; they stay as they are until the next fixing date.
-Year 2 calls fixed today for 2028-01-01 to 2028-12-31; they stay as they are until the next fixing date.
-Year 3 calls fixed today for 2029-01-01 to 2029-12-31; they stay as they are until the next fixing date.
-Years 4-5 calls fixed today for 2030-01-01 to 2031-12-31; they stay as they are until the next fixing date.
 Both columns Bullish, week: Nifty EV & New Age Automotive, Nifty Auto, Nifty Pharma
 Both columns Bullish, month: none
 Both columns Bearish, week: Nifty IT

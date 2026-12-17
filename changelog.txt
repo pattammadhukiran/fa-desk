@@ -415,3 +415,6 @@ NEW (display only)
 STILL MISSING
 - Index history (ind_close_all) also lacks the two Sunday sessions; only stock prices are fixed.
 - NSE's 2027 holiday list is not published; first NSE session uses weekends only for 2027.
+
+DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
+- No label changes.

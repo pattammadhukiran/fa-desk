@@ -1,0 +1,1020 @@
+{
+"from": "2026-12-16",
+"days": 91,
+"settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
+"holiday_years_missing": [
+"2027"
+],
+"events": [
+{
+"ist": "2026-12-16 10:25",
+"date": "2026-12-16",
+"kind": "ingress",
+"b1": "Sun",
+"b2": "",
+"text": "Sun enters Sagittarius (Dhanu), Sankranti",
+"pos": "0\u00b000' Sagittarius",
+"nak": "Mula",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"Bank",
+"PSU Bank"
+],
+"first_session": "2026-12-16",
+"timing": "during session",
+"evidence": "sankranti",
+"sign_from": "Scorpio",
+"sign_to": "Sagittarius"
+},
+{
+"ist": "2026-12-22 07:39",
+"date": "2026-12-22",
+"kind": "ingress",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury enters Sagittarius (Dhanu)",
+"pos": "0\u00b000' Sagittarius",
+"nak": "Mula",
+"tier": 3,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"Bank",
+"PSU Bank"
+],
+"first_session": "2026-12-22",
+"timing": "before open",
+"evidence": null,
+"sign_from": "Scorpio",
+"sign_to": "Sagittarius"
+},
+{
+"ist": "2026-12-24 06:58",
+"date": "2026-12-24",
+"kind": "full_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "Full moon (Purnima)",
+"pos": "7\u00b059' Gemini",
+"nak": "Ardra",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"IT",
+"Media"
+],
+"first_session": "2026-12-24",
+"timing": "before open",
+"evidence": "full_moon"
+},
+{
+"ist": "2027-01-01 22:37",
+"date": "2027-01-01",
+"kind": "conjunction",
+"b1": "Sun",
+"b2": "Mercury",
+"text": "Sun conjunct Mercury (superior)",
+"pos": "16\u00b048' Sagittarius",
+"nak": "Purva Ashadha",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"IT",
+"Media",
+"Financial Services"
+],
+"first_session": "2027-01-04",
+"timing": "after close",
+"evidence": null
+},
+{
+"ist": "2027-01-01 23:22",
+"date": "2027-01-01",
+"kind": "ingress",
+"b1": "Venus",
+"b2": "",
+"text": "Venus enters Scorpio (Vrishchika)",
+"pos": "0\u00b000' Scorpio",
+"nak": "Vishakha",
+"tier": 3,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG",
+"Chemicals",
+"Financial Services"
+],
+"first_session": "2027-01-04",
+"timing": "after close",
+"evidence": null,
+"sign_from": "Libra",
+"sign_to": "Scorpio"
+},
+{
+"ist": "2027-01-08 01:54",
+"date": "2027-01-08",
+"kind": "new_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "New moon (Amavasya)",
+"pos": "23\u00b004' Sagittarius",
+"nak": "Purva Ashadha",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Bank",
+"PSU Bank"
+],
+"first_session": "2027-01-08",
+"timing": "before open",
+"evidence": "new_moon"
+},
+{
+"ist": "2027-01-10 00:37",
+"date": "2027-01-10",
+"kind": "ingress",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury enters Capricorn (Makara)",
+"pos": "0\u00b000' Capricorn",
+"nak": "Uttara Ashadha",
+"tier": 3,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"Infrastructure",
+"Metal"
+],
+"first_session": "2027-01-11",
+"timing": "weekend",
+"evidence": null,
+"sign_from": "Sagittarius",
+"sign_to": "Capricorn"
+},
+{
+"ist": "2027-01-10 18:29",
+"date": "2027-01-10",
+"kind": "station_retrograde",
+"b1": "Mars",
+"b2": "",
+"text": "Mars turns retrograde",
+"pos": "16\u00b011' Leo",
+"nak": "Purva Phalguni",
+"tier": 1,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure"
+],
+"first_session": "2027-01-11",
+"timing": "weekend",
+"evidence": "venus_mars_rx"
+},
+{
+"ist": "2027-01-14 21:10",
+"date": "2027-01-14",
+"kind": "ingress",
+"b1": "Sun",
+"b2": "",
+"text": "Sun enters Capricorn (Makara), Sankranti",
+"pos": "0\u00b000' Capricorn",
+"nak": "Uttara Ashadha",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"Infrastructure",
+"Metal"
+],
+"first_session": "2027-01-15",
+"timing": "after close",
+"evidence": "sankranti",
+"sign_from": "Sagittarius",
+"sign_to": "Capricorn"
+},
+{
+"ist": "2027-01-16 08:18",
+"date": "2027-01-16",
+"kind": "conjunction",
+"b1": "Mercury",
+"b2": "Pluto",
+"text": "Mercury conjunct Pluto",
+"pos": "10\u00b034' Capricorn",
+"nak": "Shravana",
+"tier": 3,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"Bank",
+"Metal"
+],
+"first_session": "2027-01-18",
+"timing": "weekend",
+"evidence": null
+},
+{
+"ist": "2027-01-22 17:47",
+"date": "2027-01-22",
+"kind": "full_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "Full moon (Purnima)",
+"pos": "7\u00b059' Cancer",
+"nak": "Pushya",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Realty"
+],
+"first_session": "2027-01-25",
+"timing": "after close",
+"evidence": "full_moon"
+},
+{
+"ist": "2027-01-25 01:31",
+"date": "2027-01-25",
+"kind": "ingress",
+"b1": "Jupiter",
+"b2": "",
+"text": "Jupiter enters Cancer (Karka) while retrograde",
+"pos": "29\u00b059' Cancer",
+"nak": "Ashlesha",
+"tier": 1,
+"lore": [
+"Bank",
+"PSU Bank",
+"Financial Services",
+"FMCG",
+"Realty"
+],
+"first_session": "2027-01-25",
+"timing": "before open",
+"evidence": "slow_ingress",
+"sign_from": "Leo",
+"sign_to": "Cancer"
+},
+{
+"ist": "2027-01-25 13:31",
+"date": "2027-01-25",
+"kind": "conjunction",
+"b1": "Sun",
+"b2": "Pluto",
+"text": "Sun conjunct Pluto",
+"pos": "10\u00b052' Capricorn",
+"nak": "Shravana",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"Bank",
+"Metal",
+"Financial Services"
+],
+"first_session": "2027-01-25",
+"timing": "during session",
+"evidence": null
+},
+{
+"ist": "2027-01-26 09:21",
+"date": "2027-01-26",
+"kind": "conjunction",
+"b1": "Mercury",
+"b2": "Rahu",
+"text": "Mercury conjunct Rahu, node conjunction",
+"pos": "27\u00b016' Capricorn",
+"nak": "Dhanishta",
+"tier": 2,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"Pharma"
+],
+"first_session": "2027-01-26",
+"timing": "during session",
+"evidence": null
+},
+{
+"ist": "2027-01-28 03:34",
+"date": "2027-01-28",
+"kind": "ingress",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury enters Aquarius (Kumbha)",
+"pos": "0\u00b000' Aquarius",
+"nak": "Dhanishta",
+"tier": 3,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"PSE"
+],
+"first_session": "2027-01-28",
+"timing": "before open",
+"evidence": null,
+"sign_from": "Capricorn",
+"sign_to": "Aquarius"
+},
+{
+"ist": "2027-01-29 18:41",
+"date": "2027-01-29",
+"kind": "ingress",
+"b1": "Venus",
+"b2": "",
+"text": "Venus enters Sagittarius (Dhanu)",
+"pos": "0\u00b000' Sagittarius",
+"nak": "Mula",
+"tier": 3,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG",
+"Bank",
+"PSU Bank"
+],
+"first_session": "2027-02-01",
+"timing": "after close",
+"evidence": null,
+"sign_from": "Scorpio",
+"sign_to": "Sagittarius"
+},
+{
+"ist": "2027-02-06 21:26",
+"date": "2027-02-06",
+"kind": "new_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "New moon (Amavasya)",
+"pos": "23\u00b023' Capricorn",
+"nak": "Dhanishta",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Infrastructure",
+"Metal"
+],
+"first_session": "2027-02-08",
+"timing": "weekend",
+"evidence": "new_moon"
+},
+{
+"ist": "2027-02-06 21:29",
+"date": "2027-02-06",
+"kind": "solar_eclipse",
+"b1": "Sun",
+"b2": "Rahu",
+"text": "Solar eclipse (annular), not visible from India",
+"pos": "23\u00b023' Capricorn",
+"nak": "Dhanishta",
+"tier": 1,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"IT",
+"Pharma",
+"Infrastructure",
+"Metal"
+],
+"first_session": "2027-02-08",
+"timing": "weekend",
+"evidence": "solar_eclipse",
+"eclipse_type": "annular",
+"visible_india": false
+},
+{
+"ist": "2027-02-08 17:59",
+"date": "2027-02-08",
+"kind": "station_direct",
+"b1": "Uranus",
+"b2": "",
+"text": "Uranus turns direct",
+"pos": "7\u00b026' Taurus",
+"nak": "Krittika",
+"tier": 1,
+"lore": [
+"IT",
+"India Defence"
+],
+"first_session": "2027-02-09",
+"timing": "after close",
+"evidence": null
+},
+{
+"ist": "2027-02-09 23:06",
+"date": "2027-02-09",
+"kind": "station_retrograde",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury turns retrograde",
+"pos": "11\u00b044' Aquarius",
+"nak": "Shatabhisha",
+"tier": 2,
+"lore": [
+"IT",
+"Media",
+"Financial Services"
+],
+"first_session": "2027-02-10",
+"timing": "after close",
+"evidence": "mercury_rx"
+},
+{
+"ist": "2027-02-09 23:10",
+"date": "2027-02-09",
+"kind": "conjunction",
+"b1": "Sun",
+"b2": "Rahu",
+"text": "Sun conjunct Rahu, node conjunction",
+"pos": "26\u00b030' Capricorn",
+"nak": "Dhanishta",
+"tier": 1,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"IT",
+"Pharma"
+],
+"first_session": "2027-02-10",
+"timing": "after close",
+"evidence": null
+},
+{
+"ist": "2027-02-13 10:09",
+"date": "2027-02-13",
+"kind": "ingress",
+"b1": "Sun",
+"b2": "",
+"text": "Sun enters Aquarius (Kumbha), Sankranti",
+"pos": "0\u00b000' Aquarius",
+"nak": "Dhanishta",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"IT"
+],
+"first_session": "2027-02-15",
+"timing": "weekend",
+"evidence": "sankranti",
+"sign_from": "Capricorn",
+"sign_to": "Aquarius"
+},
+{
+"ist": "2027-02-17 12:03",
+"date": "2027-02-17",
+"kind": "square",
+"b1": "Mars",
+"b2": "Uranus",
+"text": "Mars square Uranus",
+"pos": "7\u00b028' Leo",
+"nak": "Magha",
+"tier": 2,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure",
+"IT"
+],
+"first_session": "2027-02-17",
+"timing": "during session",
+"evidence": null
+},
+{
+"ist": "2027-02-18 22:09",
+"date": "2027-02-18",
+"kind": "conjunction",
+"b1": "Sun",
+"b2": "Mercury",
+"text": "Sun conjunct Mercury (inferior)",
+"pos": "5\u00b033' Aquarius",
+"nak": "Dhanishta",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"IT",
+"Media",
+"Financial Services"
+],
+"first_session": "2027-02-19",
+"timing": "after close",
+"evidence": null
+},
+{
+"ist": "2027-02-21 04:42",
+"date": "2027-02-21",
+"kind": "lunar_eclipse",
+"b1": "Moon",
+"b2": "Ketu",
+"text": "Lunar eclipse (penumbral), Moon above the horizon in India",
+"pos": "7\u00b044' Leo",
+"nak": "Magha",
+"tier": 1,
+"lore": [
+"FMCG",
+"Chemicals",
+"Pharma",
+"Healthcare",
+"IT",
+"PSE"
+],
+"first_session": "2027-02-22",
+"timing": "weekend",
+"evidence": "lunar_eclipse",
+"eclipse_type": "penumbral",
+"visible_india": true
+},
+{
+"ist": "2027-02-21 04:53",
+"date": "2027-02-21",
+"kind": "full_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "Full moon (Purnima)",
+"pos": "7\u00b051' Leo",
+"nak": "Magha",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"PSE"
+],
+"first_session": "2027-02-22",
+"timing": "weekend",
+"evidence": "full_moon"
+},
+{
+"ist": "2027-02-24 04:40",
+"date": "2027-02-24",
+"kind": "ingress",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury enters Capricorn (Makara) while retrograde",
+"pos": "29\u00b059' Capricorn",
+"nak": "Dhanishta",
+"tier": 3,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"Infrastructure",
+"Metal"
+],
+"first_session": "2027-02-24",
+"timing": "before open",
+"evidence": null,
+"sign_from": "Aquarius",
+"sign_to": "Capricorn"
+},
+{
+"ist": "2027-02-24 15:16",
+"date": "2027-02-24",
+"kind": "ingress",
+"b1": "Venus",
+"b2": "",
+"text": "Venus enters Capricorn (Makara)",
+"pos": "0\u00b000' Capricorn",
+"nak": "Uttara Ashadha",
+"tier": 3,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG",
+"Infrastructure",
+"Metal"
+],
+"first_session": "2027-02-24",
+"timing": "during session",
+"evidence": null,
+"sign_from": "Sagittarius",
+"sign_to": "Capricorn"
+},
+{
+"ist": "2027-03-01 16:34",
+"date": "2027-03-01",
+"kind": "conjunction",
+"b1": "Jupiter",
+"b2": "Ketu",
+"text": "Jupiter conjunct Ketu, node conjunction",
+"pos": "25\u00b027' Cancer",
+"nak": "Ashlesha",
+"tier": 1,
+"lore": [
+"Bank",
+"PSU Bank",
+"Financial Services",
+"Pharma",
+"Healthcare",
+"IT"
+],
+"first_session": "2027-03-02",
+"timing": "after close",
+"evidence": null
+},
+{
+"ist": "2027-03-03 18:02",
+"date": "2027-03-03",
+"kind": "station_direct",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury turns direct",
+"pos": "26\u00b040' Capricorn",
+"nak": "Dhanishta",
+"tier": 2,
+"lore": [
+"IT",
+"Media",
+"Financial Services"
+],
+"first_session": "2027-03-04",
+"timing": "after close",
+"evidence": "mercury_d"
+},
+{
+"ist": "2027-03-06 19:17",
+"date": "2027-03-06",
+"kind": "conjunction",
+"b1": "Venus",
+"b2": "Pluto",
+"text": "Venus conjunct Pluto",
+"pos": "12\u00b003' Capricorn",
+"nak": "Shravana",
+"tier": 3,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG",
+"Bank",
+"Metal",
+"Financial Services"
+],
+"first_session": "2027-03-08",
+"timing": "weekend",
+"evidence": null
+},
+{
+"ist": "2027-03-08 14:59",
+"date": "2027-03-08",
+"kind": "new_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "New moon (Amavasya)",
+"pos": "23\u00b020' Aquarius",
+"nak": "Purva Bhadrapada",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"IT",
+"PSE"
+],
+"first_session": "2027-03-08",
+"timing": "during session",
+"evidence": "new_moon"
+},
+{
+"ist": "2027-03-10 00:13",
+"date": "2027-03-10",
+"kind": "ingress",
+"b1": "Mars",
+"b2": "",
+"text": "Mars enters Cancer (Karka) while retrograde",
+"pos": "29\u00b059' Cancer",
+"nak": "Ashlesha",
+"tier": 1,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure",
+"FMCG"
+],
+"first_session": "2027-03-10",
+"timing": "before open",
+"evidence": "mars_ingress",
+"sign_from": "Leo",
+"sign_to": "Cancer"
+},
+{
+"ist": "2027-03-12 05:07",
+"date": "2027-03-12",
+"kind": "ingress",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury enters Aquarius (Kumbha)",
+"pos": "0\u00b000' Aquarius",
+"nak": "Dhanishta",
+"tier": 3,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"PSE"
+],
+"first_session": "2027-03-12",
+"timing": "before open",
+"evidence": null,
+"sign_from": "Capricorn",
+"sign_to": "Aquarius"
+},
+{
+"ist": "2027-03-15 07:00",
+"date": "2027-03-15",
+"kind": "ingress",
+"b1": "Sun",
+"b2": "",
+"text": "Sun enters Pisces (Meena), Sankranti",
+"pos": "0\u00b000' Pisces",
+"nak": "Purva Bhadrapada",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"Pharma",
+"Oil & Gas"
+],
+"first_session": "2027-03-15",
+"timing": "before open",
+"evidence": "sankranti",
+"sign_from": "Aquarius",
+"sign_to": "Pisces"
+}
+],
+"evidence": {
+"baseline": {
+"d1": 0.04,
+"d5": 0.2,
+"d20": 0.74
+},
+"summary": {
+"tests": 1216,
+"p_below_05": 35,
+"expected_by_chance": 61,
+"survive_fdr": 0,
+"lowest_q": 0.46
+},
+"nifty50": {
+"solar_eclipse": {
+"key": "solar_eclipse",
+"label": "Solar eclipse",
+"n": 10,
+"d1": [
+-0.33,
+0.14
+],
+"d5": [
+-1.87,
+0.001
+],
+"d20": [
+-1.14,
+0.12
+]
+},
+"lunar_eclipse": {
+"key": "lunar_eclipse",
+"label": "Lunar eclipse",
+"n": 10,
+"d1": [
+0.0,
+0.88
+],
+"d5": [
+1.11,
+0.12
+],
+"d20": [
+0.49,
+0.84
+]
+},
+"new_moon": {
+"key": "new_moon",
+"label": "New moon",
+"n": 62,
+"d1": [
+-0.05,
+0.38
+],
+"d5": [
+-0.19,
+0.11
+],
+"d20": [
+0.62,
+0.81
+]
+},
+"full_moon": {
+"key": "full_moon",
+"label": "Full moon",
+"n": 62,
+"d1": [
+0.0,
+0.73
+],
+"d5": [
+0.45,
+0.29
+],
+"d20": [
+0.94,
+0.68
+]
+},
+"mercury_rx": {
+"key": "mercury_rx",
+"label": "Mercury turns retrograde",
+"n": 16,
+"d1": [
+-0.04,
+0.7
+],
+"d5": [
+0.3,
+0.82
+],
+"d20": [
+0.36,
+0.68
+]
+},
+"mercury_d": {
+"key": "mercury_d",
+"label": "Mercury turns direct",
+"n": 16,
+"d1": [
+-0.18,
+0.28
+],
+"d5": [
+-0.05,
+0.6
+],
+"d20": [
+0.57,
+0.85
+]
+},
+"venus_mars_rx": {
+"key": "venus_mars_rx",
+"label": "Venus or Mars turns retrograde",
+"n": 6,
+"d1": [
+-0.23,
+0.39
+],
+"d5": [
+0.57,
+0.63
+],
+"d20": [
+2.27,
+0.32
+]
+},
+"jup_sat_rx": {
+"key": "jup_sat_rx",
+"label": "Jupiter or Saturn turns retrograde",
+"n": 10,
+"d1": [
+0.2,
+0.49
+],
+"d5": [
+0.63,
+0.48
+],
+"d20": [
+0.22,
+0.68
+]
+},
+"sankranti": {
+"key": "sankranti",
+"label": "Sun changes sign (Sankranti)",
+"n": 59,
+"d1": [
+0.1,
+0.58
+],
+"d5": [
+0.18,
+0.96
+],
+"d20": [
+0.86,
+0.81
+]
+},
+"mars_ingress": {
+"key": "mars_ingress",
+"label": "Mars changes sign",
+"n": 37,
+"d1": [
+0.21,
+0.21
+],
+"d5": [
+-0.21,
+0.19
+],
+"d20": [
+0.57,
+0.79
+]
+},
+"slow_ingress": {
+"key": "slow_ingress",
+"label": "Jupiter, Saturn or Rahu changes sign",
+"n": 16,
+"d1": [
+-0.09,
+0.53
+],
+"d5": [
+-0.23,
+0.36
+],
+"d20": [
+0.69,
+0.97
+]
+}
+},
+"solar_sectors": [
+[
+"Nifty IT",
+-3.6,
+0.001
+],
+[
+"Nifty Metal",
+-3.6,
+0.009
+],
+[
+"Nifty FMCG",
+-1.8,
+0.034
+],
+[
+"Nifty Bank",
+-1.7,
+0.012
+],
+[
+"Nifty Infrastructure",
+-1.7,
+0.005
+],
+[
+"Nifty PSU Bank",
+-1.5,
+0.082
+],
+[
+"Nifty Auto",
+-1.1,
+0.088
+],
+[
+"Nifty Pharma",
+-1.1,
+0.036
+],
+[
+"Nifty CPSE",
+-0.3,
+0.39
+]
+],
+"notes": {
+"solar_eclipse": "Nifty 50 fell over the next 5 sessions after 8 of the 10 solar eclipses, by 1.87% on average against a 0.20% baseline (p 0.001). It holds with any one eclipse left out (-1.5 to -2.4%) and fades by 20 days. Ten cases, and it does not survive the correction for 1,216 tests, so it is a watch flag for the 5 sessions after, not a Bearish call.",
+"mercury_retrograde_period": "Mercury retrograde as a period: no edge (p 0.73), the second test to find none (your earlier test: p 0.94).",
+"waxing_moon": "Waxing moon: -0.08% a day, p 0.10. No edge."
+}
+}
+}

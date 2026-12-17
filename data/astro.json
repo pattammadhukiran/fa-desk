@@ -23524,7 +23524,7 @@
    "type": "solar"
   },
   {
-   "date": "2027-02-20",
+   "date": "2027-02-21",
    "kind": "eclipse",
    "planet": "Moon",
    "text": "Lunar eclipse in Leo 7.7 deg",
@@ -23636,7 +23636,7 @@
    "type": "solar"
   },
   {
-   "date": "2029-12-20",
+   "date": "2029-12-21",
    "kind": "eclipse",
    "planet": "Moon",
    "text": "Lunar eclipse in Gemini 5.0 deg",
@@ -23652,7 +23652,7 @@
    "type": "solar"
   },
   {
-   "date": "2030-06-15",
+   "date": "2030-06-16",
    "kind": "eclipse",
    "planet": "Moon",
    "text": "Lunar eclipse in Sagittarius 0.4 deg",
@@ -23668,7 +23668,7 @@
    "type": "solar"
   },
   {
-   "date": "2030-12-09",
+   "date": "2030-12-10",
    "kind": "eclipse",
    "planet": "Moon",
    "text": "Lunar eclipse in Taurus 23.5 deg",
@@ -23708,7 +23708,7 @@
    "type": "lunar"
   },
   {
-   "date": "2031-11-14",
+   "date": "2031-11-15",
    "kind": "eclipse",
    "planet": "Sun",
    "text": "Solar eclipse in Libra 28.0 deg",
