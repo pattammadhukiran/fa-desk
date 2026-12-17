@@ -508,3 +508,6 @@ or regime scoring rule changed. Backup: branch backup-v1.3 (state before this ch
 
 DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
 - No label changes.
+
+DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
+- No label changes.
