@@ -467,3 +467,10 @@ attached Claude.md ... rename it as Dalal Panchang"; plan agreed: keep the GitHu
 v1.2 addendum (2026-12-17): First GitHub run fetched 21 of 25 news sources. GDELT oil and GDELT geo got HTTP 429 (too many requests), because GDELT asks for one request every 5 seconds and we waited 1.5. Added host_delay_seconds in config/news_sources.json, set to 6 seconds for api.gdeltproject.org. PIB and Business Standard are skipped on purpose: their robots.txt does not allow automated reading. No scoring rule changed.
 
 v1.2.1 (2026-12-17): GDELT pause, on Madhu's yes. If every GDELT query is refused with HTTP 429 in one run (expected tonight, as the second run today was refused on all four), the run writes data/news/gdelt_paused.json and later runs skip GDELT. The Sources status table shows GDELT as paused, with the date. To try GDELT again, delete that file. Headlines already collected from GDELT stay. No scoring rule changed.
+
+v1.3 (2026-12-17): News bias, on Madhu's choice of a financial word list (asked 17 Dec, he picked it over FinBERT and over write-ups only).
+- Each headline gets a tone label from config/news_tone.json: Positive when it has more positive words than negative, Negative the other way, Mixed when equal, Unclear when it has none. A tone word within 3 words after "not", "no", "never", "without", "fails to" or "unlikely to" is skipped. Words with two market readings (cut, hike, rise, higher, lower, climb) are left out.
+- New "News bias by sector" table over the last 3 days of headlines: Positive when a sector has at least 3 headlines with a tone and twice as many positive as negative, Negative the other way round, otherwise Mixed; fewer than 3 is Unclear.
+- Headlines show the label and the words that set it, and can be filtered by bias.
+- First check on 400 stored headlines: 248 Unclear (mostly RBI and SEBI notices), 73 Negative, 64 Positive, 15 Mixed.
+- This is headline tone only, not an analysis and not a call. It is kept out of the astro score and the Dariya regime. No scoring rule changed. Backup: branch backup-v1.2.

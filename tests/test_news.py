@@ -50,3 +50,13 @@ class FPA(unittest.TestCase):
         self.assertEqual(analysis_check.check(a), [])
 
 if __name__ == "__main__": unittest.main()
+
+
+class ToneTest(unittest.TestCase):
+    def test_tone(self):
+        import news
+        self.assertEqual(news.tone("Sensex surges as banks rally")[0], "Positive")
+        self.assertEqual(news.tone("Infosys shares fall after weak guidance")[0], "Negative")
+        self.assertEqual(news.tone("Metal stocks gain but auto falls")[0], "Mixed")
+        self.assertEqual(news.tone("RBI to conduct VRR auction")[0], "Unclear")
+        self.assertEqual(news.tone("Exports not weak this quarter")[0], "Unclear")

@@ -106,10 +106,25 @@ MAP = json.load(open(P("config", "news_map.json")))
 def _rx(words): return re.compile(r"(?<![\w&])(" + "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True)) + r")(?![\w&])", re.I)
 RX_S = {k: _rx(v) for k, v in MAP["sectors"].items()}
 RX_M = {k: _rx(v) for k, v in MAP["macro"].items()}
+TONE = json.load(open(P("config", "news_tone.json")))
+RX_POS, RX_NEG = _rx(TONE["positive"]), _rx(TONE["negative"])
+NEG_BEFORE = re.compile(r"\b(not|no|never|without|fails? to|failed to|unlikely to)\b(\W+\w+){0,2}\W*$", re.I)
+def tone(text):
+    """Headline tone from the word list: Positive, Negative, Mixed (equal counts) or Unclear (no tone words).
+    A tone word within 3 words after a negation is skipped, not flipped."""
+    hits = {"pos": [], "neg": []}
+    for key, rx in (("pos", RX_POS), ("neg", RX_NEG)):
+        for m in rx.finditer(text):
+            if NEG_BEFORE.search(text[:m.start()]): continue
+            hits[key].append(m.group(0).lower())
+    p, n = len(hits["pos"]), len(hits["neg"])
+    b = "Positive" if p > n else "Negative" if n > p else "Mixed" if p else "Unclear"
+    return b, sorted(set(hits["pos"])), sorted(set(hits["neg"]))
 def tag(item):
     t = item["title"] + " " + item.get("snippet", "")
     item["sectors"] = [k for k, r in RX_S.items() if r.search(t)]
     item["themes"] = [k for k, r in RX_M.items() if r.search(t)]
+    item["bias"], item["bias_pos"], item["bias_neg"] = tone(t)
     return item
 
 def norm(t): return re.sub(r"[^a-z0-9 ]", "", t.lower()).strip()
