@@ -1,0 +1,4 @@
+{
+ "since": "2026-12-17 12:55",
+ "reason": "every GDELT query refused with HTTP 429 in one run"
+}

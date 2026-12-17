@@ -1,7 +1,7 @@
 {
-"built": "2026-12-17 12:33",
+"built": "2026-12-17 12:55",
 "keep_days": 14,
-"count": 400,
+"count": 404,
 "items": [
 {
 "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
@@ -15,6 +15,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -30,6 +33,67 @@
 "sectors": [],
 "themes": [
 "Rates and RBI"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "What we know about Andy Burnham's 10-year plan",
+"link": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-17 12:40",
+"snippet": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-17 12:55",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "CUPID shares: Multibagger rally or valuation trap? 5 things investors should check before buying this mid-cap stock",
+"link": "https://www.livemint.com/market/stock-market-news/cupid-shares-multibagger-rally-or-valuation-trap-5-things-investors-should-check-before-buying-this-mid-cap-stock-11797484806550.html",
+"published": "2026-12-17 12:39",
+"snippet": "CUPID shares are one of the multibagger stocks that the Indian stock market has delivered in recent years",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 12:55",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"rally"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "After 34% fall in 2026, small-cap textile stock skyrockets 14% today | What's driving the rally? Target, stop-loss",
+"link": "https://www.livemint.com/market/stock-market-news/after-34-fall-in-2026-small-cap-textile-stock-himatsingka-seide-skyrockets-14-today-whats-driving-the-rally-11797487420243.html",
+"published": "2026-12-17 12:35",
+"snippet": "Himatsingka Seide shares opened at ₹65.35 apiece on NSE today, as compared to previous close of ₹65.98 on Wednesday and touched an intraday high of ₹78.33 on December 17.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 12:55",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [
+"rally"
+],
+"bias_neg": [
+"fall",
+"loss"
 ],
 "also": []
 },
@@ -47,6 +111,13 @@
 "IT"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns",
+"crash",
+"warning"
+],
 "also": []
 },
 {
@@ -62,6 +133,9 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -75,6 +149,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -88,6 +165,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -103,6 +183,9 @@
 "Metal"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -116,6 +199,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -129,6 +215,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -142,6 +231,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -155,6 +247,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -168,6 +263,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -181,6 +279,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -194,6 +295,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -207,6 +311,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -220,6 +327,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -233,6 +343,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -246,6 +359,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -259,6 +375,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -272,6 +391,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -287,6 +409,11 @@
 "Healthcare"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -302,6 +429,11 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -315,6 +447,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -328,6 +465,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -341,6 +483,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -354,6 +499,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -367,6 +517,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -380,6 +533,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -393,6 +549,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -406,6 +565,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -419,6 +581,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -433,6 +598,9 @@
 "first_seen": "2026-12-17 12:33",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -449,6 +617,38 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+"published": "2026-12-17 12:07",
+"snippet": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconductor cooperation and bargain buying after recent losses supported the rally, while NAND pricing…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 12:55",
+"sectors": [
+"IT"
+],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Positive",
+"bias_pos": [
+"jumps",
+"optimism",
+"rally",
+"rebounded",
+"surged"
+],
+"bias_neg": [
+"losses"
+],
 "also": []
 },
 {
@@ -463,6 +663,12 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fell",
+"losses"
+],
 "also": []
 },
 {
@@ -480,6 +686,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -494,6 +703,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -512,6 +724,9 @@
 "themes": [
 "Currency"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -530,6 +745,9 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -544,6 +762,14 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"bullish",
+"gains",
+"rally",
+"strong"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -558,6 +784,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fell"
+],
 "also": []
 },
 {
@@ -573,6 +804,11 @@
 "sectors": [],
 "themes": [
 "Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariff"
 ],
 "also": []
 },
@@ -590,6 +826,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -608,6 +847,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -625,6 +867,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -639,6 +884,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -655,6 +903,9 @@
 "Oil & Gas"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -669,6 +920,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -688,6 +942,12 @@
 "Commodities",
 "Growth data"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"declines",
+"warns"
+],
 "also": []
 },
 {
@@ -704,6 +964,9 @@
 "Financial Services"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -718,6 +981,14 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"buyback"
+],
+"bias_neg": [
+"crash",
+"plunged"
+],
 "also": []
 },
 {
@@ -734,6 +1005,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -748,6 +1022,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -766,6 +1043,9 @@
 "Telecommunications"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -787,6 +1067,14 @@
 "Trade and geopolitics",
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"expand",
+"surges"
+],
+"bias_neg": [
+"worries"
+],
 "also": []
 },
 {
@@ -801,6 +1089,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -818,6 +1109,11 @@
 "Fed and global rates",
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"rebounds"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -833,6 +1129,12 @@
 "sectors": [],
 "themes": [
 "Commodities"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fall",
+"slump"
 ],
 "also": []
 },
@@ -850,6 +1152,12 @@
 "Pharma"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"jumps",
+"rallied"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -868,6 +1176,11 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Positive",
+"bias_pos": [
+"gain"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -886,6 +1199,13 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Mixed",
+"bias_pos": [
+"gain"
+],
+"bias_neg": [
+"tariffs"
+],
 "also": []
 },
 {
@@ -901,6 +1221,11 @@
 "sectors": [],
 "themes": [
 "Rates and RBI"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"losses"
 ],
 "also": []
 },
@@ -918,6 +1243,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -934,6 +1262,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -952,6 +1283,9 @@
 "Telecommunications"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -970,6 +1304,13 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Positive",
+"bias_pos": [
+"expand",
+"surge",
+"surges"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -988,6 +1329,11 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"attack"
+],
 "also": []
 },
 {
@@ -1002,6 +1348,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"record high"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1020,6 +1371,12 @@
 "Energy"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fell",
+"losses"
+],
 "also": []
 },
 {
@@ -1041,6 +1398,15 @@
 "Currency",
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"rebounded",
+"recovery",
+"strong"
+],
+"bias_neg": [
+"fall"
+],
 "also": []
 },
 {
@@ -1059,6 +1425,13 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Positive",
+"bias_pos": [
+"gained",
+"jumped",
+"rally"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1073,6 +1446,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"strong"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1087,6 +1465,13 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"rally"
+],
+"bias_neg": [
+"concerns"
+],
 "also": []
 },
 {
@@ -1103,6 +1488,11 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"crash"
+],
 "also": []
 },
 {
@@ -1117,6 +1507,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1135,6 +1528,13 @@
 "themes": [
 "Currency"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"downgrade",
+"fell",
+"sell-off"
+],
 "also": []
 },
 {
@@ -1149,6 +1549,13 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"rebound"
+],
+"bias_neg": [
+"fell"
+],
 "also": []
 },
 {
@@ -1165,6 +1572,12 @@
 "IT"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"optimism",
+"rally"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1181,6 +1594,11 @@
 "Consumer Durables"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1197,6 +1615,9 @@
 "FMCG"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1211,6 +1632,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"weakness"
+],
 "also": []
 },
 {
@@ -1229,6 +1655,11 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"plunges"
+],
 "also": []
 },
 {
@@ -1245,6 +1676,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1265,6 +1699,12 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Positive",
+"bias_pos": [
+"inflows",
+"outperform"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1279,6 +1719,13 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"expand",
+"gains",
+"rally"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1295,6 +1742,11 @@
 "IT"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"warns"
+],
 "also": []
 },
 {
@@ -1311,6 +1763,9 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1328,6 +1783,11 @@
 "PSU Bank"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1345,6 +1805,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1361,6 +1824,11 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Positive",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1375,6 +1843,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"volatility"
+],
 "also": []
 },
 {
@@ -1390,6 +1863,11 @@
 "sectors": [],
 "themes": [
 "Growth data"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fell"
 ],
 "also": []
 },
@@ -1407,6 +1885,9 @@
 "Energy"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1423,6 +1904,9 @@
 "Bank"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1439,6 +1923,13 @@
 "IT"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"jumped",
+"rebound"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1455,6 +1946,9 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1471,6 +1965,15 @@
 "themes": [
 "Currency",
 "Growth data"
+],
+"bias": "Negative",
+"bias_pos": [
+"rally"
+],
+"bias_neg": [
+"decline",
+"drop",
+"slide"
 ],
 "also": []
 },
@@ -1489,6 +1992,11 @@
 "Infrastructure"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns"
+],
 "also": []
 },
 {
@@ -1505,6 +2013,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1524,6 +2035,9 @@
 "Fed and global rates",
 "Currency"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1538,6 +2052,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1557,6 +2074,14 @@
 "Trade and geopolitics",
 "Commodities"
 ],
+"bias": "Negative",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [
+"concerns",
+"fears"
+],
 "also": []
 },
 {
@@ -1574,6 +2099,11 @@
 "Fed and global rates",
 "Currency",
 "Commodities"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"slowdown"
 ],
 "also": []
 },
@@ -1595,6 +2125,9 @@
 "Telecommunications"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1611,6 +2144,9 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1625,6 +2161,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1641,6 +2180,11 @@
 "Healthcare"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fraud"
+],
 "also": []
 },
 {
@@ -1657,6 +2201,9 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1673,6 +2220,9 @@
 "Consumer Durables"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1687,6 +2237,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1701,6 +2254,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"rally"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1717,6 +2275,13 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"gain"
+],
+"bias_neg": [
+"falls"
+],
 "also": []
 },
 {
@@ -1733,6 +2298,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1747,6 +2315,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1763,6 +2334,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1779,6 +2353,14 @@
 "Infrastructure"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [
+"upgrade"
+],
+"bias_neg": [
+"fall",
+"warning"
+],
 "also": []
 },
 {
@@ -1795,6 +2377,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1811,6 +2396,9 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1829,6 +2417,11 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"crashed"
+],
 "also": []
 },
 {
@@ -1843,6 +2436,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1862,6 +2458,15 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"optimism",
+"rallied"
+],
+"bias_neg": [
+"volatility"
+],
 "also": []
 },
 {
@@ -1880,6 +2485,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1894,6 +2502,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1908,6 +2519,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1924,6 +2538,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1938,6 +2555,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1952,6 +2572,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1970,6 +2593,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -1986,6 +2612,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2000,6 +2629,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2016,6 +2648,11 @@
 "Cement"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"expand"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2032,6 +2669,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2046,6 +2686,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"downgraded"
+],
 "also": []
 },
 {
@@ -2062,6 +2707,9 @@
 "Energy"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2076,6 +2724,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2092,6 +2743,11 @@
 "IT"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"ban"
+],
 "also": []
 },
 {
@@ -2107,6 +2763,12 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"declines",
+"falls"
+],
 "also": []
 },
 {
@@ -2122,6 +2784,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2137,6 +2802,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2152,6 +2820,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2169,6 +2840,11 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"outperform"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2184,6 +2860,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"strong"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2199,6 +2880,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2216,6 +2900,9 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2231,6 +2918,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2246,6 +2936,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2263,6 +2956,9 @@
 "Media"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2278,6 +2974,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2293,6 +2992,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2310,6 +3012,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2325,6 +3030,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2345,6 +3053,11 @@
 "Currency",
 "Commodities"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns"
+],
 "also": []
 },
 {
@@ -2364,6 +3077,9 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2378,6 +3094,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2395,6 +3116,9 @@
 "Fed and global rates",
 "Currency"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2409,6 +3133,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2425,6 +3152,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2439,6 +3169,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"jump"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2455,6 +3190,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2471,6 +3209,9 @@
 "Energy"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2485,6 +3226,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns"
+],
 "also": []
 },
 {
@@ -2501,6 +3247,14 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"declines",
+"drops",
+"fall",
+"slide"
+],
 "also": []
 },
 {
@@ -2515,6 +3269,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2529,6 +3286,14 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [
+"rally"
+],
+"bias_neg": [
+"sell-off",
+"strike"
+],
 "also": []
 },
 {
@@ -2543,6 +3308,12 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"approved",
+"buyback"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2557,6 +3328,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2571,6 +3345,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2587,6 +3364,11 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"strong"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2603,6 +3385,9 @@
 "Bank"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2619,6 +3404,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2633,6 +3421,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fraud"
+],
 "also": []
 },
 {
@@ -2649,6 +3442,11 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fell"
+],
 "also": []
 },
 {
@@ -2665,6 +3463,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2684,6 +3485,15 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Negative",
+"bias_pos": [
+"strong"
+],
+"bias_neg": [
+"concerns",
+"fears",
+"weakness"
+],
 "also": []
 },
 {
@@ -2702,6 +3512,11 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"expands"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2716,6 +3531,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2733,6 +3551,15 @@
 "Rates and RBI",
 "Trade and geopolitics"
 ],
+"bias": "Positive",
+"bias_pos": [
+"gained",
+"jumps",
+"rebound"
+],
+"bias_neg": [
+"fell"
+],
 "also": []
 },
 {
@@ -2749,6 +3576,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2765,6 +3595,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2781,6 +3614,9 @@
 "themes": [
 "Fiscal and government"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2795,6 +3631,15 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [
+"downgrades",
+"fell",
+"sank"
+],
 "also": []
 },
 {
@@ -2809,6 +3654,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2825,6 +3673,9 @@
 "Bank"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2841,6 +3692,9 @@
 "Bank"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2858,6 +3712,13 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"decline",
+"drop",
+"weak"
+],
 "also": []
 },
 {
@@ -2872,6 +3733,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2888,6 +3752,9 @@
 "Auto"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2902,6 +3769,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2918,6 +3788,9 @@
 "Cement"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2932,6 +3805,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2946,6 +3822,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"surge"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2960,6 +3841,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2974,6 +3860,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -2994,6 +3883,15 @@
 "Fed and global rates",
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"gained",
+"rally",
+"rebounded"
+],
+"bias_neg": [
+"fall"
+],
 "also": []
 },
 {
@@ -3010,6 +3908,12 @@
 "Bank"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"crashes",
+"weak"
+],
 "also": []
 },
 {
@@ -3024,6 +3928,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3042,6 +3949,11 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"inflows"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3060,6 +3972,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3077,6 +3992,12 @@
 "Telecommunications"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gained",
+"gains"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3094,6 +4015,12 @@
 "Telecommunications"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"plunged",
+"tumbled"
+],
 "also": []
 },
 {
@@ -3108,6 +4035,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3124,6 +4054,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3143,6 +4076,13 @@
 "Currency",
 "Commodities"
 ],
+"bias": "Mixed",
+"bias_pos": [
+"optimism"
+],
+"bias_neg": [
+"losses"
+],
 "also": []
 },
 {
@@ -3157,6 +4097,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3173,6 +4116,13 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns",
+"declined",
+"stress"
+],
 "also": []
 },
 {
@@ -3187,6 +4137,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3205,6 +4158,9 @@
 "Fed and global rates",
 "Currency"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3221,6 +4177,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3239,6 +4198,13 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Mixed",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [
+"worries"
+],
 "also": []
 },
 {
@@ -3253,6 +4219,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3268,6 +4237,13 @@
 "sectors": [],
 "themes": [
 "Trade and geopolitics"
+],
+"bias": "Mixed",
+"bias_pos": [
+"improved"
+],
+"bias_neg": [
+"tariff"
 ],
 "also": []
 },
@@ -3285,6 +4261,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3301,6 +4280,9 @@
 "Consumer Durables"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3319,6 +4301,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3336,6 +4321,11 @@
 "Oil & Gas"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"worries"
+],
 "also": []
 },
 {
@@ -3350,6 +4340,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3366,6 +4359,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3382,6 +4378,11 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Positive",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3398,6 +4399,9 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3414,6 +4418,9 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3433,6 +4440,12 @@
 "Trade and geopolitics",
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"boost",
+"gain"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3452,6 +4465,15 @@
 "themes": [
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"easing",
+"improves",
+"inflows",
+"strong",
+"upbeat"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3470,6 +4492,9 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3484,6 +4509,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3503,6 +4531,9 @@
 "themes": [
 "Fiscal and government"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3518,6 +4549,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3533,6 +4567,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3548,6 +4585,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3565,6 +4605,11 @@
 "Energy"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"warns"
+],
 "also": []
 },
 {
@@ -3582,6 +4627,11 @@
 "themes": [
 "Fiscal and government"
 ],
+"bias": "Positive",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3597,6 +4647,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3612,6 +4665,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3627,6 +4683,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3642,6 +4701,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3659,6 +4721,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3676,6 +4741,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3691,6 +4759,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3706,6 +4779,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"weak"
+],
 "also": []
 },
 {
@@ -3723,6 +4801,9 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3740,6 +4821,12 @@
 "India Defence"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"rally"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3755,6 +4842,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3772,6 +4862,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3787,6 +4880,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3802,6 +4898,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"plunges"
+],
 "also": []
 },
 {
@@ -3820,6 +4921,11 @@
 "Metal"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"crashes"
+],
 "also": []
 },
 {
@@ -3834,6 +4940,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3851,6 +4960,9 @@
 "Cement"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3865,6 +4977,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3884,6 +4999,9 @@
 "Fiscal and government",
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3900,6 +5018,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3916,6 +5037,11 @@
 "IT"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns"
+],
 "also": []
 },
 {
@@ -3936,6 +5062,13 @@
 "Fed and global rates",
 "Commodities"
 ],
+"bias": "Mixed",
+"bias_pos": [
+"rally"
+],
+"bias_neg": [
+"halted"
+],
 "also": []
 },
 {
@@ -3950,6 +5083,15 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [
+"concerns",
+"loss",
+"plunge"
+],
 "also": []
 },
 {
@@ -3966,6 +5108,11 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Positive",
+"bias_pos": [
+"boosted"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -3986,6 +5133,9 @@
 "Consumer Durables"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4000,6 +5150,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4018,6 +5173,15 @@
 "themes": [
 "Currency",
 "Trade and geopolitics"
+],
+"bias": "Mixed",
+"bias_pos": [
+"inflows",
+"optimism"
+],
+"bias_neg": [
+"fall",
+"falls"
 ],
 "also": [
 "Economic Times, Markets"
@@ -4044,6 +5208,11 @@
 "Currency",
 "Commodities"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns"
+],
 "also": []
 },
 {
@@ -4060,6 +5229,13 @@
 "Metal"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fell",
+"losses",
+"selloff"
+],
 "also": []
 },
 {
@@ -4074,6 +5250,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4090,6 +5269,11 @@
 "Energy"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"dropped"
+],
 "also": []
 },
 {
@@ -4107,6 +5291,11 @@
 "Fed and global rates",
 "Commodities"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fell"
+],
 "also": []
 },
 {
@@ -4121,6 +5310,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4139,6 +5331,11 @@
 "Fed and global rates",
 "Commodities"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"slide"
+],
 "also": []
 },
 {
@@ -4155,6 +5352,13 @@
 "IT"
 ],
 "themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"strong"
+],
+"bias_neg": [
+"concerns"
+],
 "also": []
 },
 {
@@ -4169,6 +5373,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4183,6 +5390,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"weakness"
+],
 "also": []
 },
 {
@@ -4197,6 +5409,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4211,6 +5426,13 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns",
+"fell",
+"plunges"
+],
 "also": []
 },
 {
@@ -4229,6 +5451,15 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Negative",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [
+"concerns",
+"decline",
+"tumbled"
+],
 "also": []
 },
 {
@@ -4245,6 +5476,9 @@
 "themes": [
 "Fiscal and government"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4261,6 +5495,11 @@
 "Energy"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fine"
+],
 "also": []
 },
 {
@@ -4276,6 +5515,11 @@
 "sectors": [],
 "themes": [
 "Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariff"
 ],
 "also": []
 },
@@ -4294,6 +5538,9 @@
 "Capital Markets"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4308,6 +5555,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"expansion"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4326,6 +5578,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4345,6 +5600,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4364,6 +5622,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4383,6 +5644,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4402,6 +5666,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4420,6 +5687,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4438,6 +5708,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4452,6 +5725,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"delays"
+],
 "also": []
 },
 {
@@ -4466,6 +5744,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4480,6 +5761,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4494,6 +5778,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"delays"
+],
 "also": []
 },
 {
@@ -4514,6 +5803,11 @@
 "Trade and geopolitics",
 "Commodities"
 ],
+"bias": "Positive",
+"bias_pos": [
+"optimism"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4528,6 +5822,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4544,6 +5841,9 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4560,6 +5860,9 @@
 "Bank"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4574,6 +5877,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"improved"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4588,6 +5896,14 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"approval",
+"approved"
+],
+"bias_neg": [
+"concerns"
+],
 "also": []
 },
 {
@@ -4602,6 +5918,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4619,6 +5938,9 @@
 "Oil & Gas"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4635,6 +5957,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4649,6 +5974,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4665,6 +5993,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4682,6 +6013,9 @@
 "Rates and RBI",
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4697,6 +6031,11 @@
 "sectors": [],
 "themes": [
 "Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariff"
 ],
 "also": []
 },
@@ -4716,6 +6055,11 @@
 "themes": [
 "Fiscal and government"
 ],
+"bias": "Positive",
+"bias_pos": [
+"expand"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4732,6 +6076,12 @@
 "Oil & Gas"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns",
+"shortage"
+],
 "also": []
 },
 {
@@ -4748,6 +6098,9 @@
 "themes": [
 "Fiscal and government"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4763,6 +6116,11 @@
 "sectors": [],
 "themes": [
 "Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariffs"
 ],
 "also": []
 },
@@ -4782,6 +6140,11 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Positive",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4798,6 +6161,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4815,6 +6181,11 @@
 "Trade and geopolitics",
 "Growth data"
 ],
+"bias": "Positive",
+"bias_pos": [
+"expand"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4831,6 +6202,11 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariff"
+],
 "also": []
 },
 {
@@ -4845,6 +6221,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4859,6 +6238,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4874,6 +6256,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4890,6 +6275,11 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariffs"
+],
 "also": []
 },
 {
@@ -4905,6 +6295,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4919,6 +6312,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4940,6 +6336,12 @@
 "Fed and global rates",
 "Growth data"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"crash",
+"declines"
+],
 "also": []
 },
 {
@@ -4957,6 +6359,11 @@
 "Infrastructure"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"expand"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -4971,6 +6378,13 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [
+"delayed"
+],
 "also": []
 },
 {
@@ -4990,6 +6404,9 @@
 "Rates and RBI",
 "Currency"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5010,6 +6427,14 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Positive",
+"bias_pos": [
+"gain",
+"gains"
+],
+"bias_neg": [
+"tariffs"
+],
 "also": []
 },
 {
@@ -5026,6 +6451,9 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5040,6 +6468,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5054,6 +6485,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5068,6 +6502,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5082,6 +6519,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5098,6 +6538,11 @@
 "Energy"
 ],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5112,6 +6557,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"milestone"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5130,6 +6580,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5146,6 +6599,12 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariff",
+"tariffs"
+],
 "also": []
 },
 {
@@ -5160,6 +6619,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5175,6 +6637,11 @@
 "sectors": [],
 "themes": [
 "Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariffs"
 ],
 "also": []
 },
@@ -5195,6 +6662,11 @@
 "themes": [
 "Currency"
 ],
+"bias": "Positive",
+"bias_pos": [
+"expand"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5213,6 +6685,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5227,6 +6702,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5241,6 +6721,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5259,6 +6742,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5277,6 +6763,9 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5293,6 +6782,9 @@
 "Bank"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5307,6 +6799,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Positive",
+"bias_pos": [
+"expands"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5323,6 +6820,9 @@
 "India Defence"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5337,6 +6837,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5353,6 +6856,9 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5366,6 +6872,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5380,6 +6889,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5396,6 +6908,11 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariffs"
+],
 "also": []
 },
 {
@@ -5410,6 +6927,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5426,6 +6946,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5442,6 +6965,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5458,6 +6984,9 @@
 "IT"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5472,6 +7001,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5486,6 +7018,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5499,6 +7034,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5515,6 +7053,11 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Positive",
+"bias_pos": [
+"approval"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5528,6 +7071,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5545,6 +7091,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5561,6 +7110,9 @@
 "Media"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5580,6 +7132,11 @@
 "Trade and geopolitics",
 "Growth data"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"war"
+],
 "also": []
 },
 {
@@ -5593,6 +7150,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5606,6 +7166,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5619,6 +7182,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5634,6 +7200,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5647,6 +7216,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5661,6 +7233,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5680,6 +7255,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5693,6 +7271,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5706,6 +7287,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5720,6 +7304,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5734,6 +7321,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"shortage"
+],
 "also": []
 },
 {
@@ -5750,6 +7342,9 @@
 "Pharma"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5766,6 +7361,9 @@
 "themes": [
 "Currency"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5782,6 +7380,9 @@
 "themes": [
 "Currency"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5796,6 +7397,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5810,6 +7414,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5824,6 +7431,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5840,6 +7450,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5858,6 +7471,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5874,6 +7490,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5888,6 +7507,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5902,6 +7524,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5920,6 +7545,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5936,6 +7564,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5954,6 +7585,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5970,6 +7604,11 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Positive",
+"bias_pos": [
+"approval"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -5986,6 +7625,9 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6004,6 +7646,11 @@
 "themes": [
 "Fed and global rates"
 ],
+"bias": "Positive",
+"bias_pos": [
+"approval"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6018,6 +7665,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6036,6 +7686,12 @@
 "themes": [
 "Trade and geopolitics"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"crisis",
+"war"
+],
 "also": []
 },
 {
@@ -6050,6 +7706,12 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"delays",
+"disruption"
+],
 "also": []
 },
 {
@@ -6064,6 +7726,11 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"delay"
+],
 "also": []
 },
 {
@@ -6078,6 +7745,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6094,6 +7764,12 @@
 "Financial Services"
 ],
 "themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fell",
+"slump"
+],
 "also": []
 },
 {
@@ -6108,6 +7784,13 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [
+"decline"
+],
 "also": []
 },
 {
@@ -6124,6 +7807,13 @@
 "Financial Services"
 ],
 "themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [
+"falls"
+],
 "also": []
 },
 {
@@ -6140,6 +7830,11 @@
 "themes": [
 "Fiscal and government"
 ],
+"bias": "Positive",
+"bias_pos": [
+"surges"
+],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6154,6 +7849,13 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [
+"falls"
+],
 "also": []
 },
 {
@@ -6170,6 +7872,9 @@
 "FMCG"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6188,6 +7893,11 @@
 "themes": [
 "Growth data"
 ],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"decline"
+],
 "also": []
 },
 {
@@ -6204,6 +7914,9 @@
 "Oil & Gas"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6218,6 +7931,9 @@
 "first_seen": "2026-12-17 12:28",
 "sectors": [],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6235,6 +7951,9 @@
 "Telecommunications"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6251,6 +7970,9 @@
 "Auto"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6267,6 +7989,9 @@
 "Energy"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 },
 {
@@ -6283,6 +8008,9 @@
 "Realty"
 ],
 "themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
 "also": []
 }
 ]
