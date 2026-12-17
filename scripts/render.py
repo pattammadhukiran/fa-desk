@@ -351,8 +351,17 @@ def _ev_note(k):
 KIND3 = {"ingress": "Sign change", "station_retrograde": "Station", "station_direct": "Station", "new_moon": "Moon", "full_moon": "Moon",
          "solar_eclipse": "Eclipse", "lunar_eclipse": "Eclipse", "conjunction": "Conjunction", "square": "Aspect", "opposition": "Aspect"}
 if C3:
+    def _exp(x):
+        """v1.1: DaamDasha's call for a lore sector that morning, and the event's own push on its score."""
+        if not x: return '<span class="mut">no desk rule for this sector</span>'
+        pu = x["push"]; arrow = (f' <span class="up">&#9650;{pu:+.2f}</span>' if pu >= 0.05 else f' <span class="dn">&#9660;{pu:+.2f}</span>' if pu <= -0.05 else ' <span class="mut">event: no push</span>')
+        return chip(x["label"]) + f' <span class="mut">{x["score"]:+.2f}</span>' + arrow + (f' <span class="mut">({E(x["why"])})</span>' if x.get("why") else "")
+    def _expcell(e):
+        X_ = e.get("expect") or {}
+        return "".join(f'<div style="margin-bottom:4px"><b>{E(n)}</b> {_exp(X_.get(n))}</div>' for n in e["lore"]) + \
+            f'<div class="mut">DaamDasha call, {fd(e.get("expect_sky"))} 09:15 sky</div>'
     c3rows = [f'<tr class="t{e["tier"]}"><td>{fd(e["date"])}<br><span class="small">{e["ist"][11:]} IST</span></td><td>{E(e["text"])}<div class="small mut">{KIND3.get(e["kind"], "")}, tier {e["tier"]}</div></td>'
-              f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td class="small">{E(", ".join(e["lore"]))}<div class="mut">lore, untested</div></td>'
+              f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td class="small">{_expcell(e)}</td>'
               f'<td>{fd(e["first_session"])}<div class="small mut">{E(e["timing"])}</div></td><td class="small">{_ev_note(e.get("evidence"))}</td></tr>' for e in C3["events"]]
     hm = C3.get("holiday_years_missing") or []
     # v1.1: past events, last 3 months, with the NSE close-to-close move after each (blank until the sessions are in)
@@ -362,24 +371,32 @@ if C3:
         return f'<td>{f(m["d1"])}</td><td>{f(m["d5"])}</td>'
     def _secmv(e):
         f = lambda x: '<span class="mut">not yet</span>' if x is None else f'<span class="{"up" if x > 0 else "dn" if x < 0 else ""}">{x:+.2f}%</span>'
-        out = []
+        X_ = e.get("expect") or {}; out = []
         for n in e["lore"]:
-            m = (e.get("sector_move") or {}).get(n)
-            out.append(f'<div><b>{E(n)}</b> ' + (f'{f(m["d1"])} / {f(m["d5"])}' if m and m.get("d1") is not None else '<span class="mut">no NSE data yet</span>') + '</div>')
-        return "".join(out) + '<div class="mut">lore, untested; 1 / 5 sessions</div>'
+            m = (e.get("sector_move") or {}).get(n); x = X_.get(n)
+            mv = f'{f(m["d1"])} / {f(m["d5"])}' if m and m.get("d1") is not None else '<span class="mut">no NSE data yet</span>'
+            hv = ""
+            if x and x["label"] in ("Bullish", "Bearish"):
+                h = x.get("hit_d5")
+                hv = ' <span class="mut">5-session check: not yet</span>' if h is None else (f' <b class="up">&#10003; held</b> <span class="mut">({x["rel_d5"]:+.2f} vs Nifty 50)</span>' if h else f' <b class="dn">&#10007; failed</b> <span class="mut">({x["rel_d5"]:+.2f} vs Nifty 50)</span>')
+            elif x: hv = ' <span class="mut">not scored</span>'
+            out.append(f'<div style="margin-bottom:6px"><b>{E(n)}</b> {_exp(x)}<br>moved {mv}{hv}</div>')
+        return "".join(out) + f'<div class="mut">Call from the {fd(e.get("expect_sky"))} 09:15 sky; moves over 1 / 5 sessions from the {fd(e.get("measure_from"))} session</div>'
     H3 = C3.get("history", [])
+    _v = C3.get("validation") or {}
+    _valline = (f'<b>So far: {_v["hits_d5"]} of {_v["scored_d5"]} Bullish or Bearish calls on linked sectors held over 5 sessions ({100 * _v["hits_d5"] / _v["scored_d5"]:.0f}%; a coin flip is 50%).</b> ' if _v.get("scored_d5") else "")
     hrows = [f'<tr class="t{e["tier"]}"><td>{fd(e["date"])}<br><span class="small">{e["ist"][11:]} IST</span></td><td>{E(e["text"])}<div class="small mut">{KIND3.get(e["kind"], "")}, tier {e["tier"]}</div></td>'
              f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td class="small">{_secmv(e)}</td><td>{fd(e["first_session"])}<div class="small mut">{E(e["timing"])}</div></td>'
              + _mv(e.get("move", {}).get("nifty_50")) + _mv(e.get("move", {}).get("nifty_bank")) + '</tr>' for e in H3]
     hist3 = ((f'<p class="mut small">{len(H3)} events from {fd(C3.get("history_from"))} up to {E(C3.get("asof", ""))} IST, newest first, kept for later study. '
-              'Each traditional sector shows its own index move over 1 and 5 sessions, so you can see whether the lore held. The move is the index close-to-close change from the close before the first NSE session after the event: 1 session is that session, 5 sessions runs to the fifth. '
+              f'{_valline}Each sector shows DaamDasha&#39;s expected call, its own index move over 1 and 5 sessions, and whether the call held: Bullish holds if the sector beat Nifty 50 over 5 sessions, Bearish if it lagged (the journal&#39;s rule); Neutral and Stay away are not scored. The move is the index close-to-close change from the close before the first session whose 09:15 sky holds the event (for an event during market hours, the next session): 1 session is that session, 5 sessions runs to the fifth. '
               'Closes are NSE end-of-day index values. "Not yet" means those sessions have not happened. One event says little; use these with the backtest above, not alone.</p>'
               + '<details><summary><b>Show the past 3 months</b></summary>'
-              + table(["IST", "Event", "Position", "Traditional sector links, move after", "First NSE session", "Nifty 50, 1 session", "Nifty 50, 5 sessions", "Bank Nifty, 1 session", "Bank Nifty, 5 sessions"], hrows, "stack") + '</details>')
+              + table(["IST", "Event", "Position", "Sector links: expected and actual", "First NSE session", "Nifty 50, 1 session", "Nifty 50, 5 sessions", "Bank Nifty, 1 session", "Bank Nifty, 5 sessions"], hrows, "stack") + '</details>')
              if H3 else '<p class="mut">Fills from the next refresh.</p>')
-    cal3 = (f'<p class="mut small">{len(C3["events"])} events from {E(C3.get("asof") or C3["from"])} IST for {C3["days"]} days. Rebuilt on every daily run and every Saturday morning, so it always runs 3 months ahead. {E(C3["settings"])}. Positions are sidereal. Tier is traditional emphasis, not measured impact: tier 1 is eclipses, stations of Mars and slower planets, slow-planet sign changes and node conjunctions with the Sun, Mars, Jupiter or Saturn. A station is a window of days, not a minute. Sector links are traditional lore and untested. The last column is the planetary event backtest (Nifty 50, Dec 2021 to Dec 2026).'
+    cal3 = (f'<p class="mut small">{len(C3["events"])} events from {E(C3.get("asof") or C3["from"])} IST for {C3["days"]} days. Rebuilt on every daily run and every Saturday morning, so it always runs 3 months ahead. {E(C3["settings"])}. Positions are sidereal. Tier is traditional emphasis, not measured impact: tier 1 is eclipses, stations of Mars and slower planets, slow-planet sign changes and node conjunctions with the Sun, Mars, Jupiter or Saturn. A station is a window of days, not a minute. Sector links are traditional lore: the lore names the sectors but gives no direction. The expected call beside each is DaamDasha&#39;s own rule (unchanged v0.1 scoring) for that sector on the first 09:15 IST sky after the event, with the push this event alone gives its score (&#9650; up, &#9660; down). Untested until the journal supports it. The last column is the planetary event backtest (Nifty 50, Dec 2021 to Dec 2026).'
             + (f' First NSE session uses weekends only for {", ".join(hm)}: NSE has not published that holiday list yet.' if hm else '') + '</p>'
-            + table(["IST", "Event", "Position", "Traditional sector links", "First NSE session", "Backtest"], c3rows, "stack"))
+            + table(["IST", "Event", "Position", "Sector links: DaamDasha's expected call", "First NSE session", "Backtest"], c3rows, "stack"))
     EVB = C3["evidence"]; bl = EVB["baseline"]
     def _c(x): return f'{x[0]:+.2f}% <span class="mut">(p {x[1]})</span>'
     bt_rows = [f'<tr><td>{E(r["label"])}</td><td>{r["n"]}</td><td>{_c(r["d1"])}</td><td>{_c(r["d5"])}</td><td>{_c(r["d20"])}</td></tr>' for r in EVB["nifty50"].values()]

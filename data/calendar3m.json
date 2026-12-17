@@ -27,7 +27,43 @@
 "timing": "before open",
 "evidence": null,
 "sign_from": "Scorpio",
-"sign_to": "Sagittarius"
+"sign_to": "Sagittarius",
+"expect": {
+"IT": {
+"label": "Bearish",
+"score": -0.9,
+"push": 0.15,
+"why": ""
+},
+"Media": {
+"label": "Stay away",
+"score": 0.0,
+"push": 0.1,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": -0.02,
+"push": 0.08,
+"why": ""
+},
+"Bank": {
+"label": "Bullish",
+"score": 0.75,
+"push": 0.0,
+"why": ""
+},
+"PSU Bank": {
+"label": "Neutral",
+"score": 0.3,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2026-12-22",
+"movers": [
+"Mercury"
+]
 },
 {
 "ist": "2026-12-24 06:58",
@@ -47,7 +83,35 @@
 ],
 "first_session": "2026-12-24",
 "timing": "before open",
-"evidence": "full_moon"
+"evidence": "full_moon",
+"expect": {
+"FMCG": {
+"label": "Neutral",
+"score": 0.52,
+"push": 0.0,
+"why": ""
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.17,
+"push": 0.0,
+"why": ""
+},
+"IT": {
+"label": "Bearish",
+"score": -0.9,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Stay away",
+"score": 0.0,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2026-12-24",
+"movers": []
 },
 {
 "ist": "2027-01-01 22:37",
@@ -69,7 +133,50 @@
 ],
 "first_session": "2027-01-04",
 "timing": "after close",
-"evidence": null
+"evidence": null,
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": 0.35,
+"push": 0.0,
+"why": ""
+},
+"CPSE": {
+"label": "Neutral",
+"score": 0.35,
+"push": 0.0,
+"why": ""
+},
+"Energy": {
+"label": "Neutral",
+"score": 0.55,
+"push": 0.0,
+"why": ""
+},
+"IT": {
+"label": "Bearish",
+"score": -0.9,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Bearish",
+"score": -0.7,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.37,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-01-02",
+"movers": [
+"Sun",
+"Mercury"
+]
 },
 {
 "ist": "2027-01-01 23:22",
@@ -92,7 +199,43 @@
 "timing": "after close",
 "evidence": null,
 "sign_from": "Libra",
-"sign_to": "Scorpio"
+"sign_to": "Scorpio",
+"expect": {
+"Auto": {
+"label": "Neutral",
+"score": 0.2,
+"push": -0.88,
+"why": ""
+},
+"Consumer Durables": {
+"label": "Neutral",
+"score": -0.45,
+"push": -1.05,
+"why": ""
+},
+"FMCG": {
+"label": "Neutral",
+"score": -0.38,
+"push": -0.52,
+"why": ""
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.17,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.37,
+"push": -0.35,
+"why": ""
+}
+},
+"expect_sky": "2027-01-02",
+"movers": [
+"Venus"
+]
 },
 {
 "ist": "2027-01-08 01:54",
@@ -112,7 +255,35 @@
 ],
 "first_session": "2027-01-08",
 "timing": "before open",
-"evidence": "new_moon"
+"evidence": "new_moon",
+"expect": {
+"FMCG": {
+"label": "Bearish",
+"score": -1.12,
+"push": 0.0,
+"why": ""
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.17,
+"push": 0.0,
+"why": ""
+},
+"Bank": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"PSU Bank": {
+"label": "Neutral",
+"score": 0.3,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-01-08",
+"movers": []
 },
 {
 "ist": "2027-01-10 00:37",
@@ -135,7 +306,43 @@
 "timing": "weekend",
 "evidence": null,
 "sign_from": "Sagittarius",
-"sign_to": "Capricorn"
+"sign_to": "Capricorn",
+"expect": {
+"IT": {
+"label": "Bearish",
+"score": -0.9,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Bearish",
+"score": -0.7,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.37,
+"push": 0.0,
+"why": ""
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.5,
+"push": 0.0,
+"why": ""
+},
+"Metal": {
+"label": "Bullish",
+"score": 0.7,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-01-10",
+"movers": [
+"Mercury"
+]
 },
 {
 "ist": "2027-01-10 18:29",
@@ -155,7 +362,37 @@
 ],
 "first_session": "2027-01-11",
 "timing": "weekend",
-"evidence": "venus_mars_rx"
+"evidence": "venus_mars_rx",
+"expect": {
+"Metal": {
+"label": "Neutral",
+"score": 0.45,
+"push": -0.25,
+"why": ""
+},
+"Realty": {
+"label": "Neutral",
+"score": 0.25,
+"push": -0.25,
+"why": ""
+},
+"India Defence": {
+"label": "Neutral",
+"score": 0.55,
+"push": -0.3,
+"why": ""
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.25,
+"push": -0.25,
+"why": ""
+}
+},
+"expect_sky": "2027-01-11",
+"movers": [
+"Mars"
+]
 },
 {
 "ist": "2027-01-14 21:10",
@@ -178,7 +415,43 @@
 "timing": "after close",
 "evidence": "sankranti",
 "sign_from": "Sagittarius",
-"sign_to": "Capricorn"
+"sign_to": "Capricorn",
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": -0.55,
+"push": -0.9,
+"why": ""
+},
+"CPSE": {
+"label": "Neutral",
+"score": -0.55,
+"push": -0.9,
+"why": ""
+},
+"Energy": {
+"label": "Neutral",
+"score": -0.3,
+"push": -0.75,
+"why": ""
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": ""
+},
+"Metal": {
+"label": "Neutral",
+"score": 0.15,
+"push": -0.3,
+"why": ""
+}
+},
+"expect_sky": "2027-01-15",
+"movers": [
+"Sun"
+]
 },
 {
 "ist": "2027-01-16 08:18",
@@ -199,7 +472,43 @@
 ],
 "first_session": "2027-01-18",
 "timing": "weekend",
-"evidence": null
+"evidence": null,
+"expect": {
+"IT": {
+"label": "Bearish",
+"score": -0.9,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Bearish",
+"score": -0.7,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.37,
+"push": 0.0,
+"why": ""
+},
+"Bank": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"Metal": {
+"label": "Neutral",
+"score": 0.15,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-01-16",
+"movers": [
+"Mercury"
+]
 },
 {
 "ist": "2027-01-22 17:47",
@@ -218,7 +527,29 @@
 ],
 "first_session": "2027-01-25",
 "timing": "after close",
-"evidence": "full_moon"
+"evidence": "full_moon",
+"expect": {
+"FMCG": {
+"label": "Neutral",
+"score": -0.15,
+"push": 0.0,
+"why": ""
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.08,
+"push": 0.0,
+"why": ""
+},
+"Realty": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-01-23",
+"movers": []
 },
 {
 "ist": "2027-01-25 01:31",
@@ -241,7 +572,43 @@
 "timing": "before open",
 "evidence": "slow_ingress",
 "sign_from": "Leo",
-"sign_to": "Cancer"
+"sign_to": "Cancer",
+"expect": {
+"Bank": {
+"label": "Stay away",
+"score": 0.55,
+"push": 0.5,
+"why": ""
+},
+"PSU Bank": {
+"label": "Stay away",
+"score": 0.35,
+"push": 0.5,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": 0.35,
+"push": 0.5,
+"why": ""
+},
+"FMCG": {
+"label": "Neutral",
+"score": 0.02,
+"push": 0.0,
+"why": ""
+},
+"Realty": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-01-25",
+"movers": [
+"Jupiter"
+]
 },
 {
 "ist": "2027-01-25 13:31",
@@ -263,7 +630,49 @@
 ],
 "first_session": "2027-01-25",
 "timing": "during session",
-"evidence": null
+"evidence": null,
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": -0.05,
+"push": 0.0,
+"why": ""
+},
+"CPSE": {
+"label": "Neutral",
+"score": -0.05,
+"push": 0.0,
+"why": ""
+},
+"Energy": {
+"label": "Neutral",
+"score": 0.0,
+"push": 0.0,
+"why": ""
+},
+"Bank": {
+"label": "Stay away",
+"score": 0.55,
+"push": 0.0,
+"why": ""
+},
+"Metal": {
+"label": "Neutral",
+"score": 0.15,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": 0.35,
+"push": -0.45,
+"why": ""
+}
+},
+"expect_sky": "2027-01-26",
+"movers": [
+"Sun"
+]
 },
 {
 "ist": "2027-01-26 09:21",
@@ -283,7 +692,38 @@
 ],
 "first_session": "2027-01-26",
 "timing": "during session",
-"evidence": null
+"evidence": null,
+"expect": {
+"IT": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Neutral",
+"score": 0.1,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": 0.35,
+"push": 0.0,
+"why": ""
+},
+"Pharma": {
+"label": "Neutral",
+"score": 0.5,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-01-27",
+"movers": [
+"Mercury",
+"Rahu"
+]
 },
 {
 "ist": "2027-01-28 03:34",
@@ -305,7 +745,37 @@
 "timing": "before open",
 "evidence": null,
 "sign_from": "Capricorn",
-"sign_to": "Aquarius"
+"sign_to": "Aquarius",
+"expect": {
+"IT": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Neutral",
+"score": 0.1,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Neutral",
+"score": 0.35,
+"push": 0.0,
+"why": ""
+},
+"PSE": {
+"label": "Neutral",
+"score": -0.05,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-01-28",
+"movers": [
+"Mercury"
+]
 },
 {
 "ist": "2027-01-29 18:41",
@@ -328,7 +798,43 @@
 "timing": "after close",
 "evidence": null,
 "sign_from": "Scorpio",
-"sign_to": "Sagittarius"
+"sign_to": "Sagittarius",
+"expect": {
+"Auto": {
+"label": "Neutral",
+"score": -0.12,
+"push": -0.38,
+"why": ""
+},
+"Consumer Durables": {
+"label": "Neutral",
+"score": -0.35,
+"push": -0.45,
+"why": ""
+},
+"FMCG": {
+"label": "Neutral",
+"score": -0.2,
+"push": -0.23,
+"why": ""
+},
+"Bank": {
+"label": "Stay away",
+"score": 0.25,
+"push": -0.3,
+"why": ""
+},
+"PSU Bank": {
+"label": "Stay away",
+"score": 0.35,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-01-30",
+"movers": [
+"Venus"
+]
 },
 {
 "ist": "2027-02-06 21:26",
@@ -348,7 +854,35 @@
 ],
 "first_session": "2027-02-08",
 "timing": "weekend",
-"evidence": "new_moon"
+"evidence": "new_moon",
+"expect": {
+"FMCG": {
+"label": "Bearish",
+"score": -1.07,
+"push": 0.0,
+"why": ""
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.38,
+"push": 0.0,
+"why": ""
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": ""
+},
+"Metal": {
+"label": "Neutral",
+"score": 0.0,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-07",
+"movers": []
 },
 {
 "ist": "2027-02-06 21:29",
@@ -373,7 +907,56 @@
 "timing": "weekend",
 "evidence": "solar_eclipse",
 "eclipse_type": "annular",
-"visible_india": false
+"visible_india": false,
+"expect": {
+"PSE": {
+"label": "Stay away",
+"score": -0.5,
+"push": 0.0,
+"why": "eclipse within 8 deg of Sun"
+},
+"CPSE": {
+"label": "Stay away",
+"score": -0.5,
+"push": 0.0,
+"why": "eclipse within 8 deg of Sun"
+},
+"Energy": {
+"label": "Stay away",
+"score": -0.38,
+"push": 0.0,
+"why": "eclipse within 8 deg of Sun"
+},
+"IT": {
+"label": "Stay away",
+"score": 0.05,
+"push": 0.0,
+"why": "eclipse within 8 deg of Rahu"
+},
+"Pharma": {
+"label": "Stay away",
+"score": -0.33,
+"push": 0.0,
+"why": "eclipse within 8 deg of Ketu"
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": ""
+},
+"Metal": {
+"label": "Neutral",
+"score": 0.0,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-07",
+"movers": [
+"Sun",
+"Rahu"
+]
 },
 {
 "ist": "2027-02-08 17:59",
@@ -391,7 +974,23 @@
 ],
 "first_session": "2027-02-09",
 "timing": "after close",
-"evidence": null
+"evidence": null,
+"expect": {
+"IT": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"India Defence": {
+"label": "Neutral",
+"score": -0.0,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-09",
+"movers": []
 },
 {
 "ist": "2027-02-09 23:06",
@@ -410,7 +1009,31 @@
 ],
 "first_session": "2027-02-10",
 "timing": "after close",
-"evidence": "mercury_rx"
+"evidence": "mercury_rx",
+"expect": {
+"IT": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Neutral",
+"score": -0.2,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Neutral",
+"score": 0.2,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-10",
+"movers": [
+"Mercury"
+]
 },
 {
 "ist": "2027-02-09 23:10",
@@ -431,7 +1054,44 @@
 ],
 "first_session": "2027-02-10",
 "timing": "after close",
-"evidence": null
+"evidence": null,
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": -0.5,
+"push": 0.0,
+"why": ""
+},
+"CPSE": {
+"label": "Neutral",
+"score": -0.5,
+"push": 0.0,
+"why": ""
+},
+"Energy": {
+"label": "Neutral",
+"score": -0.38,
+"push": 0.0,
+"why": ""
+},
+"IT": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"Pharma": {
+"label": "Neutral",
+"score": 0.28,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-10",
+"movers": [
+"Sun",
+"Rahu"
+]
 },
 {
 "ist": "2027-02-13 10:09",
@@ -453,7 +1113,37 @@
 "timing": "weekend",
 "evidence": "sankranti",
 "sign_from": "Capricorn",
-"sign_to": "Aquarius"
+"sign_to": "Aquarius",
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": -0.5,
+"push": 0.0,
+"why": ""
+},
+"CPSE": {
+"label": "Neutral",
+"score": -0.5,
+"push": 0.0,
+"why": ""
+},
+"Energy": {
+"label": "Neutral",
+"score": -0.38,
+"push": 0.0,
+"why": ""
+},
+"IT": {
+"label": "Bearish",
+"score": -0.85,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-14",
+"movers": [
+"Sun"
+]
 },
 {
 "ist": "2027-02-17 12:03",
@@ -474,7 +1164,43 @@
 ],
 "first_session": "2027-02-17",
 "timing": "during session",
-"evidence": null
+"evidence": null,
+"expect": {
+"Metal": {
+"label": "Neutral",
+"score": 0.0,
+"push": 0.0,
+"why": ""
+},
+"Realty": {
+"label": "Neutral",
+"score": 0.03,
+"push": 0.0,
+"why": ""
+},
+"India Defence": {
+"label": "Neutral",
+"score": -0.0,
+"push": 0.0,
+"why": ""
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": ""
+},
+"IT": {
+"label": "Bearish",
+"score": -0.85,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-18",
+"movers": [
+"Mars"
+]
 },
 {
 "ist": "2027-02-18 22:09",
@@ -496,7 +1222,50 @@
 ],
 "first_session": "2027-02-19",
 "timing": "after close",
-"evidence": null
+"evidence": null,
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": -0.5,
+"push": 0.0,
+"why": ""
+},
+"CPSE": {
+"label": "Neutral",
+"score": -0.5,
+"push": 0.0,
+"why": ""
+},
+"Energy": {
+"label": "Neutral",
+"score": -0.38,
+"push": 0.0,
+"why": ""
+},
+"IT": {
+"label": "Bearish",
+"score": -0.85,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Bearish",
+"score": -0.8,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": -0.25,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-19",
+"movers": [
+"Sun",
+"Mercury"
+]
 },
 {
 "ist": "2027-02-21 04:42",
@@ -520,7 +1289,49 @@
 "timing": "weekend",
 "evidence": "lunar_eclipse",
 "eclipse_type": "penumbral",
-"visible_india": true
+"visible_india": true,
+"expect": {
+"FMCG": {
+"label": "Stay away",
+"score": -0.5,
+"push": 0.0,
+"why": "eclipse within 8 deg of Moon"
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.38,
+"push": 0.0,
+"why": ""
+},
+"Pharma": {
+"label": "Neutral",
+"score": 0.2,
+"push": 0.0,
+"why": ""
+},
+"Healthcare": {
+"label": "Stay away",
+"score": 0.2,
+"push": 0.0,
+"why": "eclipse within 8 deg of Sun"
+},
+"IT": {
+"label": "Stay away",
+"score": -0.85,
+"push": 0.0,
+"why": "eclipse within 8 deg of Mercury"
+},
+"PSE": {
+"label": "Stay away",
+"score": -0.5,
+"push": 0.0,
+"why": "eclipse within 8 deg of Sun"
+}
+},
+"expect_sky": "2027-02-21",
+"movers": [
+"Ketu"
+]
 },
 {
 "ist": "2027-02-21 04:53",
@@ -539,7 +1350,29 @@
 ],
 "first_session": "2027-02-22",
 "timing": "weekend",
-"evidence": "full_moon"
+"evidence": "full_moon",
+"expect": {
+"FMCG": {
+"label": "Neutral",
+"score": -0.5,
+"push": 0.0,
+"why": ""
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.38,
+"push": 0.0,
+"why": ""
+},
+"PSE": {
+"label": "Neutral",
+"score": -0.5,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-21",
+"movers": []
 },
 {
 "ist": "2027-02-24 04:40",
@@ -562,7 +1395,43 @@
 "timing": "before open",
 "evidence": null,
 "sign_from": "Aquarius",
-"sign_to": "Capricorn"
+"sign_to": "Capricorn",
+"expect": {
+"IT": {
+"label": "Bearish",
+"score": -0.85,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Bearish",
+"score": -0.8,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": -0.25,
+"push": 0.0,
+"why": ""
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": ""
+},
+"Metal": {
+"label": "Neutral",
+"score": 0.0,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-24",
+"movers": [
+"Mercury"
+]
 },
 {
 "ist": "2027-02-24 15:16",
@@ -585,7 +1454,43 @@
 "timing": "during session",
 "evidence": null,
 "sign_from": "Sagittarius",
-"sign_to": "Capricorn"
+"sign_to": "Capricorn",
+"expect": {
+"Auto": {
+"label": "Bullish",
+"score": 0.75,
+"push": 0.88,
+"why": ""
+},
+"Consumer Durables": {
+"label": "Bullish",
+"score": 0.7,
+"push": 1.05,
+"why": ""
+},
+"FMCG": {
+"label": "Neutral",
+"score": 0.33,
+"push": 0.52,
+"why": ""
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": ""
+},
+"Metal": {
+"label": "Neutral",
+"score": 0.0,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-02-25",
+"movers": [
+"Venus"
+]
 },
 {
 "ist": "2027-03-01 16:34",
@@ -607,7 +1512,50 @@
 ],
 "first_session": "2027-03-02",
 "timing": "after close",
-"evidence": null
+"evidence": null,
+"expect": {
+"Bank": {
+"label": "Bullish",
+"score": 0.95,
+"push": 0.0,
+"why": ""
+},
+"PSU Bank": {
+"label": "Stay away",
+"score": 0.12,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": 0.55,
+"push": 0.0,
+"why": ""
+},
+"Pharma": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"Healthcare": {
+"label": "Neutral",
+"score": 0.2,
+"push": 0.0,
+"why": ""
+},
+"IT": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-02",
+"movers": [
+"Jupiter",
+"Ketu"
+]
 },
 {
 "ist": "2027-03-03 18:02",
@@ -626,7 +1574,31 @@
 ],
 "first_session": "2027-03-04",
 "timing": "after close",
-"evidence": "mercury_d"
+"evidence": "mercury_d",
+"expect": {
+"IT": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"Media": {
+"label": "Neutral",
+"score": 0.5,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": 0.55,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-04",
+"movers": [
+"Mercury"
+]
 },
 {
 "ist": "2027-03-06 19:17",
@@ -648,7 +1620,49 @@
 ],
 "first_session": "2027-03-08",
 "timing": "weekend",
-"evidence": null
+"evidence": null,
+"expect": {
+"Auto": {
+"label": "Bullish",
+"score": 0.75,
+"push": 0.0,
+"why": ""
+},
+"Consumer Durables": {
+"label": "Bullish",
+"score": 0.65,
+"push": 0.0,
+"why": ""
+},
+"FMCG": {
+"label": "Neutral",
+"score": 0.2,
+"push": 0.0,
+"why": ""
+},
+"Bank": {
+"label": "Bullish",
+"score": 0.95,
+"push": 0.0,
+"why": ""
+},
+"Metal": {
+"label": "Neutral",
+"score": 0.0,
+"push": 0.0,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": 0.55,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-07",
+"movers": [
+"Venus"
+]
 },
 {
 "ist": "2027-03-08 14:59",
@@ -668,7 +1682,35 @@
 ],
 "first_session": "2027-03-08",
 "timing": "during session",
-"evidence": "new_moon"
+"evidence": "new_moon",
+"expect": {
+"FMCG": {
+"label": "Neutral",
+"score": -0.53,
+"push": 0.0,
+"why": ""
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.38,
+"push": 0.0,
+"why": ""
+},
+"IT": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.0,
+"why": ""
+},
+"PSE": {
+"label": "Neutral",
+"score": -0.5,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-09",
+"movers": []
 },
 {
 "ist": "2027-03-10 00:13",
@@ -691,7 +1733,43 @@
 "timing": "before open",
 "evidence": "mars_ingress",
 "sign_from": "Leo",
-"sign_to": "Cancer"
+"sign_to": "Cancer",
+"expect": {
+"Metal": {
+"label": "Bearish",
+"score": -1.43,
+"push": -1.43,
+"why": ""
+},
+"Realty": {
+"label": "Bearish",
+"score": -1.2,
+"push": -1.52,
+"why": ""
+},
+"India Defence": {
+"label": "Bearish",
+"score": -1.75,
+"push": -1.75,
+"why": ""
+},
+"Infrastructure": {
+"label": "Bearish",
+"score": -1.12,
+"push": -1.38,
+"why": ""
+},
+"FMCG": {
+"label": "Neutral",
+"score": -0.15,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-10",
+"movers": [
+"Mars"
+]
 },
 {
 "ist": "2027-03-12 05:07",
@@ -713,7 +1791,37 @@
 "timing": "before open",
 "evidence": null,
 "sign_from": "Capricorn",
-"sign_to": "Aquarius"
+"sign_to": "Aquarius",
+"expect": {
+"IT": {
+"label": "Neutral",
+"score": -0.05,
+"push": 0.15,
+"why": ""
+},
+"Media": {
+"label": "Neutral",
+"score": 0.05,
+"push": 0.1,
+"why": ""
+},
+"Financial Services": {
+"label": "Stay away",
+"score": -0.02,
+"push": 0.07,
+"why": ""
+},
+"PSE": {
+"label": "Neutral",
+"score": -0.4,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-12",
+"movers": [
+"Mercury"
+]
 },
 {
 "ist": "2027-03-15 07:00",
@@ -736,7 +1844,43 @@
 "timing": "before open",
 "evidence": "sankranti",
 "sign_from": "Aquarius",
-"sign_to": "Pisces"
+"sign_to": "Pisces",
+"expect": {
+"PSE": {
+"label": "Bullish",
+"score": 0.95,
+"push": 1.35,
+"why": ""
+},
+"CPSE": {
+"label": "Bullish",
+"score": 0.95,
+"push": 1.35,
+"why": ""
+},
+"Energy": {
+"label": "Neutral",
+"score": 0.22,
+"push": 1.12,
+"why": ""
+},
+"Pharma": {
+"label": "Bullish",
+"score": 1.32,
+"push": 0.68,
+"why": ""
+},
+"Oil & Gas": {
+"label": "Neutral",
+"score": -0.52,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-15",
+"movers": [
+"Sun"
+]
 },
 {
 "ist": "2027-03-17 07:27",
@@ -757,7 +1901,44 @@
 ],
 "first_session": "2027-03-17",
 "timing": "before open",
-"evidence": null
+"evidence": null,
+"expect": {
+"Auto": {
+"label": "Bearish",
+"score": -0.6,
+"push": 0.0,
+"why": ""
+},
+"Consumer Durables": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": ""
+},
+"FMCG": {
+"label": "Neutral",
+"score": 0.4,
+"push": 0.0,
+"why": ""
+},
+"IT": {
+"label": "Neutral",
+"score": -0.05,
+"push": 0.0,
+"why": ""
+},
+"Pharma": {
+"label": "Bullish",
+"score": 1.1,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-17",
+"movers": [
+"Venus",
+"Rahu"
+]
 }
 ],
 "evidence": {
@@ -1015,7 +2196,11 @@
 "waxing_moon": "Waxing moon: -0.08% a day, p 0.10. No edge."
 }
 },
-"asof": "2026-12-17 12:01",
+"validation": {
+"scored_d5": 71,
+"hits_d5": 39
+},
+"asof": "2026-12-17 12:07",
 "history_from": "2026-09-16",
 "history": [
 {
@@ -1040,42 +2225,89 @@
 "evidence": "sankranti",
 "sign_from": "Scorpio",
 "sign_to": "Sagittarius",
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": 0.35,
+"push": 0.15,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"CPSE": {
+"label": "Neutral",
+"score": 0.35,
+"push": 0.15,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Energy": {
+"label": "Neutral",
+"score": 0.55,
+"push": 0.13,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Bank": {
+"label": "Bullish",
+"score": 0.75,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"PSU Bank": {
+"label": "Neutral",
+"score": 0.3,
+"push": 0.07,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-12-17",
+"movers": [
+"Sun"
+],
+"measure_from": "2026-12-17",
 "move": {
 "nifty_50": {
-"session": "2026-12-16",
-"d1": -0.9,
+"session": null,
+"d1": null,
 "d5": null
 },
 "nifty_bank": {
-"session": "2026-12-16",
-"d1": -1.3,
+"session": null,
+"d1": null,
 "d5": null
 }
 },
 "sector_move": {
 "PSE": {
-"session": "2026-12-16",
-"d1": -0.47,
+"session": null,
+"d1": null,
 "d5": null
 },
 "CPSE": {
-"session": "2026-12-16",
-"d1": -0.59,
+"session": null,
+"d1": null,
 "d5": null
 },
 "Energy": {
-"session": "2026-12-16",
-"d1": -0.49,
+"session": null,
+"d1": null,
 "d5": null
 },
 "Bank": {
-"session": "2026-12-16",
-"d1": -1.3,
+"session": null,
+"d1": null,
 "d5": null
 },
 "PSU Bank": {
-"session": "2026-12-16",
-"d1": -3.75,
+"session": null,
+"d1": null,
 "d5": null
 }
 }
@@ -1098,6 +2330,37 @@
 "first_session": "2026-12-14",
 "timing": "weekend",
 "evidence": "jup_sat_rx",
+"expect": {
+"Bank": {
+"label": "Neutral",
+"score": 0.3,
+"push": -0.3,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"PSU Bank": {
+"label": "Neutral",
+"score": -0.15,
+"push": -0.25,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.47,
+"push": -0.25,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-12-13",
+"movers": [
+"Jupiter"
+],
+"measure_from": "2026-12-14",
 "move": {
 "nifty_50": {
 "session": "2026-12-14",
@@ -1145,6 +2408,27 @@
 "first_session": "2026-12-14",
 "timing": "weekend",
 "evidence": null,
+"expect": {
+"Oil & Gas": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Pharma": {
+"label": "Neutral",
+"score": 0.45,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-12-13",
+"movers": [],
+"measure_from": "2026-12-14",
 "move": {
 "nifty_50": {
 "session": "2026-12-14",
@@ -1189,6 +2473,46 @@
 "first_session": "2026-12-11",
 "timing": "before open",
 "evidence": null,
+"expect": {
+"Oil & Gas": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.25,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.5,
+"push": 0.25,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Metal": {
+"label": "Bullish",
+"score": 0.65,
+"push": 0.15,
+"why": "",
+"rel_d1": -1.66,
+"hit_d1": false,
+"hit_d5": null
+},
+"Commodities": {
+"label": "Neutral",
+"score": 0.5,
+"push": 0.2,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-12-11",
+"movers": [
+"Saturn"
+],
+"measure_from": "2026-12-11",
 "move": {
 "nifty_50": {
 "session": "2026-12-11",
@@ -1242,6 +2566,37 @@
 "first_session": "2026-12-09",
 "timing": "before open",
 "evidence": "new_moon",
+"expect": {
+"FMCG": {
+"label": "Bearish",
+"score": -1.78,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.94,
+"hit_d1": true,
+"rel_d5": -2.08,
+"hit_d5": true
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.03,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.22,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-12-09",
+"movers": [],
+"measure_from": "2026-12-09",
 "move": {
 "nifty_50": {
 "session": "2026-12-09",
@@ -1294,6 +2649,55 @@
 "evidence": "slow_ingress",
 "sign_from": "Leo",
 "sign_to": "Cancer",
+"expect": {
+"Pharma": {
+"label": "Neutral",
+"score": 0.45,
+"push": -0.2,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Healthcare": {
+"label": "Neutral",
+"score": 0.42,
+"push": 0.07,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"IT": {
+"label": "Neutral",
+"score": -0.15,
+"push": -0.7,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"FMCG": {
+"label": "Neutral",
+"score": 0.4,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Realty": {
+"label": "Bullish",
+"score": 0.92,
+"push": 0.38,
+"why": "",
+"rel_d1": -2.95,
+"hit_d1": false,
+"rel_d5": -1.74,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-12-06",
+"movers": [
+"Ketu"
+],
+"measure_from": "2026-12-07",
 "move": {
 "nifty_50": {
 "session": "2026-12-07",
@@ -1355,6 +2759,45 @@
 "evidence": "slow_ingress",
 "sign_from": "Aquarius",
 "sign_to": "Capricorn",
+"expect": {
+"IT": {
+"label": "Neutral",
+"score": -0.15,
+"push": -0.7,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Pharma": {
+"label": "Neutral",
+"score": 0.45,
+"push": -0.2,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.38,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Metal": {
+"label": "Neutral",
+"score": 0.5,
+"push": 0.38,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-12-06",
+"movers": [
+"Rahu"
+],
+"measure_from": "2026-12-07",
 "move": {
 "nifty_50": {
 "session": "2026-12-07",
@@ -1410,6 +2853,53 @@
 "first_session": "2026-12-07",
 "timing": "weekend",
 "evidence": null,
+"expect": {
+"Metal": {
+"label": "Neutral",
+"score": 0.13,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Realty": {
+"label": "Neutral",
+"score": 0.55,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"India Defence": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": -0.12,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"IT": {
+"label": "Neutral",
+"score": 0.55,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-12-05",
+"movers": [
+"Mars"
+],
+"measure_from": "2026-12-07",
 "move": {
 "nifty_50": {
 "session": "2026-12-07",
@@ -1471,6 +2961,49 @@
 "evidence": null,
 "sign_from": "Libra",
 "sign_to": "Scorpio",
+"expect": {
+"IT": {
+"label": "Neutral",
+"score": 0.55,
+"push": -0.6,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Media": {
+"label": "Bullish",
+"score": 0.85,
+"push": -0.4,
+"why": "",
+"rel_d1": 0.86,
+"hit_d1": true,
+"rel_d5": -1.08,
+"hit_d5": false
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.15,
+"push": -0.3,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Chemicals": {
+"label": "Bullish",
+"score": 0.75,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.46,
+"hit_d1": true,
+"rel_d5": 0.92,
+"hit_d5": true
+}
+},
+"expect_sky": "2026-12-03",
+"movers": [
+"Mercury"
+],
+"measure_from": "2026-12-03",
 "move": {
 "nifty_50": {
 "session": "2026-12-03",
@@ -1524,6 +3057,39 @@
 "first_session": "2026-11-25",
 "timing": "market holiday",
 "evidence": "full_moon",
+"expect": {
+"FMCG": {
+"label": "Bullish",
+"score": 1.35,
+"push": 0.0,
+"why": "",
+"rel_d1": 1.94,
+"hit_d1": true,
+"rel_d5": 0.58,
+"hit_d5": true
+},
+"Chemicals": {
+"label": "Bullish",
+"score": 0.75,
+"push": 0.0,
+"why": "",
+"rel_d1": -2.51,
+"hit_d1": false,
+"rel_d5": 0.71,
+"hit_d5": true
+},
+"Bank": {
+"label": "Stay away",
+"score": 0.15,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-11-25",
+"movers": [],
+"measure_from": "2026-11-25",
 "move": {
 "nifty_50": {
 "session": "2026-11-25",
@@ -1574,6 +3140,43 @@
 "evidence": null,
 "sign_from": "Virgo",
 "sign_to": "Libra",
+"expect": {
+"Auto": {
+"label": "Bullish",
+"score": 0.75,
+"push": 2.0,
+"why": "",
+"rel_d1": 0.72,
+"hit_d1": true,
+"rel_d5": -1.52,
+"hit_d5": false
+},
+"Consumer Durables": {
+"label": "Bullish",
+"score": 1.15,
+"push": 2.4,
+"why": "",
+"rel_d1": 2.34,
+"hit_d1": true,
+"rel_d5": -2.14,
+"hit_d5": false
+},
+"FMCG": {
+"label": "Bullish",
+"score": 0.85,
+"push": 1.2,
+"why": "",
+"rel_d1": 1.29,
+"hit_d1": true,
+"rel_d5": 0.9,
+"hit_d5": true
+}
+},
+"expect_sky": "2026-11-23",
+"movers": [
+"Venus"
+],
+"measure_from": "2026-11-23",
 "move": {
 "nifty_50": {
 "session": "2026-11-23",
@@ -1626,6 +3229,57 @@
 "evidence": "sankranti",
 "sign_from": "Libra",
 "sign_to": "Scorpio",
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": -0.0,
+"push": 1.5,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"CPSE": {
+"label": "Neutral",
+"score": -0.0,
+"push": 1.5,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Energy": {
+"label": "Neutral",
+"score": 0.13,
+"push": 1.25,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Chemicals": {
+"label": "Bullish",
+"score": 0.75,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.52,
+"hit_d1": false,
+"rel_d5": -0.2,
+"hit_d5": false
+},
+"Financial Services": {
+"label": "Bearish",
+"score": -0.65,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.26,
+"hit_d1": false,
+"rel_d5": 0.26,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-11-17",
+"movers": [
+"Sun"
+],
+"measure_from": "2026-11-17",
 "move": {
 "nifty_50": {
 "session": "2026-11-17",
@@ -1688,53 +3342,123 @@
 "first_session": "2026-11-16",
 "timing": "during session",
 "evidence": null,
+"expect": {
+"Metal": {
+"label": "Neutral",
+"score": 0.13,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Realty": {
+"label": "Bearish",
+"score": -0.65,
+"push": 0.0,
+"why": "",
+"rel_d1": 1.56,
+"hit_d1": false,
+"rel_d5": 3.4,
+"hit_d5": false
+},
+"India Defence": {
+"label": "Neutral",
+"score": 0.25,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": -0.12,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Bank": {
+"label": "Bearish",
+"score": -1.45,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.75,
+"hit_d1": false,
+"rel_d5": 1.41,
+"hit_d5": false
+},
+"PSU Bank": {
+"label": "Neutral",
+"score": -0.38,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Financial Services": {
+"label": "Bearish",
+"score": -0.65,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.26,
+"hit_d1": false,
+"rel_d5": 0.26,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-11-17",
+"movers": [
+"Mars",
+"Jupiter"
+],
+"measure_from": "2026-11-17",
 "move": {
 "nifty_50": {
-"session": "2026-11-16",
-"d1": 0.58,
-"d5": 2.61
+"session": "2026-11-17",
+"d1": 0.38,
+"d5": 0.23
 },
 "nifty_bank": {
-"session": "2026-11-16",
-"d1": 0.89,
-"d5": 5.9
+"session": "2026-11-17",
+"d1": 1.13,
+"d5": 1.64
 }
 },
 "sector_move": {
 "Metal": {
-"session": "2026-11-16",
-"d1": -1.5,
-"d5": -2.98
+"session": "2026-11-17",
+"d1": 0.58,
+"d5": -5.13
 },
 "Realty": {
-"session": "2026-11-16",
-"d1": -1.34,
-"d5": 1.92
+"session": "2026-11-17",
+"d1": 1.94,
+"d5": 3.63
 },
 "India Defence": {
-"session": "2026-11-16",
-"d1": -1.06,
-"d5": -1.43
+"session": "2026-11-17",
+"d1": -0.66,
+"d5": -1.7
 },
 "Infrastructure": {
-"session": "2026-11-16",
-"d1": 0.64,
-"d5": 2.21
+"session": "2026-11-17",
+"d1": 0.26,
+"d5": -0.1
 },
 "Bank": {
-"session": "2026-11-16",
-"d1": 0.89,
-"d5": 5.9
+"session": "2026-11-17",
+"d1": 1.13,
+"d5": 1.64
 },
 "PSU Bank": {
-"session": "2026-11-16",
-"d1": 0.5,
-"d5": 6.72
+"session": "2026-11-17",
+"d1": 1.95,
+"d5": 2.73
 },
 "Financial Services": {
-"session": "2026-11-16",
-"d1": 0.57,
-"d5": 3.65
+"session": "2026-11-17",
+"d1": 0.64,
+"d5": 0.49
 }
 }
 },
@@ -1760,6 +3484,76 @@
 "first_session": "2026-11-16",
 "timing": "weekend",
 "evidence": null,
+"expect": {
+"Metal": {
+"label": "Neutral",
+"score": -0.38,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Realty": {
+"label": "Bearish",
+"score": -0.65,
+"push": 0.0,
+"why": "",
+"rel_d1": -1.92,
+"hit_d1": true,
+"rel_d5": -0.69,
+"hit_d5": true
+},
+"India Defence": {
+"label": "Neutral",
+"score": -0.25,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": -0.12,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Pharma": {
+"label": "Neutral",
+"score": -0.1,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Healthcare": {
+"label": "Bearish",
+"score": -0.65,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.96,
+"hit_d1": true,
+"rel_d5": -1.21,
+"hit_d5": true
+},
+"IT": {
+"label": "Bullish",
+"score": 1.15,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.55,
+"hit_d1": false,
+"rel_d5": -4.52,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-11-15",
+"movers": [
+"Mars",
+"Ketu"
+],
+"measure_from": "2026-11-16",
 "move": {
 "nifty_50": {
 "session": "2026-11-16",
@@ -1828,6 +3622,43 @@
 "first_session": "2026-11-16",
 "timing": "weekend",
 "evidence": null,
+"expect": {
+"Auto": {
+"label": "Bearish",
+"score": -1.25,
+"push": 0.25,
+"why": "",
+"rel_d1": -1.87,
+"hit_d1": true,
+"rel_d5": 0.46,
+"hit_d5": false
+},
+"Consumer Durables": {
+"label": "Bearish",
+"score": -1.35,
+"push": 0.3,
+"why": "",
+"rel_d1": -0.2,
+"hit_d1": true,
+"rel_d5": -2.48,
+"hit_d5": true
+},
+"FMCG": {
+"label": "Bearish",
+"score": -0.6,
+"push": 0.15,
+"why": "",
+"rel_d1": 1.29,
+"hit_d1": false,
+"rel_d5": 1.02,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-11-14",
+"movers": [
+"Venus"
+],
+"measure_from": "2026-11-16",
 "move": {
 "nifty_50": {
 "session": "2026-11-16",
@@ -1876,6 +3707,41 @@
 "first_session": "2026-11-16",
 "timing": "after close",
 "evidence": "mercury_d",
+"expect": {
+"IT": {
+"label": "Bullish",
+"score": 1.15,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.55,
+"hit_d1": false,
+"rel_d5": -4.52,
+"hit_d5": false
+},
+"Media": {
+"label": "Neutral",
+"score": -0.35,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Financial Services": {
+"label": "Bearish",
+"score": -0.65,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.01,
+"hit_d1": true,
+"rel_d5": 1.04,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-11-14",
+"movers": [
+"Mercury"
+],
+"measure_from": "2026-11-16",
 "move": {
 "nifty_50": {
 "session": "2026-11-16",
@@ -1928,6 +3794,57 @@
 "evidence": "mars_ingress",
 "sign_from": "Cancer",
 "sign_to": "Leo",
+"expect": {
+"Metal": {
+"label": "Neutral",
+"score": -0.38,
+"push": 1.22,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Realty": {
+"label": "Bearish",
+"score": -0.8,
+"push": 1.2,
+"why": "",
+"rel_d1": -0.78,
+"hit_d1": true,
+"rel_d5": -2.04,
+"hit_d5": true
+},
+"India Defence": {
+"label": "Neutral",
+"score": -0.25,
+"push": 1.5,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Infrastructure": {
+"label": "Neutral",
+"score": -0.12,
+"push": 1.12,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"PSE": {
+"label": "Bearish",
+"score": -1.5,
+"push": 0.05,
+"why": "",
+"rel_d1": -0.26,
+"hit_d1": true,
+"rel_d5": -1.49,
+"hit_d5": true
+}
+},
+"expect_sky": "2026-11-13",
+"movers": [
+"Mars"
+],
+"measure_from": "2026-11-13",
 "move": {
 "nifty_50": {
 "session": "2026-11-13",
@@ -1989,6 +3906,70 @@
 "first_session": "2026-11-12",
 "timing": "before open",
 "evidence": null,
+"expect": {
+"Bank": {
+"label": "Bearish",
+"score": -1.2,
+"push": 0.0,
+"why": "",
+"rel_d1": 1.01,
+"hit_d1": false,
+"rel_d5": 2.16,
+"hit_d5": false
+},
+"PSU Bank": {
+"label": "Bearish",
+"score": -0.77,
+"push": 0.0,
+"why": "",
+"rel_d1": 1.33,
+"hit_d1": false,
+"rel_d5": 4.21,
+"hit_d5": false
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.45,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Pharma": {
+"label": "Bearish",
+"score": -0.77,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.53,
+"hit_d1": true,
+"rel_d5": -1.89,
+"hit_d5": true
+},
+"Healthcare": {
+"label": "Neutral",
+"score": -0.53,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"IT": {
+"label": "Bullish",
+"score": 1.0,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.59,
+"hit_d1": false,
+"rel_d5": -3.09,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-11-12",
+"movers": [
+"Jupiter",
+"Ketu"
+],
+"measure_from": "2026-11-12",
 "move": {
 "nifty_50": {
 "session": "2026-11-12",
@@ -2053,38 +4034,81 @@
 "first_session": "2026-11-09",
 "timing": "during session",
 "evidence": "new_moon",
+"expect": {
+"FMCG": {
+"label": "Bearish",
+"score": -2.85,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.29,
+"hit_d1": false,
+"rel_d5": 0.67,
+"hit_d5": false
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.32,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Auto": {
+"label": "Bearish",
+"score": -2.2,
+"push": 0.0,
+"why": "",
+"rel_d1": 1.3,
+"hit_d1": false,
+"rel_d5": -1.93,
+"hit_d5": true
+},
+"Consumer Durables": {
+"label": "Bearish",
+"score": -2.7,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.11,
+"hit_d1": true,
+"rel_d5": -0.75,
+"hit_d5": true
+}
+},
+"expect_sky": "2026-11-10",
+"movers": [],
+"measure_from": "2026-11-10",
 "move": {
 "nifty_50": {
-"session": "2026-11-09",
-"d1": 0.06,
-"d5": 1.04
+"session": "2026-11-11",
+"d1": 0.84,
+"d5": 1.37
 },
 "nifty_bank": {
-"session": "2026-11-09",
-"d1": 1.11,
-"d5": 4.21
+"session": "2026-11-11",
+"d1": 1.76,
+"d5": 4.24
 }
 },
 "sector_move": {
 "FMCG": {
-"session": "2026-11-09",
-"d1": -0.27,
-"d5": 1.97
+"session": "2026-11-11",
+"d1": 1.13,
+"d5": 2.04
 },
 "Chemicals": {
-"session": "2026-11-09",
-"d1": 0.88,
-"d5": 2.43
+"session": "2026-11-11",
+"d1": 2.1,
+"d5": 1.41
 },
 "Auto": {
-"session": "2026-11-09",
-"d1": 0.41,
-"d5": -0.87
+"session": "2026-11-11",
+"d1": 2.14,
+"d5": -0.56
 },
 "Consumer Durables": {
-"session": "2026-11-09",
-"d1": 0.66,
-"d5": 1.53
+"session": "2026-11-11",
+"d1": 0.73,
+"d5": 0.62
 }
 }
 },
@@ -2110,6 +4134,59 @@
 "evidence": null,
 "sign_from": "Libra",
 "sign_to": "Virgo",
+"expect": {
+"Auto": {
+"label": "Bearish",
+"score": -2.2,
+"push": -1.88,
+"why": "",
+"rel_d1": -1.25,
+"hit_d1": true,
+"rel_d5": -1.29,
+"hit_d5": true
+},
+"Consumer Durables": {
+"label": "Bearish",
+"score": -1.95,
+"push": -2.25,
+"why": "",
+"rel_d1": -0.31,
+"hit_d1": true,
+"rel_d5": 0.38,
+"hit_d5": false
+},
+"FMCG": {
+"label": "Bearish",
+"score": -0.97,
+"push": -1.12,
+"why": "",
+"rel_d1": -1.34,
+"hit_d1": true,
+"rel_d5": -1.7,
+"hit_d5": true
+},
+"Pharma": {
+"label": "Neutral",
+"score": -0.1,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Healthcare": {
+"label": "Neutral",
+"score": -0.53,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-11-06",
+"movers": [
+"Venus"
+],
+"measure_from": "2026-11-06",
 "move": {
 "nifty_50": {
 "session": "2026-11-06",
@@ -2171,6 +4248,68 @@
 "first_session": "2026-11-05",
 "timing": "after close",
 "evidence": null,
+"expect": {
+"PSE": {
+"label": "Bearish",
+"score": -1.55,
+"push": 0.0,
+"why": "",
+"rel_d1": -2.42,
+"hit_d1": true,
+"rel_d5": -4.62,
+"hit_d5": true
+},
+"CPSE": {
+"label": "Bearish",
+"score": -1.55,
+"push": 0.0,
+"why": "",
+"rel_d1": -3.44,
+"hit_d1": true,
+"rel_d5": -5.6,
+"hit_d5": true
+},
+"Energy": {
+"label": "Bearish",
+"score": -1.67,
+"push": 0.0,
+"why": "",
+"rel_d1": -2.92,
+"hit_d1": true,
+"rel_d5": -4.75,
+"hit_d5": true
+},
+"IT": {
+"label": "Stay away",
+"score": 0.1,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Media": {
+"label": "Stay away",
+"score": 0.25,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Financial Services": {
+"label": "Stay away",
+"score": -0.15,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-11-05",
+"movers": [
+"Sun",
+"Mercury"
+],
+"measure_from": "2026-11-05",
 "move": {
 "nifty_50": {
 "session": "2026-11-05",
@@ -2237,6 +4376,49 @@
 "evidence": "slow_ingress",
 "sign_from": "Cancer",
 "sign_to": "Leo",
+"expect": {
+"Bank": {
+"label": "Neutral",
+"score": 0.3,
+"push": -0.75,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"PSU Bank": {
+"label": "Bearish",
+"score": -0.77,
+"push": -0.72,
+"why": "",
+"rel_d1": -0.32,
+"hit_d1": true,
+"rel_d5": -3.99,
+"hit_d5": true
+},
+"Financial Services": {
+"label": "Stay away",
+"score": -0.15,
+"push": -0.62,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"PSE": {
+"label": "Bearish",
+"score": -1.55,
+"push": -0.2,
+"why": "",
+"rel_d1": 0.66,
+"hit_d1": false,
+"rel_d5": -3.56,
+"hit_d5": true
+}
+},
+"expect_sky": "2026-11-01",
+"movers": [
+"Jupiter"
+],
+"measure_from": "2026-11-02",
 "move": {
 "nifty_50": {
 "session": "2026-11-02",
@@ -2291,38 +4473,79 @@
 "first_session": "2026-10-26",
 "timing": "during session",
 "evidence": "full_moon",
+"expect": {
+"FMCG": {
+"label": "Neutral",
+"score": -0.12,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.32,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Metal": {
+"label": "Bearish",
+"score": -1.2,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.66,
+"hit_d1": false,
+"rel_d5": 0.66,
+"hit_d5": false
+},
+"India Defence": {
+"label": "Bearish",
+"score": -1.35,
+"push": 0.0,
+"why": "",
+"rel_d1": 1.84,
+"hit_d1": false,
+"rel_d5": -1.12,
+"hit_d5": true
+}
+},
+"expect_sky": "2026-10-27",
+"movers": [],
+"measure_from": "2026-10-27",
 "move": {
 "nifty_50": {
-"session": "2026-10-26",
-"d1": 0.68,
-"d5": 2.0
+"session": "2026-10-27",
+"d1": -0.02,
+"d5": 3.02
 },
 "nifty_bank": {
-"session": "2026-10-26",
-"d1": 0.15,
-"d5": 0.74
+"session": "2026-10-27",
+"d1": -0.72,
+"d5": 1.17
 }
 },
 "sector_move": {
 "FMCG": {
-"session": "2026-10-26",
-"d1": 0.28,
-"d5": 2.18
+"session": "2026-10-27",
+"d1": 0.74,
+"d5": 2.74
 },
 "Chemicals": {
-"session": "2026-10-26",
-"d1": 0.11,
-"d5": 1.13
+"session": "2026-10-27",
+"d1": 1.8,
+"d5": 2.74
 },
 "Metal": {
-"session": "2026-10-26",
-"d1": 2.21,
-"d5": 2.67
+"session": "2026-10-27",
+"d1": 0.64,
+"d5": 3.68
 },
 "India Defence": {
-"session": "2026-10-26",
-"d1": 1.18,
-"d5": 1.67
+"session": "2026-10-27",
+"d1": 1.82,
+"d5": 1.9
 }
 }
 },
@@ -2344,6 +4567,41 @@
 "first_session": "2026-10-26",
 "timing": "weekend",
 "evidence": "mercury_rx",
+"expect": {
+"IT": {
+"label": "Bullish",
+"score": 0.8,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.19,
+"hit_d1": true,
+"rel_d5": -0.09,
+"hit_d5": false
+},
+"Media": {
+"label": "Stay away",
+"score": 0.15,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Financial Services": {
+"label": "Bullish",
+"score": 0.62,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.47,
+"hit_d1": false,
+"rel_d5": -0.73,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-10-25",
+"movers": [
+"Mercury"
+],
+"measure_from": "2026-10-26",
 "move": {
 "nifty_50": {
 "session": "2026-10-26",
@@ -2395,6 +4653,70 @@
 "first_session": "2026-10-26",
 "timing": "weekend",
 "evidence": null,
+"expect": {
+"PSE": {
+"label": "Bearish",
+"score": -1.35,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.44,
+"hit_d1": false,
+"rel_d5": 0.13,
+"hit_d5": false
+},
+"CPSE": {
+"label": "Bearish",
+"score": -1.35,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.04,
+"hit_d1": true,
+"rel_d5": 1.05,
+"hit_d5": false
+},
+"Energy": {
+"label": "Bearish",
+"score": -1.43,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.78,
+"hit_d1": false,
+"rel_d5": -0.73,
+"hit_d5": true
+},
+"Auto": {
+"label": "Bearish",
+"score": -0.82,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.24,
+"hit_d1": true,
+"rel_d5": 0.25,
+"hit_d5": false
+},
+"Consumer Durables": {
+"label": "Stay away",
+"score": -0.4,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"FMCG": {
+"label": "Stay away",
+"score": -0.25,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-10-24",
+"movers": [
+"Sun",
+"Venus"
+],
+"measure_from": "2026-10-26",
 "move": {
 "nifty_50": {
 "session": "2026-10-26",
@@ -2462,6 +4784,59 @@
 "evidence": "sankranti",
 "sign_from": "Virgo",
 "sign_to": "Libra",
+"expect": {
+"PSE": {
+"label": "Bearish",
+"score": -1.35,
+"push": -1.05,
+"why": "",
+"rel_d1": 0.5,
+"hit_d1": false,
+"rel_d5": -1.14,
+"hit_d5": true
+},
+"CPSE": {
+"label": "Bearish",
+"score": -1.35,
+"push": -1.05,
+"why": "",
+"rel_d1": 0.55,
+"hit_d1": false,
+"rel_d5": -0.76,
+"hit_d5": true
+},
+"Energy": {
+"label": "Bearish",
+"score": -1.43,
+"push": -0.88,
+"why": "",
+"rel_d1": 0.51,
+"hit_d1": false,
+"rel_d5": -1.53,
+"hit_d5": true
+},
+"Auto": {
+"label": "Stay away",
+"score": -0.07,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Consumer Durables": {
+"label": "Neutral",
+"score": 0.45,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-10-18",
+"movers": [
+"Sun"
+],
+"measure_from": "2026-10-19",
 "move": {
 "nifty_50": {
 "session": "2026-10-19",
@@ -2520,6 +4895,41 @@
 "first_session": "2026-10-16",
 "timing": "before open",
 "evidence": null,
+"expect": {
+"Bank": {
+"label": "Bullish",
+"score": 1.5,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.59,
+"hit_d1": false,
+"rel_d5": -1.0,
+"hit_d5": false
+},
+"Metal": {
+"label": "Bearish",
+"score": -0.85,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.3,
+"hit_d1": false,
+"rel_d5": -2.77,
+"hit_d5": true
+},
+"Financial Services": {
+"label": "Bullish",
+"score": 1.3,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.56,
+"hit_d1": false,
+"rel_d5": -2.06,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-10-16",
+"movers": [],
+"measure_from": "2026-10-16",
 "move": {
 "nifty_50": {
 "session": "2026-10-16",
@@ -2569,6 +4979,45 @@
 "first_session": "2026-10-12",
 "timing": "weekend",
 "evidence": "new_moon",
+"expect": {
+"FMCG": {
+"label": "Stay away",
+"score": -0.3,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.32,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Pharma": {
+"label": "Neutral",
+"score": -0.22,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Healthcare": {
+"label": "Bullish",
+"score": 0.62,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.65,
+"hit_d1": true,
+"rel_d5": -3.86,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-10-11",
+"movers": [],
+"measure_from": "2026-10-12",
 "move": {
 "nifty_50": {
 "session": "2026-10-12",
@@ -2625,6 +5074,68 @@
 "first_session": "2026-10-07",
 "timing": "before open",
 "evidence": null,
+"expect": {
+"IT": {
+"label": "Bullish",
+"score": 0.8,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.58,
+"hit_d1": false,
+"rel_d5": 6.26,
+"hit_d5": true
+},
+"Media": {
+"label": "Bullish",
+"score": 0.75,
+"push": 0.0,
+"why": "",
+"rel_d1": 1.45,
+"hit_d1": true,
+"rel_d5": 4.32,
+"hit_d5": true
+},
+"Financial Services": {
+"label": "Bullish",
+"score": 1.3,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.64,
+"hit_d1": true,
+"rel_d5": 1.37,
+"hit_d5": true
+},
+"Auto": {
+"label": "Stay away",
+"score": -0.07,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Consumer Durables": {
+"label": "Neutral",
+"score": 0.55,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"FMCG": {
+"label": "Neutral",
+"score": 0.32,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-10-07",
+"movers": [
+"Mercury",
+"Venus"
+],
+"measure_from": "2026-10-07",
 "move": {
 "nifty_50": {
 "session": "2026-10-07",
@@ -2691,6 +5202,71 @@
 "first_session": "2026-10-05",
 "timing": "weekend",
 "evidence": null,
+"expect": {
+"Metal": {
+"label": "Bearish",
+"score": -0.85,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.3,
+"hit_d1": true,
+"rel_d5": -4.13,
+"hit_d5": true
+},
+"Realty": {
+"label": "Neutral",
+"score": -0.53,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"India Defence": {
+"label": "Bearish",
+"score": -1.0,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.18,
+"hit_d1": true,
+"rel_d5": -1.93,
+"hit_d5": true
+},
+"Infrastructure": {
+"label": "Bearish",
+"score": -0.75,
+"push": 0.0,
+"why": "",
+"rel_d1": 0.42,
+"hit_d1": false,
+"rel_d5": -0.8,
+"hit_d5": true
+},
+"Bank": {
+"label": "Bullish",
+"score": 1.5,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.12,
+"hit_d1": false,
+"rel_d5": 1.04,
+"hit_d5": true
+},
+"Financial Services": {
+"label": "Bullish",
+"score": 1.3,
+"push": 0.0,
+"why": "",
+"rel_d1": -0.19,
+"hit_d1": false,
+"rel_d5": 1.24,
+"hit_d5": true
+}
+},
+"expect_sky": "2026-10-04",
+"movers": [
+"Mars"
+],
+"measure_from": "2026-10-05",
 "move": {
 "nifty_50": {
 "session": "2026-10-05",
@@ -2754,6 +5330,41 @@
 "first_session": "2026-10-05",
 "timing": "weekend",
 "evidence": "venus_mars_rx",
+"expect": {
+"Auto": {
+"label": "Stay away",
+"score": -0.07,
+"push": -0.25,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Consumer Durables": {
+"label": "Bullish",
+"score": 0.7,
+"push": -0.3,
+"why": "",
+"rel_d1": 0.93,
+"hit_d1": true,
+"rel_d5": -0.32,
+"hit_d5": false
+},
+"FMCG": {
+"label": "Bullish",
+"score": 0.7,
+"push": -0.15,
+"why": "",
+"rel_d1": 1.2,
+"hit_d1": true,
+"rel_d5": 2.01,
+"hit_d5": true
+}
+},
+"expect_sky": "2026-10-04",
+"movers": [
+"Venus"
+],
+"measure_from": "2026-10-05",
 "move": {
 "nifty_50": {
 "session": "2026-10-05",
@@ -2803,6 +5414,43 @@
 "first_session": "2026-09-28",
 "timing": "weekend",
 "evidence": "full_moon",
+"expect": {
+"FMCG": {
+"label": "Neutral",
+"score": 0.35,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.32,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Pharma": {
+"label": "Neutral",
+"score": 0.08,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Oil & Gas": {
+"label": "Neutral",
+"score": -0.2,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-09-27",
+"movers": [],
+"measure_from": "2026-09-28",
 "move": {
 "nifty_50": {
 "session": "2026-09-28",
@@ -2860,6 +5508,61 @@
 "evidence": null,
 "sign_from": "Virgo",
 "sign_to": "Libra",
+"expect": {
+"IT": {
+"label": "Bullish",
+"score": 0.8,
+"push": -0.6,
+"why": "",
+"rel_d1": 1.3,
+"hit_d1": true,
+"rel_d5": 3.03,
+"hit_d5": true
+},
+"Media": {
+"label": "Bullish",
+"score": 0.95,
+"push": -0.4,
+"why": "",
+"rel_d1": 0.82,
+"hit_d1": true,
+"rel_d5": 3.17,
+"hit_d5": true
+},
+"Financial Services": {
+"label": "Bullish",
+"score": 1.4,
+"push": -0.3,
+"why": "",
+"rel_d1": -0.13,
+"hit_d1": false,
+"rel_d5": 0.78,
+"hit_d5": true
+},
+"Auto": {
+"label": "Stay away",
+"score": 0.18,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Consumer Durables": {
+"label": "Bullish",
+"score": 0.8,
+"push": -0.2,
+"why": "",
+"rel_d1": 1.26,
+"hit_d1": true,
+"rel_d5": -2.18,
+"hit_d5": false
+}
+},
+"expect_sky": "2026-09-27",
+"movers": [
+"Mercury"
+],
+"measure_from": "2026-09-28",
 "move": {
 "nifty_50": {
 "session": "2026-09-28",
@@ -2922,6 +5625,59 @@
 "evidence": "mars_ingress",
 "sign_from": "Gemini",
 "sign_to": "Cancer",
+"expect": {
+"Metal": {
+"label": "Bearish",
+"score": -0.85,
+"push": -0.32,
+"why": "",
+"rel_d1": -0.9,
+"hit_d1": true,
+"rel_d5": 1.14,
+"hit_d5": false
+},
+"Realty": {
+"label": "Neutral",
+"score": -0.38,
+"push": -0.45,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"India Defence": {
+"label": "Bearish",
+"score": -1.0,
+"push": -0.4,
+"why": "",
+"rel_d1": 0.41,
+"hit_d1": false,
+"rel_d5": 1.41,
+"hit_d5": false
+},
+"Infrastructure": {
+"label": "Bearish",
+"score": -0.75,
+"push": -0.38,
+"why": "",
+"rel_d1": -0.43,
+"hit_d1": true,
+"rel_d5": -0.38,
+"hit_d5": true
+},
+"FMCG": {
+"label": "Neutral",
+"score": 0.43,
+"push": -0.02,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-09-19",
+"movers": [
+"Mars"
+],
+"measure_from": "2026-09-21",
 "move": {
 "nifty_50": {
 "session": "2026-09-21",
@@ -2984,6 +5740,53 @@
 "evidence": "sankranti",
 "sign_from": "Leo",
 "sign_to": "Virgo",
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": -0.45,
+"push": -1.35,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"CPSE": {
+"label": "Neutral",
+"score": -0.45,
+"push": -1.35,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Energy": {
+"label": "Neutral",
+"score": -0.53,
+"push": -1.12,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Pharma": {
+"label": "Neutral",
+"score": -0.37,
+"push": -0.67,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Healthcare": {
+"label": "Neutral",
+"score": 0.52,
+"push": -0.9,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2026-09-17",
+"movers": [
+"Sun"
+],
+"measure_from": "2026-09-17",
 "move": {
 "nifty_50": {
 "session": "2026-09-17",

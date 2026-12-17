@@ -433,3 +433,11 @@ v1.1 (2026-12-17) - Calendar tab layout, weekend refresh, historical events. Dis
 - v1.1 addendum (same day): Historical events gains the "Traditional sector links, move after" column: each lore sector's own
   NSE index move over 1 and 5 sessions after the event (data/nifty_<sector>.csv; Healthcare uses Nifty Healthcare Index).
   Blank until the sessions exist. Display only.
+- v1.1 addendum 2 (same day, Madhu: "it doesn't show is it expected Bullish or Bearish or Neutral"): the lore names sectors
+  but no direction, so each linked sector now shows DaamDasha's own expected call (unchanged v0.1 rules, full 09:15 IST sky
+  of the first morning after the event; matches the journal's stored call for 17 Dec), its score, and the push from the
+  event alone (day-before sky with only the event's planets moved, as in extras.event_impact; none for new and full moons).
+  Eclipses apply the desk's eclipse rule (Stay away). Historical events then check the call: Bullish holds if the sector
+  beat Nifty 50 over 5 sessions, Bearish if it lagged (journal rule); Neutral and Stay away not scored. Moves now start at
+  the session whose 09:15 sky holds the event, so call and outcome line up (an event during market hours counts from the
+  next session). First tally: 39 of 71 calls held (55%). Display only; no scoring rule changed.

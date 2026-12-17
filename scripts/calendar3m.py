@@ -97,7 +97,7 @@ def build(start, days=91):
     def add(k, jd, b1, b2, text, secs, probe=0.0, **extra):
         t = from_jd(jd); ls = lon(b1 if b1 != "Moon" or k not in ("new_moon", "full_moon") else "Moon", jd + probe)[0]
         fs, tm = first_session(t, hol); key = evkey(k, b1)
-        out.append({"ist": t.strftime("%Y-%m-%d %H:%M"), "date": t.date().isoformat(), "kind": k, "b1": b1, "b2": b2, "text": text,
+        out.append({"jd": jd, "ist": t.strftime("%Y-%m-%d %H:%M"), "date": t.date().isoformat(), "kind": k, "b1": b1, "b2": b2, "text": text,
                     "pos": fdeg(ls), "nak": NAKS[int(ls // (360 / 27))], "tier": tier(k, b1, b2),
                     "lore": list(dict.fromkeys(secs)), "first_session": fs, "timing": tm, "evidence": key, **extra})
     # sign changes (sidereal)
@@ -200,8 +200,55 @@ def move(name, first):
 def reaction(events):
     """v1.1: Nifty 50, Bank Nifty and each traditional sector's move after every past event, from NSE closes in data/*.csv."""
     for ev in events:
-        ev["move"] = {n: move(n, ev["first_session"]) for n in ("nifty_50", "nifty_bank")}
-        ev["sector_move"] = {n: move(sec_file(n), ev["first_session"]) for n in ev["lore"]}
+        # moves start at the first session whose 09:15 sky already holds the event (the same sky the expected call uses);
+        # for an event during market hours that is the next session, so call and outcome line up.
+        st = max(ev["first_session"], ev.get("expect_sky") or ev["first_session"]); ev["measure_from"] = st
+        ev["move"] = {n: move(n, st) for n in ("nifty_50", "nifty_bank")}
+        ev["sector_move"] = {n: move(sec_file(n), st) for n in ev["lore"]}
+
+# ---- v1.1: what DaamDasha's own (unchanged v0.1) rules expect for each lore sector right after the event
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import engine as EN, extras as EX
+def expect(ev):
+    """The lore names sectors but no direction. The direction here is DaamDasha's own rule set: the 09:15 IST sky before the
+    event against the same sky with only the event's planets moved to the first 09:15 after it (as extras.event_impact does).
+    label = the desk's own call for that sector in the full 09:15 sky of that morning; push = score change from the event alone. Eclipses follow the
+    desk's eclipse rule (a main ruler, weight 0.4 or more, within 8 degrees of the eclipse point: Stay away)."""
+    t = dt.datetime.strptime(ev["ist"], "%Y-%m-%d %H:%M")
+    da = t.date() if (t.hour, t.minute) < (9, 15) else t.date() + dt.timedelta(days=1)
+    b = EN.pos_on(da - dt.timedelta(days=1)); a0 = EN.pos_on(da)
+    a = {k: dict(v) for k, v in b.items()}
+    # lunations carry no desk rule; for everything else the event's own planets move (stations: the stationing planet)
+    movers = [] if ev["kind"] in ("new_moon", "full_moon") else [x for x in (ev["b1"], ev["b2"]) if x in a and x != "Moon"]
+    if ev["kind"].startswith("station"): movers = [ev["b1"]] if ev["b1"] in a else []
+    for x in movers:
+        a[x] = dict(a0[x])
+        if x in ("Rahu", "Ketu"): a["Rahu"], a["Ketu"] = dict(a0["Rahu"]), dict(a0["Ketu"])
+    ecl = None
+    if ev["kind"] in ("solar_eclipse", "lunar_eclipse"): ecl = lon(ev["b1"], ev["jd"])[0]
+    res = {}
+    for n in ev["lore"]:
+        w = EN.ALL.get("Nifty " + n) or EN.ALL.get("Nifty " + n + " Index")
+        if not w: res[n] = None; continue
+        s0 = EX.day_score(w, b); s1 = EX.day_score(w, a); sf = EX.day_score(w, a0)
+        lab = EN.classify(sf[0], sf[1], sf[2], False); why = ""   # the desk's own call that morning, full sky
+        if ecl is not None:
+            for pl, wt in w.items():
+                if wt >= 0.4 and min(EN.sep(a0[pl]["lon"], ecl), EN.sep(a0[pl]["lon"], (ecl + 180) % 360)) <= 8:
+                    lab = "Stay away"; why = f"eclipse within 8 deg of {pl}"
+        res[n] = {"label": lab, "score": round(sf[0], 2), "push": round(s1[0] - s0[0], 2), "why": why}
+    ev["expect"] = res; ev["expect_sky"] = da.isoformat(); ev["movers"] = movers
+
+def verdict(ev):
+    """Bullish = sector beats Nifty 50, Bearish = lags it (the journal's rule). Neutral and Stay away are not scored."""
+    n = (ev.get("move") or {}).get("nifty_50") or {}
+    for k, x in (ev.get("expect") or {}).items():
+        m = (ev.get("sector_move") or {}).get(k)
+        if not x or not m: continue
+        for h in ("d1", "d5"):
+            if m.get(h) is None or n.get(h) is None or x["label"] not in ("Bullish", "Bearish"): x["hit_" + h] = None; continue
+            rel = m[h] - n[h]; x["rel_" + h] = round(rel, 2)
+            x["hit_" + h] = (rel > 0) if x["label"] == "Bullish" else (rel < 0)
 
 def run(asof, back=92, ahead=91):
     """v1.1: one build from `back` days before to `ahead` days after `asof` (IST datetime); events before asof are history."""
@@ -210,7 +257,12 @@ def run(asof, back=92, ahead=91):
     now = asof.strftime("%Y-%m-%d %H:%M")
     hist = [e for e in R["events"] if e["ist"] < now]
     R["events"] = [e for e in R["events"] if e["ist"] >= now]
+    for ev in R["events"] + hist: expect(ev)
     reaction(hist)
+    for ev in hist: verdict(ev)
+    sc = [x["hit_d5"] for ev in hist for x in ev["expect"].values() if x and x.get("hit_d5") is not None]
+    R["validation"] = {"scored_d5": len(sc), "hits_d5": sum(sc)}
+    for ev in R["events"] + hist: ev.pop("jd", None)
     R.update({"from": d0.isoformat(), "days": ahead, "asof": now, "history_from": (d0 - dt.timedelta(days=back)).isoformat(),
               "history": hist[::-1]})
     return R
