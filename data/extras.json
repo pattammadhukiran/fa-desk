@@ -1,69 +1,8 @@
 {
-"run": "2026-12-16",
-"first_trading_day": "2026-12-17",
+"run": "2026-12-17",
+"first_trading_day": "2026-12-18",
 "end": "2030-12-31",
 "impacts": [
-{
-"date": "2026-12-17",
-"planet": "Sun",
-"kind": "ingress",
-"text": "Sun enters Sagittarius",
-"planet_before": 0.5,
-"planet_after": 0.75,
-"effect": "Sun score +0.50 to +0.75. Lifts PSE, CPSE, Energy, Power, Pharma.",
-"sectors": [
-{
-"name": "Nifty PSE",
-"w": 0.6,
-"before": 0.2,
-"after": 0.35,
-"delta": 0.15,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty CPSE",
-"w": 0.6,
-"before": 0.2,
-"after": 0.35,
-"delta": 0.15,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Energy",
-"w": 0.5,
-"before": 0.42,
-"after": 0.55,
-"delta": 0.13,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Power",
-"w": 0.5,
-"before": 0.42,
-"after": 0.55,
-"delta": 0.13,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Pharma",
-"w": 0.3,
-"before": 0.53,
-"after": 0.6,
-"delta": 0.07,
-"l0": "Neutral",
-"l1": "Bullish"
-}
-],
-"flips": [
-"Pharma: Neutral to Bullish"
-],
-"nifty_delta": 0.03,
-"bank_delta": 0.0
-},
 {
 "date": "2026-12-22",
 "planet": "Mercury",
@@ -26278,55 +26217,6 @@
 "Nifty 50": {
 "daily": [
 {
-"from": "2026-12-17",
-"to": "2026-12-17",
-"score": 0.31,
-"pos": 0.7,
-"neg": 0.39,
-"bias": "Neutral",
-"drivers": [
-[
-"Venus",
-0.23
-],
-[
-"Mercury",
--0.21
-],
-[
-"Mars",
-0.19
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.23,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
-},
-{
-"p": "Mercury",
-"v": -0.21,
-"planet": -1.75,
-"sign": "Scorpio",
-"state": "combust -1.5; Mars aspect -0.25",
-"role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
-},
-{
-"p": "Mars",
-"v": 0.19,
-"planet": 1.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; Jupiter aspect/conjunction +0.5",
-"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
-}
-],
-"eclipse": []
-},
-{
 "from": "2026-12-18",
 "to": "2026-12-18",
 "score": 0.27,
@@ -26766,15 +26656,64 @@
 }
 ],
 "eclipse": []
+},
+{
+"from": "2027-01-01",
+"to": "2027-01-01",
+"score": 0.35,
+"pos": 0.76,
+"neg": 0.41,
+"bias": "Neutral",
+"drivers": [
+[
+"Venus",
+0.23
+],
+[
+"Mars",
+0.19
+],
+[
+"Mercury",
+-0.18
+]
+],
+"reasons": [
+{
+"p": "Venus",
+"v": 0.23,
+"planet": 1.5,
+"sign": "Libra",
+"state": "own sign Libra +1.5",
+"role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
+},
+{
+"p": "Mars",
+"v": 0.19,
+"planet": 1.25,
+"sign": "Leo",
+"state": "friend's sign Leo +0.75; Jupiter aspect/conjunction +0.5",
+"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
+},
+{
+"p": "Mercury",
+"v": -0.18,
+"planet": -1.5,
+"sign": "Sagittarius",
+"state": "combust -1.5; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
+"role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
+}
+],
+"eclipse": []
 }
 ],
 "weekly": [
 {
-"from": "2026-12-17",
+"from": "2026-12-18",
 "to": "2026-12-18",
-"score": 0.29,
+"score": 0.27,
 "pos": 0.7,
-"neg": 0.41,
+"neg": 0.43,
 "bias": "Neutral",
 "drivers": [
 [
@@ -27409,10 +27348,10 @@
 ],
 "monthly": [
 {
-"from": "2026-12-17",
+"from": "2026-12-19",
 "to": "2026-12-31",
 "score": 0.37,
-"pos": 0.78,
+"pos": 0.79,
 "neg": 0.42,
 "bias": "Neutral",
 "drivers": [
@@ -29817,43 +29756,6 @@
 "Nifty Bank": {
 "daily": [
 {
-"from": "2026-12-17",
-"to": "2026-12-17",
-"score": 0.75,
-"pos": 1.05,
-"neg": 0.3,
-"bias": "Bullish",
-"drivers": [
-[
-"Venus",
-0.6
-],
-[
-"Jupiter",
-0.15
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.6,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "weight 0.4 in Bank Nifty"
-},
-{
-"p": "Jupiter",
-"v": 0.15,
-"planet": 0.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; retrograde -0.5",
-"role": "weight 0.6 in Bank Nifty"
-}
-],
-"eclipse": []
-},
-{
 "from": "2026-12-18",
 "to": "2026-12-18",
 "score": 0.75,
@@ -30185,11 +30087,48 @@
 }
 ],
 "eclipse": []
+},
+{
+"from": "2027-01-01",
+"to": "2027-01-01",
+"score": 0.75,
+"pos": 1.05,
+"neg": 0.3,
+"bias": "Bullish",
+"drivers": [
+[
+"Venus",
+0.6
+],
+[
+"Jupiter",
+0.15
+]
+],
+"reasons": [
+{
+"p": "Venus",
+"v": 0.6,
+"planet": 1.5,
+"sign": "Libra",
+"state": "own sign Libra +1.5",
+"role": "weight 0.4 in Bank Nifty"
+},
+{
+"p": "Jupiter",
+"v": 0.15,
+"planet": 0.25,
+"sign": "Leo",
+"state": "friend's sign Leo +0.75; retrograde -0.5",
+"role": "weight 0.6 in Bank Nifty"
+}
+],
+"eclipse": []
 }
 ],
 "weekly": [
 {
-"from": "2026-12-17",
+"from": "2026-12-18",
 "to": "2026-12-18",
 "score": 0.75,
 "pos": 1.05,
@@ -30672,7 +30611,7 @@
 ],
 "monthly": [
 {
-"from": "2026-12-17",
+"from": "2026-12-19",
 "to": "2026-12-31",
 "score": 0.75,
 "pos": 1.05,

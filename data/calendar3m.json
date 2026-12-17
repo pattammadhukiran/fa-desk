@@ -1,5 +1,5 @@
 {
-"from": "2026-12-17",
+"from": "2026-12-18",
 "days": 91,
 "settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
 "holiday_years_missing": [
@@ -2197,11 +2197,11 @@
 }
 },
 "validation": {
-"scored_d5": 71,
+"scored_d5": 72,
 "hits_d5": 39
 },
-"asof": "2026-12-17 15:24",
-"history_from": "2026-09-16",
+"asof": "2026-12-18 00:57",
+"history_from": "2026-09-17",
 "history": [
 {
 "ist": "2026-12-16 10:25",
@@ -2255,7 +2255,8 @@
 "score": 0.75,
 "push": 0.0,
 "why": "",
-"hit_d1": null,
+"rel_d1": 0.55,
+"hit_d1": true,
 "hit_d5": null
 },
 "PSU Bank": {
@@ -2274,40 +2275,40 @@
 "measure_from": "2026-12-17",
 "move": {
 "nifty_50": {
-"session": null,
-"d1": null,
+"session": "2026-12-17",
+"d1": -0.03,
 "d5": null
 },
 "nifty_bank": {
-"session": null,
-"d1": null,
+"session": "2026-12-17",
+"d1": 0.52,
 "d5": null
 }
 },
 "sector_move": {
 "PSE": {
-"session": null,
-"d1": null,
+"session": "2026-12-17",
+"d1": 0.19,
 "d5": null
 },
 "CPSE": {
-"session": null,
-"d1": null,
+"session": "2026-12-17",
+"d1": 0.42,
 "d5": null
 },
 "Energy": {
-"session": null,
-"d1": null,
+"session": "2026-12-17",
+"d1": 0.78,
 "d5": null
 },
 "Bank": {
-"session": null,
-"d1": null,
+"session": "2026-12-17",
+"d1": 0.52,
 "d5": null
 },
 "PSU Bank": {
-"session": null,
-"d1": null,
+"session": "2026-12-17",
+"d1": 0.58,
 "d5": null
 }
 }
@@ -2497,7 +2498,8 @@
 "why": "",
 "rel_d1": -1.66,
 "hit_d1": false,
-"hit_d5": null
+"rel_d5": -1.08,
+"hit_d5": false
 },
 "Commodities": {
 "label": "Neutral",
@@ -2517,34 +2519,34 @@
 "nifty_50": {
 "session": "2026-12-11",
 "d1": 0.79,
-"d5": null
+"d5": -0.23
 },
 "nifty_bank": {
 "session": "2026-12-11",
 "d1": 1.07,
-"d5": null
+"d5": -0.45
 }
 },
 "sector_move": {
 "Oil & Gas": {
 "session": "2026-12-11",
 "d1": 0.53,
-"d5": null
+"d5": -2.34
 },
 "Infrastructure": {
 "session": "2026-12-11",
 "d1": 0.68,
-"d5": null
+"d5": 0.26
 },
 "Metal": {
 "session": "2026-12-11",
 "d1": -0.87,
-"d5": null
+"d5": -1.31
 },
 "Commodities": {
 "session": "2026-12-11",
 "d1": 0.09,
-"d5": null
+"d5": -1.07
 }
 }
 },

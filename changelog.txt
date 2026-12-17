@@ -536,3 +536,14 @@ v1.5 (2026-12-17) Outlook from open interest (Market tab > Options, above the OI
 
 DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
 - No label changes.
+
+DAILY 2026-12-17 (data to 2026-12-17) - GitHub run, prices from NSE end-of-day files
+- Nifty Auto, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty FMCG, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty Infrastructure, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty Mobility, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty India Tourism, tomorrow, Astro only: Bullish -> Neutral
+- Nifty India Tourism, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Insurance, tomorrow, Astro + price: Bullish -> Neutral
+- Nifty Retail, tomorrow, Astro + price: Neutral -> Bullish
+- Nifty MNC, tomorrow, Astro + price: Neutral -> Bearish
