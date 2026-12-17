@@ -177,19 +177,31 @@ def build(start, days=91):
             "holiday_years_missing": [y for y in yrs if y not in known], "events": out,
             "evidence": {"baseline": evd["baseline"], "summary": evd["summary"], "nifty50": E, "solar_sectors": evd["solar_eclipse_sectors_5d"], "notes": evd["notes"]}}
 
-def reaction(events, name):
-    """v1.1: index move after each past event, from NSE closes in data/<name>.csv. Blank when the sessions are not in yet."""
-    f = P("data", name + ".csv")
-    if not os.path.exists(f): return
-    rows = [l.split(",") for l in open(f).read().split("\n")[1:] if l.strip()]
-    D = [r[0] for r in rows]; C = [float(r[4]) for r in rows]
+SECF = {"Healthcare": "nifty_healthcare_index"}   # v1.1: lore name -> data/<file>.csv where the slug differs
+def sec_file(n): return SECF.get(n) or "nifty_" + "_".join("".join(c if c.isalnum() else " " for c in n.lower()).split())
+
+def _closes(name, cache={}):
+    if name not in cache:
+        f = P("data", name + ".csv")
+        rows = [l.split(",") for l in open(f).read().split("\n")[1:] if l.strip()] if os.path.exists(f) else []
+        cache[name] = ([r[0] for r in rows], [float(r[4]) for r in rows])
+    return cache[name]
+
+def move(name, first):
+    """Index close-to-close move from the close before the first NSE session on or after `first`. None where not in yet."""
+    D, C = _closes(name)
+    i = next((k for k, x in enumerate(D) if x >= first), None)
+    r = {"session": None, "d1": None, "d5": None}
+    if i is not None and i > 0:
+        r["session"] = D[i]; r["d1"] = round(100 * (C[i] / C[i - 1] - 1), 2)
+        if i + 4 < len(C): r["d5"] = round(100 * (C[i + 4] / C[i - 1] - 1), 2)
+    return r if D else None
+
+def reaction(events):
+    """v1.1: Nifty 50, Bank Nifty and each traditional sector's move after every past event, from NSE closes in data/*.csv."""
     for ev in events:
-        i = next((k for k, x in enumerate(D) if x >= ev["first_session"]), None)
-        r = {"session": None, "d1": None, "d5": None}
-        if i is not None and i > 0:
-            r["session"] = D[i]; r["d1"] = round(100 * (C[i] / C[i - 1] - 1), 2)
-            if i + 4 < len(C): r["d5"] = round(100 * (C[i + 4] / C[i - 1] - 1), 2)
-        ev.setdefault("move", {})[name] = r
+        ev["move"] = {n: move(n, ev["first_session"]) for n in ("nifty_50", "nifty_bank")}
+        ev["sector_move"] = {n: move(sec_file(n), ev["first_session"]) for n in ev["lore"]}
 
 def run(asof, back=92, ahead=91):
     """v1.1: one build from `back` days before to `ahead` days after `asof` (IST datetime); events before asof are history."""
@@ -198,7 +210,7 @@ def run(asof, back=92, ahead=91):
     now = asof.strftime("%Y-%m-%d %H:%M")
     hist = [e for e in R["events"] if e["ist"] < now]
     R["events"] = [e for e in R["events"] if e["ist"] >= now]
-    for n in ("nifty_50", "nifty_bank"): reaction(hist, n)
+    reaction(hist)
     R.update({"from": d0.isoformat(), "days": ahead, "asof": now, "history_from": (d0 - dt.timedelta(days=back)).isoformat(),
               "history": hist[::-1]})
     return R

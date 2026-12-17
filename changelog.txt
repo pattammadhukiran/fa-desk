@@ -430,3 +430,6 @@ v1.1 (2026-12-17) - Calendar tab layout, weekend refresh, historical events. Dis
 - Checked: moves match NSE's own % change for 7, 9, 11, 14 and 16 Dec; the 35 upcoming events are the same as v1.0's
   except one that has now passed (Sun into Sagittarius, 16 Dec) and one new at the far end (Venus conjunct Rahu, 17 Mar 2027).
 - Backup: branch backup-v1.0.
+- v1.1 addendum (same day): Historical events gains the "Traditional sector links, move after" column: each lore sector's own
+  NSE index move over 1 and 5 sessions after the event (data/nifty_<sector>.csv; Healthcare uses Nifty Healthcare Index).
+  Blank until the sessions exist. Display only.

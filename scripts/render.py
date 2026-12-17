@@ -360,15 +360,22 @@ if C3:
         if not m or m.get("d1") is None: return '<td class="mut">Not yet</td><td class="mut">Not yet</td>'
         f = lambda x: '<span class="mut">Not yet</span>' if x is None else f'<span class="{"up" if x > 0 else "dn" if x < 0 else ""}">{x:+.2f}%</span>'
         return f'<td>{f(m["d1"])}</td><td>{f(m["d5"])}</td>'
+    def _secmv(e):
+        f = lambda x: '<span class="mut">not yet</span>' if x is None else f'<span class="{"up" if x > 0 else "dn" if x < 0 else ""}">{x:+.2f}%</span>'
+        out = []
+        for n in e["lore"]:
+            m = (e.get("sector_move") or {}).get(n)
+            out.append(f'<div><b>{E(n)}</b> ' + (f'{f(m["d1"])} / {f(m["d5"])}' if m and m.get("d1") is not None else '<span class="mut">no NSE data yet</span>') + '</div>')
+        return "".join(out) + '<div class="mut">lore, untested; 1 / 5 sessions</div>'
     H3 = C3.get("history", [])
     hrows = [f'<tr class="t{e["tier"]}"><td>{fd(e["date"])}<br><span class="small">{e["ist"][11:]} IST</span></td><td>{E(e["text"])}<div class="small mut">{KIND3.get(e["kind"], "")}, tier {e["tier"]}</div></td>'
-             f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td>{fd(e["first_session"])}<div class="small mut">{E(e["timing"])}</div></td>'
+             f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td class="small">{_secmv(e)}</td><td>{fd(e["first_session"])}<div class="small mut">{E(e["timing"])}</div></td>'
              + _mv(e.get("move", {}).get("nifty_50")) + _mv(e.get("move", {}).get("nifty_bank")) + '</tr>' for e in H3]
     hist3 = ((f'<p class="mut small">{len(H3)} events from {fd(C3.get("history_from"))} up to {E(C3.get("asof", ""))} IST, newest first, kept for later study. '
-              'The move is the index close-to-close change from the close before the first NSE session after the event: 1 session is that session, 5 sessions runs to the fifth. '
+              'Each traditional sector shows its own index move over 1 and 5 sessions, so you can see whether the lore held. The move is the index close-to-close change from the close before the first NSE session after the event: 1 session is that session, 5 sessions runs to the fifth. '
               'Closes are NSE end-of-day index values. "Not yet" means those sessions have not happened. One event says little; use these with the backtest above, not alone.</p>'
               + '<details><summary><b>Show the past 3 months</b></summary>'
-              + table(["IST", "Event", "Position", "First NSE session", "Nifty 50, 1 session", "Nifty 50, 5 sessions", "Bank Nifty, 1 session", "Bank Nifty, 5 sessions"], hrows, "stack") + '</details>')
+              + table(["IST", "Event", "Position", "Traditional sector links, move after", "First NSE session", "Nifty 50, 1 session", "Nifty 50, 5 sessions", "Bank Nifty, 1 session", "Bank Nifty, 5 sessions"], hrows, "stack") + '</details>')
              if H3 else '<p class="mut">Fills from the next refresh.</p>')
     cal3 = (f'<p class="mut small">{len(C3["events"])} events from {E(C3.get("asof") or C3["from"])} IST for {C3["days"]} days. Rebuilt on every daily run and every Saturday morning, so it always runs 3 months ahead. {E(C3["settings"])}. Positions are sidereal. Tier is traditional emphasis, not measured impact: tier 1 is eclipses, stations of Mars and slower planets, slow-planet sign changes and node conjunctions with the Sun, Mars, Jupiter or Saturn. A station is a window of days, not a minute. Sector links are traditional lore and untested. The last column is the planetary event backtest (Nifty 50, Dec 2021 to Dec 2026).'
             + (f' First NSE session uses weekends only for {", ".join(hm)}: NSE has not published that holiday list yet.' if hm else '') + '</p>'
