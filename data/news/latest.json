@@ -1,8 +1,27 @@
 {
-"built": "2026-12-17 12:55",
+"built": "2026-12-17 14:19",
 "keep_days": 14,
-"count": 404,
+"count": 422,
 "items": [
+{
+"title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Valsad Mahila Nagrik Sahakari Bank Ltd., Valsad Gujarat– Extension of period",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211",
+"published": "2026-12-17 19:05",
+"snippet": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Valsad Mahila Nagrik Sahakari Bank Ltd., Valsad Gujarat vide Directive No. AMD.DOS.SSM.No.S831/11-03-153/2025-2026 dated December 17, 2025, for a period of six months up to…",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
 {
 "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
 "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
@@ -34,6 +53,351 @@
 "themes": [
 "Rates and RBI"
 ],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "IPO Listings Today: Lalbaba Engineering vs Social Worth Technologies - Gains, discount vs share price band; What's next?",
+"link": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-lalbaba-engineering-vs-social-worth-technologies-gains-discount-vs-share-price-band-whats-next-11797494213128.html",
+"published": "2026-12-17 14:16",
+"snippet": "Lalbaba Engineering debuted on the exchanges at roughly 26% above its IPO price, while Social Worth Technologies listed at a discount. Both stocks later traded above their issue prices. Analyst Mahesh Ojha highlighted growth potential but advised monitoring performance, asset quality and execution.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [
+"Capital Markets"
+],
+"themes": [
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Patanjali Foods approves ₹965-crore share buyback at up to ₹400 apiece",
+"link": "https://www.thehindubusinessline.com/markets/stock-markets/patanjali-foods-approves-965-crore-share-buyback-at-up-to-400-apiece/article71826207.ece",
+"published": "2026-12-17 14:14",
+"snippet": "The open-market offer will exclude promoters and related parties, with the maximum proposed purchase equivalent to 2.22% of paid-up equity capital",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"approves",
+"buyback"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency",
+"link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+"published": "2026-12-17 14:12",
+"snippet": "New Delhi has been aggressively working to pivot the Indian economy to focus more on exports, diversifying it from one led largely by domestic consumption.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [
+"Currency"
+],
+"bias": "Positive",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Stock under ₹200: Orient Electric share price zooms 16% as HDFC Securities tags 'Buy'; target price, rating rationale",
+"link": "https://www.livemint.com/market/stock-market-news/stock-under-rs-200-orient-electric-share-price-zooms-16-as-hdfc-securities-tags-buy-target-price-rating-rationale-11797496095107.html",
+"published": "2026-12-17 14:06",
+"snippet": "Stock under ₹200: Orient Electric share price zoomed 16% on Thursday after HDFC Securities maintained ‘buy’ rating on the stock. The brokerage sees 85 per cent upside in the stock.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [
+"Financial Services"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Poundland saved in last-minute rescue deal",
+"link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-17 13:56",
+"snippet": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [
+"Growth data"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Bajaj Life launches midcap growth fund via ULIPs",
+"link": "https://www.thehindubusinessline.com/markets/bajaj-life-launches-midcap-growth-fund-via-ulips/article71826296.ece",
+"published": "2026-12-17 13:41",
+"snippet": "The fund is benchmarked against the BSE MidCap 150 Growth 30 Index",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [
+"Growth data"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Carlsberg India IPO Review: Should you apply or avoid? Price band, bidding open close dates, minimum investment and more",
+"link": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-review-should-you-apply-or-avoid-price-band-bidding-open-close-dates-minimum-investment-and-more-11797492522673.html",
+"published": "2026-12-17 13:40",
+"snippet": "Carlsberg India’s IPO, priced at ₹404–425 per share, was subscribed about 42% on day one, with stronger retail and non-institutional demand and no QIB participation.&nbsp;",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Dhanvesttor’s Faith Fund beats BSE 500 TRI by 79 bps",
+"link": "https://www.thehindubusinessline.com/markets/dhanvesttors-faith-fund-beats-bse-500-tri-by-79-bps/article71826244.ece",
+"published": "2026-12-17 13:35",
+"snippet": "The women-focused wealth manager also plans financial literacy and investor awareness initiatives for more than two lakh women nationwide",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"beats"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Sensex, Nifty recover most early losses as Bank stocks rise",
+"link": "https://www.thehindubusinessline.com/markets/sensex-nifty-recover-most-early-losses-as-bank-stocks-rise/article71826268.ece",
+"published": "2026-12-17 13:35",
+"snippet": "Recovery lifts Sensex by about 227 points and Nifty by nearly 62 points from their 9:25 am levels",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [
+"losses"
+],
+"also": []
+},
+{
+"title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+"link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+"published": "2026-12-17 13:31",
+"snippet": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-17 14:19",
+"sectors": [
+"Energy",
+"Oil & Gas"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Buy, sell or hold: Up 25% in 1 month, NSE share price hits record high today, rallies 58% from 52-week low; check target",
+"link": "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html",
+"published": "2026-12-17 13:30",
+"snippet": "NSE shares rose 2.5% to a record ₹2,597 on December 17, extending gains to 44% in 2026. Morgan Stanley raised its target to ₹2,785, while ICICI Securities initiated coverage with a Buy rating and ₹2,650 target, citing market leadership and growth prospects.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"rallies",
+"record high"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "High dividend IT stock: HDFC Securities sees 17% return, calls it India's highest-quality IT growth engine - Do you own?",
+"link": "https://www.livemint.com/market/stock-market-news/high-dividend-it-stock-hdfc-securities-sees-17-return-calls-it-indias-highest-quality-it-growth-engine-do-you-own-11797488532134.html",
+"published": "2026-12-17 13:18",
+"snippet": "High dividend IT stock: HDFC Securities calls Coforge India's highest-quality IT growth engine, citing its strong execution, AI adoption and acquisition track record. The brokerage has initiated coverage with a Buy rating and a ₹2,675 target price, implying 17% upside.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [
+"Financial Services",
+"IT"
+],
+"themes": [
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"dividend",
+"strong"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Nykaa shares rise 1.3% as it buys majority stake in Deepika Padukone’s 82 East",
+"link": "https://www.thehindubusinessline.com/markets/stock-markets/nykaa-shares-rise-13-as-it-buys-majority-stake-in-deepika-padukones-82-east/article71826149.ece",
+"published": "2026-12-17 13:15",
+"snippet": "Stock opened at ₹376.95 and traded between ₹370.30 and ₹382.25, near its 52-week high of ₹384.55 (Dec 10)",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "India-EU FTA, the 'mother of all deals': What India gets, what it gives and what it means for you",
+"link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-the-mother-of-all-deals-what-india-gets-what-it-gives-and-what-it-means-for-you/freeform/136813575/",
+"published": "2026-12-17 13:13",
+"snippet": "",
+"source": "Economic Times, Economy",
+"source_id": "et_economy",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near ₹874",
+"link": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-esg-rating-disclosed-stock-hovers-near-874/article71826164.ece",
+"published": "2026-12-17 13:03",
+"snippet": "The bank said NSE Sustainability has assigned it an ESG rating of “73”, which the rating agency had intimated to the exchanges on December 15",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Multibagger stock INOX India share price jumps 13%, hits 52-week high; will rally continue after 140% gains in 2026?",
+"link": "https://www.livemint.com/market/stock-market-news/multibagger-stock-inox-india-share-price-jumps-13-hits-52-week-high-will-rally-continue-after-140-gains-in-2026-11797490728570.html",
+"published": "2026-12-17 13:02",
+"snippet": "INOX India shares rallied 13% on Thursday, December 17, hitting a fresh 52-week high. The gains come amid a credit rating upgrade, a strong order book and the company's proposed ₹500-crore investment in Gujarat to expand its advanced engineering and space-sector manufacturing capabilities.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"expand",
+"gains",
+"jumps",
+"rallied",
+"rally",
+"strong",
+"upgrade"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+"link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+"published": "2026-12-17 12:59",
+"snippet": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-17 14:19",
+"sectors": [],
+"themes": [],
 "bias": "Unclear",
 "bias_pos": [],
 "bias_neg": [],

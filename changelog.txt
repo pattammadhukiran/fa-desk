@@ -499,3 +499,6 @@ or regime scoring rule changed. Backup: branch backup-v1.3 (state before this ch
 - Checked on NSE's 16 Dec 2026 file: Bank Nifty 25 Jan 2027 65500 call, OI 101,010 shares (3,367 contracts), change +83,820 shares
   (+2,794), 5.39% of that expiry's call OI against a 20-session median share of 0.09%: Strong accumulation and steady build-up.
   Stocks are not yet checked on real data: this container cannot reach nsearchives; the next GitHub run downloads them.
+
+DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
+- No label changes.
