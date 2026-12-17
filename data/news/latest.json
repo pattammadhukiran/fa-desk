@@ -1,7 +1,7 @@
 {
-"built": "2026-12-17 14:24",
+"built": "2026-12-17 15:22",
 "keep_days": 14,
-"count": 422,
+"count": 435,
 "items": [
 {
 "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Valsad Mahila Nagrik Sahakari Bank Ltd., Valsad Gujarat– Extension of period",
@@ -55,6 +55,253 @@
 ],
 "bias": "Unclear",
 "bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+"link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+"published": "2026-12-17 15:17",
+"snippet": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-17 15:22",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"downgrades",
+"falls"
+],
+"also": []
+},
+{
+"title": "Bonus issue, dividend on cards: Up 323% from 52-week low, this multibagger small-cap stock board to meet on Dec 23",
+"link": "https://www.livemint.com/market/stock-market-news/bonus-issue-dividend-on-cards-up-323-from-52-week-low-this-multibagger-small-cap-stock-board-to-meet-on-dec-23-11797498042928.html",
+"published": "2026-12-17 15:16",
+"snippet": "Shukra MedTech shares hit a 52-week high after the company said its December 23 board meeting would consider a bonus issue, a ₹0.50-per-share dividend and an increase in authorised share capital. The proposals require approvals; no bonus ratio or record date has been announced.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
+"link": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
+"published": "2026-12-17 15:12",
+"snippet": "TCS led the 2026 dividend rankings with ₹112 per share and an aggregate payout of ₹40,521.60 crore. Infosys, HDFC Bank, ONGC, ITC, Coal India and HCL Tech also featured among the leading dividend-paying companies.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [
+"Bank",
+"IT",
+"FMCG",
+"Metal",
+"Energy",
+"Oil & Gas"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?",
+"link": "https://www.livemint.com/market/stock-market-news/reliance-industries-stock-falls-10-in-a-month-will-venezuela-oil-deal-revive-investor-interest-buy-11797495643465.html",
+"published": "2026-12-17 15:09",
+"snippet": "Reliance Industries' shares have declined nearly 10 per cent in a month and are down 21.40 per cent so far in 2026. Will the new Venezuela oil deal revive investor interest, and what should shareholders do now?",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [
+"Oil & Gas"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"declined",
+"falls"
+],
+"also": []
+},
+{
+"title": "Rising demand for charity's food and fuel vouchers",
+"link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-17 15:06",
+"snippet": "The charity Caring Cooks says an increasing number of working families are asking for support.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-17 15:22",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Artha Venture Fund II closes at ₹619 crore",
+"link": "https://www.thehindubusinessline.com/markets/artha-venture-fund-ii-closes-at-619-crore/article71826360.ece",
+"published": "2026-12-17 14:42",
+"snippet": "Family offices account for about 80% of the fund, and almost 70% of the capital came from investors who backed Artha’s earlier funds",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Citi names Kaustubh Kulkarni Head of Asia South",
+"link": "https://www.thehindubusinessline.com/markets/citi-names-kaustubh-kulkarni-head-of-asia-south/article71826395.ece",
+"published": "2026-12-17 14:42",
+"snippet": "Kulkarni to also take on newly created role of Co-Head of Asia Banking",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Ixigo's Yatra bet: from booking trains to managing corporate travel",
+"link": "https://www.livemint.com/market/mark-to-market/ixigo-yatra-acquisition-deal-value-strategic-benefits-11797492988375.html",
+"published": "2026-12-17 14:40",
+"snippet": "The ₹1,730 crore acquisition will give Ixigo access to Yatra's corporate network, opening up cross-selling and technology-led cost synergies.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Carlsberg India IPO: what’s actually brewing for investors",
+"link": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html",
+"published": "2026-12-17 14:39",
+"snippet": "Carlsberg India’s ₹3,673-crore IPO offers investors a fast-growing brewer, but its profits are lagging sales. Here are the risks investors should weigh before subscribing to the IPO",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Anjali LabTech IPO: Can its lucrative machine business offset the risks of making diamonds?",
+"link": "https://www.livemint.com/market/stock-market-news/anjali-labtech-ipo-lgd-machinery-business-growth-risks-11797479611319.html",
+"published": "2026-12-17 14:32",
+"snippet": "Diamond-growing machines account for a third of Anjali LabTech’s revenue but nearly two-thirds of its segment profits. Can the company sustain its enviable profitability as it bets big on growing diamonds amid falling realizations and rising competition?",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Stocks to buy for short term: Nestle, Prestige, Star Health - Kotak Neo suggests 3 shares | Check targets, stop loss",
+"link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-nestle-prestige-star-health-kotak-neo-suggests-3-shares-check-targets-stop-loss-11797495261179.html",
+"published": "2026-12-17 14:28",
+"snippet": "Indian markets fell to three-week lows as surging crude prices outweighed optimism over the India-EU trade deal. His short-term picks are Nestle India, Prestige Estates and Star Health, with targets of ₹1,400, ₹1,850 and ₹650, respectively.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [
+"Bank",
+"FMCG",
+"Oil & Gas"
+],
+"themes": [
+"Trade and geopolitics",
+"Commodities"
+],
+"bias": "Negative",
+"bias_pos": [
+"optimism"
+],
+"bias_neg": [
+"fell",
+"loss"
+],
+"also": []
+},
+{
+"title": "IndusInd shifts from firefighting to growth, but execution will be key",
+"link": "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html",
+"published": "2026-12-17 14:21",
+"snippet": "From its 52-week low of ₹750.50 in March 2026, the stock has rallied 30%. However, so far in CY26, it has fetched 10% returns, largely in line with the Nifty Private Bank Index. Can the bank’s new three-year roadmap catalyse an outperformance, especially amid elevated funding costs?",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 15:22",
+"sectors": [
+"Bank"
+],
+"themes": [
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"rallied"
+],
 "bias_neg": [],
 "also": []
 },
@@ -2939,6 +3186,27 @@
 "bias": "Unclear",
 "bias_pos": [],
 "bias_neg": [],
+"also": []
+},
+{
+"title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+"link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-17 05:31",
+"snippet": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-17 15:22",
+"sectors": [],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariffs"
+],
 "also": []
 },
 {

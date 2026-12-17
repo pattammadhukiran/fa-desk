@@ -533,3 +533,6 @@ v1.5 (2026-12-17) Outlook from open interest (Market tab > Options, above the OI
   -> 25,200 and resistance 27,000 -> 26,000 over 5 sessions). Bank Nifty Bearish lean (-2), 62,000 to 66,000, spot 63,250.95.
   FINNIFTY and MIDCPNIFTY Range-bound. Stocks: 6 Bullish lean, 35 Bearish lean, 177 Range-bound.
 - Off switch: config/oi_monitor_off hides it with the rest of the OI section. Backup branch backup-v1.4.
+
+DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
+- No label changes.
