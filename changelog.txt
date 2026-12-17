@@ -511,3 +511,25 @@ DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day f
 
 DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
 - No label changes.
+
+v1.5 (2026-12-17) Outlook from open interest (Market tab > Options, above the OI skew section)
+- Madhu asked for a direction or range per underlying ("Nifty -> Range bound with range x to y", "Bank Nifty -> Bullish because ..."),
+  for indices and stocks. New scripts/oi_outlook.py (calc oi-outlook-1.0), called by oi_monitor.py (now calc oi-monitor-1.1),
+  which adds "outlook", "track" and "track_sessions" to data/market/oi_monitor.json. Rules in config/oi_monitor.json > outlook.
+- Expiry read: nearest with >= 3 days left. Range: support = most put OI at or below the forward, resistance = most call OI at or
+  above it, within the wide band (+-5% indices, +-10% stocks); second walls shown too.
+- Lean = three parts, each -1/0/+1: skew S and today's near-band additions (dP - dC)/(P + C), each as a z against the same
+  expiry's last 20 sessions (needs 10; +-1 sd), and whether both walls moved up or down over 5 sessions. Score >= 2 Bullish lean,
+  <= -2 Bearish lean, else Range-bound.
+- Track record rebuilt every run over all sessions on file (18 Nov to 15 Dec on the first run, 3-session hold):
+  Nifty: next close inside the range 89.5%, after 3 sessions 88.2%; Range-bound held 85.7% (n=14); leans n=3, none right.
+  Bank Nifty: inside 68.4% / 76.5%; Range-bound held 73.3% (n=15); Bullish leans 2 of 2.
+  Stocks (4,144 readings): inside 80.5% / 70.1%; Bullish leans right 41.3% (n=179), Bearish 52.3% (n=151), base rate up 49.8%.
+  So the ranges carry some information and the leans so far do not; the page says so beside the table.
+- Tried first: fixed skew level 0.20 and flow 2% with walls in the +-10% range. It leaned bearish on 106 of 219 stocks on 16 Dec
+  (many stock chains are call-heavy by habit) and Bearish leans were right 45.4% (n=1012); Nifty's range was 25,200 to 27,500 (9% wide).
+  Judging skew and flow against each expiry's own history cut stock leans to 41 and Nifty's range to 25,200 to 26,000.
+- 16 Dec reading: Nifty Bearish lean (-2), range 25,200 to 26,000, spot 25,666.70 (calls added near spot at -2.4 sd; support 25,500
+  -> 25,200 and resistance 27,000 -> 26,000 over 5 sessions). Bank Nifty Bearish lean (-2), 62,000 to 66,000, spot 63,250.95.
+  FINNIFTY and MIDCPNIFTY Range-bound. Stocks: 6 Bullish lean, 35 Bearish lean, 177 Range-bound.
+- Off switch: config/oi_monitor_off hides it with the rest of the OI section. Backup branch backup-v1.4.

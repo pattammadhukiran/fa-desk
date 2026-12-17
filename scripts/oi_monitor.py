@@ -33,7 +33,7 @@ Usage: python scripts/oi_monitor.py YYYY-MM-DD
 import sys, os, csv, gzip, json, glob, statistics as st, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
-CALC = "oi-monitor-1.0"
+CALC = "oi-monitor-1.1"
 
 def f_(x):
     try: return float(x)
@@ -205,10 +205,24 @@ def main():
         f["flags"].sort(key=lambda x: rank[x]); f["flag"] = f["flags"][0]
     out["flags"] = list(merged.values())
     out["flags"].sort(key=lambda f: (f["kind"] != "index", rank[f["flag"]], -(abs(f["z"]) if f.get("z") is not None else 0), -abs(f["share_pct"])))
+    try:   # v1.5 outlook: lean and range per underlying, with its own track record over every session on file
+        import oi_outlook
+        Dall = dates_on_file(asof)
+        for d in Dall:
+            if d not in days: days[d] = load_day(d)
+        kinds = {s: u["kind"] for s, u in out["underlyings"].items()}
+        out["outlook"], out["track"] = oi_outlook.run(days, Dall, sorted(kinds), kinds, cfg)
+        out["track_sessions"] = len(Dall)
+    except Exception as ex:
+        out["outlook"], out["track"] = {}, {}
+        out["missing"].append(f"Outlook not worked out today ({type(ex).__name__}: {ex}).")
     json.dump(out, open(P("data", "market", "oi_monitor.json"), "w"), separators=(",", ":"))
     ni = sum(u["kind"] == "index" for u in out["underlyings"].values())
     print(f"OI monitor {last}: {ni} indices, {len(out['underlyings']) - ni} stocks, {len(out['flags'])} flags,",
           {k: sum(k in f['flags'] for f in out['flags']) for k in rank}, "missing:", out["missing"] or "none")
+    from collections import Counter
+    print("Outlook:", dict(Counter(r["label"] for r in out["outlook"].values())),
+          {k: (r["label"], r["support"], r["resistance"]) for k, r in out["outlook"].items() if k in ("NIFTY", "BANKNIFTY")})
     return 0
 
 if __name__ == "__main__": sys.exit(main())

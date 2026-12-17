@@ -59,5 +59,16 @@
       "index": 3.0,
       "stock": 8.0
     }
+  },
+  "outlook": {
+    "min_dte": 3,
+    "skew_at": 0.2,
+    "flow_at": 0.02,
+    "lookback": 5,
+    "lean_at": 2,
+    "hold_sessions": 3,
+    "walls_in": "wide",
+    "relative": true,
+    "z_at": 1.0
   }
 }

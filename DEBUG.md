@@ -49,3 +49,4 @@ Three ways back, from lightest to fullest:
 - Restore the code before v1.4: branch `backup-v1.3` holds the repo as it was (`git checkout backup-v1.3 -- scripts && git rm --cached -q scripts/oi_monitor.py && git commit -m "Restore v1.3 scripts" && git push`).
 - Stocks missing on the page: look for `F&O` lines in the run log; a day whose NSE file failed is left out, never zero.
 - Thresholds: config/oi_monitor.json.
+- Outlook (v1.5): rules in config/oi_monitor.json > outlook; code in scripts/oi_outlook.py. If it fails, the OI monitor still writes and the page says the outlook was not worked out. Code before v1.5: branch `backup-v1.4`.

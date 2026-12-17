@@ -76,6 +76,45 @@ def profile_svg(e, flags):
             f'<figcaption><span><i class="pf-PE"></i>Put OI (left)</span><span><i class="pf-CE"></i>Call OI (right)</span>'
             f'<span>darker end: OI added today</span><span>◆ flagged strike</span><span class="mut">bold strike: nearest the forward {e["forward"]:,.2f}</span></figcaption></figure>')
 
+def outlook_block(O):
+    """v1.5: lean and OI range per underlying, with the reading's own track record."""
+    R, T, Oc = O.get("outlook") or {}, O.get("track") or {}, O["config"].get("outlook", {})
+    if not R: return '<h3>Outlook from open interest</h3><p class="mut">No outlook for this session (no data).</p>'
+    def pc(x): return "n/a" if x is None else f"{x:.0f}%"
+    def chip(l): return f'<span class="chip {"bu" if l == "Bullish lean" else "be" if l == "Bearish lean" else "st"}">{E(l)}</span>'
+    def rng(r):
+        s2 = f' <span class="mut">(next {r["support2"]:,.0f} / {r["resistance2"]:,.0f})</span>' if r.get("support2") and r.get("resistance2") else ""
+        return f'{r["support"]:,.0f} to {r["resistance"]:,.0f}{s2}'
+    def row(s, r):
+        return (f'<tr><td><b>{E(s)}</b></td><td>{chip(r["label"])} <span class="mut">({r["score"]:+d})</span></td><td>{rng(r)}</td>'
+                f'<td>{n(r["spot"])}</td><td>{fd(r["expiry"])}</td><td class="small">{E("; ".join(r["why"]))}</td></tr>')
+    H = ["Underlying", "Lean (score)", "OI range: support to resistance", "Spot", "Expiry read", "Why"]
+    order = {"NIFTY": 0, "BANKNIFTY": 1, "FINNIFTY": 2, "MIDCPNIFTY": 3}
+    idx = sorted([(s, r) for s, r in R.items() if s in order], key=lambda x: order[x[0]])
+    stk = sorted([(s, r) for s, r in R.items() if s not in order])
+    def trk(t, who):
+        if not t: return f"<li>{who}: no track record yet.</li>"
+        L = t["leans"]; b, e, g = L["Bullish lean"], L["Bearish lean"], L["Range-bound"]
+        return (f'<li>{who} ({t["readings"]} readings, {fd(t["first"])} to {fd(t["last"])}): the next close stayed inside the range {pc(t["inside_next_pct"])} of the time, '
+                f'the close {Oc.get("hold_sessions", 3)} sessions later {pc(t["inside_h_pct"])}. Range-bound readings held inside {pc(g["inside_pct"])} (n={g["n"]}). '
+                f'Bullish leans were right {pc(b["right_pct"])} (n={b["n"]}), Bearish leans {pc(e["right_pct"])} (n={e["n"]}), against {pc(t["base_up_pct"])} of all readings that went up.</li>')
+    BS = T.get("by_symbol", {})
+    out = (f'<h3>Outlook from open interest</h3>'
+           f'<p class="mut small">A positioning reading, not a forecast. The range is the strike with the most put OI below the forward (support) to the strike with the most call OI above it (resistance). '
+           f'The lean adds three parts, each −1, 0 or +1: skew and today\'s near-spot additions against what is usual for that expiry, and whether the two walls moved up or down over {Oc.get("lookback", 5)} sessions. '
+           f'Score ≥ {Oc.get("lean_at", 2)} is a Bullish lean, ≤ −{Oc.get("lean_at", 2)} a Bearish lean, otherwise Range-bound. '
+           f'<b>So far the ranges have held far more often than the leans have been right; the leans have done no better than a coin toss.</b></p>'
+           + '<h4>Indices</h4>' + tbl(H, [row(s, r) for s, r in idx]))
+    if stk:
+        bu = [(s, r) for s, r in stk if r["label"] == "Bullish lean"]; be = [(s, r) for s, r in stk if r["label"] == "Bearish lean"]
+        out += (f'<h4>F&amp;O stocks: {len(bu)} Bullish lean, {len(be)} Bearish lean, {len(stk) - len(bu) - len(be)} Range-bound</h4>'
+                + tbl(H, [row(s, r) for s, r in bu + be])
+                + f'<details><summary>All {len(stk)} stocks</summary>' + tbl(H, [row(s, r) for s, r in stk]) + '</details>')
+    out += ('<details open><summary>Track record so far (rebuilt every run from the sessions on file)</summary><ul class="small">'
+            + trk(BS.get("NIFTY"), "Nifty 50") + trk(BS.get("BANKNIFTY"), "Bank Nifty") + trk(T.get("index"), "All four indices") + trk(T.get("stock"), "F&amp;O stocks")
+            + '</ul></details>')
+    return out
+
 def oi_block():
     f = os.path.join(ROOT, "data", "market", "oi_monitor.json")
     if os.path.exists(os.path.join(ROOT, "config", "oi_monitor_off")): return ""
@@ -111,7 +150,7 @@ def oi_block():
         e = u["expiries"][0]
         prof += (f'<details{" open" if sym == "NIFTY" else ""}><summary>{lbl} open interest by strike, expiry {fd(e["expiry"])}, within ±{C["band_wide_pct"]["index"]:g}% of the forward</summary>'
                  + profile_svg(e, [x for x in fi if x["symbol"] == sym and x["expiry"] == e["expiry"]]) + "</details>")
-    out = (f'<h3>OI skew and unusual strikes</h3>'
+    out = outlook_block(O) + (f'<h3>OI skew and unusual strikes</h3>'
            f'<p class="mut small">From the NSE F&amp;O bhavcopy of {fd(O["date"])} (last {len(O["sessions"])} sessions used, calc {E(O["calc"])}). '
            f'OI is in contracts. It shows how much is open at a strike, not who is long or short, so it is positioning, not a call. '
            + E(" ".join(O["missing"])) + '</p>' + prof
