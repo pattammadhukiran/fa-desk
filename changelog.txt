@@ -372,3 +372,9 @@ DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day f
 - No label changes.
 
 DAILY 2026-12-17: no NSE end-of-day file by the last try (holiday or late publish). Page keeps the last close.
+
+v0.9.2 Early-run date rule (2026-12-17, approved by Madhu: "Skip quietly")
+- A scheduled run with no date that starts before 6 PM IST now works on the last trading day before today. If that day is
+  already done, it exits with no changelog line. Reason: GitHub ran the 16 Dec evening schedule about 7 hours late (3:54 and
+  4:39 AM IST on 17 Dec), and that run logged "no NSE end-of-day file for 2026-12-17", which was misleading: no data or call
+  changed. A run that was delayed past midnight before the day was done still processes that day. No scoring change.

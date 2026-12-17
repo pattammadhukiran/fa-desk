@@ -1,5 +1,5 @@
 """
-DaamDasha - daily.py v0.6 (2026-12-16). One command for the whole end-of-day run, used by GitHub Actions
+DaamDasha - daily.py v0.6 (2026-12-16), v0.9.2 early-run date rule (2026-12-17). One command for the whole end-of-day run, used by GitHub Actions
 (.github/workflows/daily.yml) so the desk runs on its own, without Claude.
 Steps: trading-day check -> fetch_nse.py (official NSE end-of-day files) -> engine.py -> extras.py ->
 eventstudy.py (Fridays) -> build.py -> levels.py -> render.py -> checks -> index.html at the repo root -> changelog.
@@ -20,9 +20,19 @@ def log(text):
     with open(P("changelog.txt"), "a") as fh: fh.write("\n" + text.rstrip() + "\n")
 
 def main():
-    today = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] else (dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)).date().isoformat()
-    d = dt.date.fromisoformat(today)
     hol = json.load(open(P("config", "holidays.json"))).get("holidays", {})
+    if len(sys.argv) > 1 and sys.argv[1]:
+        today = sys.argv[1]
+    else:
+        # v0.9.2: no date given. Before 6 PM IST today's NSE file can't exist yet (GitHub sometimes runs the evening
+        # schedule hours late), so use the last trading day before today. If that day is done, the run exits quietly.
+        now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)
+        d0 = now.date()
+        if now.hour < 18:
+            d0 -= dt.timedelta(days=1)
+            while d0.weekday() >= 5 or d0.isoformat() in hol: d0 -= dt.timedelta(days=1)
+        today = d0.isoformat()
+    d = dt.date.fromisoformat(today)
     if d.weekday() >= 5: print("weekend, nothing to do"); return 0
     if today in hol:
         if f"DAILY {today}" not in open(P("changelog.txt")).read(): log(f"DAILY {today}: NSE holiday ({hol[today] if isinstance(hol, dict) else ''}), no run.")
