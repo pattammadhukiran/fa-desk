@@ -474,3 +474,28 @@ v1.3 (2026-12-17): News bias, on Madhu's choice of a financial word list (asked 
 - Headlines show the label and the words that set it, and can be filtered by bias.
 - First check on 400 stored headlines: 248 Unclear (mostly RBI and SEBI notices), 73 Negative, 64 Positive, 15 Mixed.
 - This is headline tone only, not an analysis and not a call. It is kept out of the astro score and the Dariya regime. No scoring rule changed. Backup: branch backup-v1.2.
+
+v1.4 (2026-12-17) - OI monitor in the Market tab's Options sub-tab: open interest skew and unusual strike accumulation (Madhu's task
+"Build an options chain monitor that highlights open interest skew and flags unusual strike accumulation"). Display only; no astro
+or regime scoring rule changed. Backup: branch backup-v1.3 (state before this change).
+- Data: official NSE F&O bhavcopy only. The F&O download now also keeps data/market/fo_stk/<date>.csv.gz: every option underlying
+  other than Nifty and Bank Nifty (F&O stocks, FINNIFTY, MIDCPNIFTY), nearest 2 expiries, rows with OI, OI change or volume
+  (last 30 sessions; the first run backfills 25). Nifty and Bank Nifty keep using data/market/fo/<date>.csv.
+- New scripts/oi_monitor.py -> data/market/oi_monitor.json; thresholds in config/oi_monitor.json (the page prints the rules in force).
+  Indices: nearest 2 expiries; stocks: nearest 1. Contracts = NSE OI / lot size.
+  Skew: PCR all strikes; PCR within +-2% and +-5% of the put-call-parity forward (stocks +-5% and +-10%); skew S = (put OI - call OI)
+  / (put OI + call OI) in the wide band; Put-heavy at S >= 0.20 (PCR 1.5), Call-heavy at S <= -0.20; day and 5-session change of S;
+  z of S against the same expiry's last 20 sessions (needs 10), |z| >= 2 = skew shift; OI-weighted put and call strike centres.
+  Unusual strikes (within +-10% of forward for indices, +-20% stocks): the strike's OI change as a share of that expiry's same-side
+  OI, tested two ways: robust z against the same contract's last 20 sessions (needs 10; scale = max(1.4826 x MAD, 0.2 points)) and
+  robust z against the other strikes today (floor 0.2% of side OI). Strong accumulation: both z >= 5 and >= 5% of side. Unusual
+  accumulation: both z >= 3 and >= 2%. Unusual unwinding: both z <= -3 and <= -2%. Short history: chain z >= 5 and >= 5%.
+  Steady build-up: OI up on 4 of the last 5 sessions, strike holds >= 3% of side OI and that share is >= 1.5x five sessions ago.
+  Using shares rather than raw OI change stops every strike from flagging as a weekly contract nears expiry (first draft flagged
+  55 Nifty/Bank strikes on 16 Dec; this rule flags 10).
+- Page: Nifty and Bank Nifty OI-by-strike chart (puts left, calls right, today's addition darker, flagged strikes marked), index
+  skew table, flagged strikes (indices, then stocks), stock skew shifts, 10 most put-heavy and call-heavy stocks, full stock list.
+  A missing file shows as missing, never zero.
+- Checked on NSE's 16 Dec 2026 file: Bank Nifty 25 Jan 2027 65500 call, OI 101,010 shares (3,367 contracts), change +83,820 shares
+  (+2,794), 5.39% of that expiry's call OI against a 20-session median share of 0.09%: Strong accumulation and steady build-up.
+  Stocks are not yet checked on real data: this container cannot reach nsearchives; the next GitHub run downloads them.

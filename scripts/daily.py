@@ -68,6 +68,7 @@ def main():
     if not os.path.exists(P("config", "market_off")):   # v0.9 Market tab; create config/market_off to switch it off
         if run("scripts/fetch_market.py", today) != 0: notes.append("market tab sources (F&O, participant OI, FII/DII) not fully updated")
         if run("scripts/market.py", today) != 0: notes.append("market tab not rebuilt today; the last one is kept")
+        if not os.path.exists(P("config", "oi_monitor_off")) and run("scripts/oi_monitor.py", today) != 0: notes.append("OI monitor not rebuilt today; the last one is kept")  # v1.4
     if run("scripts/news.py") != 0: notes.append("news and macro data not collected today; the last headlines are kept")  # v1.2 Dandaneeti
     if run("scripts/calendar3m.py") != 0: notes.append("3-month planet calendar not rebuilt today; the last one is kept")  # v1.0
     steps = [("scripts/engine.py", today, "data/astro.json"), ("scripts/extras.py", today, "data/extras.json")]

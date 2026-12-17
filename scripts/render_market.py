@@ -1,4 +1,4 @@
-"""Dalal Panchang - render_market.py v0.9 (2026-12-16). HTML for the Market tab (the Dariya features), from data/market.json.
+"""Dalal Panchang - render_market.py v0.9 (2026-12-16), v1.4 OI monitor block (2026-12-17). HTML for the Market tab (the Dariya features), from data/market.json.
 Kept apart from the astro calls. Static tables are written here; the scanner, stock lookup, option chain, trade plan,
 signal log and settings run on the page's script and save only in the browser (localStorage, prefix daamdasha.)."""
 import json, os, html, math, datetime as dt
@@ -47,6 +47,102 @@ def comp_block(sc):
                         f'<td class="small">{E(r["explanation"])}<span class="mut"> Raw: {E(rawt or "none")}. Rule: {E(r["threshold"] or "n/a")}.</span></td>'
                         + (f'<td>{c["points"]:+g} pts → {c["contribution"]:.1f} of {c["weight"]}</td></tr>' if r is c["rules"][-1] and c["available"] else '<td></td></tr>'))
     return tbl(["Component and rule", "Points", "Raw value, explanation", "Contribution"], rows, "stack mscore")
+
+# ---------------------------------------------------------------- v1.4 OI monitor (data/market/oi_monitor.json, oi_monitor.py)
+FLAB = {"CE": "Call", "PE": "Put"}
+def profile_svg(e, flags):
+    pr = e.get("profile") or []
+    if not pr: return '<p class="mut small">No strike profile for this expiry.</p>'
+    mx = max(max(r[1], r[3]) for r in pr) or 1; rh, w, mid = 12, 640, 320; half = 250
+    fl = {(f["strike"], f["side"]) for f in flags}
+    g = []
+    for i, (K, co, cd, po, pd) in enumerate(pr):
+        y = 4 + i * rh
+        def bar(oi, d, side):
+            L = half * oi / mx; A = half * max(d, 0) / mx
+            x0 = mid + 34 if side == "CE" else mid - 34 - L
+            s = f'<rect class="pf-{side}" x="{x0:.1f}" y="{y}" width="{L:.1f}" height="{rh - 3}"/>'
+            if A > 0.3:
+                xa = mid + 34 + L - A if side == "CE" else mid - 34 - L
+                s += f'<rect class="pf-{side} pf-add" x="{xa:.1f}" y="{y}" width="{A:.1f}" height="{rh - 3}"/>'
+            if (K, side) in fl:
+                xm = (mid + 34 + L + 4) if side == "CE" else (mid - 34 - L - 10)
+                s += f'<text class="pf-f" x="{xm:.1f}" y="{y + rh - 4}">◆</text>'
+            return s
+        atm = ' class="pf-atm"' if abs(K - e["forward"]) == min(abs(r[0] - e["forward"]) for r in pr) else ""
+        g.append(bar(po, pd, "PE") + bar(co, cd, "CE") + f'<text{atm} x="{mid}" y="{y + rh - 4}" text-anchor="middle">{K:,.0f}</text>')
+    h = 8 + len(pr) * rh
+    return (f'<figure class="pf"><svg viewBox="0 0 {w} {h}" role="img" aria-label="Open interest by strike, puts left, calls right">{"".join(g)}</svg>'
+            f'<figcaption><span><i class="pf-PE"></i>Put OI (left)</span><span><i class="pf-CE"></i>Call OI (right)</span>'
+            f'<span>darker end: OI added today</span><span>◆ flagged strike</span><span class="mut">bold strike: nearest the forward {e["forward"]:,.2f}</span></figcaption></figure>')
+
+def oi_block():
+    f = os.path.join(ROOT, "data", "market", "oi_monitor.json")
+    if os.path.exists(os.path.join(ROOT, "config", "oi_monitor_off")): return ""
+    if not os.path.exists(f): return '<h3>OI skew and unusual strikes</h3><p class="mut">No OI monitor file yet; it is built in the evening run.</p>'
+    O = json.load(open(f)); C = O["config"]; A, SK, BU = C["accumulation"], C["skew"], C["buildup"]
+    U, FL = O["underlyings"], O["flags"]
+    def lab(x): return '<span class="mut">no data</span>' if not x else f"<b>{E(x)}</b>"
+    def zc(x): return '<span class="mut">n/a</span>' if x is None else (f"<b>{x:+.2f}</b>" if abs(x) >= SK["z_flag"] else f"{x:+.2f}")
+    def srow(sym, e, kind):
+        return (f'<tr><td><b>{E(sym)}</b></td><td>{fd(e["expiry"])} <span class="mut">({e["dte"]} d)</span></td><td>{n(e["forward"])}</td>'
+                f'<td>{n(e["pcr"])}</td><td>{n(e["pcr_near"])}</td><td>{n(e["pcr_wide"])}</td><td>{sg(e["skew"], 3)} {lab(e["skew_label"])}</td>'
+                f'<td>{sg(e["skew_d1"], 3)} / {sg(e["skew_d5"], 3)}</td><td>{zc(e["skew_z"])} <span class="mut">({e["skew_sessions"]})</span></td>'
+                f'<td>{sg(e["put_centre_pct"], 2, "%")} / {sg(e["call_centre_pct"], 2, "%")}</td></tr>')
+    sh = ["Underlying", "Expiry", "Forward", "PCR all", "PCR near", "PCR wide", "Skew S", "S change day / 5 sessions", "Skew z (sessions)", "Put / call OI centre vs forward"]
+    idx = [(s, u) for s, u in U.items() if u["kind"] == "index"]
+    order = {"NIFTY": 0, "BANKNIFTY": 1, "FINNIFTY": 2, "MIDCPNIFTY": 3}
+    idx.sort(key=lambda x: order.get(x[0], 9))
+    irows = [srow(s, e, "index") for s, u in idx for e in u["expiries"]]
+    stk = [(s, u["expiries"][0]) for s, u in U.items() if u["kind"] == "stock" and u["expiries"]]
+    def frow(x):
+        then = f' <span class="mut">(was {x["oi_share_then_pct"]:.2f}%)</span>' if "oi_share_then_pct" in x else ""
+        return (f'<tr><td><b>{E(x["symbol"])}</b></td><td>{fd(x["expiry"])}</td><td>{x["strike"]:,.2f}'.rstrip("0").rstrip(".") + f' <span class="mut">{sg(x["dist_pct"], 2, "%")}</span></td>'
+                f'<td>{FLAB[x["side"]]}</td><td>{", ".join("<b>" + E(g) + "</b>" if "accumulation" in g or "Large" in g else E(g) for g in x.get("flags", [x["flag"]]))}</td>'
+                f'<td>{x["oi"]:,}</td><td>{sg(x["doi"], 0)} <span class="mut">({x["share_pct"]:+.2f}% of side)</span></td>'
+                f'<td>{zc(x["z"])} <span class="mut">({x["baseline_sessions"]})</span></td><td>{zc(x["chain_z"])}</td>'
+                f'<td>{x["oi_share_pct"]:.2f}%{then}</td><td>{x["vol"]:,}</td></tr>')
+    fh = ["Underlying", "Expiry", "Strike (vs forward)", "Side", "Flag", "OI", "OI change today", "z vs own history (sessions)", "z vs chain today", "Share of side OI", "Volume"]
+    fi = [x for x in FL if x["kind"] == "index"]; fs = [x for x in FL if x["kind"] == "stock"]
+    prof = ""
+    for sym, lbl in (("NIFTY", "Nifty 50"), ("BANKNIFTY", "Bank Nifty")):
+        u = U.get(sym)
+        if not u or not u["expiries"]: prof += f'<p class="mut small">{lbl}: no strike profile (no data).</p>'; continue
+        e = u["expiries"][0]
+        prof += (f'<details{" open" if sym == "NIFTY" else ""}><summary>{lbl} open interest by strike, expiry {fd(e["expiry"])}, within ±{C["band_wide_pct"]["index"]:g}% of the forward</summary>'
+                 + profile_svg(e, [x for x in fi if x["symbol"] == sym and x["expiry"] == e["expiry"]]) + "</details>")
+    out = (f'<h3>OI skew and unusual strikes</h3>'
+           f'<p class="mut small">From the NSE F&amp;O bhavcopy of {fd(O["date"])} (last {len(O["sessions"])} sessions used, calc {E(O["calc"])}). '
+           f'OI is in contracts. It shows how much is open at a strike, not who is long or short, so it is positioning, not a call. '
+           + E(" ".join(O["missing"])) + '</p>' + prof
+           + '<h4>Skew, indices</h4>' + tbl(sh, irows)
+           + f'<h4>Flagged strikes, indices ({len(fi)})</h4>' + tbl(fh, [frow(x) for x in fi]))
+    if not O.get("stock_file"):
+        out += '<h4>F&amp;O stocks</h4><p class="mut">Stock options are missing for this session (no stock F&amp;O file on record), not zero.</p>'
+    else:
+        top = lambda rev: sorted([x for x in stk if x[1]["skew"] is not None], key=lambda x: x[1]["skew"], reverse=rev)[:10]
+        shifts = sorted([x for x in stk if x[1]["skew_shift"]], key=lambda x: -abs(x[1]["skew_z"]))
+        out += (f'<h4>Flagged strikes, F&amp;O stocks ({len(fs)})</h4>' + tbl(fh, [frow(x) for x in fs[:40]])
+                + (f'<details><summary>All {len(fs)} stock flags</summary>' + tbl(fh, [frow(x) for x in fs[40:]]) + '</details>' if len(fs) > 40 else "")
+                + f'<h4>Stock skew shifts (|z| ≥ {SK["z_flag"]:g}): {len(shifts)}</h4>' + tbl(sh, [srow(s, e, "stock") for s, e in shifts])
+                + '<h4>Most put-heavy stocks (nearest expiry, wide band)</h4>' + tbl(sh, [srow(s, e, "stock") for s, e in top(True)])
+                + '<h4>Most call-heavy stocks</h4>' + tbl(sh, [srow(s, e, "stock") for s, e in top(False)])
+                + f'<details><summary>All {len(stk)} F&amp;O stocks</summary>' + tbl(sh, [srow(s, e, "stock") for s, e in sorted(stk)]) + '</details>')
+    bi, bs = C["band_near_pct"], C["band_wide_pct"]
+    out += (f'<details><summary>How these are worked out (rules in force)</summary><ul class="small">'
+            f'<li>Expiries: indices the nearest {C["expiries"]["index"]} after the session, stocks the nearest {C["expiries"]["stock"]}. Forward = strike nearest spot + call settle − put settle (put-call parity).</li>'
+            f'<li>PCR all = put OI ÷ call OI over every strike. PCR near and wide use only strikes within ±{bi["index"]:g}% and ±{bs["index"]:g}% of the forward for indices, ±{bi["stock"]:g}% and ±{bs["stock"]:g}% for stocks.</li>'
+            f'<li>Skew S = (put OI − call OI) ÷ (put OI + call OI) in the wide band, −1 to +1. Put-heavy at S ≥ {SK["label_at"]:.2f} (PCR ≥ {(1 + SK["label_at"]) / (1 - SK["label_at"]):.2f}), call-heavy at S ≤ −{SK["label_at"]:.2f}, else balanced. '
+            f'Skew z compares today\'s S with the same expiry\'s last {SK["z_window"]} sessions (needs {SK["z_min_sessions"]}); |z| ≥ {SK["z_flag"]:g} is a skew shift (bold).</li>'
+            f'<li>OI centre: OI-weighted average strike of puts and of calls within ±{C["strike_range_pct"]["index"]:g}% (indices) or ±{C["strike_range_pct"]["stock"]:g}% (stocks) of the forward, as % from the forward.</li>'
+            f'<li>Each strike\'s OI change is taken as a share of that expiry\'s total OI on the same side (calls or puts), so the normal rise of every strike as expiry nears does not count. '
+            f'z vs own history: that share against the same contract\'s last {A["window"]} sessions (needs {A["min_sessions"]}), robust z = (share − median) ÷ max(1.4826 × MAD, {A["scale_floor_pct"]:g} points). '
+            f'z vs chain today: the OI change against the other strikes in range on the same side today, robust z with a floor of {A["scale_floor_pct"]:g}% of the side total.</li>'
+            f'<li>Strong accumulation: both z ≥ {A["z_strong"]:g} and OI change ≥ {A["share_strong_pct"]:g}% of the side. Unusual accumulation: both z ≥ {A["z"]:g} and ≥ {A["share_pct"]:g}%. '
+            f'Unusual unwinding: both z ≤ −{A["z"]:g} and ≤ −{A["share_pct"]:g}%. Under {A["min_sessions"]} sessions of history: only z vs chain ≥ {A["z_strong"]:g} and ≥ {A["no_baseline_share_pct"]:g}%, marked short history.</li>'
+            f'<li>Steady build-up: OI rose on at least {BU["up_days"]} of the last {BU["sessions"]} sessions, the strike now holds ≥ {BU["share_pct"]:g}% of the side\'s OI, and that share is ≥ {BU["growth"]:g}× what it was {BU["sessions"]} sessions ago (or the strike is new).</li>'
+            f'<li>End-of-day only. A missing file leaves the day out; nothing is filled in. Thresholds live in config/oi_monitor.json.</li></ul></details>')
+    return out
 
 def build():
     f = os.path.join(ROOT, "data", "market.json")
@@ -189,7 +285,7 @@ def build():
                 [f'<tr><td>{fd(h["date"])}</td><td>{fd(h["expiry"])}</td><td>{n(h["spot"])}</td><td>{n(h["atm_iv"], 1, "%")}</td><td>{n(h["pcr"])}</td><td>{n(h["max_pain"], 0)}</td><td>{n(h["max_call_oi"], 0)} / {n(h["max_put_oi"], 0)}</td></tr>' for h in hh[::-1]]) + "</details>"
     exps = sorted({e for s in (O.get("symbols") or {}).values() for e in s.get("expiry_list", [])})
     opts = f'''<p class="mut small">{E(O.get("note", "No F&O file on record."))} F&O bhavcopy of {fd(O["date"]) if O else "n/a"}. Bid-ask spread and depth have no source here (end-of-day files only), so liquidity is shown as volume and OI. Strategy hints are not built: the spec names them but gives no rules.</p>
-{oh}<h3>Option chain</h3><div id="mk-chain" class="mk-chain"><p class="mut">The chain needs the page's script.</p></div>
+{oh}{oi_block()}<h3>Option chain</h3><div id="mk-chain" class="mk-chain"><p class="mut">The chain needs the page's script.</p></div>
 <h3>Event calendar</h3><p class="small">Expiries from the F&O file: {E(", ".join(fd(x) for x in exps[:8]) or "none")}. RBI policy, earnings and macro dates have no data source here yet; planet events are in the Calendar tab.</p>'''
     data = {"asof": asof, "stocks": M["stocks"], "score": {k: {"score": v["score"], "regime": v["regime"], "components": [{"c": c["component"], "w": c["weight"], "a": c["available"], "ct": c["contribution"]} for c in v["components"]]} for k, v in M["score"].items()},
             "sess5": [h["date"] for h in M["regime_history"]["Nifty 50"][-5:]], "cash": cash, "chain": {k: {"spot": v["spot"], "expiries": v["expiries"]} for k, v in (O.get("symbols") or {}).items()}, "calc": M["calc_version"],
@@ -232,6 +328,9 @@ button.b2{font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;borde
 .ok{color:var(--bu)}.no{color:var(--be)}.na{color:var(--mut)}
 .mtab td,.mtab th{padding:6px 8px;font-size:12.5px;white-space:nowrap}.mtab tr[data-s]{cursor:pointer}
 .mk-chain td{font-size:12px;padding:4px 6px;text-align:right}.mk-chain tr.atm td{background:var(--pan2);font-weight:700}
+figure.pf{margin:6px 0 14px;background:var(--pan);border:1px solid var(--rule);border-radius:var(--r);padding:8px}figure.pf svg{width:100%;height:auto;display:block}
+.pf-CE{fill:var(--acc);opacity:.45}.pf-PE{fill:var(--ink);opacity:.3}.pf-add{opacity:.95}figure.pf text{font-size:9px;fill:var(--ink)}figure.pf text.pf-atm{font-weight:700}figure.pf text.pf-f{fill:var(--acc);font-size:9px}
+figcaption i.pf-CE{background:var(--acc);opacity:.6}figcaption i.pf-PE{background:var(--ink);opacity:.4}
 .mk-chain td.itm{background:color-mix(in srgb,var(--acc) 8%,transparent)}
 """
 

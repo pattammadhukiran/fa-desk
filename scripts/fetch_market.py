@@ -10,16 +10,17 @@ fetched on GitHub. Nothing is estimated: a file that is missing leaves its day b
   - F&O bhavcopy (UDiFF zip): nsearchives .../content/fo/BhavCopy_NSE_FO_0_0_0_YYYYMMDD_F_0000.csv.zip. Nifty and Bank Nifty
     options (IDO) and futures (IDF). The newest session's chain is kept in data/market/fo/<date>.csv (Nifty and Bank Nifty
     rows only, last 30 sessions) for the options summary history.
+    v1.4: the same download also fills data/market/fo_stk/<date>.csv.gz (other underlyings, nearest 2 expiries) for oi_monitor.py.
   - Nifty 500 index history (for relative strength), from the index bhavcopy, through fetch_nse.backfill.
 Never retries round a refusal: a 403 is recorded and the field stays missing.
 Usage: python scripts/fetch_market.py YYYY-MM-DD
 """
-import sys, os, io, csv, json, zipfile, time, datetime as dt, http.client, urllib.request, urllib.error
+import sys, os, io, csv, gzip, json, zipfile, time, datetime as dt, http.client, urllib.request, urllib.error
 sys.path.insert(0, os.path.dirname(__file__))
 from fetch_nse import UA as UAH, upsert, backfill
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
-MD = P("data", "market"); os.makedirs(os.path.join(MD, "fo"), exist_ok=True)
+MD = P("data", "market"); os.makedirs(os.path.join(MD, "fo"), exist_ok=True); os.makedirs(os.path.join(MD, "fo_stk"), exist_ok=True)
 UA = UAH["User-Agent"]
 
 def hol():
@@ -102,14 +103,34 @@ FOCOLS = ["TckrSymb", "FinInstrmTp", "XpryDt", "StrkPric", "OptnTp", "ClsPric", 
           "ChngInOpnIntrst", "TtlTradgVol", "NewBrdLotQty", "PrvsClsgPric"]
 
 def fo_day(x):
+    """v1.4: one download fills both stores. fo/<date>.csv: NIFTY and BANKNIFTY, all expiries (option chain, regime).
+    fo_stk/<date>.csv.gz: every other option underlying (F&O stocks, FINNIFTY, MIDCPNIFTY), its nearest 2 expiries after the
+    session, rows with OI, OI change or volume only (OI monitor)."""
     out = os.path.join(MD, "fo", x.isoformat() + ".csv")
-    if os.path.exists(out): return True
+    out2 = os.path.join(MD, "fo_stk", x.isoformat() + ".csv.gz")
+    if os.path.exists(out) and os.path.exists(out2): return True
     b = raw(f"https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{x:%Y%m%d}_F_0000.csv.zip")
     if b is None: return False
     z = zipfile.ZipFile(io.BytesIO(b)); t = z.read(z.namelist()[0]).decode("utf-8", "replace")
-    rows = [r for r in csv.DictReader(io.StringIO(t)) if r.get("TckrSymb") in ("NIFTY", "BANKNIFTY") and r.get("FinInstrmTp") in ("IDO", "IDF")]
-    with open(out, "w", newline="") as fh:
-        w = csv.writer(fh); w.writerow(FOCOLS); [w.writerow([r.get(c, "") for c in FOCOLS]) for r in rows]
+    allr = list(csv.DictReader(io.StringIO(t)))
+    if not os.path.exists(out):
+        rows = [r for r in allr if r.get("TckrSymb") in ("NIFTY", "BANKNIFTY") and r.get("FinInstrmTp") in ("IDO", "IDF")]
+        with open(out, "w", newline="") as fh:
+            w = csv.writer(fh); w.writerow(FOCOLS); [w.writerow([r.get(c, "") for c in FOCOLS]) for r in rows]
+    if not os.path.exists(out2):
+        opt = [r for r in allr if r.get("FinInstrmTp") in ("STO", "IDO") and r.get("TckrSymb") not in ("NIFTY", "BANKNIFTY")
+               and (r.get("XpryDt") or "") > x.isoformat()]
+        near = {}
+        for r in opt: near.setdefault(r["TckrSymb"], set()).add(r["XpryDt"])
+        near = {k: set(sorted(v)[:2]) for k, v in near.items()}
+        def live(r):
+            return any(float(r.get(c) or 0) != 0 for c in ("OpnIntrst", "ChngInOpnIntrst", "TtlTradgVol"))
+        rows = [r for r in opt if r["XpryDt"] in near[r["TckrSymb"]] and live(r)]
+        if not rows: raise RuntimeError(f"F&O file for {x} has no stock options")
+        tmp = out2 + ".tmp"
+        with gzip.open(tmp, "wt", newline="") as fh:
+            w = csv.writer(fh); w.writerow(FOCOLS); [w.writerow([r.get(c, "") for c in FOCOLS]) for r in rows]
+        os.replace(tmp, out2)
     return True
 
 def fo(d, n_back=25):
@@ -118,9 +139,10 @@ def fo(d, n_back=25):
         try: got += fo_day(x)
         except Exception as e: print("F&O", x, e)
         time.sleep(0.25)
-    files = sorted(os.listdir(os.path.join(MD, "fo")))
-    for old in files[:-30]: os.remove(os.path.join(MD, "fo", old))
-    print("F&O sessions on file:", len(os.listdir(os.path.join(MD, "fo"))))
+    for sub in ("fo", "fo_stk"):
+        files = sorted(f for f in os.listdir(os.path.join(MD, sub)) if not f.endswith(".tmp"))
+        for old in files[:-30]: os.remove(os.path.join(MD, sub, old))
+    print("F&O sessions on file:", len(os.listdir(os.path.join(MD, "fo"))), "index,", len(os.listdir(os.path.join(MD, "fo_stk"))), "stock")
 
 def main():
     d = dt.date.fromisoformat(sys.argv[1])

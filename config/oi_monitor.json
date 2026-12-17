@@ -1,0 +1,12 @@
+{
+  "_about": "OI monitor thresholds (scripts/oi_monitor.py, calc oi-monitor-1.0). Edit here; the page prints whatever is set. Percent values are percent.",
+  "expiries": {"index": 2, "stock": 1},
+  "index_symbols": ["NIFTY", "BANKNIFTY", "FINNIFTY", "MIDCPNIFTY"],
+  "band_near_pct": {"index": 2.0, "stock": 5.0},
+  "band_wide_pct": {"index": 5.0, "stock": 10.0},
+  "strike_range_pct": {"index": 10.0, "stock": 20.0},
+  "skew": {"label_at": 0.20, "z_window": 20, "z_min_sessions": 10, "z_flag": 2.0},
+  "accumulation": {"window": 20, "min_sessions": 10, "z": 3.0, "z_strong": 5.0, "share_pct": 2.0, "share_strong_pct": 5.0,
+                   "scale_floor_pct": 0.2, "no_baseline_share_pct": 5.0},
+  "buildup": {"sessions": 5, "up_days": 4, "growth": 1.5, "share_pct": 3.0}
+}

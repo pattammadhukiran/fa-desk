@@ -43,3 +43,9 @@ Three ways back, from lightest to fullest:
    To restore the scripts but keep every day's data and journal since, run from a clone:
    `git checkout backup-v0.8b -- scripts .github/workflows/daily.yml && git rm -r --cached -q scripts/fetch_market.py scripts/market.py scripts/render_market.py; git commit -m "Restore v0.8b scripts" && git push`
    or ask Claude in Dalal Panchang to do it.
+
+## OI monitor (v1.4)
+- Hide it: add an empty file `config/oi_monitor_off`. The Options sub-tab then shows only the option chain as before.
+- Restore the code before v1.4: branch `backup-v1.3` holds the repo as it was (`git checkout backup-v1.3 -- scripts && git rm --cached -q scripts/oi_monitor.py && git commit -m "Restore v1.3 scripts" && git push`).
+- Stocks missing on the page: look for `F&O` lines in the run log; a day whose NSE file failed is left out, never zero.
+- Thresholds: config/oi_monitor.json.
