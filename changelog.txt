@@ -463,3 +463,5 @@ attached Claude.md ... rename it as Dalal Panchang"; plan agreed: keep the GitHu
 - Tests: tests/test_news.py (parsing, IST times, FRED gaps, snippet cap, tags, dedupe, FPA check), recorded fixtures only.
 - Not done: yfinance and FinBERT from the CLAUDE.md stack (not needed for v1.2); docs/01-08 were not provided, so the
   source list and keyword map are a first version.
+
+v1.2 addendum (2026-12-17): First GitHub run fetched 21 of 25 news sources. GDELT oil and GDELT geo got HTTP 429 (too many requests), because GDELT asks for one request every 5 seconds and we waited 1.5. Added host_delay_seconds in config/news_sources.json, set to 6 seconds for api.gdeltproject.org. PIB and Business Standard are skipped on purpose: their robots.txt does not allow automated reading. No scoring rule changed.

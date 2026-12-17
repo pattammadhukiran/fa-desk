@@ -21,6 +21,7 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 log = logging.getLogger("news")
 CFG = json.load(open(P("config", "news_sources.json")))
 UA = CFG["user_agent"]; DELAY = CFG.get("delay_seconds", 1.5)
+HOST_DELAY = CFG.get("host_delay_seconds", {})   # sites that ask for a slower pace, e.g. GDELT: one request per 5 s
 SNIP = 300
 
 # ---------------------------------------------------------------- fetching
@@ -40,7 +41,7 @@ def allowed(url):
 
 def get(url):
     host = urllib.parse.urlsplit(url).netloc
-    wait = DELAY - (time.time() - _last.get(host, 0))
+    wait = HOST_DELAY.get(host, DELAY) - (time.time() - _last.get(host, 0))
     if wait > 0: time.sleep(wait)
     _last[host] = time.time()
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})

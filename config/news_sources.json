@@ -2,6 +2,7 @@
 "_note": "Dalal Panchang news sources (Dandaneeti features, v1.2). Free, keyless only. Reuters, Bloomberg, WSJ, FT and NSE site scraping are out of scope. Each URL is checked on every run; a source that fails shows as failed or stale on the page, never filled in. Add or remove sources here, no code change needed.",
 "user_agent": "DalalPanchang/1.2 (personal research dashboard; +https://github.com/pattammadhukiran/fa-desk)",
 "delay_seconds": 1.5,
+"host_delay_seconds": {"api.gdeltproject.org": 6},
 "keep_days": 14,
 "rss": [
  {"id": "rbi_press", "name": "RBI press releases", "kind": "gov", "region": "India", "url": "https://www.rbi.org.in/pressreleases_rss.xml"},
