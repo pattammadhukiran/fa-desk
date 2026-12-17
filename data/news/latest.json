@@ -1,7 +1,7 @@
 {
-"built": "2026-12-17 12:28",
+"built": "2026-12-17 12:33",
 "keep_days": 14,
-"count": 398,
+"count": 400,
 "items": [
 {
 "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
@@ -31,6 +31,22 @@
 "themes": [
 "Rates and RBI"
 ],
+"also": []
+},
+{
+"title": "'Biggest stock market crash in history': Rich Dad Poor Dad author Robert Kiyosaki says his warning is coming true",
+"link": "https://www.livemint.com/market/stock-market-news/biggest-stock-market-crash-in-history-rich-dad-poor-dad-author-robert-kiyosaki-says-his-warning-is-coming-true-11797489335267.html",
+"published": "2026-12-17 12:29",
+"snippet": "Robert Kiyosaki renewed his warning of a major market crash, saying it could bring a depression and wipe out unprepared investors. He argued prepared investors may find opportunities to build wealth as US stocks weaken and concerns grow over AI shares and interest rates.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 12:33",
+"sectors": [
+"IT"
+],
+"themes": [],
 "also": []
 },
 {
@@ -401,6 +417,20 @@
 "kind": "gov",
 "region": "India",
 "first_seen": "2026-12-17 12:28",
+"sectors": [],
+"themes": [],
+"also": []
+},
+{
+"title": "SpaceX says Musk will donate one share to eligible children with Trump Accounts",
+"link": "https://www.thehindubusinessline.com/markets/stock-markets/spacex-says-musk-will-donate-one-share-to-eligible-children-with-trump-accounts/article71825771.ece",
+"published": "2026-12-17 12:26",
+"snippet": "Goldman Sachs’ waiver takes effect Friday, allowing the donations for eligible children born by year-end and claimed by December 31, 2028",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-17 12:33",
 "sectors": [],
 "themes": [],
 "also": []
