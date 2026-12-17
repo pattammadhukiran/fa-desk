@@ -55,12 +55,14 @@ def main():
     notes = []
     cf = P("config", "constituents.json")
     age = (d - dt.date.fromisoformat(json.load(open(cf)).get("_date", "2000-01-01"))).days if os.path.exists(cf) else 999
+    if os.path.exists(cf) and "Nifty 500" not in json.load(open(cf)).get("broad", {}): age = 999  # v1.0: fetch the Nifty 500 list once
     if age > 30 and run("scripts/constituents.py") != 0: notes.append("constituent lists could not be refreshed; the last good copy is kept")
     if os.path.exists(cf):
         if run("scripts/stockdata.py", today) != 0: notes.append("stock board not updated today (NSE equity file unavailable); the last board is kept")
     if not os.path.exists(P("config", "market_off")):   # v0.9 Market tab; create config/market_off to switch it off
         if run("scripts/fetch_market.py", today) != 0: notes.append("market tab sources (F&O, participant OI, FII/DII) not fully updated")
         if run("scripts/market.py", today) != 0: notes.append("market tab not rebuilt today; the last one is kept")
+    if run("scripts/calendar3m.py", today) != 0: notes.append("3-month planet calendar not rebuilt today; the last one is kept")  # v1.0
     steps = [("scripts/engine.py", today, "data/astro.json"), ("scripts/extras.py", today, "data/extras.json")]
     if d.weekday() == 4: steps.append(("scripts/eventstudy.py", "data/eventstudy.json"))
     steps += [("scripts/build.py", today, "--expected", today), ("scripts/levels.py", today), ("scripts/render.py",)]

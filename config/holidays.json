@@ -2,6 +2,7 @@
  "_note": "NSE equity trading holidays on weekdays. Only official NSE circulars (nsearchives.nseindia.com) go here. Years without an official list stay empty; the daily run also treats a missing NSE close as a holiday.",
  "sources": {"2026": "NSE circular NSE/FAOP/71777 (No. 212/2025, 12 Dec 2025) and NSE/FAOP/72262 (15 Jan 2026 added)",
              "2027": "not yet published by NSE as of 16 Dec 2026; the daily run searches for it"},
+ "special_sessions": {"2026-02-01": "Union Budget session (Sunday)", "2026-11-08": "Diwali Muhurat trading (Sunday)"},
  "holidays": {
   "2026-01-15": "Municipal Corporation Election in Maharashtra",
   "2026-01-26": "Republic Day", "2026-03-03": "Holi", "2026-03-26": "Shri Ram Navami", "2026-03-31": "Shri Mahavir Jayanti",

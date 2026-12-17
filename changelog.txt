@@ -378,3 +378,40 @@ v0.9.2 Early-run date rule (2026-12-17, approved by Madhu: "Skip quietly")
   already done, it exits with no changelog line. Reason: GitHub ran the 16 Dec evening schedule about 7 hours late (3:54 and
   4:39 AM IST on 17 Dec), and that run logged "no NSE end-of-day file for 2026-12-17", which was misleading: no data or call
   changed. A run that was delayed past midnight before the day was done still processes that day. No scoring change.
+
+v1.0 Four finished tasks brought in: NSE breadth dashboard, Gann guide and time test, planetary event backtest,
+     3-month planet calendar (2026-12-17, approved by Madhu: "Gann guide / NSE breadth dashboard / Planetary event backtest",
+     "Also Planetary event calendar for the next 3 months"). Backup of v0.9.2: branch backup-v0.9.2. No scoring rule changed.
+DATA FIXES (found by checking the breadth dashboard's 15 Dec figures against DaamDasha's)
+- Split adjustment fired falsely on 2 Feb 2026 (376 stocks) and 9 Nov 2026 (193 stocks). Cause: the Sunday sessions of
+  1 Feb 2026 (Union Budget) and 8 Nov 2026 (Diwali Muhurat) were missing from raw/eq, so NSE's previous close pointed at a
+  session DaamDasha didn't have and was read as a split. Fix: (1) config/holidays.json lists special sessions and stockdata.py
+  downloads them; (2) adjust() skips any date where more than 10% of stocks jump at once (a missing session, not a wave of
+  splits). Effect on 15 Dec: 50-DMA mismatches 81 -> 0, 200-DMA 82 -> 2, 52-week highs 143 -> 25 (the rest: one bad print in
+  the dashboard's own data for M&MFIN, and the dashboard's calendar 52-week window). Market tab 16 Dec: above 50-DMA 49.9 ->
+  50.4%, above 200-DMA 43.7 -> 44.7%, new highs 28 -> 30, new lows 33 -> 31. Regime scores unchanged (Nifty 50 62.89).
+- 25 Dec 2025 (Christmas) was stored as a trading day: NSE served 24 Dec's file under that name. Removed; stockdata.py now
+  keeps a file only when its own DATE1 matches the requested day, and series() ignores a file identical to the one before.
+- Stock board 52-week high/low now uses the calendar 52 weeks, as NSE counts it (was the last 250 rows). Display only.
+- Eclipse dates are now IST dates (were UTC dates): the 21 Feb 2027 lunar eclipse at 04:42 IST showed as 20 Feb; 4 more to
+  2031 move by a day. Checked by running the engine both ways on 16 Dec: no label, score or trigger changed.
+- Nifty 500 members that DaamDasha had never priced (9, e.g. 3MINDIA, BLUEDART) get their history once from the same NSE files.
+NEW (display only)
+- Market tab: Nifty 500 breadth (official list, fetched once by constituents.py) with A/D 10-day average, A/D line, % above
+  20/50/200-DMA; breadth by NSE industry; a note on the sessions missing before the gap dates. The regime score keeps the
+  759-stock tracked universe.
+- Gann: Square of Nine formula checked against the Gann guide, (sqrt P +/- 2*theta/360)^2, same as levels.py. Gann date
+  statuses now come from the time-rule test on Nifty 50 (17 Dec 2021 to 16 Dec 2026, hit = a turn within 2 trading days,
+  about 10% by chance): 120 and 180 days small edge (22-23%), 45 and 90 days no clear edge. The 90-day "watch point"
+  (58.4% vs 45%) is withdrawn: it did not repeat (42% vs 47%). 120-day dates added. Weekly brief lists 120 and 180-day dates.
+- Planetary event backtest added to "What the evidence supports" with the Nifty 50 table: solar eclipse is a watch flag for
+  the 5 sessions after (8 of 10 fell, -1.87%, p 0.001, not significant after correcting for 1,216 tests); Mercury retrograde
+  no edge twice; lunations, Sankranti, ingresses and other stations no edge. Source copied to config/event_evidence.json.
+- Calendar tab: "Next 3 months, with exact times" from scripts/calendar3m.py, rebuilt every daily run (pyswisseph, Lahiri,
+  mean node): sign changes, stations to Pluto, new and full moons, eclipses with India visibility, conjunctions incl. nodes,
+  squares and oppositions of slow planets; tier, nakshatra, first NSE session, lore sector links (untested) and the backtest
+  result per event type. Checked against the 46-event calendar (16 Dec 2026 to 16 Mar 2027): all 35 sidereal events match,
+  every time within 1 minute. Stations use the speed in the ecliptic of date, as ephemerides do. Tropical sign changes are left out.
+STILL MISSING
+- Index history (ind_close_all) also lacks the two Sunday sessions; only stock prices are fixed.
+- NSE's 2027 holiday list is not published; first NSE session uses weekends only for 2027.

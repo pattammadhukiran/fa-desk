@@ -113,10 +113,28 @@ def build():
         L = sorted([r for r in sk if r[key] is not None and r["adv"] and r["adv"] >= 5], key=lambda r: r[key], reverse=rev)[:20]
         return ", ".join(f'{E(r["s"])} {r[key]:+.1f}' for r in L)
     nh = [r["s"] for r in sk if r["h52"] and r["c"] >= r["h52"]]; nl = [r["s"] for r in sk if r["l52"] and r["c"] <= r["l52"]]
+    B5 = M.get("breadth500") or []; IB = M.get("industry_breadth") or {}
+    def b5row(b): return (f'<tr><td>{fd(b["date"])}</td><td>{b["adv"]} / {b["dec"]} / {b["unch"]}</td><td>{n(b["adr"])}</td><td>{sg(b.get("ad10"), 1)}</td>'
+                          f'<td>{n(b["pct20"], 1)} / {n(b["pct50"], 1)} / {n(b["pct200"], 1)}</td><td>{"–" if b["new_highs"] is None else b["new_highs"]} / {"–" if b["new_lows"] is None else b["new_lows"]}</td></tr>')
+    irow = lambda r: (f'<tr><td>{E(r["industry"])}</td><td>{r["n"]}</td><td>{r["adv"]} / {r["dec"]}</td><td>{sg(r["chg"], 2, "%")}</td><td>{n(r["p20"], 0, "%")}</td>'
+                      f'<td>{n(r["p50"], 0, "%")}</td><td>{n(r["p200"], 0, "%")}</td><td>{"–" if r["nh"] is None else r["nh"]} / {"–" if r["nl"] is None else r["nl"]}</td></tr>')
+    if B5:
+        b500 = (f'<h3>Nifty 500 breadth</h3><p class="mut small">The same counts over the official Nifty 500 list ({M["breadth500_universe"]} members priced). Display only: the regime score keeps the tracked universe. A/D 10-day is the average of advances minus declines over the last 10 sessions.</p>'
+                + tbl(["Session", "Adv / dec / unch", "A/D ratio", "A/D 10-day", "% above 20 / 50 / 200-DMA", "New 52w highs / lows"], [b5row(b) for b in B5[::-1][:10]])
+                + f'<div class="cols"><div><h3>Nifty 500 A/D line and 10-day average</h3>{line([[b["date"], b["adl"]] for b in B5], ["l1"], h=110, labels=["A/D line"])}{line([[b["date"], b["ad10"]] for b in B5 if b.get("ad10") is not None], ["l2"], h=90, labels=["A/D 10-day average"])}</div>'
+                + f'<div><h3>% of Nifty 500 above 20, 50 and 200-DMA</h3>{line([[b["date"], b["pct20"], b["pct50"], b["pct200"]] for b in B5], ["l2", "l1", "l3"], h=110, labels=["above 20-DMA", "above 50-DMA", "above 200-DMA"])}</div></div>')
+    else:
+        b500 = '<p class="mut small">Nifty 500 breadth appears once the official Nifty 500 list has been downloaded on a daily run.</p>'
+    if IB.get("rows"):
+        b500 += (f'<h3>Breadth by industry, {fd(IB["date"])}</h3><p class="mut small">{"Nifty 500 members" if IB["universe"] == "Nifty 500" else "Tracked stocks"} grouped by NSE&#39;s industry label. Today is the average 1-day change of the members. New highs and lows are new 250-session closing highs and lows. Sorted by % above 50-DMA.</p>'
+                 + tbl(["Industry", "Stocks", "Adv / dec", "Today", "> 20-DMA", "> 50-DMA", "> 200-DMA", "New highs / lows"], [irow(r) for r in IB["rows"]]))
+    if M.get("gap_days"):
+        b500 += f'<p class="mut small">Sessions missing from the stored NSE files before {", ".join(fd(x) for x in M["gap_days"])} (Sunday special sessions). Prices are not split-adjusted across those gaps.</p>'
     bas = f'''<p class="mut small">Breadth is over the {M["breadth_universe"]} stocks DaamDasha tracks (members of its 46 NSE indices), from NSE's equity bhavcopy, not all of NSE. Market-cap breadth is not built yet: the tracked list has no market-cap tags.</p>
 {tbl(["Session", "Adv / dec / unch", "A/D ratio", "Cum. A/D line", "% above 20 / 50 / 200-DMA", "New 52w highs / lows", "Up / down turnover, ₹ cr"], brow)}
 <div class="cols"><div><h3>Cumulative A/D line, 60 sessions</h3>{line([[b["date"], b["adl"]] for b in BR], ["l1"], h=110, labels=["A/D line"])}</div>
 <div><h3>% of tracked stocks above 50 and 200-DMA</h3>{line([[b["date"], b["pct50"], b["pct200"]] for b in BR], ["l1", "l3"], h=110, labels=["above 50-DMA", "above 200-DMA"])}</div></div>
+{b500}
 <h3>Sector and theme strength vs Nifty 500 (percentage points)</h3>
 <p class="mut small">Official NSE sector index returns minus Nifty 500 over 1, 3 and 6 months (21, 63, 126 sessions). Breadth columns use the tracked members. Sorted by 3-month strength. Median 3-month strength of the 20 sectors: {sg(M["sector_median_rs3m"])}.</p>
 {tbl(["Index", "1 month", "3 months", "6 months", "Above 50-DMA", "Adv / dec today", "Today"], [srow(k, v) for k, v in srt])}

@@ -72,13 +72,14 @@ def main():
     cf = P("config", "constituents.json")
     old = json.load(open(cf)) if os.path.exists(cf) else {"indices": {}, "stocks": {}}
     res = {"_source": "Official NSE Indices constituent lists (ind_*list.csv)", "_date": dt.date.today().isoformat(),
-           "indices": dict(old.get("indices", {})), "stocks": dict(old.get("stocks", {})), "urls": dict(old.get("urls", {})), "missing": []}
+           "indices": dict(old.get("indices", {})), "stocks": dict(old.get("stocks", {})), "urls": dict(old.get("urls", {})), "broad": dict(old.get("broad", {})), "missing": []}
     for name in STEMS:
         url, t = fetch(name)
         if not t:
             res["missing"].append(name); print("MISSING", name); continue
         rows = parse(t); res["urls"][name] = url
         if name not in ("Nifty Total Market", "Nifty 500"): res["indices"][name] = [r["symbol"] for r in rows]
+        elif name == "Nifty 500": res["broad"][name] = [r["symbol"] for r in rows]  # v1.0: for Nifty 500 breadth
         for r in rows:
             s = res["stocks"].setdefault(r["symbol"], {}); s.update({k: r[k] for k in ("name", "industry", "isin") if r[k]})
         print(f"{name}: {len(rows)} from {url}")

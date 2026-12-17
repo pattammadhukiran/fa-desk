@@ -112,7 +112,8 @@ def main():
     n50c, bkc, n5c, vxc = col(N50), col(BNK), col(N500), col(VIX)
 
     # ---- stocks (split-adjusted closes from NSE's equity bhavcopy)
-    S = {s: stockdata.adjust(r) for s, r in stockdata.series().items()}
+    S0 = stockdata.series(); G = stockdata.gap_days(S0)
+    S = {s: stockdata.adjust(r, G) for s, r in S0.items()}
     edates = sorted({x["date"] for r in S.values() for x in r if x["date"] <= asof})
     eidx = {d: i for i, d in enumerate(edates)}; E = len(edates)
     mat = {}
@@ -127,10 +128,10 @@ def main():
         mat[s] = a
     U = list(mat)
 
-    def bday(i):
+    def bday(i, UU=None):
         if i < 1: return None
         adv = dec = unc = 0; upv = dnv = 0.0; a20 = a50 = a200 = n20 = n50_ = n200 = 0; nh = nl = 0; nhl = 0
-        for s in U:
+        for s in (UU or U):
             c = mat[s]["close"]
             if c[i] is None or c[i - 1] is None: continue
             to = mat[s]["to"][i] or 0
@@ -156,6 +157,34 @@ def main():
     cum = 0
     for b in BR: cum += b["adv"] - b["dec"]; b["adl"] = cum
     brd = {b["date"]: b for b in BR}
+    def ad10(L):  # v1.0: 10-session average of advances minus declines (display only)
+        for k, b in enumerate(L): b["ad10"] = round(sum(x["adv"] - x["dec"] for x in L[k - 9:k + 1]) / 10, 1) if k >= 9 else None
+    ad10(BR)
+    # v1.0: the same breadth over the official Nifty 500 list (display only; the regime score keeps the tracked universe)
+    U5 = [s for s in cons.get("broad", {}).get("Nifty 500", []) if s in mat]
+    BR5 = []
+    if len(U5) >= 400:
+        BR5 = [b for b in (bday(i, U5) for i in range(max(1, E - HB), E)) if b]; cum = 0
+        for b in BR5: cum += b["adv"] - b["dec"]; b["adl"] = cum
+        ad10(BR5)
+    # v1.0: breadth by NSE industry label for the latest session (Nifty 500 list when present, else the tracked universe)
+    def ind_breadth(UU):
+        i = E - 1; G2 = {}
+        for s in UU:
+            c = mat[s]["close"]
+            if c[i] is None or c[i - 1] is None: continue
+            g = G2.setdefault(cons["stocks"].get(s, {}).get("industry") or "Unlabelled", {"n": 0, "adv": 0, "dec": 0, "chg": [], "a20": [0, 0], "a50": [0, 0], "a200": [0, 0], "nh": 0, "nl": 0, "nhl": 0})
+            g["n"] += 1; g["adv"] += c[i] > c[i - 1]; g["dec"] += c[i] < c[i - 1]; g["chg"].append(100 * (c[i] / c[i - 1] - 1))
+            for k in (20, 50, 200):
+                m = sma(c, i, k)
+                if m is not None: g[f"a{k}"][0] += c[i] > m; g[f"a{k}"][1] += 1
+            prior = [x for x in c[max(0, i - 250):i] if x is not None]
+            if len(prior) >= 230: g["nhl"] += 1; g["nh"] += c[i] > max(prior); g["nl"] += c[i] < min(prior)
+        pct = lambda a: round(100 * a[0] / a[1], 1) if a[1] else None
+        return sorted(({"industry": k, "n": g["n"], "adv": g["adv"], "dec": g["dec"], "chg": round(st.mean(g["chg"]), 2),
+                        "p20": pct(g["a20"]), "p50": pct(g["a50"]), "p200": pct(g["a200"]),
+                        "nh": g["nh"] if g["nhl"] else None, "nl": g["nl"] if g["nhl"] else None} for k, g in G2.items()),
+                      key=lambda r: -(r["p50"] if r["p50"] is not None else -1))
 
     # ---- sector indices
     sec_names = [n for n in SECTORS if n != "Nifty 50"]
@@ -327,6 +356,10 @@ def main():
                   "rv20": rv(T)}
     out["breadth"] = BR[-60:]
     out["breadth_universe"] = len(U)
+    out["breadth500"] = BR5[-60:]
+    out["breadth500_universe"] = len(U5) if BR5 else 0
+    out["industry_breadth"] = {"universe": "Nifty 500" if BR5 else "tracked", "date": edates[E - 1], "rows": ind_breadth(U5 if BR5 else U)}
+    out["gap_days"] = sorted(G)
     out["sectors"] = secs
     out["sector_median_rs3m"] = sec_median(T)
 

@@ -100,6 +100,7 @@ SLOW = {"Jupiter","Saturn","Rahu","Ketu"}
 
 def jd_of(d): u = d.astimezone(dt.timezone.utc); return swe.julday(u.year,u.month,u.day,u.hour+u.minute/60.0)
 def jd_to_date(jd): y,m,d,_ = swe.revjul(jd); return dt.date(y,m,d)
+def ist_date(jd): return jd_to_date(jd + 5.5/24)  # v1.0: eclipse moments are dated in IST, not UTC
 def sep(a,b): d = abs(a-b)%360; return min(d,360-d)
 
 def positions(jd):
@@ -196,7 +197,7 @@ def run(asof):
     d1 = next_weekday(asof)
     span = (target_window("years4_5", asof)[1] - d1).days + 7
     ecl = eclipses(jd_of(dt.datetime(d1.year,d1.month,d1.day,tzinfo=IST)), jd_of(dt.datetime(d1.year,d1.month,d1.day,tzinfo=IST))+span)
-    ecl_list = [{"date":jd_to_date(j).isoformat(),"kind":"eclipse","planet":"Sun" if t=="solar" else "Moon",
+    ecl_list = [{"date":ist_date(j).isoformat(),"kind":"eclipse","planet":"Sun" if t=="solar" else "Moon",
                  "text":f"{t.capitalize()} eclipse in {SIGNS[int(l//30)]} {l%30:.1f} deg","lon":round(l,2),"type":t} for t,j,l in ecl]
     ev = events(d1 - dt.timedelta(days=1), span)
     res = {"asof":asof.isoformat(),"first_trading_day":d1.isoformat(),"ayanamsa":"Lahiri","node":NODE,
@@ -209,7 +210,7 @@ def run(asof):
         if h in ("week", "thisweek"):
             dates = [d for d in dates if d.weekday()<5 and d.isoformat() not in holidays()] or [d1]
             start, end = dates[0], dates[-1]
-        ecl_in = [e for e in ecl if start <= jd_to_date(e[1]) <= end]
+        ecl_in = [e for e in ecl if start <= ist_date(e[1]) <= end]
         hres = {"label":HLABEL[h],"from":start.isoformat(),"to":end.isoformat(),"samples":len(dates),"calls":{}}
         for name,w in ALL.items():
             nets=[];pps=[];nps=[];tally={};cats={}
@@ -229,10 +230,10 @@ def run(asof):
             hit=[]
             if h in ("tomorrow","week","month"):
                 for t,j,l in ecl_in:
-                    pos = pos_on(jd_to_date(j))
+                    pos = pos_on(ist_date(j))
                     for p,wt in w.items():
                         if wt>=0.4 and min(sep(pos[p]["lon"],l),sep(pos[p]["lon"],(l+180)%360))<=8:
-                            hit.append(f"{t} eclipse {jd_to_date(j)} on {p}")
+                            hit.append(f"{t} eclipse {ist_date(j)} on {p}")
             label = classify(net,pp,npart,bool(hit))
             rulers = set(w)
             # next trigger: first ruler event (or eclipse) after the window opens

@@ -148,7 +148,7 @@ def lv_block(n):
         L = cur[h]; c = L["close"]; pv = L["pivots"]
         rows = "".join(f'<tr class="{"pp" if k == "P" else ""}"><td>{k}</td><td>{num(v, 0)}</td><td class="mut">{(v / c - 1) * 100:+.1f}%</td></tr>' for k, v in pv.items())
         sq = "".join(f'<tr><td>{E(x["label"])}</td><td>{num(x["v"], 0)}</td><td class="mut">{(x["v"] / c - 1) * 100:+.1f}%</td></tr>' for x in L["sq9"])
-        gd = "".join(f'<li>{fd(g["date"])}: {g["days"]} days from {E(g["anchor"])} ({fd(g["anchor_date"])}){" · watch point" if g["days"] == 90 else ""}</li>' for g in L["gann_dates"]) or '<li class="mut">none in this window</li>'
+        gd = "".join(f'<li>{fd(g["date"])}: {g["days"]} days from {E(g["anchor"])} ({fd(g["anchor_date"])}){" · small edge in test" if g["days"] in (120, 180) else ""}</li>' for g in L["gann_dates"]) or '<li class="mut">none in this window</li>'
         tg = "".join(f'<li>{fd(t["date"])}: {E(t["text"])}{dstr(t)}</li>' for t in L["triggers"]) or '<li class="mut">none in this window</li>'
         base = ("the session of " + fd(L["base_to"])) if h == "tomorrow" else ("sessions " + fds(L["base_from"]) + " to " + fds(L["base_to"]))
         cols += (f'<div class="card lv"><h4>{E(L["label"])}</h4><p class="mut small">{fd(L["from"])} to {fd(L["to"])}. Built from {base}: high {num(L["high"], 0)}, low {num(L["low"], 0)}, close {num(c, 0)}.</p>'
@@ -226,7 +226,7 @@ def detail(n):
     perf = " · ".join(f'{k} {num(pf.get(k), 2, "%") or "blank"}' for k in ("1D", "1W", "1M", "3M", "6M", "1Y", "2Y")) if p else "No price data"
     meta = (f'Close {num(p["close"])} on {fd(p["asof"])} · P/E {num(p["pe"])} · 52-week high {num(pf.get("hi52"))}, low {num(pf.get("lo52"))}'
             + (" · about one year of history" if p.get("short_history") else "")) if p else ""
-    gl = "; ".join(f'{fd(g["date"])} ({g["days"]}d from {g["anchor"]}{", watch point" if g["days"] == 90 else ""})' for g in s["gann"] if g["name"] == n) or "none in the next 200 days"
+    gl = "; ".join(f'{fd(g["date"])} ({g["days"]}d from {g["anchor"]}{", small edge in test" if g["days"] in (120, 180) else ""})' for g in s["gann"] if g["name"] == n) or "none in the next 200 days"
     wk = r["horizons"]["week"]
     return (f'<details id="{slug(n)}"><summary><b>{E(short(n))}</b> <span class="mut">{E(r["kind"])} · next week</span> {chip(wk["astro"])} {chip(wk["conf"])}</summary>'
             f'<div class="dbody"><p class="mut small">{meta}<br>Returns: {perf}<br>Gann dates: {gl}</p>'
@@ -312,8 +312,8 @@ years = {}
 for e in X.get("impacts", []): years.setdefault(e["date"][:4], []).append(e)
 cal = "".join(f'<details{" open" if i == 0 else ""}><summary><b>{y}</b> <span class="mut">{len(v)} events</span></summary>'
               + table(["Date", "Type", "Event and expected effect", "Nifty / Bank"], [imp_row(e) for e in v], "stack") + "</details>" for i, (y, v) in enumerate(sorted(years.items())))
-gann_rows = [f'<tr><td>{fd(g["date"])}</td><td>Gann {g["days"]}-day</td><td>{E(short(g["name"]))}: {g["days"]} days from {E(g["anchor"])} on {fd(g["anchor_date"])}</td><td>{"watch point" if g["days"] == 90 else "untested"}</td></tr>'
-             for g in s["gann"] if g["name"] in ("Nifty 50", "Nifty Bank") or g["days"] == 90]
+gann_rows = [f'<tr><td>{fd(g["date"])}</td><td>Gann {g["days"]}-day</td><td>{E(short(g["name"]))}: {g["days"]} days from {E(g["anchor"])} on {fd(g["anchor_date"])}</td><td>{E(g.get("status") or "")}{"" if g["name"] == "Nifty 50" else " (tested on Nifty 50 only)"}</td></tr>'
+             for g in s["gann"] if g["name"] in ("Nifty 50", "Nifty Bank") or g["days"] in (120, 180)]
 snap = [f'<tr><td>{E(k)}</td><td>{E(v["sign"])} {v["deg"]:.1f}°</td><td>{"retrograde" if v["retro"] else ""}{" combust" if v["combust"] else ""}</td><td>{v["score"]:+.2f}</td></tr>' for k, v in s["snapshot"].items()]
 
 # ------------------------------------------------------------------ journal
@@ -339,10 +339,47 @@ es_html = ((f'<p>Tested on NSE history {fd(ES["from"])} to {fd(ES["to"])}: {ES["
             + table(["Group", "5 trading days", "20 trading days"], [esr("All events", ES["overall"])] + [esr(k.capitalize(), v) for k, v in ES["by_kind"].items()] + [esr(p, v) for p, v in ES["by_planet"].items()], "stack")
             + '<p class="mut small">Two years of data, sector indices that move together and overlapping windows make these p-values too optimistic, and testing many groups throws up a few low ones by chance. A group counts only if it also holds up in the forward journal.</p>')
            if ES else "<p>Not run yet.</p>")
+# ---- v1.0: next 3 months of planet events (data/calendar3m.json) and the planetary event backtest
+C3F = os.path.join(ROOT, "data", "calendar3m.json")
+C3 = json.load(open(C3F)) if os.path.exists(C3F) else None
+def _ev_note(k):
+    if not C3 or not k: return '<span class="mut">Not tested</span>'
+    r = C3["evidence"]["nifty50"].get(k)
+    if not r: return '<span class="mut">Not tested</span>'
+    if k == "solar_eclipse": return '<b>Watch the 5 sessions after.</b> Nifty 50 fell after 8 of 10 (avg −1.87% over 5 sessions); not significant after correcting for many tests'
+    d5 = r["d5"]; return f'Tested, no edge (Nifty 50 5-session {d5[0]:+.2f}% vs {C3["evidence"]["baseline"]["d5"]:+.2f}% baseline, p {d5[1]})'
+KIND3 = {"ingress": "Sign change", "station_retrograde": "Station", "station_direct": "Station", "new_moon": "Moon", "full_moon": "Moon",
+         "solar_eclipse": "Eclipse", "lunar_eclipse": "Eclipse", "conjunction": "Conjunction", "square": "Aspect", "opposition": "Aspect"}
+if C3:
+    c3rows = [f'<tr class="t{e["tier"]}"><td>{fd(e["date"])}<br><span class="small">{e["ist"][11:]} IST</span></td><td>{E(e["text"])}<div class="small mut">{KIND3.get(e["kind"], "")}, tier {e["tier"]}</div></td>'
+              f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td class="small">{E(", ".join(e["lore"]))}<div class="mut">lore, untested</div></td>'
+              f'<td>{fd(e["first_session"])}<div class="small mut">{E(e["timing"])}</div></td><td class="small">{_ev_note(e.get("evidence"))}</td></tr>' for e in C3["events"]]
+    hm = C3.get("holiday_years_missing") or []
+    cal3 = (f'<p class="mut small">{len(C3["events"])} events from {fd(C3["from"])} for {C3["days"]} days. {E(C3["settings"])}. Positions are sidereal. Tier is traditional emphasis, not measured impact: tier 1 is eclipses, stations of Mars and slower planets, slow-planet sign changes and node conjunctions with the Sun, Mars, Jupiter or Saturn. A station is a window of days, not a minute. Sector links are traditional lore and untested. The last column is the planetary event backtest (Nifty 50, Dec 2021 to Dec 2026).'
+            + (f' First NSE session uses weekends only for {", ".join(hm)}: NSE has not published that holiday list yet.' if hm else '') + '</p>'
+            + table(["IST", "Event", "Position", "Traditional sector links", "First NSE session", "Backtest"], c3rows, "stack"))
+    EVB = C3["evidence"]; bl = EVB["baseline"]
+    def _c(x): return f'{x[0]:+.2f}% <span class="mut">(p {x[1]})</span>'
+    bt_rows = [f'<tr><td>{E(r["label"])}</td><td>{r["n"]}</td><td>{_c(r["d1"])}</td><td>{_c(r["d5"])}</td><td>{_c(r["d20"])}</td></tr>' for r in EVB["nifty50"].values()]
+    bt_html = (f'<p>Nifty 50 average return after each event type, Dec 2021 to Dec 2026, against the average day: {bl["d1"]:+.2f}% over 1 session, {bl["d5"]:+.2f}% over 5, {bl["d20"]:+.2f}% over 20. '
+               f'Of {EVB["summary"]["tests"]:,} tests across Nifty 50 and the sectors, {EVB["summary"]["p_below_05"]} had p below 0.05, against about {EVB["summary"]["expected_by_chance"]} expected by chance, and none survives a false-discovery correction (lowest q {EVB["summary"]["lowest_q"]}).</p>'
+               + table(["Event", "Cases", "1 session", "5 sessions", "20 sessions"], bt_rows, "stack")
+               + f'<p class="small">{E(EVB["notes"]["solar_eclipse"])}</p><p class="small">Sectors, 5 sessions after a solar eclipse: '
+               + "; ".join(f'{E(x[0].replace("Nifty ", ""))} {x[1]:+.1f}% (p {x[2]})' for x in EVB["solar_sectors"])
+               + f'.</p><p class="small">{E(EVB["notes"]["mercury_retrograde_period"])} {E(EVB["notes"]["waxing_moon"])}</p>'
+               + '<p class="mut small">Source: the planetary event backtest (16 Dec 2026), ETF closes as index proxies. Display only: no scoring rule changed.</p>')
+    nxt = [e for e in C3["events"] if e["kind"] == "solar_eclipse"]
+else:
+    cal3 = '<p class="mut">Starts with the next daily run.</p>'; bt_html = '<p class="mut">Starts with the next daily run.</p>'; nxt = []
 ev = ["<tr><td>Nakshatra grades</td><td>Zero weight. No edge in your backtest (p = 0.88).</td></tr>",
-      "<tr><td>Mercury retrograde</td><td>Zero weight. No edge in your backtest (p = 0.94).</td></tr>",
-      "<tr><td>Gann 90-day cycle</td><td>Dated watch point only. 58.4% against a 45% baseline in your backtest.</td></tr>",
-      "<tr><td>Gann 45 and 180-day dates, Square of Nine levels</td><td>Untested.</td></tr>",
+      "<tr><td>Mercury retrograde</td><td>Zero weight. No edge, twice: your first backtest (p 0.94) and the planetary event backtest (p 0.73).</td></tr>",
+      "<tr><td>Solar eclipse</td><td>Watch flag for the 5 sessions after, not a Bearish call: Nifty 50 fell after 8 of 10 (avg −1.87%, p 0.001), but it does not survive the correction for 1,216 tests.</td></tr>",
+      "<tr><td>Lunar eclipse, new and full moon, Sankranti, Mars and slow-planet sign changes, Venus, Mars, Jupiter and Saturn stations</td><td>No edge in the planetary event backtest. Calendar context only.</td></tr>",
+      "<tr><td>Gann calendar-day counts from a turn (45 to 360 days)</td><td>Small edge on Nifty 50, 2021 to 2026: 12.3% of dates had a turn within 2 trading days against 8.7% for shifted dates (p 0.03); 19.6% vs 16.4% with smaller turns (p 0.01). Most of it comes from the 120 and 180-day counts. Six rule families were tested, so this may still be luck. Display only.</td></tr>",
+      "<tr><td>Gann 90-day reversal</td><td>Did not repeat: 42% against 47% on any day. The earlier 58.4% against 45% is withdrawn.</td></tr>",
+      "<tr><td>Gann trading-day counts, seasonal dates, confluence</td><td>No edge in the same test (p 0.35 to 0.98).</td></tr>",
+      "<tr><td>Gann anniversaries (1, 2, 3 years)</td><td>Not proven: 13.3% vs 8.7% (p 0.16).</td></tr>",
+      "<tr><td>Gann Square of Nine levels</td><td>Untested. Formula checked against your Gann guide: (√P ± 2θ/360)².</td></tr>",
       "<tr><td>Dignity, combustion, retrograde, conjunction, aspects, eclipses</td><td>Untested until the journal supports them.</td></tr>",
       "<tr><td>Theme rulers, Nifty 50 rulers, years 2 to 5</td><td>Untested, provisional.</td></tr>",
       "<tr><td>Turnover confirmation, pivots</td><td>Untested, evidence only.</td></tr>"]
@@ -574,7 +611,8 @@ def _events(h, cap):
     return ev
 def _ev_li(e):
     fl = ("; changes " + E(", ".join(e["flips"]))) if e.get("flips") else ""
-    return f'<li><b>{fd(e["date"])}</b> {E(e["text"])}. <span class="mut">{E(e.get("effect", ""))}{fl}</span></li>'
+    sol = " Backtest: watch the 5 sessions after (Nifty 50 fell after 8 of 10 solar eclipses; not a Bearish call)." if e.get("kind") == "eclipse" and e.get("type") == "solar" else ""
+    return f'<li><b>{fd(e["date"])}</b> {E(e["text"])}. <span class="mut">{E(e.get("effect", ""))}{fl}{sol}</span></li>'
 def _block(h, title, cap_list, cap_ev):
     hz = HZ.get(h)
     if not hz: return ""
@@ -669,8 +707,10 @@ page = f'''<!DOCTYPE html>
 <h2>Calendar to December 2030</h2>
 <p class="mut small">Every sign change, station, combustion change and eclipse to 31 Dec 2030, with what it does under the desk's rules. The effect compares the day before with the same sky where only that planet has moved. Label changes assume nothing else changes. All effects are untested until the journal supports them.</p>
 {cal}
+<h3>Next 3 months, with exact times</h3>
+{cal3}
 <h3>Gann dates, next 200 days</h3>
-<p class="mut small">45, 90 and 180 days from the 12-month closing high and low: every count for Nifty 50 and Bank Nifty, 90 days only for other indices (58.4% against a 45% baseline in your backtest).</p>
+<p class="mut small">45, 90, 120 and 180 calendar days from the 12-month closing high and low: every count for Nifty 50 and Bank Nifty, 120 and 180 days for other indices. Status is from the Gann time-rule test on Nifty 50 (2021 to 2026), where a hit was a turn within 2 trading days; about 10% of days are that close to a turn by chance. The test anchored on swing turns, these dates anchor on the 12-month high and low. Display only, never part of a score.</p>
 {table(["Date", "Type", "Event", "Status"], gann_rows, "stack")}
 <h3>Planets at 09:15 IST on {fd(M["first_trading_day"])}</h3>
 {table(["Planet", "Position", "State", "Score"], snap, "stack")}
@@ -724,6 +764,8 @@ page = f'''<!DOCTYPE html>
 </div><div>
 <h3>What the evidence supports</h3>
 {table(["Factor", "Status"], ev, "stack")}
+<h3>Planetary event backtest</h3>
+{bt_html}
 <h3>Event study</h3>{es_html}
 <h3>Known limits</h3>
 <ul><li>Rahu and Ketu use the mean node, as the spec says (switched from the true node on 17 Dec 2026). The two differ by up to about 1.5°.</li>

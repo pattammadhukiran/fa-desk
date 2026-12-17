@@ -124,15 +124,18 @@ def main():
     end = run + dt.timedelta(days=200)
     cal = [dict(e, kind=e["kind"]) for e in astro["events"] if e["date"] <= end.isoformat()]
     cal += [e for e in astro["eclipses"] if e["date"] <= (run+dt.timedelta(days=400)).isoformat()]
+    # v1.0: Gann time-rule test on Nifty 50, 17 Dec 2021 to 16 Dec 2026, 24 turns (5% zigzag). Hit = a turn within 2 trading
+    # days of the date; about 10% of days are that close to a turn by chance. Display only, never part of a score.
+    GANN_STATUS = {45: "no clear edge (12.5% hit vs about 10% by chance)", 90: "no clear edge (13% vs about 10%); the 58.4% reversal result did not repeat",
+                   120: "small edge (22%, 5 of 23, vs about 10%); small sample", 180: "small edge (23%, 5 of 22, vs about 10%); small sample"}
     gann = []
     for n, p in prices.items():
         for s in p["swings"]:
             a = dt.date.fromisoformat(s["date"])
-            for k in (45, 90, 180):
+            for k in (45, 90, 120, 180):  # v1.0: 120 added; statuses from the Gann time-rule test (17 Dec 2026)
                 d = a + dt.timedelta(days=k)
                 if run <= d <= end:
-                    gann.append({"date": d.isoformat(), "name": n, "anchor": s["kind"], "anchor_date": s["date"], "days": k,
-                                 "status": "watch point (90-day cycle: 58.4% vs 45% in your backtest)" if k == 90 else "untested"})
+                    gann.append({"date": d.isoformat(), "name": n, "anchor": s["kind"], "anchor_date": s["date"], "days": k, "status": GANN_STATUS[k]})
     gann.sort(key=lambda g: (g["date"], g["name"]))
 
     ex = json.load(open(P("data","extras.json"))) if os.path.exists(P("data","extras.json")) else None
@@ -273,8 +276,8 @@ def main():
     wk = [e for e in astro["events"] if e["date"] <= (run+dt.timedelta(days=7)).isoformat()] + \
          [e for e in astro["eclipses"] if e["date"] <= (run+dt.timedelta(days=7)).isoformat()]
     L.append("Astro triggers in 7 days: " + ("; ".join(f'{e["date"]} {e["text"]}' for e in wk) if wk else "none"))
-    gw = [g for g in gann if g["days"] == 90 and g["date"] <= (run+dt.timedelta(days=7)).isoformat()]
-    if gw: L.append("Gann 90-day watch points in 7 days: " + "; ".join(f'{g["date"]} {g["name"]}' for g in gw))
+    gw = [g for g in gann if g["days"] in (120, 180) and g["name"] in ("Nifty 50", "Nifty Bank") and g["date"] <= (run+dt.timedelta(days=7)).isoformat()]
+    if gw: L.append("Gann 120 and 180-day dates in 7 days: " + "; ".join(f'{g["date"]} {g["name"]} ({g["days"]}d)' for g in gw))
     if ex:
         al = [e for e in ex["impacts"] if e["date"] <= (run+dt.timedelta(days=7)).isoformat() and (e.get("flips") or e.get("eclipse_hits"))]
         for e in al:
