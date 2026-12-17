@@ -142,9 +142,22 @@ def fetch_all(now):
         except Exception as e: st["error"] = f"{type(e).__name__}: {str(e)[:120]}"
         status.append(st); log.info("%s: %s", sid, "ok %d" % st["items"] if st["ok"] else st["error"])
     for s in CFG["rss"]: one(s["id"], s["name"], s["url"], parse_feed, s["kind"], s["region"])
-    for g in CFG["gdelt"]:
-        q = urllib.parse.urlencode({"query": g["query"], "mode": "artlist", "format": "json", "maxrecords": 50, "timespan": "1d", "sort": "datedesc"})
-        one(g["id"], g["name"], "https://api.gdeltproject.org/api/v2/doc/doc?" + q, parse_gdelt, "gdelt", "Global")
+    # GDELT pause (v1.2.1, Madhu's yes on 17 Dec 2026): if every GDELT query is refused with HTTP 429 in one run,
+    # GDELT is paused from then on. To try it again, delete data/news/gdelt_paused.json.
+    pause = P("data", "news", "gdelt_paused.json")
+    if os.path.exists(pause):
+        why = json.load(open(pause))
+        for g in CFG["gdelt"]:
+            status.append({"id": g["id"], "name": g["name"], "kind": "gdelt", "region": "Global", "checked": today, "ok": False, "items": 0,
+                           "error": "paused since %s: GDELT refused every query (HTTP 429)" % why.get("since", "?")})
+    else:
+        for g in CFG["gdelt"]:
+            q = urllib.parse.urlencode({"query": g["query"], "mode": "artlist", "format": "json", "maxrecords": 50, "timespan": "1d", "sort": "datedesc"})
+            one(g["id"], g["name"], "https://api.gdeltproject.org/api/v2/doc/doc?" + q, parse_gdelt, "gdelt", "Global")
+        gd = [x for x in status if x["kind"] == "gdelt"]
+        if gd and all("429" in x["error"] for x in gd):
+            json.dump({"since": today, "reason": "every GDELT query refused with HTTP 429 in one run"}, open(pause, "w"), indent=1)
+            log.info("gdelt: all queries refused, pausing GDELT (delete data/news/gdelt_paused.json to retry)")
     macro = {"checked": today, "series": []}
     for f in CFG["fred"]:
         url = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=" + f["id"]
