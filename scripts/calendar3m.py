@@ -7,7 +7,8 @@ moons, solar and lunar eclipses (with India visibility), conjunctions (Sun to Pl
 among Mars to Pluto. Tropical sign changes are left out: DaamDasha is sidereal.
 Each event carries the traditional NSE sector links (lore, untested) and, where the planetary event backtest covered that
 event type, its Nifty 50 result from config/event_evidence.json. Display only: nothing here feeds a score.
-Usage: python scripts/calendar3m.py YYYY-MM-DD [days] [out.json]
+Usage: python scripts/calendar3m.py [YYYY-MM-DD] [out.json]
+v1.1 (2026-12-17): also keeps the last 3 months of events as history, with the Nifty 50 and Bank Nifty move after each.
 """
 import sys, os, json, math, datetime as dt
 import swisseph as swe
@@ -176,7 +177,37 @@ def build(start, days=91):
             "holiday_years_missing": [y for y in yrs if y not in known], "events": out,
             "evidence": {"baseline": evd["baseline"], "summary": evd["summary"], "nifty50": E, "solar_sectors": evd["solar_eclipse_sectors_5d"], "notes": evd["notes"]}}
 
+def reaction(events, name):
+    """v1.1: index move after each past event, from NSE closes in data/<name>.csv. Blank when the sessions are not in yet."""
+    f = P("data", name + ".csv")
+    if not os.path.exists(f): return
+    rows = [l.split(",") for l in open(f).read().split("\n")[1:] if l.strip()]
+    D = [r[0] for r in rows]; C = [float(r[4]) for r in rows]
+    for ev in events:
+        i = next((k for k, x in enumerate(D) if x >= ev["first_session"]), None)
+        r = {"session": None, "d1": None, "d5": None}
+        if i is not None and i > 0:
+            r["session"] = D[i]; r["d1"] = round(100 * (C[i] / C[i - 1] - 1), 2)
+            if i + 4 < len(C): r["d5"] = round(100 * (C[i + 4] / C[i - 1] - 1), 2)
+        ev.setdefault("move", {})[name] = r
+
+def run(asof, back=92, ahead=91):
+    """v1.1: one build from `back` days before to `ahead` days after `asof` (IST datetime); events before asof are history."""
+    d0 = asof.date()
+    R = build(d0 - dt.timedelta(days=back), back + ahead)
+    now = asof.strftime("%Y-%m-%d %H:%M")
+    hist = [e for e in R["events"] if e["ist"] < now]
+    R["events"] = [e for e in R["events"] if e["ist"] >= now]
+    for n in ("nifty_50", "nifty_bank"): reaction(hist, n)
+    R.update({"from": d0.isoformat(), "days": ahead, "asof": now, "history_from": (d0 - dt.timedelta(days=back)).isoformat(),
+              "history": hist[::-1]})
+    return R
+
 if __name__ == "__main__":
-    d = dt.date.fromisoformat(sys.argv[1]); days = int(sys.argv[2]) if len(sys.argv) > 2 else 91
-    out = sys.argv[3] if len(sys.argv) > 3 else P("data", "calendar3m.json")
-    R = build(d, days); json.dump(R, open(out, "w"), indent=0); print("calendar3m:", len(R["events"]), "events from", d, "->", out)
+    # v1.1: the window is anchored on the IST clock at run time, so a weekday, weekend or late run always shows the next 3 months.
+    # An optional YYYY-MM-DD argument pins the anchor to 09:15 IST that day (for tests).
+    if len(sys.argv) > 1 and sys.argv[1]: asof = dt.datetime.combine(dt.date.fromisoformat(sys.argv[1]), dt.time(9, 15), IST)
+    else: asof = dt.datetime.now(IST).replace(second=0, microsecond=0)
+    out = sys.argv[2] if len(sys.argv) > 2 else P("data", "calendar3m.json")
+    R = run(asof); json.dump(R, open(out, "w"), indent=0)
+    print("calendar3m:", len(R["events"]), "upcoming and", len(R["history"]), "past events, as of", R["asof"], "->", out)

@@ -33,6 +33,11 @@ def main():
             while d0.weekday() >= 5 or d0.isoformat() in hol: d0 -= dt.timedelta(days=1)
         today = d0.isoformat()
     d = dt.date.fromisoformat(today)
+    if os.environ.get("CAL_ONLY") == "1":
+        # v1.1: weekend refresh. Rebuild only the 3-month planet calendar (anchored on the IST clock) and the page; no NSE data needed.
+        if run("scripts/calendar3m.py") != 0 or run("scripts/render.py") != 0:
+            log("CALENDAR: weekend refresh FAILED. Page keeps the last good calendar."); return 1
+        shutil.copy(P("site", "index.html"), P("index.html")); print("weekend calendar refresh done"); return 0
     if d.weekday() >= 5: print("weekend, nothing to do"); return 0
     if today in hol:
         if f"DAILY {today}" not in open(P("changelog.txt")).read(): log(f"DAILY {today}: NSE holiday ({hol[today] if isinstance(hol, dict) else ''}), no run.")
@@ -62,7 +67,7 @@ def main():
     if not os.path.exists(P("config", "market_off")):   # v0.9 Market tab; create config/market_off to switch it off
         if run("scripts/fetch_market.py", today) != 0: notes.append("market tab sources (F&O, participant OI, FII/DII) not fully updated")
         if run("scripts/market.py", today) != 0: notes.append("market tab not rebuilt today; the last one is kept")
-    if run("scripts/calendar3m.py", today) != 0: notes.append("3-month planet calendar not rebuilt today; the last one is kept")  # v1.0
+    if run("scripts/calendar3m.py") != 0: notes.append("3-month planet calendar not rebuilt today; the last one is kept")  # v1.0
     steps = [("scripts/engine.py", today, "data/astro.json"), ("scripts/extras.py", today, "data/extras.json")]
     if d.weekday() == 4: steps.append(("scripts/eventstudy.py", "data/eventstudy.json"))
     steps += [("scripts/build.py", today, "--expected", today), ("scripts/levels.py", today), ("scripts/render.py",)]

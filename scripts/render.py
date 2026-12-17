@@ -355,7 +355,22 @@ if C3:
               f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td class="small">{E(", ".join(e["lore"]))}<div class="mut">lore, untested</div></td>'
               f'<td>{fd(e["first_session"])}<div class="small mut">{E(e["timing"])}</div></td><td class="small">{_ev_note(e.get("evidence"))}</td></tr>' for e in C3["events"]]
     hm = C3.get("holiday_years_missing") or []
-    cal3 = (f'<p class="mut small">{len(C3["events"])} events from {fd(C3["from"])} for {C3["days"]} days. {E(C3["settings"])}. Positions are sidereal. Tier is traditional emphasis, not measured impact: tier 1 is eclipses, stations of Mars and slower planets, slow-planet sign changes and node conjunctions with the Sun, Mars, Jupiter or Saturn. A station is a window of days, not a minute. Sector links are traditional lore and untested. The last column is the planetary event backtest (Nifty 50, Dec 2021 to Dec 2026).'
+    # v1.1: past events, last 3 months, with the NSE close-to-close move after each (blank until the sessions are in)
+    def _mv(m):
+        if not m or m.get("d1") is None: return '<td class="mut">Not yet</td><td class="mut">Not yet</td>'
+        f = lambda x: '<span class="mut">Not yet</span>' if x is None else f'<span class="{"up" if x > 0 else "dn" if x < 0 else ""}">{x:+.2f}%</span>'
+        return f'<td>{f(m["d1"])}</td><td>{f(m["d5"])}</td>'
+    H3 = C3.get("history", [])
+    hrows = [f'<tr class="t{e["tier"]}"><td>{fd(e["date"])}<br><span class="small">{e["ist"][11:]} IST</span></td><td>{E(e["text"])}<div class="small mut">{KIND3.get(e["kind"], "")}, tier {e["tier"]}</div></td>'
+             f'<td>{E(e["pos"])}<div class="small mut">{E(e["nak"])}</div></td><td>{fd(e["first_session"])}<div class="small mut">{E(e["timing"])}</div></td>'
+             + _mv(e.get("move", {}).get("nifty_50")) + _mv(e.get("move", {}).get("nifty_bank")) + '</tr>' for e in H3]
+    hist3 = ((f'<p class="mut small">{len(H3)} events from {fd(C3.get("history_from"))} up to {E(C3.get("asof", ""))} IST, newest first, kept for later study. '
+              'The move is the index close-to-close change from the close before the first NSE session after the event: 1 session is that session, 5 sessions runs to the fifth. '
+              'Closes are NSE end-of-day index values. "Not yet" means those sessions have not happened. One event says little; use these with the backtest above, not alone.</p>'
+              + '<details><summary><b>Show the past 3 months</b></summary>'
+              + table(["IST", "Event", "Position", "First NSE session", "Nifty 50, 1 session", "Nifty 50, 5 sessions", "Bank Nifty, 1 session", "Bank Nifty, 5 sessions"], hrows, "stack") + '</details>')
+             if H3 else '<p class="mut">Fills from the next refresh.</p>')
+    cal3 = (f'<p class="mut small">{len(C3["events"])} events from {E(C3.get("asof") or C3["from"])} IST for {C3["days"]} days. Rebuilt on every daily run and every Saturday morning, so it always runs 3 months ahead. {E(C3["settings"])}. Positions are sidereal. Tier is traditional emphasis, not measured impact: tier 1 is eclipses, stations of Mars and slower planets, slow-planet sign changes and node conjunctions with the Sun, Mars, Jupiter or Saturn. A station is a window of days, not a minute. Sector links are traditional lore and untested. The last column is the planetary event backtest (Nifty 50, Dec 2021 to Dec 2026).'
             + (f' First NSE session uses weekends only for {", ".join(hm)}: NSE has not published that holiday list yet.' if hm else '') + '</p>'
             + table(["IST", "Event", "Position", "Traditional sector links", "First NSE session", "Backtest"], c3rows, "stack"))
     EVB = C3["evidence"]; bl = EVB["baseline"]
@@ -370,7 +385,7 @@ if C3:
                + '<p class="mut small">Source: the planetary event backtest (16 Dec 2026), ETF closes as index proxies. Display only: no scoring rule changed.</p>')
     nxt = [e for e in C3["events"] if e["kind"] == "solar_eclipse"]
 else:
-    cal3 = '<p class="mut">Starts with the next daily run.</p>'; bt_html = '<p class="mut">Starts with the next daily run.</p>'; nxt = []
+    cal3 = '<p class="mut">Starts with the next daily run.</p>'; hist3 = ''; bt_html = '<p class="mut">Starts with the next daily run.</p>'; nxt = []
 ev = ["<tr><td>Nakshatra grades</td><td>Zero weight. No edge in your backtest (p = 0.88).</td></tr>",
       "<tr><td>Mercury retrograde</td><td>Zero weight. No edge, twice: your first backtest (p 0.94) and the planetary event backtest (p 0.73).</td></tr>",
       "<tr><td>Solar eclipse</td><td>Watch flag for the 5 sessions after, not a Bearish call: Nifty 50 fell after 8 of 10 (avg −1.87%, p 0.001), but it does not survive the correction for 1,216 tests.</td></tr>",
@@ -439,7 +454,7 @@ tbody tr:last-child>*{border-bottom:0}
 thead th{font-size:12.5px;font-weight:600;color:var(--mut);background:var(--pan2)}
 .sbc label{display:inline-flex;gap:6px;align-items:center;font-size:13px;margin:0 12px 8px 0}
 .sbc select,.sbc input{font:inherit;font-size:13px;padding:4px 6px;border:1px solid var(--rule);border-radius:6px;background:var(--pan);color:inherit}
-.sbt td.up{color:var(--bu)} .sbt td.dn{color:var(--be)} .sbt th[data-sort]{cursor:pointer;white-space:nowrap}
+.sbt td.up{color:var(--bu)} .sbt td.dn{color:var(--be)} .sbt th[data-sort]{cursor:pointer;white-space:nowrap} td span.up{color:var(--bu)} td span.dn{color:var(--be)}
 .sbt th[data-dir=a]::after{content:" ▲"} .sbt th[data-dir=d]::after{content:" ▼"}
 .sbt tbody th small{display:block;font-weight:400}
 .sc{margin:8px 0} a.dl{font-size:11px;color:var(--mut);margin-left:4px} small.fx{display:block;color:var(--mut);font-weight:400}
@@ -704,11 +719,13 @@ page = f'''<!DOCTYPE html>
 </section>
 
 <section class="view" id="calendar">
+<h2>Next 3 months, with exact times</h2>
+{cal3}
+<h3>Historical events</h3>
+{hist3}
 <h2>Calendar to December 2030</h2>
 <p class="mut small">Every sign change, station, combustion change and eclipse to 31 Dec 2030, with what it does under the desk's rules. The effect compares the day before with the same sky where only that planet has moved. Label changes assume nothing else changes. All effects are untested until the journal supports them.</p>
 {cal}
-<h3>Next 3 months, with exact times</h3>
-{cal3}
 <h3>Gann dates, next 200 days</h3>
 <p class="mut small">45, 90, 120 and 180 calendar days from the 12-month closing high and low: every count for Nifty 50 and Bank Nifty, 120 and 180 days for other indices. Status is from the Gann time-rule test on Nifty 50 (2021 to 2026), where a hit was a turn within 2 trading days; about 10% of days are that close to a turn by chance. The test anchored on swing turns, these dates anchor on the 12-month high and low. Display only, never part of a score.</p>
 {table(["Date", "Type", "Event", "Status"], gann_rows, "stack")}

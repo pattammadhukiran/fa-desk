@@ -418,3 +418,15 @@ STILL MISSING
 
 DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
 - No label changes.
+
+v1.1 (2026-12-17) - Calendar tab layout, weekend refresh, historical events. Display only; no scoring rule changed.
+- "Next 3 months, with exact times" now opens the Calendar tab, above "Calendar to December 2030" (Madhu's ask).
+- The 3-month window is anchored on the IST clock at run time, not the data date, and is rebuilt on every daily run and
+  every Saturday at 09:00 IST (new cron "30 3 * * 6", CAL_ONLY mode: calendar and page only, no NSE download).
+  Manual: run the workflow with calendar_only ticked.
+- New "Historical events": events from the last 3 months that have passed, newest first, with the Nifty 50 and Bank Nifty
+  close-to-close move for the first NSE session after each event and over 5 sessions, from data/nifty_50.csv and
+  data/nifty_bank.csv (NSE end-of-day). Blank ("Not yet") until those sessions exist; never estimated.
+- Checked: moves match NSE's own % change for 7, 9, 11, 14 and 16 Dec; the 35 upcoming events are the same as v1.0's
+  except one that has now passed (Sun into Sagittarius, 16 Dec) and one new at the far end (Venus conjunct Rahu, 17 Mar 2027).
+- Backup: branch backup-v1.0.

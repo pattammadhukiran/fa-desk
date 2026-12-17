@@ -1,34 +1,11 @@
 {
-"from": "2026-12-16",
+"from": "2026-12-17",
 "days": 91,
 "settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
 "holiday_years_missing": [
 "2027"
 ],
 "events": [
-{
-"ist": "2026-12-16 10:25",
-"date": "2026-12-16",
-"kind": "ingress",
-"b1": "Sun",
-"b2": "",
-"text": "Sun enters Sagittarius (Dhanu), Sankranti",
-"pos": "0\u00b000' Sagittarius",
-"nak": "Mula",
-"tier": 2,
-"lore": [
-"PSE",
-"CPSE",
-"Energy",
-"Bank",
-"PSU Bank"
-],
-"first_session": "2026-12-16",
-"timing": "during session",
-"evidence": "sankranti",
-"sign_from": "Scorpio",
-"sign_to": "Sagittarius"
-},
 {
 "ist": "2026-12-22 07:39",
 "date": "2026-12-22",
@@ -760,6 +737,27 @@
 "evidence": "sankranti",
 "sign_from": "Aquarius",
 "sign_to": "Pisces"
+},
+{
+"ist": "2027-03-17 07:27",
+"date": "2027-03-17",
+"kind": "conjunction",
+"b1": "Venus",
+"b2": "Rahu",
+"text": "Venus conjunct Rahu, node conjunction",
+"pos": "24\u00b037' Capricorn",
+"nak": "Dhanishta",
+"tier": 2,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG",
+"IT",
+"Pharma"
+],
+"first_session": "2027-03-17",
+"timing": "before open",
+"evidence": null
 }
 ],
 "evidence": {
@@ -1016,5 +1014,1170 @@
 "mercury_retrograde_period": "Mercury retrograde as a period: no edge (p 0.73), the second test to find none (your earlier test: p 0.94).",
 "waxing_moon": "Waxing moon: -0.08% a day, p 0.10. No edge."
 }
+},
+"asof": "2026-12-17 11:48",
+"history_from": "2026-09-16",
+"history": [
+{
+"ist": "2026-12-16 10:25",
+"date": "2026-12-16",
+"kind": "ingress",
+"b1": "Sun",
+"b2": "",
+"text": "Sun enters Sagittarius (Dhanu), Sankranti",
+"pos": "0\u00b000' Sagittarius",
+"nak": "Mula",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"Bank",
+"PSU Bank"
+],
+"first_session": "2026-12-16",
+"timing": "during session",
+"evidence": "sankranti",
+"sign_from": "Scorpio",
+"sign_to": "Sagittarius",
+"move": {
+"nifty_50": {
+"session": "2026-12-16",
+"d1": -0.9,
+"d5": null
+},
+"nifty_bank": {
+"session": "2026-12-16",
+"d1": -1.3,
+"d5": null
 }
+}
+},
+{
+"ist": "2026-12-13 06:26",
+"date": "2026-12-13",
+"kind": "station_retrograde",
+"b1": "Jupiter",
+"b2": "",
+"text": "Jupiter turns retrograde",
+"pos": "2\u00b047' Leo",
+"nak": "Magha",
+"tier": 1,
+"lore": [
+"Bank",
+"PSU Bank",
+"Financial Services"
+],
+"first_session": "2026-12-14",
+"timing": "weekend",
+"evidence": "jup_sat_rx",
+"move": {
+"nifty_50": {
+"session": "2026-12-14",
+"d1": 0.04,
+"d5": null
+},
+"nifty_bank": {
+"session": "2026-12-14",
+"d1": -0.25,
+"d5": null
+}
+}
+},
+{
+"ist": "2026-12-13 03:47",
+"date": "2026-12-13",
+"kind": "station_direct",
+"b1": "Neptune",
+"b2": "",
+"text": "Neptune turns direct",
+"pos": "7\u00b022' Pisces",
+"nak": "Uttara Bhadrapada",
+"tier": 1,
+"lore": [
+"Oil & Gas",
+"Pharma"
+],
+"first_session": "2026-12-14",
+"timing": "weekend",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-12-14",
+"d1": 0.04,
+"d5": null
+},
+"nifty_bank": {
+"session": "2026-12-14",
+"d1": -0.25,
+"d5": null
+}
+}
+},
+{
+"ist": "2026-12-11 05:01",
+"date": "2026-12-11",
+"kind": "station_direct",
+"b1": "Saturn",
+"b2": "",
+"text": "Saturn turns direct",
+"pos": "13\u00b041' Pisces",
+"nak": "Uttara Bhadrapada",
+"tier": 1,
+"lore": [
+"Oil & Gas",
+"Infrastructure",
+"Metal",
+"Commodities"
+],
+"first_session": "2026-12-11",
+"timing": "before open",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-12-11",
+"d1": 0.79,
+"d5": null
+},
+"nifty_bank": {
+"session": "2026-12-11",
+"d1": 1.07,
+"d5": null
+}
+}
+},
+{
+"ist": "2026-12-09 06:21",
+"date": "2026-12-09",
+"kind": "new_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "New moon (Amavasya)",
+"pos": "22\u00b042' Scorpio",
+"nak": "Jyeshtha",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Financial Services"
+],
+"first_session": "2026-12-09",
+"timing": "before open",
+"evidence": "new_moon",
+"move": {
+"nifty_50": {
+"session": "2026-12-09",
+"d1": 0.11,
+"d5": -0.13
+},
+"nifty_bank": {
+"session": "2026-12-09",
+"d1": 0.22,
+"d5": -0.12
+}
+}
+},
+{
+"ist": "2026-12-05 22:32",
+"date": "2026-12-05",
+"kind": "ingress",
+"b1": "Ketu",
+"b2": "",
+"text": "Ketu enters Cancer (Karka)",
+"pos": "29\u00b059' Cancer",
+"nak": "Ashlesha",
+"tier": 1,
+"lore": [
+"Pharma",
+"Healthcare",
+"IT",
+"FMCG",
+"Realty"
+],
+"first_session": "2026-12-07",
+"timing": "weekend",
+"evidence": "slow_ingress",
+"sign_from": "Leo",
+"sign_to": "Cancer",
+"move": {
+"nifty_50": {
+"session": "2026-12-07",
+"d1": 0.87,
+"d5": 0.87
+},
+"nifty_bank": {
+"session": "2026-12-07",
+"d1": 0.23,
+"d5": 0.68
+}
+}
+},
+{
+"ist": "2026-12-05 22:32",
+"date": "2026-12-05",
+"kind": "ingress",
+"b1": "Rahu",
+"b2": "",
+"text": "Rahu enters Capricorn (Makara)",
+"pos": "29\u00b059' Capricorn",
+"nak": "Dhanishta",
+"tier": 1,
+"lore": [
+"IT",
+"Pharma",
+"Infrastructure",
+"Metal"
+],
+"first_session": "2026-12-07",
+"timing": "weekend",
+"evidence": "slow_ingress",
+"sign_from": "Aquarius",
+"sign_to": "Capricorn",
+"move": {
+"nifty_50": {
+"session": "2026-12-07",
+"d1": 0.87,
+"d5": 0.87
+},
+"nifty_bank": {
+"session": "2026-12-07",
+"d1": 0.23,
+"d5": 0.68
+}
+}
+},
+{
+"ist": "2026-12-05 00:58",
+"date": "2026-12-05",
+"kind": "square",
+"b1": "Mars",
+"b2": "Uranus",
+"text": "Mars square Uranus",
+"pos": "9\u00b004' Leo",
+"nak": "Magha",
+"tier": 2,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure",
+"IT"
+],
+"first_session": "2026-12-07",
+"timing": "weekend",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-12-07",
+"d1": 0.87,
+"d5": 0.87
+},
+"nifty_bank": {
+"session": "2026-12-07",
+"d1": 0.23,
+"d5": 0.68
+}
+}
+},
+{
+"ist": "2026-12-02 17:27",
+"date": "2026-12-02",
+"kind": "ingress",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury enters Scorpio (Vrishchika)",
+"pos": "0\u00b000' Scorpio",
+"nak": "Vishakha",
+"tier": 3,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"Chemicals"
+],
+"first_session": "2026-12-03",
+"timing": "after close",
+"evidence": null,
+"sign_from": "Libra",
+"sign_to": "Scorpio",
+"move": {
+"nifty_50": {
+"session": "2026-12-03",
+"d1": -0.08,
+"d5": 1.14
+},
+"nifty_bank": {
+"session": "2026-12-03",
+"d1": -0.8,
+"d5": 0.8
+}
+}
+},
+{
+"ist": "2026-11-24 20:23",
+"date": "2026-11-24",
+"kind": "full_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "Full moon (Purnima)",
+"pos": "8\u00b006' Taurus",
+"nak": "Krittika",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Bank"
+],
+"first_session": "2026-11-25",
+"timing": "market holiday",
+"evidence": "full_moon",
+"move": {
+"nifty_50": {
+"session": "2026-11-25",
+"d1": 1.85,
+"d5": 2.14
+},
+"nifty_bank": {
+"session": "2026-11-25",
+"d1": 1.79,
+"d5": 2.53
+}
+}
+},
+{
+"ist": "2026-11-22 17:21",
+"date": "2026-11-22",
+"kind": "ingress",
+"b1": "Venus",
+"b2": "",
+"text": "Venus enters Libra (Tula)",
+"pos": "0\u00b000' Libra",
+"nak": "Chitra",
+"tier": 3,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG"
+],
+"first_session": "2026-11-23",
+"timing": "weekend",
+"evidence": null,
+"sign_from": "Virgo",
+"sign_to": "Libra",
+"move": {
+"nifty_50": {
+"session": "2026-11-23",
+"d1": -1.75,
+"d5": 1.36
+},
+"nifty_bank": {
+"session": "2026-11-23",
+"d1": -3.17,
+"d5": 0.24
+}
+}
+},
+{
+"ist": "2026-11-16 19:43",
+"date": "2026-11-16",
+"kind": "ingress",
+"b1": "Sun",
+"b2": "",
+"text": "Sun enters Scorpio (Vrishchika), Sankranti",
+"pos": "0\u00b000' Scorpio",
+"nak": "Vishakha",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"Chemicals",
+"Financial Services"
+],
+"first_session": "2026-11-17",
+"timing": "after close",
+"evidence": "sankranti",
+"sign_from": "Libra",
+"sign_to": "Scorpio",
+"move": {
+"nifty_50": {
+"session": "2026-11-17",
+"d1": 0.38,
+"d5": 0.23
+},
+"nifty_bank": {
+"session": "2026-11-17",
+"d1": 1.13,
+"d5": 1.64
+}
+}
+},
+{
+"ist": "2026-11-16 11:53",
+"date": "2026-11-16",
+"kind": "conjunction",
+"b1": "Mars",
+"b2": "Jupiter",
+"text": "Mars conjunct Jupiter",
+"pos": "1\u00b039' Leo",
+"nak": "Magha",
+"tier": 3,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure",
+"Bank",
+"PSU Bank",
+"Financial Services"
+],
+"first_session": "2026-11-16",
+"timing": "during session",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-11-16",
+"d1": 0.58,
+"d5": 2.61
+},
+"nifty_bank": {
+"session": "2026-11-16",
+"d1": 0.89,
+"d5": 5.9
+}
+}
+},
+{
+"ist": "2026-11-15 06:00",
+"date": "2026-11-15",
+"kind": "conjunction",
+"b1": "Mars",
+"b2": "Ketu",
+"text": "Mars conjunct Ketu, node conjunction",
+"pos": "1\u00b005' Leo",
+"nak": "Magha",
+"tier": 1,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure",
+"Pharma",
+"Healthcare",
+"IT"
+],
+"first_session": "2026-11-16",
+"timing": "weekend",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-11-16",
+"d1": 0.58,
+"d5": 2.61
+},
+"nifty_bank": {
+"session": "2026-11-16",
+"d1": 0.89,
+"d5": 5.9
+}
+}
+},
+{
+"ist": "2026-11-14 05:57",
+"date": "2026-11-14",
+"kind": "station_direct",
+"b1": "Venus",
+"b2": "",
+"text": "Venus turns direct",
+"pos": "28\u00b037' Virgo",
+"nak": "Chitra",
+"tier": 2,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG"
+],
+"first_session": "2026-11-16",
+"timing": "weekend",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-11-16",
+"d1": 0.58,
+"d5": 2.61
+},
+"nifty_bank": {
+"session": "2026-11-16",
+"d1": 0.89,
+"d5": 5.9
+}
+}
+},
+{
+"ist": "2026-11-13 21:23",
+"date": "2026-11-13",
+"kind": "station_direct",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury turns direct",
+"pos": "10\u00b047' Libra",
+"nak": "Swati",
+"tier": 2,
+"lore": [
+"IT",
+"Media",
+"Financial Services"
+],
+"first_session": "2026-11-16",
+"timing": "after close",
+"evidence": "mercury_d",
+"move": {
+"nifty_50": {
+"session": "2026-11-16",
+"d1": 0.58,
+"d5": 2.61
+},
+"nifty_bank": {
+"session": "2026-11-16",
+"d1": 0.89,
+"d5": 5.9
+}
+}
+},
+{
+"ist": "2026-11-12 20:18",
+"date": "2026-11-12",
+"kind": "ingress",
+"b1": "Mars",
+"b2": "",
+"text": "Mars enters Leo (Simha)",
+"pos": "0\u00b000' Leo",
+"nak": "Magha",
+"tier": 1,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure",
+"PSE"
+],
+"first_session": "2026-11-13",
+"timing": "after close",
+"evidence": "mars_ingress",
+"sign_from": "Cancer",
+"sign_to": "Leo",
+"move": {
+"nifty_50": {
+"session": "2026-11-13",
+"d1": -0.61,
+"d5": 0.85
+},
+"nifty_bank": {
+"session": "2026-11-13",
+"d1": -0.79,
+"d5": 2.51
+}
+}
+},
+{
+"ist": "2026-11-12 01:59",
+"date": "2026-11-12",
+"kind": "conjunction",
+"b1": "Jupiter",
+"b2": "Ketu",
+"text": "Jupiter conjunct Ketu, node conjunction",
+"pos": "1\u00b015' Leo",
+"nak": "Magha",
+"tier": 1,
+"lore": [
+"Bank",
+"PSU Bank",
+"Financial Services",
+"Pharma",
+"Healthcare",
+"IT"
+],
+"first_session": "2026-11-12",
+"timing": "before open",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-11-12",
+"d1": 0.18,
+"d5": -0.11
+},
+"nifty_bank": {
+"session": "2026-11-12",
+"d1": 1.19,
+"d5": 2.05
+}
+}
+},
+{
+"ist": "2026-11-09 12:32",
+"date": "2026-11-09",
+"kind": "new_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "New moon (Amavasya)",
+"pos": "22\u00b039' Libra",
+"nak": "Vishakha",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Auto",
+"Consumer Durables"
+],
+"first_session": "2026-11-09",
+"timing": "during session",
+"evidence": "new_moon",
+"move": {
+"nifty_50": {
+"session": "2026-11-09",
+"d1": 0.06,
+"d5": 1.04
+},
+"nifty_bank": {
+"session": "2026-11-09",
+"d1": 1.11,
+"d5": 4.21
+}
+}
+},
+{
+"ist": "2026-11-06 01:04",
+"date": "2026-11-06",
+"kind": "ingress",
+"b1": "Venus",
+"b2": "",
+"text": "Venus enters Virgo (Kanya) while retrograde",
+"pos": "29\u00b059' Virgo",
+"nak": "Chitra",
+"tier": 3,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG",
+"Pharma",
+"Healthcare"
+],
+"first_session": "2026-11-06",
+"timing": "before open",
+"evidence": null,
+"sign_from": "Libra",
+"sign_to": "Virgo",
+"move": {
+"nifty_50": {
+"session": "2026-11-06",
+"d1": 2.01,
+"d5": 2.48
+},
+"nifty_bank": {
+"session": "2026-11-06",
+"d1": 2.27,
+"d5": 5.64
+}
+}
+},
+{
+"ist": "2026-11-04 19:54",
+"date": "2026-11-04",
+"kind": "conjunction",
+"b1": "Sun",
+"b2": "Mercury",
+"text": "Sun conjunct Mercury (inferior)",
+"pos": "17\u00b056' Libra",
+"nak": "Swati",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"IT",
+"Media",
+"Financial Services"
+],
+"first_session": "2026-11-05",
+"timing": "after close",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-11-05",
+"d1": 2.4,
+"d5": 5.59
+},
+"nifty_bank": {
+"session": "2026-11-05",
+"d1": 3.33,
+"d5": 10.02
+}
+}
+},
+{
+"ist": "2026-10-31 12:02",
+"date": "2026-10-31",
+"kind": "ingress",
+"b1": "Jupiter",
+"b2": "",
+"text": "Jupiter enters Leo (Simha)",
+"pos": "0\u00b000' Leo",
+"nak": "Magha",
+"tier": 1,
+"lore": [
+"Bank",
+"PSU Bank",
+"Financial Services",
+"PSE"
+],
+"first_session": "2026-11-02",
+"timing": "weekend",
+"evidence": "slow_ingress",
+"sign_from": "Cancer",
+"sign_to": "Leo",
+"move": {
+"nifty_50": {
+"session": "2026-11-02",
+"d1": 1.68,
+"d5": 8.58
+},
+"nifty_bank": {
+"session": "2026-11-02",
+"d1": 0.58,
+"d5": 8.04
+}
+}
+},
+{
+"ist": "2026-10-26 09:41",
+"date": "2026-10-26",
+"kind": "full_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "Full moon (Purnima)",
+"pos": "8\u00b031' Aries",
+"nak": "Ashwini",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Metal",
+"India Defence"
+],
+"first_session": "2026-10-26",
+"timing": "during session",
+"evidence": "full_moon",
+"move": {
+"nifty_50": {
+"session": "2026-10-26",
+"d1": 0.68,
+"d5": 2.0
+},
+"nifty_bank": {
+"session": "2026-10-26",
+"d1": 0.15,
+"d5": 0.74
+}
+}
+},
+{
+"ist": "2026-10-24 12:42",
+"date": "2026-10-24",
+"kind": "station_retrograde",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury turns retrograde",
+"pos": "26\u00b044' Libra",
+"nak": "Vishakha",
+"tier": 2,
+"lore": [
+"IT",
+"Media",
+"Financial Services"
+],
+"first_session": "2026-10-26",
+"timing": "weekend",
+"evidence": "mercury_rx",
+"move": {
+"nifty_50": {
+"session": "2026-10-26",
+"d1": 0.68,
+"d5": 2.0
+},
+"nifty_bank": {
+"session": "2026-10-26",
+"d1": 0.15,
+"d5": 0.74
+}
+}
+},
+{
+"ist": "2026-10-24 09:14",
+"date": "2026-10-24",
+"kind": "conjunction",
+"b1": "Sun",
+"b2": "Venus",
+"text": "Sun conjunct Venus (inferior)",
+"pos": "6\u00b031' Libra",
+"nak": "Chitra",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"Auto",
+"Consumer Durables",
+"FMCG"
+],
+"first_session": "2026-10-26",
+"timing": "weekend",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-10-26",
+"d1": 0.68,
+"d5": 2.0
+},
+"nifty_bank": {
+"session": "2026-10-26",
+"d1": 0.15,
+"d5": 0.74
+}
+}
+},
+{
+"ist": "2026-10-17 19:51",
+"date": "2026-10-17",
+"kind": "ingress",
+"b1": "Sun",
+"b2": "",
+"text": "Sun enters Libra (Tula), Sankranti",
+"pos": "0\u00b000' Libra",
+"nak": "Chitra",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"Auto",
+"Consumer Durables"
+],
+"first_session": "2026-10-19",
+"timing": "weekend",
+"evidence": "sankranti",
+"sign_from": "Virgo",
+"sign_to": "Libra",
+"move": {
+"nifty_50": {
+"session": "2026-10-19",
+"d1": -1.11,
+"d5": -1.7
+},
+"nifty_bank": {
+"session": "2026-10-19",
+"d1": -0.64,
+"d5": -2.65
+}
+}
+},
+{
+"ist": "2026-10-16 08:10",
+"date": "2026-10-16",
+"kind": "station_direct",
+"b1": "Pluto",
+"b2": "",
+"text": "Pluto turns direct",
+"pos": "8\u00b050' Capricorn",
+"nak": "Uttara Ashadha",
+"tier": 1,
+"lore": [
+"Bank",
+"Metal",
+"Financial Services"
+],
+"first_session": "2026-10-16",
+"timing": "before open",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-10-16",
+"d1": 0.65,
+"d5": -1.73
+},
+"nifty_bank": {
+"session": "2026-10-16",
+"d1": 0.06,
+"d5": -2.73
+}
+}
+},
+{
+"ist": "2026-10-10 21:20",
+"date": "2026-10-10",
+"kind": "new_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "New moon (Amavasya)",
+"pos": "23\u00b007' Virgo",
+"nak": "Hasta",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Pharma",
+"Healthcare"
+],
+"first_session": "2026-10-12",
+"timing": "weekend",
+"evidence": "new_moon",
+"move": {
+"nifty_50": {
+"session": "2026-10-12",
+"d1": -0.7,
+"d5": 2.78
+},
+"nifty_bank": {
+"session": "2026-10-12",
+"d1": -0.61,
+"d5": 1.06
+}
+}
+},
+{
+"ist": "2026-10-07 05:40",
+"date": "2026-10-07",
+"kind": "conjunction",
+"b1": "Mercury",
+"b2": "Venus",
+"text": "Mercury conjunct Venus",
+"pos": "13\u00b059' Libra",
+"nak": "Swati",
+"tier": 3,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"Auto",
+"Consumer Durables",
+"FMCG"
+],
+"first_session": "2026-10-07",
+"timing": "before open",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-10-07",
+"d1": -0.76,
+"d5": -0.24
+},
+"nifty_bank": {
+"session": "2026-10-07",
+"d1": -0.13,
+"d5": 0.64
+}
+}
+},
+{
+"ist": "2026-10-03 16:08",
+"date": "2026-10-03",
+"kind": "opposition",
+"b1": "Mars",
+"b2": "Pluto",
+"text": "Mars opposition Pluto",
+"pos": "8\u00b052' Cancer",
+"nak": "Pushya",
+"tier": 2,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure",
+"Bank",
+"Financial Services"
+],
+"first_session": "2026-10-05",
+"timing": "weekend",
+"evidence": null,
+"move": {
+"nifty_50": {
+"session": "2026-10-05",
+"d1": 0.6,
+"d5": 0.44
+},
+"nifty_bank": {
+"session": "2026-10-05",
+"d1": 0.48,
+"d5": 1.48
+}
+}
+},
+{
+"ist": "2026-10-03 12:45",
+"date": "2026-10-03",
+"kind": "station_retrograde",
+"b1": "Venus",
+"b2": "",
+"text": "Venus turns retrograde",
+"pos": "14\u00b015' Libra",
+"nak": "Swati",
+"tier": 2,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG"
+],
+"first_session": "2026-10-05",
+"timing": "weekend",
+"evidence": "venus_mars_rx",
+"move": {
+"nifty_50": {
+"session": "2026-10-05",
+"d1": 0.6,
+"d5": 0.44
+},
+"nifty_bank": {
+"session": "2026-10-05",
+"d1": 0.48,
+"d5": 1.48
+}
+}
+},
+{
+"ist": "2026-09-26 22:19",
+"date": "2026-09-26",
+"kind": "full_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "Full moon (Purnima)",
+"pos": "9\u00b023' Pisces",
+"nak": "Uttara Bhadrapada",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Pharma",
+"Oil & Gas"
+],
+"first_session": "2026-09-28",
+"timing": "weekend",
+"evidence": "full_moon",
+"move": {
+"nifty_50": {
+"session": "2026-09-28",
+"d1": -1.56,
+"d5": -2.53
+},
+"nifty_bank": {
+"session": "2026-09-28",
+"d1": -1.99,
+"d5": -1.56
+}
+}
+},
+{
+"ist": "2026-09-26 12:38",
+"date": "2026-09-26",
+"kind": "ingress",
+"b1": "Mercury",
+"b2": "",
+"text": "Mercury enters Libra (Tula)",
+"pos": "0\u00b000' Libra",
+"nak": "Chitra",
+"tier": 3,
+"lore": [
+"IT",
+"Media",
+"Financial Services",
+"Auto",
+"Consumer Durables"
+],
+"first_session": "2026-09-28",
+"timing": "weekend",
+"evidence": null,
+"sign_from": "Virgo",
+"sign_to": "Libra",
+"move": {
+"nifty_50": {
+"session": "2026-09-28",
+"d1": -1.56,
+"d5": -2.53
+},
+"nifty_bank": {
+"session": "2026-09-28",
+"d1": -1.99,
+"d5": -1.56
+}
+}
+},
+{
+"ist": "2026-09-18 16:35",
+"date": "2026-09-18",
+"kind": "ingress",
+"b1": "Mars",
+"b2": "",
+"text": "Mars enters Cancer (Karka)",
+"pos": "0\u00b000' Cancer",
+"nak": "Punarvasu",
+"tier": 1,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure",
+"FMCG"
+],
+"first_session": "2026-09-21",
+"timing": "after close",
+"evidence": "mars_ingress",
+"sign_from": "Gemini",
+"sign_to": "Cancer",
+"move": {
+"nifty_50": {
+"session": "2026-09-21",
+"d1": 0.29,
+"d5": -0.88
+},
+"nifty_bank": {
+"session": "2026-09-21",
+"d1": 0.2,
+"d5": -1.38
+}
+}
+},
+{
+"ist": "2026-09-17 07:52",
+"date": "2026-09-17",
+"kind": "ingress",
+"b1": "Sun",
+"b2": "",
+"text": "Sun enters Virgo (Kanya), Sankranti",
+"pos": "0\u00b000' Virgo",
+"nak": "Uttara Phalguni",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"Pharma",
+"Healthcare"
+],
+"first_session": "2026-09-17",
+"timing": "before open",
+"evidence": "sankranti",
+"sign_from": "Leo",
+"sign_to": "Virgo",
+"move": {
+"nifty_50": {
+"session": "2026-09-17",
+"d1": 0.23,
+"d5": 0.99
+},
+"nifty_bank": {
+"session": "2026-09-17",
+"d1": -0.42,
+"d5": 0.46
+}
+}
+}
+]
 }

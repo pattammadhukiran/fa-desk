@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "50 14 * * 1-5"
     - cron: "30 16 * * 1-5"
+    - cron: "30 3 * * 6"   # Saturday 09:00 IST: weekend refresh of the 3-month planet calendar only
   workflow_dispatch:
     inputs:
       date:
@@ -12,6 +13,11 @@ on:
         default: ""
       force:
         description: "Rebuild even if this date is already done"
+        type: boolean
+        required: false
+        default: false
+      calendar_only:
+        description: "Only rebuild the 3-month planet calendar and the page"
         type: boolean
         required: false
         default: false
@@ -35,6 +41,7 @@ jobs:
         env:
           LAST_TRY: ${{ github.event.schedule == '30 16 * * 1-5' && '1' || '0' }}
           FORCE: ${{ github.event.inputs.force == 'true' && '1' || '0' }}
+          CAL_ONLY: ${{ (github.event.schedule == '30 3 * * 6' || github.event.inputs.calendar_only == 'true') && '1' || '0' }}
         run: |
           set +e
           python scripts/daily.py "${{ github.event.inputs.date }}"
