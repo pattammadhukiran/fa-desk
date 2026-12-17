@@ -21,8 +21,10 @@ Definitions (contracts = NSE OI in shares / that day's lot size):
     own prior daily changes (last `window` sessions, needs `min_sessions`): robust z = (dOI - median) / scale,
     scale = max(1.4826 x MAD, scale_floor_pct % of that expiry's same-side total OI, 1 contract).
     share = dOI as % of that expiry's same-side total OI today.
-    Strong: z >= z_strong and share >= share_strong_pct. Unusual: z >= z and share >= share_pct.
+    Strong: z >= z_strong and share >= share_strong_pct. Share thresholds are set per kind (index, stock): a stock
+    chain has far fewer strikes, so one strike's share of the side moves more. Unusual: z >= z and share >= share_pct.
     Unwinding: z <= -z and share <= -share_pct. Short history (fewer prior sessions): only share >= no_baseline_share_pct, marked.
+  No strike is flagged when that expiry's side holds fewer than min_side_oi contracts in total (thin chain).
   Steady build-up: OI rose on at least up_days of the last `sessions` sessions, OI now >= growth x OI `sessions` sessions ago
     (or the strike was new), and OI now >= share_pct % of the side's total.
 OI says how many contracts are open, not who is long or short; the page reads it as positioning, not a call.
@@ -153,7 +155,7 @@ def main():
                     cz[t] = (m, sc)
             for K in sorted(inr):
                 for t in ("CE", "PE"):
-                    if t not in k[K] or not tot[t]: continue
+                    if t not in k[K] or tot[t] < A["min_side_oi"]: continue   # thin chain: too few contracts to judge
                     oi, doi, vol, _ = k[K][t]
                     share = 100 * doi / tot[t]
                     h = []
@@ -172,10 +174,10 @@ def main():
                     lvl = None
                     if c is not None:
                         if z is not None:
-                            lvl = ("Strong accumulation" if z >= A["z_strong"] and c >= A["z_strong"] and share >= A["share_strong_pct"] else
-                                   "Unusual accumulation" if z >= A["z"] and c >= A["z"] and share >= A["share_pct"] else
-                                   "Unusual unwinding" if z <= -A["z"] and c <= -A["z"] and share <= -A["share_pct"] else None)
-                        elif c >= A["z_strong"] and share >= A["no_baseline_share_pct"]:
+                            lvl = ("Strong accumulation" if z >= A["z_strong"] and c >= A["z_strong"] and share >= A["share_strong_pct"][kind] else
+                                   "Unusual accumulation" if z >= A["z"] and c >= A["z"] and share >= A["share_pct"][kind] else
+                                   "Unusual unwinding" if z <= -A["z"] and c <= -A["z"] and share <= -A["share_pct"][kind] else None)
+                        elif c >= A["z_strong"] and share >= A["no_baseline_share_pct"][kind]:
                             lvl = "Large addition, short history"
                     if lvl: out["flags"].append({**base, "flag": lvl})
                     # steady build-up: the strike's share of the side's OI keeps growing (consecutive sessions on file)
@@ -186,7 +188,7 @@ def main():
                         T0 = HT[hist_days[-n]][1][t]
                         sh0 = 100 * ois[0] / T0 if T0 else 0; sh1 = 100 * oi / tot[t]
                         ups = sum(ois[i + 1] > ois[i] for i in range(n))
-                        if ups >= BU["up_days"] and sh1 >= BU["share_pct"] and (ois[0] == 0 or sh1 >= BU["growth"] * sh0):
+                        if ups >= BU["up_days"] and sh1 >= BU["share_pct"][kind] and (ois[0] == 0 or sh1 >= BU["growth"][kind] * sh0):
                             out["flags"].append({**base, "flag": "Steady build-up", "oi_then": round(ois[0]), "oi_share_then_pct": round(sh0, 2), "up_days": ups})
             if kind == "index":   # strike profile for the page's chart: strikes inside the wide band
                 row["profile"] = [[K, round(k[K].get("CE", (0, 0))[0]), round(k[K].get("CE", (0, 0))[1]), round(k[K].get("PE", (0, 0))[0]), round(k[K].get("PE", (0, 0))[1])]

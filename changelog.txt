@@ -498,7 +498,13 @@ or regime scoring rule changed. Backup: branch backup-v1.3 (state before this ch
   A missing file shows as missing, never zero.
 - Checked on NSE's 16 Dec 2026 file: Bank Nifty 25 Jan 2027 65500 call, OI 101,010 shares (3,367 contracts), change +83,820 shares
   (+2,794), 5.39% of that expiry's call OI against a 20-session median share of 0.09%: Strong accumulation and steady build-up.
-  Stocks are not yet checked on real data: this container cannot reach nsearchives; the next GitHub run downloads them.
+- v1.4 tuning after the first GitHub run (forced, 16 Dec; 220 stocks and 4 indices downloaded fine): with index thresholds the
+  stocks gave 515 flags, because a stock chain has few strikes and one strike's share moves a lot. Share thresholds are now per kind:
+  stocks Unusual >= 5%, Strong >= 10%, short history >= 10%, build-up holds >= 8% and doubled its share (indices unchanged). No
+  strike is flagged when that expiry's calls or puts hold fewer than 2,000 contracts (thin chains such as Midcap Nifty's January
+  expiry). 16 Dec now: 122 flags (6 strong, 36 unusual, 72 steady build-up, 20 unwinding); 14 Dec 130, 15 Dec 110.
+- Stock check on NSE's 16 Dec file: Siemens 29 Dec 3800 put, OI 137,550 shares (786 contracts, lot 175), change +123,550 shares
+  (+706), volume 4,287 contracts, 17.05% of that expiry's put OI against a 20-session median share of 0.00%: Strong accumulation.
 
 DAILY 2026-12-16 (data to 2026-12-16) - GitHub run, prices from NSE end-of-day files
 - No label changes.

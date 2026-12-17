@@ -129,6 +129,7 @@ def oi_block():
                 + '<h4>Most call-heavy stocks</h4>' + tbl(sh, [srow(s, e, "stock") for s, e in top(False)])
                 + f'<details><summary>All {len(stk)} F&amp;O stocks</summary>' + tbl(sh, [srow(s, e, "stock") for s, e in sorted(stk)]) + '</details>')
     bi, bs = C["band_near_pct"], C["band_wide_pct"]
+    def ks(v, suf="%"): return f'{v["index"]:g}{suf} (indices) / {v["stock"]:g}{suf} (stocks)'
     out += (f'<details><summary>How these are worked out (rules in force)</summary><ul class="small">'
             f'<li>Expiries: indices the nearest {C["expiries"]["index"]} after the session, stocks the nearest {C["expiries"]["stock"]}. Forward = strike nearest spot + call settle − put settle (put-call parity).</li>'
             f'<li>PCR all = put OI ÷ call OI over every strike. PCR near and wide use only strikes within ±{bi["index"]:g}% and ±{bs["index"]:g}% of the forward for indices, ±{bi["stock"]:g}% and ±{bs["stock"]:g}% for stocks.</li>'
@@ -138,9 +139,10 @@ def oi_block():
             f'<li>Each strike\'s OI change is taken as a share of that expiry\'s total OI on the same side (calls or puts), so the normal rise of every strike as expiry nears does not count. '
             f'z vs own history: that share against the same contract\'s last {A["window"]} sessions (needs {A["min_sessions"]}), robust z = (share − median) ÷ max(1.4826 × MAD, {A["scale_floor_pct"]:g} points). '
             f'z vs chain today: the OI change against the other strikes in range on the same side today, robust z with a floor of {A["scale_floor_pct"]:g}% of the side total.</li>'
-            f'<li>Strong accumulation: both z ≥ {A["z_strong"]:g} and OI change ≥ {A["share_strong_pct"]:g}% of the side. Unusual accumulation: both z ≥ {A["z"]:g} and ≥ {A["share_pct"]:g}%. '
-            f'Unusual unwinding: both z ≤ −{A["z"]:g} and ≤ −{A["share_pct"]:g}%. Under {A["min_sessions"]} sessions of history: only z vs chain ≥ {A["z_strong"]:g} and ≥ {A["no_baseline_share_pct"]:g}%, marked short history.</li>'
-            f'<li>Steady build-up: OI rose on at least {BU["up_days"]} of the last {BU["sessions"]} sessions, the strike now holds ≥ {BU["share_pct"]:g}% of the side\'s OI, and that share is ≥ {BU["growth"]:g}× what it was {BU["sessions"]} sessions ago (or the strike is new).</li>'
+            f'<li>Strong accumulation: both z ≥ {A["z_strong"]:g} and OI change ≥ {ks(A["share_strong_pct"])} of the side. Unusual accumulation: both z ≥ {A["z"]:g} and ≥ {ks(A["share_pct"])}. '
+            f'Unusual unwinding: both z ≤ −{A["z"]:g} and ≤ −({ks(A["share_pct"])}). Under {A["min_sessions"]} sessions of history: only z vs chain ≥ {A["z_strong"]:g} and ≥ {ks(A["no_baseline_share_pct"])}, marked short history.</li>'
+            f'<li>Steady build-up: OI rose on at least {BU["up_days"]} of the last {BU["sessions"]} sessions, the strike now holds ≥ {ks(BU["share_pct"])} of the side\'s OI, and that share is ≥ {ks(BU["growth"], "×")} what it was {BU["sessions"]} sessions ago (or the strike is new).</li>'
+            f'<li>No strike is flagged when that expiry\'s calls (or puts) hold fewer than {A["min_side_oi"]:,} contracts in all: too thin to judge.</li>'
             f'<li>End-of-day only. A missing file leaves the day out; nothing is filled in. Thresholds live in config/oi_monitor.json.</li></ul></details>')
     return out
 
