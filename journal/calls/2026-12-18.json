@@ -1,0 +1,1946 @@
+{
+"run": "2026-12-18",
+"data_date": "2026-12-18",
+"bench_close": 25728.55,
+"calls": {
+"Nifty Bank": {
+"close": 63909.6,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.75,
+"conf": "Neutral",
+"cats": {
+"dignity": 1.05,
+"retrograde": -0.3
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.75,
+"conf": "Neutral",
+"cats": {
+"dignity": 1.05,
+"retrograde": -0.3
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.75,
+"conf": "Neutral",
+"cats": {
+"dignity": 1.05,
+"retrograde": -0.3
+}
+}
+},
+"Nifty PSU Bank": {
+"close": 9575.1,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.3,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.6,
+"retrograde": -0.25,
+"Jupiter aspect": 0.15,
+"Saturn aspect": -0.15,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.3,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.6,
+"retrograde": -0.25,
+"Jupiter aspect": 0.15,
+"Saturn aspect": -0.15,
+"Mars aspect": -0.05
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.3,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.6,
+"retrograde": -0.25,
+"Jupiter aspect": 0.15,
+"Saturn aspect": -0.15,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty Private Bank": {
+"close": 31602.5,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.22,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.825,
+"retrograde": -0.25,
+"combustion": -0.3,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.27,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.825,
+"retrograde": -0.25,
+"combustion": -0.3,
+"Jupiter aspect": 0.1,
+"Saturn aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.26,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.825,
+"retrograde": -0.25,
+"combustion": -0.3,
+"Mars aspect": -0.013,
+"Jupiter aspect": 0.075,
+"Saturn aspect": -0.075
+}
+}
+},
+"Nifty Financial Services": {
+"close": 28707.2,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": -0.1,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.675,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Mars aspect": -0.075
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Stay away",
+"score": -0.02,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.675,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Jupiter aspect": 0.15,
+"Saturn aspect": -0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": -0.04,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.675,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Mars aspect": -0.019,
+"Jupiter aspect": 0.112,
+"Saturn aspect": -0.112
+}
+}
+},
+"Nifty Capital Markets": {
+"close": 6254.0,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bearish",
+"score": -0.8,
+"conf": "Stay away",
+"cats": {
+"combustion": -0.75,
+"Mars aspect": -0.125,
+"dignity": 0.225,
+"retrograde": -0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bearish",
+"score": -0.68,
+"conf": "Stay away",
+"cats": {
+"combustion": -0.75,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.25,
+"dignity": 0.225,
+"retrograde": -0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bearish",
+"score": -0.71,
+"conf": "Stay away",
+"cats": {
+"combustion": -0.75,
+"Mars aspect": -0.031,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Jupiter aspect": 0.188,
+"Saturn aspect": -0.188
+}
+}
+},
+"Nifty IT": {
+"close": 32692.7,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bearish",
+"score": -1.05,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.9,
+"Mars aspect": -0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bearish",
+"score": -0.9,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.9,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bearish",
+"score": -0.94,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.9,
+"Mars aspect": -0.037,
+"Jupiter aspect": 0.225,
+"Saturn aspect": -0.225
+}
+}
+},
+"Nifty Media": {
+"close": 1628.9,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": -0.1,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.6,
+"combustion": -0.6,
+"Mars aspect": -0.1
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Stay away",
+"score": 0.0,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.6,
+"combustion": -0.6,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": -0.02,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.6,
+"combustion": -0.6,
+"Mars aspect": -0.025,
+"Jupiter aspect": 0.15,
+"Saturn aspect": -0.15
+}
+}
+},
+"Nifty Auto": {
+"close": 28396.55,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 1.07,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"Jupiter aspect": 0.15,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 1.07,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"Jupiter aspect": 0.15,
+"Mars aspect": -0.05
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 1.07,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"Jupiter aspect": 0.15,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty FMCG": {
+"close": 49103.9,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Neutral",
+"cats": {
+"Jupiter aspect": 0.25,
+"dignity": 0.45,
+"combustion": -0.3,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.3,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.75,
+"malefic conjunction": -0.15,
+"Jupiter aspect": 0.2,
+"combustion": -0.3,
+"Saturn aspect": -0.2
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.67,
+"conf": "Stay away",
+"cats": {
+"Jupiter aspect": 0.137,
+"dignity": 1.044,
+"combustion": -0.3,
+"Mars aspect": -0.013,
+"Saturn aspect": -0.2
+}
+}
+},
+"Nifty Consumer Durables": {
+"close": 38163.3,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.65,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.9,
+"combustion": -0.3,
+"Mars aspect": -0.05,
+"Jupiter aspect": 0.1
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.66,
+"conf": "Stay away",
+"cats": {
+"dignity": 1.02,
+"combustion": -0.3,
+"Jupiter aspect": 0.14,
+"Saturn aspect": -0.14,
+"malefic conjunction": -0.06
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.8,
+"conf": "Stay away",
+"cats": {
+"dignity": 1.137,
+"combustion": -0.3,
+"Mars aspect": -0.013,
+"Jupiter aspect": 0.1,
+"Saturn aspect": -0.125
+}
+}
+},
+"Nifty Pharma": {
+"close": 31693.9,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.68,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.61,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.705,
+"Jupiter aspect": 0.21,
+"Saturn aspect": -0.21,
+"malefic conjunction": -0.09
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.84,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.881,
+"Jupiter aspect": 0.188,
+"Saturn aspect": -0.225
+}
+}
+},
+"Nifty Healthcare Index": {
+"close": 19296.25,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.6,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2,
+"retrograde": -0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.6,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2,
+"retrograde": -0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.6,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2,
+"retrograde": -0.15
+}
+}
+},
+"Nifty Metal": {
+"close": 11638.2,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.7,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.1
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.7,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.7,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty Energy": {
+"close": 36566.4,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Saturn aspect": -0.25,
+"Mars aspect": -0.075
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Saturn aspect": -0.25,
+"Mars aspect": -0.075
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Saturn aspect": -0.25,
+"Mars aspect": -0.075
+}
+}
+},
+"Nifty Oil & Gas": {
+"close": 11029.2,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.25,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.225,
+"Jupiter aspect": 0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.25,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.225,
+"Jupiter aspect": 0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.25,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.225,
+"Jupiter aspect": 0.15
+}
+}
+},
+"Nifty Realty": {
+"close": 929.7,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 1.02,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.825,
+"Jupiter aspect": 0.25,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 1.02,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.825,
+"Jupiter aspect": 0.25,
+"Mars aspect": -0.05
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 1.02,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.825,
+"Jupiter aspect": 0.25,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty Infrastructure": {
+"close": 9322.8,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.5,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"Jupiter aspect": 0.25
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.5,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"Jupiter aspect": 0.25
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.5,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"Jupiter aspect": 0.25
+}
+}
+},
+"Nifty PSE": {
+"close": 9568.05,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3,
+"Mars aspect": -0.1
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3,
+"Mars aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3,
+"Mars aspect": -0.1
+}
+}
+},
+"Nifty India Defence": {
+"close": 9808.55,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.85,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.6,
+"Jupiter aspect": 0.4,
+"Saturn aspect": -0.1,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.85,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.6,
+"Jupiter aspect": 0.4,
+"Saturn aspect": -0.1,
+"Mars aspect": -0.05
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.85,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.6,
+"Jupiter aspect": 0.4,
+"Saturn aspect": -0.1,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty Chemicals": {
+"close": 29572.5,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.17,
+"conf": "Bullish",
+"cats": {
+"Mars aspect": -0.075,
+"dignity": 0.15,
+"Jupiter aspect": 0.1
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.17,
+"conf": "Bullish",
+"cats": {
+"Mars aspect": -0.075,
+"dignity": 0.15,
+"Jupiter aspect": 0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.17,
+"conf": "Bullish",
+"cats": {
+"Mars aspect": -0.075,
+"dignity": 0.15,
+"Jupiter aspect": 0.1
+}
+}
+},
+"Nifty India Consumption": {
+"close": 12392.55,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.45,
+"conf": "Neutral",
+"cats": {
+"Jupiter aspect": 0.2,
+"dignity": 0.6,
+"combustion": -0.3,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.42,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.84,
+"malefic conjunction": -0.12,
+"Jupiter aspect": 0.18,
+"combustion": -0.3,
+"Saturn aspect": -0.18
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.71,
+"conf": "Bullish",
+"cats": {
+"Jupiter aspect": 0.125,
+"dignity": 1.075,
+"combustion": -0.3,
+"Mars aspect": -0.013,
+"Saturn aspect": -0.175
+}
+}
+},
+"Nifty CPSE": {
+"close": 6252.55,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3,
+"Mars aspect": -0.1
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3,
+"Mars aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3,
+"Mars aspect": -0.1
+}
+}
+},
+"Nifty Commodities": {
+"close": 9171.95,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.1,
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.1
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.1,
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.1,
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty India Digital": {
+"close": 8972.9,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bearish",
+"score": -1.05,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.9,
+"Mars aspect": -0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bearish",
+"score": -0.9,
+"conf": "Neutral",
+"cats": {
+"combustion": -0.9,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bearish",
+"score": -0.94,
+"conf": "Neutral",
+"cats": {
+"combustion": -0.9,
+"Mars aspect": -0.037,
+"Jupiter aspect": 0.225,
+"Saturn aspect": -0.225
+}
+}
+},
+"Nifty Mobility": {
+"close": 23824.1,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.77,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"Jupiter aspect": 0.15,
+"combustion": -0.3,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.82,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"Jupiter aspect": 0.25,
+"combustion": -0.3,
+"Saturn aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.81,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"Jupiter aspect": 0.225,
+"combustion": -0.3,
+"Mars aspect": -0.013,
+"Saturn aspect": -0.075
+}
+}
+},
+"Nifty Housing": {
+"close": 12059.3,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.88,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Mars aspect": -0.075
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.88,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Mars aspect": -0.075
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.88,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Mars aspect": -0.075
+}
+}
+},
+"Nifty India Manufacturing": {
+"close": 16288.1,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.05,
+"conf": "Bullish",
+"cats": {
+"Mars aspect": -0.15,
+"dignity": 0.3,
+"Jupiter aspect": 0.2,
+"combustion": -0.3
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.1,
+"conf": "Bullish",
+"cats": {
+"Mars aspect": -0.1,
+"dignity": 0.3,
+"Jupiter aspect": 0.3,
+"combustion": -0.3,
+"Saturn aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.09,
+"conf": "Bullish",
+"cats": {
+"Mars aspect": -0.112,
+"dignity": 0.3,
+"Jupiter aspect": 0.275,
+"combustion": -0.3,
+"Saturn aspect": -0.075
+}
+}
+},
+"Nifty India Railways PSU": {
+"close": 2483.15,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.15
+}
+}
+},
+"Nifty India Tourism": {
+"close": 8450.45,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.83,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.825,
+"retrograde": -0.15,
+"Jupiter aspect": 0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.77,
+"conf": "Stay away",
+"cats": {
+"dignity": 1.005,
+"retrograde": -0.15,
+"malefic conjunction": -0.09,
+"Jupiter aspect": 0.06,
+"Saturn aspect": -0.06
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.99,
+"conf": "Stay away",
+"cats": {
+"dignity": 1.181,
+"retrograde": -0.15,
+"Jupiter aspect": 0.037,
+"Saturn aspect": -0.075
+}
+}
+},
+"Nifty Capital Goods": {
+"close": 15948.83,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.7,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.1
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.7,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.7,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty Power": {
+"close": 7963.54,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Saturn aspect": -0.25,
+"Mars aspect": -0.075
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Saturn aspect": -0.25,
+"Mars aspect": -0.075
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Saturn aspect": -0.25,
+"Mars aspect": -0.075
+}
+}
+},
+"Nifty Cement": {
+"close": 13615.5,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.225,
+"Jupiter aspect": 0.25
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.31,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.345,
+"Jupiter aspect": 0.19,
+"malefic conjunction": -0.06,
+"Saturn aspect": -0.04
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.46,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.463,
+"Jupiter aspect": 0.175,
+"Saturn aspect": -0.05
+}
+}
+},
+"Nifty Construction": {
+"close": 11126.63,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Neutral",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.525,
+"Jupiter aspect": 0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Neutral",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.525,
+"Jupiter aspect": 0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Neutral",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.525,
+"Jupiter aspect": 0.15
+}
+}
+},
+"Nifty Telecommunications": {
+"close": 3453.94,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bearish",
+"score": -0.78,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Mars aspect": -0.125,
+"Jupiter aspect": 0.1
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bearish",
+"score": -0.69,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Jupiter aspect": 0.29,
+"Saturn aspect": -0.29,
+"dignity": 0.12,
+"malefic conjunction": -0.06
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": -0.57,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Mars aspect": -0.031,
+"Jupiter aspect": 0.212,
+"Saturn aspect": -0.237,
+"dignity": 0.238
+}
+}
+},
+"Nifty Insurance": {
+"close": 1863.58,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.23,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.375,
+"retrograde": -0.25,
+"Jupiter aspect": 0.15,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.17,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.555,
+"retrograde": -0.25,
+"malefic conjunction": -0.09,
+"Jupiter aspect": 0.06,
+"Mars aspect": -0.05,
+"Saturn aspect": -0.06
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.39,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.731,
+"retrograde": -0.25,
+"Jupiter aspect": 0.037,
+"Mars aspect": -0.05,
+"Saturn aspect": -0.075
+}
+}
+},
+"Nifty NBFC": {
+"close": 53025.23,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": -0.1,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.675,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Mars aspect": -0.075
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Stay away",
+"score": -0.02,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.675,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Jupiter aspect": 0.15,
+"Saturn aspect": -0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": -0.04,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.675,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Mars aspect": -0.019,
+"Jupiter aspect": 0.112,
+"Saturn aspect": -0.112
+}
+}
+},
+"Nifty Housing Finance": {
+"close": 666.05,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.92,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"retrograde": -0.2,
+"Jupiter aspect": 0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.93,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"retrograde": -0.2,
+"Jupiter aspect": 0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.92,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"retrograde": -0.2,
+"Jupiter aspect": 0.15
+}
+}
+},
+"Nifty Hospitals": {
+"close": 4766.88,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.6,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2,
+"retrograde": -0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.6,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2,
+"retrograde": -0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.6,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2,
+"retrograde": -0.15
+}
+}
+},
+"Nifty Retail": {
+"close": 3288.18,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.45,
+"conf": "Bullish",
+"cats": {
+"Jupiter aspect": 0.2,
+"dignity": 0.6,
+"combustion": -0.3,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.42,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.84,
+"malefic conjunction": -0.12,
+"Jupiter aspect": 0.18,
+"combustion": -0.3,
+"Saturn aspect": -0.18
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.71,
+"conf": "Bullish",
+"cats": {
+"Jupiter aspect": 0.125,
+"dignity": 1.075,
+"combustion": -0.3,
+"Mars aspect": -0.013,
+"Saturn aspect": -0.175
+}
+}
+},
+"Nifty Rural": {
+"close": 15297.8,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.65,
+"conf": "Stay away",
+"cats": {
+"Jupiter aspect": 0.25,
+"dignity": 0.45,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.75,
+"malefic conjunction": -0.15,
+"Jupiter aspect": 0.1,
+"Mars aspect": -0.05,
+"Saturn aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.93,
+"conf": "Stay away",
+"cats": {
+"Jupiter aspect": 0.062,
+"dignity": 1.044,
+"Mars aspect": -0.05,
+"Saturn aspect": -0.125
+}
+}
+},
+"Nifty MNC": {
+"close": 30895.25,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.1,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.45,
+"combustion": -0.3,
+"Mars aspect": -0.05
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.15,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.45,
+"combustion": -0.3,
+"Jupiter aspect": 0.1,
+"Saturn aspect": -0.1
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.14,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.45,
+"combustion": -0.3,
+"Mars aspect": -0.013,
+"Jupiter aspect": 0.075,
+"Saturn aspect": -0.075
+}
+}
+},
+"Nifty EV & New Age Automotive": {
+"close": 3258.0,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bullish",
+"score": 0.98,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.825,
+"Jupiter aspect": 0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bullish",
+"score": 0.97,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.825,
+"Jupiter aspect": 0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.98,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.825,
+"Jupiter aspect": 0.15
+}
+}
+},
+"Nifty Transportation & Logistics": {
+"close": 26789.35,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": -0.25,
+"conf": "Neutral",
+"cats": {
+"Mars aspect": -0.175,
+"combustion": -0.45,
+"dignity": 0.225,
+"Jupiter aspect": 0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": -0.17,
+"conf": "Bullish",
+"cats": {
+"Mars aspect": -0.1,
+"combustion": -0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.15,
+"dignity": 0.225
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": -0.19,
+"conf": "Bullish",
+"cats": {
+"Mars aspect": -0.119,
+"combustion": -0.45,
+"dignity": 0.225,
+"Jupiter aspect": 0.263,
+"Saturn aspect": -0.112
+}
+}
+},
+"Nifty India Internet": {
+"close": 1522.8,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Bearish",
+"score": -0.88,
+"conf": "Stay away",
+"cats": {
+"combustion": -0.75,
+"Mars aspect": -0.125
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Bearish",
+"score": -0.75,
+"conf": "Stay away",
+"cats": {
+"combustion": -0.75,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.25
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bearish",
+"score": -0.78,
+"conf": "Stay away",
+"cats": {
+"combustion": -0.75,
+"Mars aspect": -0.031,
+"Jupiter aspect": 0.188,
+"Saturn aspect": -0.188
+}
+}
+},
+"Nifty Sugar & Ethanol": {
+"close": 2349.34,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.57,
+"conf": "Bearish",
+"cats": {
+"Jupiter aspect": 0.2,
+"dignity": 0.45,
+"Mars aspect": -0.075
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": 0.49,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.69,
+"malefic conjunction": -0.12,
+"Jupiter aspect": 0.08,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.08
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Bullish",
+"score": 0.8,
+"conf": "Stay away",
+"cats": {
+"Jupiter aspect": 0.05,
+"dignity": 0.925,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty Services Sector": {
+"close": 33335.7,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": -0.5,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Mars aspect": -0.125,
+"dignity": 0.525,
+"retrograde": -0.15
+}
+},
+"week": {
+"from": "2026-12-28",
+"to": "2027-01-01",
+"astro": "Neutral",
+"score": -0.38,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.25,
+"dignity": 0.525,
+"retrograde": -0.15
+}
+},
+"thisweek": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": -0.41,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Mars aspect": -0.031,
+"dignity": 0.525,
+"retrograde": -0.15,
+"Jupiter aspect": 0.188,
+"Saturn aspect": -0.188
+}
+}
+},
+"Nifty 50": {
+"close": 25728.55,
+"tomorrow": {
+"from": "2026-12-21",
+"to": "2026-12-21",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {}
+},
+"week": {
+"from": "2026-12-21",
+"to": "2026-12-24",
+"astro": "Neutral",
+"score": 0.4,
+"conf": "Neutral",
+"cats": {}
+}
+}
+}
+}

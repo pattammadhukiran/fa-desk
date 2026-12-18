@@ -547,3 +547,70 @@ DAILY 2026-12-17 (data to 2026-12-17) - GitHub run, prices from NSE end-of-day f
 - Nifty Insurance, tomorrow, Astro + price: Bullish -> Neutral
 - Nifty Retail, tomorrow, Astro + price: Neutral -> Bullish
 - Nifty MNC, tomorrow, Astro + price: Neutral -> Bearish
+
+DAILY 2026-12-18 (data to 2026-12-18) - GitHub run, prices from NSE end-of-day files
+- Nifty Bank, tomorrow, Astro + price: Stay away -> Neutral
+- Nifty Bank, thisweek, Astro + price: Stay away -> Neutral
+- Nifty Bank, week, Astro + price: Stay away -> Neutral
+- Nifty Financial Services, thisweek, Astro + price: Neutral -> Bearish
+- Nifty Financial Services, week, Astro only: Neutral -> Stay away
+- Nifty Financial Services, week, Astro + price: Neutral -> Stay away
+- Nifty Capital Markets, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty Media, week, Astro only: Neutral -> Stay away
+- Nifty Media, week, Astro + price: Bearish -> Stay away
+- Nifty Auto, thisweek, Astro + price: Bullish -> Stay away
+- Nifty Auto, week, Astro + price: Bullish -> Stay away
+- Nifty FMCG, thisweek, Astro only: Neutral -> Bullish
+- Nifty FMCG, thisweek, Astro + price: Bearish -> Stay away
+- Nifty FMCG, week, Astro only: Bullish -> Neutral
+- Nifty FMCG, week, Astro + price: Stay away -> Neutral
+- Nifty Consumer Durables, tomorrow, Astro only: Neutral -> Bullish
+- Nifty Consumer Durables, tomorrow, Astro + price: Bearish -> Stay away
+- Nifty Consumer Durables, thisweek, Astro only: Neutral -> Bullish
+- Nifty Consumer Durables, thisweek, Astro + price: Bearish -> Stay away
+- Nifty Pharma, tomorrow, Astro only: Neutral -> Bullish
+- Nifty Pharma, thisweek, Astro only: Neutral -> Bullish
+- Nifty Infrastructure, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty PSE, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty PSE, thisweek, Astro + price: Bearish -> Neutral
+- Nifty PSE, week, Astro + price: Bearish -> Neutral
+- Nifty Chemicals, tomorrow, Astro + price: Neutral -> Bullish
+- Nifty India Consumption, thisweek, Astro only: Neutral -> Bullish
+- Nifty India Consumption, thisweek, Astro + price: Neutral -> Bullish
+- Nifty India Consumption, week, Astro only: Bullish -> Neutral
+- Nifty India Consumption, week, Astro + price: Bullish -> Neutral
+- Nifty India Digital, thisweek, Astro + price: Stay away -> Neutral
+- Nifty India Digital, week, Astro + price: Stay away -> Neutral
+- Nifty Mobility, thisweek, Astro + price: Bullish -> Stay away
+- Nifty Mobility, week, Astro + price: Bullish -> Stay away
+- Nifty India Manufacturing, tomorrow, Astro + price: Neutral -> Bullish
+- Nifty India Tourism, tomorrow, Astro only: Neutral -> Bullish
+- Nifty India Tourism, tomorrow, Astro + price: Bearish -> Stay away
+- Nifty India Tourism, thisweek, Astro only: Neutral -> Bullish
+- Nifty India Tourism, thisweek, Astro + price: Neutral -> Stay away
+- Nifty India Tourism, week, Astro + price: Neutral -> Stay away
+- Nifty Construction, thisweek, Astro + price: Bearish -> Neutral
+- Nifty Construction, week, Astro + price: Bearish -> Neutral
+- Nifty Telecommunications, thisweek, Astro only: Bearish -> Neutral
+- Nifty Telecommunications, week, Astro only: Neutral -> Bearish
+- Nifty Insurance, thisweek, Astro + price: Bullish -> Neutral
+- Nifty Insurance, week, Astro + price: Bullish -> Neutral
+- Nifty NBFC, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty NBFC, thisweek, Astro + price: Bearish -> Neutral
+- Nifty NBFC, week, Astro only: Neutral -> Stay away
+- Nifty NBFC, week, Astro + price: Bearish -> Stay away
+- Nifty Retail, thisweek, Astro only: Neutral -> Bullish
+- Nifty Retail, week, Astro only: Bullish -> Neutral
+- Nifty Rural, tomorrow, Astro only: Neutral -> Bullish
+- Nifty Rural, tomorrow, Astro + price: Bearish -> Stay away
+- Nifty Rural, thisweek, Astro only: Neutral -> Bullish
+- Nifty Rural, thisweek, Astro + price: Bearish -> Stay away
+- Nifty Rural, week, Astro only: Bullish -> Neutral
+- Nifty Rural, week, Astro + price: Stay away -> Neutral
+- Nifty MNC, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty MNC, thisweek, Astro + price: Neutral -> Bearish
+- Nifty MNC, week, Astro + price: Neutral -> Bearish
+- Nifty Sugar & Ethanol, thisweek, Astro only: Neutral -> Bullish
+- Nifty Sugar & Ethanol, thisweek, Astro + price: Bearish -> Stay away
+- Nifty Sugar & Ethanol, week, Astro only: Bullish -> Neutral
+- Nifty Sugar & Ethanol, week, Astro + price: Stay away -> Bearish

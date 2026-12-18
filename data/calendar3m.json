@@ -1,5 +1,5 @@
 {
-"from": "2026-12-18",
+"from": "2026-12-19",
 "days": 91,
 "settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
 "holiday_years_missing": [
@@ -2200,8 +2200,8 @@
 "scored_d5": 72,
 "hits_d5": 39
 },
-"asof": "2026-12-18 00:57",
-"history_from": "2026-09-17",
+"asof": "2026-12-19 00:52",
+"history_from": "2026-09-18",
 "history": [
 {
 "ist": "2026-12-16 10:25",
@@ -2366,29 +2366,29 @@
 "nifty_50": {
 "session": "2026-12-14",
 "d1": 0.04,
-"d5": null
+"d5": -0.75
 },
 "nifty_bank": {
 "session": "2026-12-14",
 "d1": -0.25,
-"d5": null
+"d5": -1.0
 }
 },
 "sector_move": {
 "Bank": {
 "session": "2026-12-14",
 "d1": -0.25,
-"d5": null
+"d5": -1.0
 },
 "PSU Bank": {
 "session": "2026-12-14",
 "d1": -2.59,
-"d5": null
+"d5": -2.78
 },
 "Financial Services": {
 "session": "2026-12-14",
 "d1": 0.2,
-"d5": null
+"d5": -0.74
 }
 }
 },
@@ -2434,24 +2434,24 @@
 "nifty_50": {
 "session": "2026-12-14",
 "d1": 0.04,
-"d5": null
+"d5": -0.75
 },
 "nifty_bank": {
 "session": "2026-12-14",
 "d1": -0.25,
-"d5": null
+"d5": -1.0
 }
 },
 "sector_move": {
 "Oil & Gas": {
 "session": "2026-12-14",
 "d1": -0.38,
-"d5": null
+"d5": -2.06
 },
 "Pharma": {
 "session": "2026-12-14",
 "d1": 1.32,
-"d5": null
+"d5": 4.86
 }
 }
 },
@@ -5717,115 +5717,6 @@
 "session": "2026-09-21",
 "d1": 0.95,
 "d5": 1.04
-}
-}
-},
-{
-"ist": "2026-09-17 07:52",
-"date": "2026-09-17",
-"kind": "ingress",
-"b1": "Sun",
-"b2": "",
-"text": "Sun enters Virgo (Kanya), Sankranti",
-"pos": "0\u00b000' Virgo",
-"nak": "Uttara Phalguni",
-"tier": 2,
-"lore": [
-"PSE",
-"CPSE",
-"Energy",
-"Pharma",
-"Healthcare"
-],
-"first_session": "2026-09-17",
-"timing": "before open",
-"evidence": "sankranti",
-"sign_from": "Leo",
-"sign_to": "Virgo",
-"expect": {
-"PSE": {
-"label": "Neutral",
-"score": -0.45,
-"push": -1.35,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-},
-"CPSE": {
-"label": "Neutral",
-"score": -0.45,
-"push": -1.35,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-},
-"Energy": {
-"label": "Neutral",
-"score": -0.53,
-"push": -1.12,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-},
-"Pharma": {
-"label": "Neutral",
-"score": -0.37,
-"push": -0.67,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-},
-"Healthcare": {
-"label": "Neutral",
-"score": 0.52,
-"push": -0.9,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-}
-},
-"expect_sky": "2026-09-17",
-"movers": [
-"Sun"
-],
-"measure_from": "2026-09-17",
-"move": {
-"nifty_50": {
-"session": "2026-09-17",
-"d1": 0.23,
-"d5": 0.99
-},
-"nifty_bank": {
-"session": "2026-09-17",
-"d1": -0.42,
-"d5": 0.46
-}
-},
-"sector_move": {
-"PSE": {
-"session": "2026-09-17",
-"d1": 0.63,
-"d5": 1.51
-},
-"CPSE": {
-"session": "2026-09-17",
-"d1": 0.29,
-"d5": 1.16
-},
-"Energy": {
-"session": "2026-09-17",
-"d1": 0.53,
-"d5": 1.55
-},
-"Pharma": {
-"session": "2026-09-17",
-"d1": 1.66,
-"d5": 3.85
-},
-"Healthcare": {
-"session": "2026-09-17",
-"d1": 1.56,
-"d5": 3.65
 }
 }
 }
