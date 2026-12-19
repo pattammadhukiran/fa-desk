@@ -1,8 +1,993 @@
 {
-"built": "2026-12-19 00:50",
+"built": "2026-12-19 15:04",
 "keep_days": 14,
-"count": 675,
+"count": 721,
 "items": [
+{
+"title": "Micron shares crash 6% after Q1 results but US stock market rally extends to 3rd day: How Nvidia, AMD performed?",
+"link": "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html",
+"published": "2026-12-19 14:44",
+"snippet": "Wall Street extended its recovery for a third session, with the Dow rising more than 600 points and the Nasdaq nearly 2%. Broad sector gains lifted markets, while Micron’s weaker-than-expected outlook renewed concerns about AI spending and semiconductor growth.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"IT"
+],
+"themes": [
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"rally",
+"recovery"
+],
+"bias_neg": [
+"concerns",
+"crash"
+],
+"also": []
+},
+{
+"title": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/slideshow/136873033.cms",
+"published": "2026-12-19 14:37",
+"snippet": "India’s pharma stocks surged in 2026, led by Laurus Labs and Divi’s Laboratories, amid growing GLP-1 opportunities. Patent expiries, generic drug demand and export growth support sector optimism.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Pharma"
+],
+"themes": [
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"optimism",
+"surged"
+],
+"bias_neg": [
+"loss"
+],
+"also": []
+},
+{
+"title": "Late Christmas shopping surge 'essential' says retail association",
+"link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19 14:31",
+"snippet": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"surge"
+],
+"bias_neg": [
+"crisis"
+],
+"also": []
+},
+{
+"title": "Today’s Gold Rate: Latest gold prices in Coimbatore, Nagpur, Jaipur & other cities",
+"link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-19-2026/article71834508.ece",
+"published": "2026-12-19 13:50",
+"snippet": "22, 24 carat Gold prices up across other cities on December 19",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [
+"Commodities"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Today’s Gold Rate, Aug 26: Check gold rates in Delhi, Mumbai, Chennai",
+"link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-19-2026/article71834507.ece",
+"published": "2026-12-19 13:48",
+"snippet": "22, 24 carat Gold prices up across metro cities on December 19",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [
+"Commodities"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
+"link": "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html",
+"published": "2026-12-19 13:14",
+"snippet": "Sterlite Technologies shares have fallen sharply after a major rally, dropping 49% from their October peak while remaining substantially higher year to date. Strong quarterly results and a large order book contrast with profit-taking, AI-spending uncertainty and supply-chain concerns.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"rally",
+"strong"
+],
+"bias_neg": [
+"concerns",
+"fell"
+],
+"also": []
+},
+{
+"title": "Bonus + split: This Auto ancillary stock to turn 1 share into 20 after 168% 3-year return; Check record date and ratio",
+"link": "https://www.livemint.com/market/stock-market-news/bonus-split-this-auto-ancillary-stock-to-turn-1-share-into-20-after-168-3-year-return-check-record-date-and-ratio-11797664606763.html",
+"published": "2026-12-19 13:12",
+"snippet": "Bosch shares may draw investor attention ahead of the December 23 record date for a 5:1 stock split and 3:1 bonus issue. Eligible shareholders are due to receive bonus shares on December 24, 2026, with trading expected to begin December 28.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Auto"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
+"link": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms",
+"published": "2026-12-19 12:56",
+"snippet": "SBI Research expects RBI to pause action until Union Budget 2027-28 while assessing rate hikes. It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. December's hike doubled October's increase to 50 basis points, while policy committee…",
+"source": "Economic Times, Economy",
+"source_id": "et_economy",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Bank",
+"PSU Bank"
+],
+"themes": [
+"Rates and RBI",
+"Fiscal and government"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Is it still affordable to study in Bristol?",
+"link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19 12:50",
+"snippet": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Concurrent Gainers: 9 stocks gained for 5 days in a row",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms",
+"published": "2026-12-19 12:50",
+"snippet": "Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18, delivering returns of 2% to 18.28%. Poly Medicure led the rally, followed by Rubicon Research and NSE, despite muted gains in the Sensex.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gained",
+"gains",
+"rally"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Flat owners complain about 'unfair' service charges",
+"link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19 12:42",
+"snippet": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/best-smallcap-stocks-of-2026-hfcl-honasa-consumer-and-8-others-make-the-list-own-any/slideshow/136871344.cms",
+"published": "2026-12-19 12:35",
+"snippet": "Smallcap stocks rallied in 2026, supported by improving earnings, domestic liquidity and renewed investor appetite. Welspun Corp led the top 10 performers with 195.58% returns, followed by HFCL and Laurus Labs, raising expectations of a broader market rally in 2027.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [
+"Rates and RBI"
+],
+"bias": "Positive",
+"bias_pos": [
+"rallied",
+"rally"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "​Radhakishan Damani’s portfolio: Top 5 laggards of 2026 and stocks that bucked the trend",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/radhakishan-damanis-portfolio-top-5-laggards-of-2026-and-stocks-that-bucked-the-trend/slideshow/136871169.cms",
+"published": "2026-12-19 12:24",
+"snippet": "Ace investor Radhakishan Damani’s portfolio has largely underperformed in 2026, with BF Utilities leading declines. However, NSE, United Breweries and TSF Investments have bucked the trend.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"declines"
+],
+"also": []
+},
+{
+"title": "What's your total Christmas present spend?",
+"link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19 12:09",
+"snippet": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Patanjali Foods to revisit terms of ₹965-cr worth share buyback plan due to fall in share price",
+"link": "https://www.thehindubusinessline.com/markets/patanjali-foods-to-revisit-terms-of-965-cr-worth-share-buyback-plan-due-to-fall-in-share-price/article71834263.ece",
+"published": "2026-12-19 12:03",
+"snippet": "Patanjali Foods’ share price closed at ₹311.25 apiece on Friday on the BSE, down 1.16% from the previous close",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"buyback"
+],
+"bias_neg": [
+"fall"
+],
+"also": []
+},
+{
+"title": "Gold, silver prices buy range - Gold near ₹1.23 lk/10g, silver at ₹1.4 lk/kg; MOSL's Navneet Damani sets key levels",
+"link": "https://www.livemint.com/market/commodities/gold-silver-prices-buy-range-gold-near-rs-1-23-lk-10g-silver-at-rs-1-4-lk-kg-mosls-navneet-damani-sets-key-levels-11797659031127.html",
+"published": "2026-12-19 11:53",
+"snippet": "Motilal Oswal recommends gradually accumulating gold and silver during price corrections, citing attractive buying ranges but warning that volatility and a quick recovery are not assured. The brokerage is more bullish on copper, projecting 20–25% potential upside in 2027.&nbsp;",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Financial Services",
+"Metal"
+],
+"themes": [
+"Commodities"
+],
+"bias": "Mixed",
+"bias_pos": [
+"bullish",
+"recovery"
+],
+"bias_neg": [
+"volatility",
+"warning"
+],
+"also": []
+},
+{
+"title": "Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-12-nifty-500-stocks-delivered-double-digit-returns-of-up-to-22/slideshow/136870640.cms",
+"published": "2026-12-19 11:46",
+"snippet": "Twelve Nifty 500 stocks delivered double-digit weekly gains despite broader market declines, led by BLS International Services, Poly Medicure and Minda Corporation, which emerged as the standout performers.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [
+"declines"
+],
+"also": []
+},
+{
+"title": "Top 3 stocks to buy under ₹200: Central Bank of India, NOCIL, CESC by Mehul Kothari of Anand Rathi | Target, stop-loss",
+"link": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-under-rs-200-central-bank-of-india-nocil-cesc-by-mehul-kothari-of-anand-rathi-target-stoploss-11797656032434.html",
+"published": "2026-12-19 11:45",
+"snippet": "Stock market prediction: Mehul Kothari of Anand Rathi believes Dalal Street bias is sideways to positive",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"loss"
+],
+"also": []
+},
+{
+"title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
+"link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
+"published": "2026-12-19 11:44",
+"snippet": "Gold and silver witnessed record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking. While near-term prospects remain cautious, central bank purchases, geopolitical risks and industrial demand support a constructive long-term outlook.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Bank"
+],
+"themes": [
+"Rates and RBI",
+"Currency",
+"Commodities"
+],
+"bias": "Positive",
+"bias_pos": [
+"rallies"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Battery Smart files draft papers for ₹1,650-cr IPO",
+"link": "https://www.thehindubusinessline.com/markets/battery-smart-files-draft-papers-for-1650-cr-ipo/article71834217.ece",
+"published": "2026-12-19 11:39",
+"snippet": "Proposed IPO comprises a fresh issue of equity shares worth ₹1,500 crore and an offer for sale of ₹150 crore by existing shareholders",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+"link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+"published": "2026-12-19 11:30",
+"snippet": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
+"link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html",
+"published": "2026-12-19 10:33",
+"snippet": "Vedanta Aluminium will join FTSE Russell’s global equity index, potentially prompting about $320 million in passive-fund purchases. The inclusion comes as shares have fallen 33% in 2026. Investors are also watching a proposed buyback, which the board is due to consider; no terms have been announced.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Metal"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"buyback"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
+"link": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-sell-offs-attract-more-buyers-than-sellers-should-investors-view-this-as-a-buying-opportunity/slideshow/136869194.cms",
+"published": "2026-12-19 10:27",
+"snippet": "WazirX data shows investors actively bought Bitcoin during major market declines in 2026, with buyers outnumbering sellers. Buying interest remained strong even after sharp sell-offs, reflecting investor confidence.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"strong"
+],
+"bias_neg": [
+"declines"
+],
+"also": []
+},
+{
+"title": "Eighth Pay Commission may raise government salary, pension bill by up to 1% of GDP: Morgan Stanley",
+"link": "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms",
+"published": "2026-12-19 10:15",
+"snippet": "Morgan Stanley expects pay revisions to increase central wages and pensions, mainly through arrears. Panel recommendations for 4.85 million employees and 6.87 million pensioners are due in 2027. The report estimates a 10 to 20 per cent rise in the combined bill. The government may offset deficit…",
+"source": "Economic Times, Economy",
+"source_id": "et_economy",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [
+"Growth data"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
+"published": "2026-12-19 10:07",
+"snippet": "ICICI Direct remains bullish on Indian equities for 2027, projecting Sensex at 1 lakh and Nifty at 30,000, while recommending 10 stocks offering up to 28% upside potential.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"bullish"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+"link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+"published": "2026-12-19 09:58",
+"snippet": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fraud"
+],
+"also": []
+},
+{
+"title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+"link": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
+"published": "2026-12-19 09:49",
+"snippet": "The yen rebounded from a four-month low after the Bank of Japan lifted its policy rate to 1.5%. Yet it stayed weaker against the dollar as traders compared prospects for further Japanese tightening with US rates. The dollar index climbed toward an eighth straight weekly gain, its longest streak…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Bank"
+],
+"themes": [
+"Fed and global rates",
+"Currency"
+],
+"bias": "Positive",
+"bias_pos": [
+"gain",
+"rebounded"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "European shares gain as investors digest ECB rate decision",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
+"published": "2026-12-19 09:48",
+"snippet": "European shares ended higher on Friday, supported by gains in banking, telecom and technology stocks. The STOXX 600 closed at 643.73 as investors weighed the ECB’s quarter-point rate hike and its signal that another increase could come next year. Banks extended their rebound for a second session,…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Bank",
+"Telecommunications"
+],
+"themes": [
+"Rates and RBI",
+"Fed and global rates"
+],
+"bias": "Positive",
+"bias_pos": [
+"gain",
+"gains",
+"rebound"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+"published": "2026-12-19 09:43",
+"snippet": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, citing export controls, weakness in China and tighter…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [
+"Fed and global rates",
+"Trade and geopolitics"
+],
+"bias": "Positive",
+"bias_pos": [
+"gained",
+"gains",
+"jump"
+],
+"bias_neg": [
+"fell",
+"weakness"
+],
+"also": []
+},
+{
+"title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+"link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
+"published": "2026-12-19 09:33",
+"snippet": "Investors have three corporate actions to track: GAIL’s ₹5 interim dividend record date is December 22, while December 23 is the record date for Bambino Agro’s ₹1.60 final dividend and Bosch’s 3:1 bonus issue and 5:1 stock split.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Oil & Gas"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+"link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+"published": "2026-12-19 09:19",
+"snippet": "Stock market outlook: Sumeet Bagadia of Choice Broking believes that Dalal Street bias is moderately positive",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"IT",
+"Auto",
+"FMCG"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"loss"
+],
+"also": []
+},
+{
+"title": "Lower gold prices set to unlock a volume revival for India’s jewellery industry",
+"link": "https://www.thehindubusinessline.com/markets/gold/lower-gold-prices-set-to-unlock-a-volume-revival-for-indias-jewellery-industry/article71832354.ece",
+"published": "2026-12-19 09:17",
+"snippet": "Gold has done what it always does: risen too fast, corrected hard, and kept its place in Indian savings",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Consumer Durables"
+],
+"themes": [
+"Commodities"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
+"published": "2026-12-19 09:12",
+"snippet": "Investors are looking to Wednesday’s inflation report for signals about Federal Reserve policy and the outlook for rates in 2027. The S&P 500 advanced this week after volatile sessions, though it remains 6% below its October high. Concerns over AI infrastructure costs, unclear returns and rising…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"IT",
+"Infrastructure"
+],
+"themes": [
+"Rates and RBI",
+"Fed and global rates"
+],
+"bias": "Mixed",
+"bias_pos": [
+"rally"
+],
+"bias_neg": [
+"concerns"
+],
+"also": []
+},
+{
+"title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
+"link": "https://www.livemint.com/market/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan-11797648796041.html",
+"published": "2026-12-19 08:23",
+"snippet": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreating markets.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns"
+],
+"also": []
+},
+{
+"title": "Anthropic shares jump 12%, market cap tops $2 trillion ahead of Nasdaq 100 inclusion: Why analysts see more upside ahead",
+"link": "https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html",
+"published": "2026-12-19 07:13",
+"snippet": "Anthropic shares jumped 12%, lifting the company’s market capitalization above $2 trillion as investors grew more confident in the AI trade.&nbsp;",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"jump",
+"jumped"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "InCred Holdings vs Poonawalla Fincorp: which NBFC stock is better?",
+"link": "https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html",
+"published": "2026-12-19 07:00",
+"snippet": "InCred Holdings lists on 16 December, and Poonawalla Fincorp is valued at five times its IPO price. We compare both NBFCs on growth, profit, NPAs, returns, dividends, and valuation.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Financial Services",
+"Capital Markets"
+],
+"themes": [
+"Growth data"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "US imposes Iran-linked sanctions on two Indian companies, their three officials",
+"link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms",
+"published": "2026-12-19 06:59",
+"snippet": "Washington sanctioned Aacen Shipping Agencies and executive G R Krishnamurthi over trade involving petrochemical products from Iran. Mumbai broker U M Khona and Company and its two executives faced sanctions for facilitating multiple imports from Iran. The State Department said the measures…",
+"source": "Economic Times, Economy",
+"source_id": "et_economy",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"sanctions"
+],
+"also": []
+},
+{
+"title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+"link": "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html",
+"published": "2026-12-19 05:35",
+"snippet": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+"link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+"published": "2026-12-19 03:43",
+"snippet": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"soars"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Gas bills to rise by £237 a year from January",
+"link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-19 02:56",
+"snippet": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"Energy"
+],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariffs"
+],
+"also": []
+},
+{
+"title": "US stocks rise for third day but Micron stalls chip rally",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
+"published": "2026-12-19 02:47",
+"snippet": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike also declined after missing revenue…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"rally"
+],
+"bias_neg": [
+"concerns",
+"declined"
+],
+"also": []
+},
+{
+"title": "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
+"link": "https://www.livemint.com/market/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market-11797624715400.html",
+"published": "2026-12-19 01:41",
+"snippet": "The first US collateralized loan obligation to blend private and broadly syndicated loans was sold to investors Friday, underscoring how the private credit boom is reshaping debt markets.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+"link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+"published": "2026-12-19 01:28",
+"snippet": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"warning"
+],
+"also": []
+},
+{
+"title": "Wall St rises as megacaps, financials offset Micron warning impact",
+"link": "https://www.livemint.com/market/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact-11797622250549.html",
+"published": "2026-12-19 01:00",
+"snippet": "USA-STOCKS/ (CORRECTED, UPDATE 3):CORRECTED-US STOCKS-Wall St rises as megacaps, financials offset Micron warning impact",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"warning"
+],
+"also": []
+},
+{
+"title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+"link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+"published": "2026-12-19 00:55",
+"snippet": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"boost"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+"link": "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html",
+"published": "2026-12-19 00:52",
+"snippet": "GLOBAL-PRECIOUS:Gold set for second weekly fall as hawkish Fed keeps investors wary",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-19 15:04",
+"sectors": [],
+"themes": [
+"Fed and global rates",
+"Commodities"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fall"
+],
+"also": [
+"Economic Times, Markets"
+]
+},
 {
 "title": "Settlement order in the matter of Suumaya Industries Limited",
 "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
