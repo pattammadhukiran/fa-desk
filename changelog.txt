@@ -614,3 +614,27 @@ DAILY 2026-12-18 (data to 2026-12-18) - GitHub run, prices from NSE end-of-day f
 - Nifty Sugar & Ethanol, thisweek, Astro + price: Bearish -> Stay away
 - Nifty Sugar & Ethanol, week, Astro only: Bullish -> Neutral
 - Nifty Sugar & Ethanol, week, Astro + price: Stay away -> Bearish
+
+DAILY 2026-12-21 (data to 2026-12-21) - GitHub run, prices from NSE end-of-day files
+- Nifty Bank, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty Private Bank, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Financial Services, tomorrow, Astro only: Neutral -> Stay away
+- Nifty Financial Services, tomorrow, Astro + price: Bearish -> Stay away
+- Nifty Capital Markets, tomorrow, Astro + price: Stay away -> Neutral
+- Nifty Media, tomorrow, Astro only: Neutral -> Stay away
+- Nifty Media, tomorrow, Astro + price: Bearish -> Stay away
+- Nifty FMCG, tomorrow, Astro only: Neutral -> Bullish
+- Nifty FMCG, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty Chemicals, tomorrow, Astro + price: Bullish -> Bearish
+- Nifty India Consumption, tomorrow, Astro only: Neutral -> Bullish
+- Nifty India Consumption, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty India Manufacturing, tomorrow, Astro + price: Bullish -> Neutral
+- Nifty Telecommunications, tomorrow, Astro only: Bearish -> Neutral
+- Nifty NBFC, tomorrow, Astro only: Neutral -> Stay away
+- Nifty NBFC, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty Retail, tomorrow, Astro only: Neutral -> Bullish
+- Nifty MNC, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty EV & New Age Automotive, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty Transportation & Logistics, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Sugar & Ethanol, tomorrow, Astro only: Neutral -> Bullish
+- Nifty Sugar & Ethanol, tomorrow, Astro + price: Bearish -> Stay away

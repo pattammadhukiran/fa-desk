@@ -1,5 +1,5 @@
 {
-"from": "2026-12-19",
+"from": "2026-12-22",
 "days": 91,
 "settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
 "holiday_years_missing": [
@@ -1939,6 +1939,113 @@
 "Venus",
 "Rahu"
 ]
+},
+{
+"ist": "2027-03-21 18:51",
+"date": "2027-03-21",
+"kind": "ingress",
+"b1": "Venus",
+"b2": "",
+"text": "Venus enters Aquarius (Kumbha)",
+"pos": "0\u00b000' Aquarius",
+"nak": "Dhanishta",
+"tier": 3,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG",
+"IT",
+"PSE"
+],
+"first_session": "2027-03-22",
+"timing": "weekend",
+"evidence": null,
+"sign_from": "Capricorn",
+"sign_to": "Aquarius",
+"expect": {
+"Auto": {
+"label": "Bearish",
+"score": -0.77,
+"push": 0.12,
+"why": ""
+},
+"Consumer Durables": {
+"label": "Neutral",
+"score": 0.3,
+"push": 0.15,
+"why": ""
+},
+"FMCG": {
+"label": "Neutral",
+"score": 0.23,
+"push": 0.08,
+"why": ""
+},
+"IT": {
+"label": "Neutral",
+"score": -0.05,
+"push": 0.0,
+"why": ""
+},
+"PSE": {
+"label": "Neutral",
+"score": 0.35,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-22",
+"movers": [
+"Venus"
+]
+},
+{
+"ist": "2027-03-22 16:13",
+"date": "2027-03-22",
+"kind": "full_moon",
+"b1": "Moon",
+"b2": "Sun",
+"text": "Full moon (Purnima)",
+"pos": "7\u00b020' Virgo",
+"nak": "Uttara Phalguni",
+"tier": 2,
+"lore": [
+"FMCG",
+"Chemicals",
+"Pharma",
+"Healthcare"
+],
+"first_session": "2027-03-23",
+"timing": "after close",
+"evidence": "full_moon",
+"expect": {
+"FMCG": {
+"label": "Neutral",
+"score": 0.23,
+"push": 0.0,
+"why": ""
+},
+"Chemicals": {
+"label": "Bearish",
+"score": -0.73,
+"push": 0.0,
+"why": ""
+},
+"Pharma": {
+"label": "Bullish",
+"score": 0.95,
+"push": 0.0,
+"why": ""
+},
+"Healthcare": {
+"label": "Bullish",
+"score": 0.88,
+"push": 0.0,
+"why": ""
+}
+},
+"expect_sky": "2027-03-23",
+"movers": []
 }
 ],
 "evidence": {
@@ -2197,11 +2304,11 @@
 }
 },
 "validation": {
-"scored_d5": 72,
-"hits_d5": 39
+"scored_d5": 69,
+"hits_d5": 38
 },
-"asof": "2026-12-19 15:06",
-"history_from": "2026-09-18",
+"asof": "2026-12-22 03:47",
+"history_from": "2026-09-21",
 "history": [
 {
 "ist": "2026-12-16 10:25",
@@ -5602,121 +5709,6 @@
 "session": "2026-09-28",
 "d1": -0.3,
 "d5": -4.71
-}
-}
-},
-{
-"ist": "2026-09-18 16:35",
-"date": "2026-09-18",
-"kind": "ingress",
-"b1": "Mars",
-"b2": "",
-"text": "Mars enters Cancer (Karka)",
-"pos": "0\u00b000' Cancer",
-"nak": "Punarvasu",
-"tier": 1,
-"lore": [
-"Metal",
-"Realty",
-"India Defence",
-"Infrastructure",
-"FMCG"
-],
-"first_session": "2026-09-21",
-"timing": "after close",
-"evidence": "mars_ingress",
-"sign_from": "Gemini",
-"sign_to": "Cancer",
-"expect": {
-"Metal": {
-"label": "Bearish",
-"score": -0.85,
-"push": -0.32,
-"why": "",
-"rel_d1": -0.9,
-"hit_d1": true,
-"rel_d5": 1.14,
-"hit_d5": false
-},
-"Realty": {
-"label": "Neutral",
-"score": -0.38,
-"push": -0.45,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-},
-"India Defence": {
-"label": "Bearish",
-"score": -1.0,
-"push": -0.4,
-"why": "",
-"rel_d1": 0.41,
-"hit_d1": false,
-"rel_d5": 1.41,
-"hit_d5": false
-},
-"Infrastructure": {
-"label": "Bearish",
-"score": -0.75,
-"push": -0.38,
-"why": "",
-"rel_d1": -0.43,
-"hit_d1": true,
-"rel_d5": -0.38,
-"hit_d5": true
-},
-"FMCG": {
-"label": "Neutral",
-"score": 0.43,
-"push": -0.02,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-}
-},
-"expect_sky": "2026-09-19",
-"movers": [
-"Mars"
-],
-"measure_from": "2026-09-21",
-"move": {
-"nifty_50": {
-"session": "2026-09-21",
-"d1": 0.29,
-"d5": -0.88
-},
-"nifty_bank": {
-"session": "2026-09-21",
-"d1": 0.2,
-"d5": -1.38
-}
-},
-"sector_move": {
-"Metal": {
-"session": "2026-09-21",
-"d1": -0.61,
-"d5": 0.26
-},
-"Realty": {
-"session": "2026-09-21",
-"d1": 1.14,
-"d5": 2.98
-},
-"India Defence": {
-"session": "2026-09-21",
-"d1": 0.7,
-"d5": 0.53
-},
-"Infrastructure": {
-"session": "2026-09-21",
-"d1": -0.14,
-"d5": -1.26
-},
-"FMCG": {
-"session": "2026-09-21",
-"d1": 0.95,
-"d5": 1.04
 }
 }
 }

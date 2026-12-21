@@ -1,20 +1,12 @@
-Financial Astrology Desk, 2026-12-18 (NSE data to 2026-12-18)
-This week calls fixed today for 2026-12-21 to 2026-12-24; they stay as they are until the next fixing date.
-Next week calls fixed today for 2026-12-28 to 2027-01-01; they stay as they are until the next fixing date.
+Financial Astrology Desk, 2026-12-21 (NSE data to 2026-12-21)
 Both columns Bullish, week: Nifty EV & New Age Automotive, Nifty India Defence, Nifty Pharma
 Both columns Bullish, month: none
 Both columns Bearish, week: Nifty IT, Nifty Telecommunications
 Both columns Bearish, month: Nifty Telecommunications
-Stay away moves: Nifty Bank tomorrow conf: Stay away to Neutral; Nifty Bank thisweek conf: Stay away to Neutral; Nifty Bank week conf: Stay away to Neutral; Nifty Financial Services week astro: Neutral to Stay away; Nifty Financial Services week conf: Neutral to Stay away; Nifty Capital Markets tomorrow conf: Neutral to Stay away; Nifty Media week astro: Neutral to Stay away; Nifty Media week conf: Bearish to Stay away; Nifty Auto thisweek conf: Bullish to Stay away; Nifty Auto week conf: Bullish to Stay away; Nifty FMCG thisweek conf: Bearish to Stay away; Nifty FMCG week conf: Stay away to Neutral; Nifty Consumer Durables tomorrow conf: Bearish to Stay away; Nifty Consumer Durables thisweek conf: Bearish to Stay away; Nifty India Digital thisweek conf: Stay away to Neutral; Nifty India Digital week conf: Stay away to Neutral; Nifty Mobility thisweek conf: Bullish to Stay away; Nifty Mobility week conf: Bullish to Stay away; Nifty India Tourism tomorrow conf: Bearish to Stay away; Nifty India Tourism thisweek conf: Neutral to Stay away; Nifty India Tourism week conf: Neutral to Stay away; Nifty NBFC week astro: Neutral to Stay away; Nifty NBFC week conf: Bearish to Stay away; Nifty Rural tomorrow conf: Bearish to Stay away; Nifty Rural thisweek conf: Bearish to Stay away; Nifty Rural week conf: Stay away to Neutral; Nifty Sugar & Ethanol thisweek conf: Bearish to Stay away; Nifty Sugar & Ethanol week conf: Stay away to Bearish
+Stay away moves: Nifty Bank tomorrow conf: Neutral to Stay away; Nifty Financial Services tomorrow astro: Neutral to Stay away; Nifty Financial Services tomorrow conf: Bearish to Stay away; Nifty Capital Markets tomorrow conf: Stay away to Neutral; Nifty Media tomorrow astro: Neutral to Stay away; Nifty Media tomorrow conf: Bearish to Stay away; Nifty FMCG tomorrow conf: Neutral to Stay away; Nifty India Consumption tomorrow conf: Neutral to Stay away; Nifty NBFC tomorrow astro: Neutral to Stay away; Nifty NBFC tomorrow conf: Neutral to Stay away; Nifty EV & New Age Automotive tomorrow conf: Neutral to Stay away; Nifty Sugar & Ethanol tomorrow conf: Bearish to Stay away
 Astro triggers in 7 days: 2026-12-22 Mercury enters Sagittarius
 Alert 2026-12-22: Mercury enters Sagittarius flips Media: Neutral to Stay away; Financial Services: Neutral to Stay away; NBFC: Neutral to Stay away (other things equal)
-Weekly journal: 3 days logged, 92 outcomes resolved. Astro hits 15/35 (43%), confirmed hits 25/52 (48%) vs 50% baseline; Brier 0.266 vs 0.25.
-Factor hit rates: dignity 47/83 (57%); Mars aspect 37/81 (46%); Jupiter aspect 31/51 (61%); combustion 19/36 (53%); Saturn aspect 5/25 (20%)
-Nifty 50 weekly calls: astro none yet, confirmed none yet
-Nifty Bank weekly calls: astro none yet, confirmed none yet
-Nifty 50 next day: pivot 25,697, R1 25,851, S1 25,575, typical range 25,443 to 26,014
-Nifty Bank next day: pivot 63,725, R1 64,221, S1 63,413, typical range 63,010 to 64,810
-Nifty 50 week levels from 2026-12-16: High 25,820 stayed below R1; low 25,456 went through S1; closed 25,729, below the pivot.
-Nifty Bank week levels from 2026-12-16: High 64,037 stayed below R1; low 62,860 held above S1; closed 63,910, above the pivot.
-Nifty 50 tomorrow levels from 2026-12-17: High 25,820 went through R1; low 25,543 held above S1; closed 25,729, above the pivot.
-Nifty Bank tomorrow levels from 2026-12-17: High 64,037 went through R1; low 63,229 held above S1; closed 63,910, above the pivot.
+Nifty 50 next day: pivot 25,619, R1 25,705, S1 25,477, typical range 25,281 to 25,844
+Nifty Bank next day: pivot 63,234, R1 63,591, S1 62,549, typical range 61,988 to 63,826
+Nifty 50 tomorrow levels from 2026-12-18: High 25,761 stayed below R1; low 25,533 went through S1; closed 25,563, below the pivot.
+Nifty Bank tomorrow levels from 2026-12-18: High 63,918 stayed below R1; low 62,876 went through S2; closed 62,907, below the pivot.

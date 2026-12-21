@@ -10823,6 +10823,88 @@
 "Total Long Contracts": 25679093.0,
 "Total Short Contracts": 25679093.0
 }
+},
+"2026-12-21": {
+"Client": {
+"Future Index Long": 183229.0,
+"Future Index Short": 71151.0,
+"Future Stock Long": 3416299.0,
+"Future Stock Short": 294819.0,
+"Option Index Call Long": 4999810.0,
+"Option Index Call Short": 4721636.0,
+"Option Index Put Long": 3113689.0,
+"Option Index Put Short": 3613097.0,
+"Option Stock Call Long": 2911388.0,
+"Option Stock Call Short": 1426869.0,
+"Option Stock Put Long": 896803.0,
+"Option Stock Put Short": 1066631.0,
+"Total Long Contracts": 15521218.0,
+"Total Short Contracts": 11194202.0
+},
+"DII": {
+"Future Index Long": 42095.0,
+"Future Index Short": 28926.0,
+"Future Stock Long": 371554.0,
+"Future Stock Short": 4514869.0,
+"Option Index Call Long": 8699.0,
+"Option Index Call Short": 2188.0,
+"Option Index Put Long": 51434.0,
+"Option Index Put Short": 1274.0,
+"Option Stock Call Long": 37444.0,
+"Option Stock Call Short": 543334.0,
+"Option Stock Put Long": 43844.0,
+"Option Stock Put Short": 30520.0,
+"Total Long Contracts": 555070.0,
+"Total Short Contracts": 5121111.0
+},
+"FII": {
+"Future Index Long": 45190.0,
+"Future Index Short": 145279.0,
+"Future Stock Long": 3483973.0,
+"Future Stock Short": 2781522.0,
+"Option Index Call Long": 741505.0,
+"Option Index Call Short": 963839.0,
+"Option Index Put Long": 906571.0,
+"Option Index Put Short": 612605.0,
+"Option Stock Call Long": 282780.0,
+"Option Stock Call Short": 498168.0,
+"Option Stock Put Long": 389440.0,
+"Option Stock Put Short": 304535.0,
+"Total Long Contracts": 5849459.0,
+"Total Short Contracts": 5305948.0
+},
+"Pro": {
+"Future Index Long": 27227.0,
+"Future Index Short": 52385.0,
+"Future Stock Long": 851727.0,
+"Future Stock Short": 532343.0,
+"Option Index Call Long": 1458374.0,
+"Option Index Call Short": 1520725.0,
+"Option Index Put Long": 1019072.0,
+"Option Index Put Short": 863790.0,
+"Option Stock Call Long": 1153277.0,
+"Option Stock Call Short": 1916518.0,
+"Option Stock Put Long": 1130272.0,
+"Option Stock Put Short": 1058673.0,
+"Total Long Contracts": 5639949.0,
+"Total Short Contracts": 5944435.0
+},
+"TOTAL": {
+"Future Index Long": 297741.0,
+"Future Index Short": 297741.0,
+"Future Stock Long": 8123553.0,
+"Future Stock Short": 8123553.0,
+"Option Index Call Long": 7208388.0,
+"Option Index Call Short": 7208388.0,
+"Option Index Put Long": 5090766.0,
+"Option Index Put Short": 5090766.0,
+"Option Stock Call Long": 4384889.0,
+"Option Stock Call Short": 4384889.0,
+"Option Stock Put Long": 2460359.0,
+"Option Stock Put Short": 2460359.0,
+"Total Long Contracts": 27565696.0,
+"Total Short Contracts": 27565696.0
+}
 }
 },
 "missing": []

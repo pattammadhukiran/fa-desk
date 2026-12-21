@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-18",
- "first_trading_day": "2026-12-21",
+ "asof": "2026-12-21",
+ "first_trading_day": "2026-12-22",
  "ayanamsa": "Lahiri",
  "node": "mean",
  "ephemeris": "Swiss Ephemeris (Moshier), positions at 09:15 IST",
  "horizons": {
   "tomorrow": {
    "label": "Tomorrow",
-   "from": "2026-12-21",
-   "to": "2026-12-21",
+   "from": "2026-12-22",
+   "to": "2026-12-22",
    "samples": 1,
    "calls": {
     "Nifty Bank": {
@@ -99,9 +99,9 @@
     },
     "Nifty Private Bank": {
      "bias": "Neutral",
-     "score": 0.22,
-     "positive": 0.82,
-     "negative": 0.6,
+     "score": 0.27,
+     "positive": 0.92,
+     "negative": 0.65,
      "rulers": {
       "Jupiter": 0.5,
       "Venus": 0.3,
@@ -126,30 +126,31 @@
        -0.25
       ],
       [
-       "Mercury: Mars aspect",
-       -0.05
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.825,
       "retrograde": -0.25,
       "combustion": -0.3,
-      "Mars aspect": -0.05
+      "Jupiter aspect": 0.1,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": []
     },
     "Nifty Financial Services": {
-     "bias": "Neutral",
-     "score": -0.1,
-     "positive": 0.68,
-     "negative": 0.77,
+     "bias": "Stay away",
+     "score": -0.02,
+     "positive": 0.83,
+     "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
       "Mercury": 0.3,
@@ -174,30 +175,33 @@
        -0.25
       ],
       [
-       "Mercury: Mars aspect",
-       -0.07
+       "Mercury: Jupiter aspect/conjunction",
+       0.15
       ]
      ],
      "factor_cats": {
       "dignity": 0.675,
       "retrograde": -0.25,
       "combustion": -0.45,
-      "Mars aspect": -0.075
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
-     "events_in_window": 0,
-     "caveats": []
+     "events_in_window": 1,
+     "caveats": [
+      "Strong positive and negative factors cancel each other."
+     ]
     },
     "Nifty Capital Markets": {
      "bias": "Bearish",
-     "score": -0.8,
-     "positive": 0.22,
-     "negative": 1.02,
+     "score": -0.68,
+     "positive": 0.47,
+     "negative": 1.15,
      "rulers": {
       "Mercury": 0.5,
       "Jupiter": 0.3,
@@ -210,38 +214,45 @@
        -0.75
       ],
       [
+       "Mercury: Jupiter aspect/conjunction",
+       0.25
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.25
+      ],
+      [
        "Jupiter: friend's sign Leo",
        0.22
       ],
       [
        "Jupiter: retrograde",
        -0.15
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.12
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.125,
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25,
       "dignity": 0.225,
       "retrograde": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
-     "events_in_window": 0,
-     "caveats": []
+     "events_in_window": 1,
+     "caveats": [
+      "Score -0.68 is only just past the 0.6 line."
+     ]
     },
     "Nifty IT": {
      "bias": "Bearish",
-     "score": -1.05,
-     "positive": 0.0,
-     "negative": 1.05,
+     "score": -0.9,
+     "positive": 0.3,
+     "negative": 1.2,
      "rulers": {
       "Mercury": 0.6,
       "Rahu": 0.4
@@ -253,28 +264,33 @@
        -0.9
       ],
       [
-       "Mercury: Mars aspect",
-       -0.15
+       "Mercury: Jupiter aspect/conjunction",
+       0.3
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.3
       ]
      ],
      "factor_cats": {
       "combustion": -0.9,
-      "Mars aspect": -0.15
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.3
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": []
     },
     "Nifty Media": {
-     "bias": "Neutral",
-     "score": -0.1,
-     "positive": 0.6,
-     "negative": 0.7,
+     "bias": "Stay away",
+     "score": 0.0,
+     "positive": 0.8,
+     "negative": 0.8,
      "rulers": {
       "Venus": 0.4,
       "Mercury": 0.4,
@@ -291,23 +307,30 @@
        -0.6
       ],
       [
-       "Mercury: Mars aspect",
-       -0.1
+       "Mercury: Jupiter aspect/conjunction",
+       0.2
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.2
       ]
      ],
      "factor_cats": {
       "dignity": 0.6,
       "combustion": -0.6,
-      "Mars aspect": -0.1
+      "Jupiter aspect": 0.2,
+      "Saturn aspect": -0.2
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
-     "events_in_window": 0,
-     "caveats": []
+     "events_in_window": 1,
+     "caveats": [
+      "Strong positive and negative factors cancel each other."
+     ]
     },
     "Nifty Auto": {
      "bias": "Bullish",
@@ -353,10 +376,10 @@
      "caveats": []
     },
     "Nifty FMCG": {
-     "bias": "Neutral",
-     "score": 0.35,
-     "positive": 0.7,
-     "negative": 0.35,
+     "bias": "Bullish",
+     "score": 0.9,
+     "positive": 1.55,
+     "negative": 0.65,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -364,6 +387,10 @@
      },
      "eclipse_hits": [],
      "top_factors": [
+      [
+       "Moon: exalted in Taurus",
+       1.0
+      ],
       [
        "Venus: own sign Libra",
        0.45
@@ -373,36 +400,36 @@
        -0.3
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.25
+       "Moon: Saturn aspect",
+       -0.25
       ],
       [
-       "Mercury: Mars aspect",
-       -0.05
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.25,
-      "dignity": 0.45,
+      "dignity": 1.45,
+      "Saturn aspect": -0.35,
       "combustion": -0.3,
-      "Mars aspect": -0.05
+      "Jupiter aspect": 0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
       "Moon carries weight here, so the call changes every two to three days."
      ]
     },
     "Nifty Consumer Durables": {
      "bias": "Bullish",
-     "score": 0.65,
-     "positive": 1.0,
-     "negative": 0.35,
+     "score": 0.9,
+     "positive": 1.4,
+     "negative": 0.5,
      "rulers": {
       "Venus": 0.6,
       "Mercury": 0.2,
@@ -415,40 +442,42 @@
        0.9
       ],
       [
+       "Moon: exalted in Taurus",
+       0.4
+      ],
+      [
        "Mercury: combust",
        -0.3
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
+       "Mercury: Jupiter aspect/conjunction",
        0.1
       ],
       [
-       "Mercury: Mars aspect",
-       -0.05
+       "Mercury: Saturn aspect",
+       -0.1
       ]
      ],
      "factor_cats": {
-      "dignity": 0.9,
+      "dignity": 1.3,
       "combustion": -0.3,
-      "Mars aspect": -0.05,
-      "Jupiter aspect": 0.1
+      "Jupiter aspect": 0.1,
+      "Saturn aspect": -0.2
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
-     "events_in_window": 0,
-     "caveats": [
-      "Score +0.65 is only just past the 0.6 line."
-     ]
+     "events_in_window": 1,
+     "caveats": []
     },
     "Nifty Pharma": {
      "bias": "Bullish",
-     "score": 0.68,
-     "positive": 0.83,
-     "negative": 0.15,
+     "score": 0.97,
+     "positive": 1.27,
+     "negative": 0.3,
      "rulers": {
       "Ketu": 0.4,
       "Sun": 0.3,
@@ -456,6 +485,10 @@
      },
      "eclipse_hits": [],
      "top_factors": [
+      [
+       "Moon: exalted in Taurus",
+       0.6
+      ],
       [
        "Ketu: friend's sign Cancer",
        0.3
@@ -471,26 +504,21 @@
       [
        "Sun: Saturn aspect",
        -0.15
-      ],
-      [
-       "Moon: Jupiter aspect/conjunction",
-       0.15
       ]
      ],
      "factor_cats": {
-      "dignity": 0.525,
-      "Jupiter aspect": 0.3,
-      "Saturn aspect": -0.15
+      "dignity": 1.125,
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.3
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.68 is only just past the 0.6 line.",
       "Moon carries weight here, so the call changes every two to three days."
      ]
     },
@@ -897,10 +925,10 @@
      "caveats": []
     },
     "Nifty India Consumption": {
-     "bias": "Neutral",
-     "score": 0.45,
-     "positive": 0.8,
-     "negative": 0.35,
+     "bias": "Bullish",
+     "score": 0.9,
+     "positive": 1.5,
+     "negative": 0.6,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -908,6 +936,10 @@
      },
      "eclipse_hits": [],
      "top_factors": [
+      [
+       "Moon: exalted in Taurus",
+       0.8
+      ],
       [
        "Venus: own sign Libra",
        0.6
@@ -917,29 +949,28 @@
        -0.3
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.2
+       "Moon: Saturn aspect",
+       -0.2
       ],
       [
-       "Mercury: Mars aspect",
-       -0.05
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.2,
-      "dignity": 0.6,
+      "dignity": 1.4,
+      "Saturn aspect": -0.3,
       "combustion": -0.3,
-      "Mars aspect": -0.05
+      "Jupiter aspect": 0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
-      "Score +0.45 sits just inside Neutral; a small shift would flip it.",
       "Moon carries weight here, so the call changes every two to three days.",
       "Theme ruler map is new in v0.2 and untested."
      ]
@@ -1042,9 +1073,9 @@
     },
     "Nifty India Digital": {
      "bias": "Bearish",
-     "score": -1.05,
-     "positive": 0.0,
-     "negative": 1.05,
+     "score": -0.9,
+     "positive": 0.3,
+     "negative": 1.2,
      "rulers": {
       "Mercury": 0.6,
       "Rahu": 0.4
@@ -1056,30 +1087,35 @@
        -0.9
       ],
       [
-       "Mercury: Mars aspect",
-       -0.15
+       "Mercury: Jupiter aspect/conjunction",
+       0.3
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.3
       ]
      ],
      "factor_cats": {
       "combustion": -0.9,
-      "Mars aspect": -0.15
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.3
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Mobility": {
      "bias": "Bullish",
-     "score": 0.77,
-     "positive": 1.12,
-     "negative": 0.35,
+     "score": 0.82,
+     "positive": 1.23,
+     "negative": 0.4,
      "rulers": {
       "Venus": 0.5,
       "Mars": 0.3,
@@ -1104,23 +1140,23 @@
        0.15
       ],
       [
-       "Mercury: Mars aspect",
-       -0.05
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.975,
-      "Jupiter aspect": 0.15,
+      "Jupiter aspect": 0.25,
       "combustion": -0.3,
-      "Mars aspect": -0.05
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
       "Theme ruler map is new in v0.2 and untested."
      ]
@@ -1172,9 +1208,9 @@
     },
     "Nifty India Manufacturing": {
      "bias": "Neutral",
-     "score": 0.05,
-     "positive": 0.5,
-     "negative": 0.45,
+     "score": 0.1,
+     "positive": 0.6,
+     "negative": 0.5,
      "rulers": {
       "Saturn": 0.4,
       "Mars": 0.4,
@@ -1199,23 +1235,24 @@
        -0.1
       ],
       [
-       "Mercury: Mars aspect",
-       -0.05
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
       ]
      ],
      "factor_cats": {
-      "Mars aspect": -0.15,
+      "Mars aspect": -0.1,
       "dignity": 0.3,
-      "Jupiter aspect": 0.2,
-      "combustion": -0.3
+      "Jupiter aspect": 0.3,
+      "combustion": -0.3,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
       "Theme ruler map is new in v0.2 and untested."
      ]
@@ -1272,9 +1309,9 @@
     },
     "Nifty India Tourism": {
      "bias": "Bullish",
-     "score": 0.83,
-     "positive": 0.98,
-     "negative": 0.15,
+     "score": 1.12,
+     "positive": 1.43,
+     "negative": 0.3,
      "rulers": {
       "Venus": 0.4,
       "Jupiter": 0.3,
@@ -1287,6 +1324,10 @@
        0.6
       ],
       [
+       "Moon: exalted in Taurus",
+       0.6
+      ],
+      [
        "Jupiter: friend's sign Leo",
        0.22
       ],
@@ -1295,20 +1336,20 @@
        -0.15
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.15
+       "Moon: Saturn aspect",
+       -0.15
       ]
      ],
      "factor_cats": {
-      "dignity": 0.825,
+      "dignity": 1.425,
       "retrograde": -0.15,
-      "Jupiter aspect": 0.15
+      "Saturn aspect": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
      "events_in_window": 0,
      "caveats": [
@@ -1420,9 +1461,9 @@
     },
     "Nifty Cement": {
      "bias": "Neutral",
-     "score": 0.35,
-     "positive": 0.47,
-     "negative": 0.12,
+     "score": 0.55,
+     "positive": 0.78,
+     "negative": 0.23,
      "rulers": {
       "Saturn": 0.5,
       "Mars": 0.3,
@@ -1430,6 +1471,10 @@
      },
      "eclipse_hits": [],
      "top_factors": [
+      [
+       "Moon: exalted in Taurus",
+       0.4
+      ],
       [
        "Mars: friend's sign Leo",
        0.22
@@ -1443,23 +1488,25 @@
        -0.12
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.1
+       "Moon: Saturn aspect",
+       -0.1
       ]
      ],
      "factor_cats": {
       "Mars aspect": -0.125,
-      "dignity": 0.225,
-      "Jupiter aspect": 0.25
+      "dignity": 0.625,
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
      "events_in_window": 0,
      "caveats": [
+      "Score +0.55 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -1510,10 +1557,10 @@
      ]
     },
     "Nifty Telecommunications": {
-     "bias": "Bearish",
-     "score": -0.78,
-     "positive": 0.1,
-     "negative": 0.88,
+     "bias": "Neutral",
+     "score": -0.45,
+     "positive": 0.65,
+     "negative": 1.1,
      "rulers": {
       "Mercury": 0.5,
       "Rahu": 0.3,
@@ -1526,35 +1573,44 @@
        -0.75
       ],
       [
-       "Mercury: Mars aspect",
-       -0.12
+       "Moon: exalted in Taurus",
+       0.4
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.1
+       "Mercury: Jupiter aspect/conjunction",
+       0.25
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.25
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.1
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.125,
-      "Jupiter aspect": 0.1
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.35,
+      "dignity": 0.4
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Insurance": {
      "bias": "Neutral",
-     "score": 0.23,
-     "positive": 0.53,
-     "negative": 0.3,
+     "score": 0.52,
+     "positive": 0.97,
+     "negative": 0.45,
      "rulers": {
       "Jupiter": 0.5,
       "Moon": 0.3,
@@ -1562,6 +1618,10 @@
      },
      "eclipse_hits": [],
      "top_factors": [
+      [
+       "Moon: exalted in Taurus",
+       0.6
+      ],
       [
        "Jupiter: friend's sign Leo",
        0.38
@@ -1571,8 +1631,8 @@
        -0.25
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.15
+       "Moon: Saturn aspect",
+       -0.15
       ],
       [
        "Saturn: Mars aspect",
@@ -1580,28 +1640,29 @@
       ]
      ],
      "factor_cats": {
-      "dignity": 0.375,
+      "dignity": 0.975,
       "retrograde": -0.25,
-      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.15,
       "Mars aspect": -0.05
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
      "events_in_window": 0,
      "caveats": [
+      "Score +0.52 sits just inside Neutral; a small shift would flip it.",
       "Moon carries weight here, so the call changes every two to three days.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty NBFC": {
-     "bias": "Neutral",
-     "score": -0.1,
-     "positive": 0.68,
-     "negative": 0.77,
+     "bias": "Stay away",
+     "score": -0.02,
+     "positive": 0.83,
+     "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
       "Mercury": 0.3,
@@ -1626,24 +1687,26 @@
        -0.25
       ],
       [
-       "Mercury: Mars aspect",
-       -0.07
+       "Mercury: Jupiter aspect/conjunction",
+       0.15
       ]
      ],
      "factor_cats": {
       "dignity": 0.675,
       "retrograde": -0.25,
       "combustion": -0.45,
-      "Mars aspect": -0.075
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
+      "Strong positive and negative factors cancel each other.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -1748,10 +1811,10 @@
      ]
     },
     "Nifty Retail": {
-     "bias": "Neutral",
-     "score": 0.45,
-     "positive": 0.8,
-     "negative": 0.35,
+     "bias": "Bullish",
+     "score": 0.9,
+     "positive": 1.5,
+     "negative": 0.6,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -1759,6 +1822,10 @@
      },
      "eclipse_hits": [],
      "top_factors": [
+      [
+       "Moon: exalted in Taurus",
+       0.8
+      ],
       [
        "Venus: own sign Libra",
        0.6
@@ -1768,38 +1835,37 @@
        -0.3
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.2
+       "Moon: Saturn aspect",
+       -0.2
       ],
       [
-       "Mercury: Mars aspect",
-       -0.05
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.2,
-      "dignity": 0.6,
+      "dignity": 1.4,
+      "Saturn aspect": -0.3,
       "combustion": -0.3,
-      "Mars aspect": -0.05
+      "Jupiter aspect": 0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
-      "Score +0.45 sits just inside Neutral; a small shift would flip it.",
       "Moon carries weight here, so the call changes every two to three days.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Rural": {
      "bias": "Bullish",
-     "score": 0.65,
-     "positive": 0.7,
-     "negative": 0.05,
+     "score": 1.15,
+     "positive": 1.45,
+     "negative": 0.3,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -1808,12 +1874,16 @@
      "eclipse_hits": [],
      "top_factors": [
       [
+       "Moon: exalted in Taurus",
+       1.0
+      ],
+      [
        "Venus: own sign Libra",
        0.45
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.25
+       "Moon: Saturn aspect",
+       -0.25
       ],
       [
        "Saturn: Mars aspect",
@@ -1821,28 +1891,27 @@
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.25,
-      "dignity": 0.45,
+      "dignity": 1.45,
+      "Saturn aspect": -0.25,
       "Mars aspect": -0.05
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.65 is only just past the 0.6 line.",
       "Moon carries weight here, so the call changes every two to three days.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty MNC": {
      "bias": "Neutral",
-     "score": 0.1,
-     "positive": 0.45,
-     "negative": 0.35,
+     "score": 0.15,
+     "positive": 0.55,
+     "negative": 0.4,
      "rulers": {
       "Rahu": 0.5,
       "Venus": 0.3,
@@ -1859,22 +1928,27 @@
        -0.3
       ],
       [
-       "Mercury: Mars aspect",
-       -0.05
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.45,
       "combustion": -0.3,
-      "Mars aspect": -0.05
+      "Jupiter aspect": 0.1,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
       "Theme ruler map is new in v0.2 and untested."
      ]
@@ -1921,9 +1995,9 @@
     },
     "Nifty Transportation & Logistics": {
      "bias": "Neutral",
-     "score": -0.25,
-     "positive": 0.38,
-     "negative": 0.62,
+     "score": -0.17,
+     "positive": 0.53,
+     "negative": 0.7,
      "rulers": {
       "Saturn": 0.4,
       "Mercury": 0.3,
@@ -1940,40 +2014,41 @@
        0.22
       ],
       [
-       "Mars: Jupiter aspect/conjunction",
+       "Mercury: Jupiter aspect/conjunction",
        0.15
       ],
       [
-       "Saturn: Mars aspect",
-       -0.1
+       "Mercury: Saturn aspect",
+       -0.15
       ],
       [
-       "Mercury: Mars aspect",
-       -0.07
+       "Mars: Jupiter aspect/conjunction",
+       0.15
       ]
      ],
      "factor_cats": {
-      "Mars aspect": -0.175,
+      "Mars aspect": -0.1,
       "combustion": -0.45,
-      "dignity": 0.225,
-      "Jupiter aspect": 0.15
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.15,
+      "dignity": 0.225
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty India Internet": {
      "bias": "Bearish",
-     "score": -0.88,
-     "positive": 0.0,
-     "negative": 0.88,
+     "score": -0.75,
+     "positive": 0.25,
+     "negative": 1.0,
      "rulers": {
       "Mercury": 0.5,
       "Rahu": 0.5
@@ -1985,30 +2060,35 @@
        -0.75
       ],
       [
-       "Mercury: Mars aspect",
-       -0.12
+       "Mercury: Jupiter aspect/conjunction",
+       0.25
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.25
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.125
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Sugar & Ethanol": {
-     "bias": "Neutral",
-     "score": 0.57,
-     "positive": 0.65,
-     "negative": 0.07,
+     "bias": "Bullish",
+     "score": 0.98,
+     "positive": 1.25,
+     "negative": 0.28,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.3,
@@ -2017,12 +2097,16 @@
      "eclipse_hits": [],
      "top_factors": [
       [
+       "Moon: exalted in Taurus",
+       0.8
+      ],
+      [
        "Venus: own sign Libra",
        0.45
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.2
+       "Moon: Saturn aspect",
+       -0.2
       ],
       [
        "Saturn: Mars aspect",
@@ -2030,28 +2114,27 @@
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.2,
-      "dignity": 0.45,
+      "dignity": 1.25,
+      "Saturn aspect": -0.2,
       "Mars aspect": -0.075
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "planet": "Moon",
       "kind": "ingress",
-      "text": "Moon enters Taurus"
+      "text": "Moon enters Gemini"
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.57 sits just inside Neutral; a small shift would flip it.",
       "Moon carries weight here, so the call changes every two to three days.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Services Sector": {
      "bias": "Neutral",
-     "score": -0.5,
-     "positive": 0.53,
-     "negative": 1.02,
+     "score": -0.38,
+     "positive": 0.78,
+     "negative": 1.15,
      "rulers": {
       "Mercury": 0.5,
       "Jupiter": 0.3,
@@ -2068,33 +2151,33 @@
        0.3
       ],
       [
+       "Mercury: Jupiter aspect/conjunction",
+       0.25
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.25
+      ],
+      [
        "Jupiter: friend's sign Leo",
        0.22
-      ],
-      [
-       "Jupiter: retrograde",
-       -0.15
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.12
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.125,
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25,
       "dignity": 0.525,
       "retrograde": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
-     "events_in_window": 0,
+     "events_in_window": 1,
      "caveats": [
-      "Score -0.50 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     }
@@ -2102,9 +2185,9 @@
   },
   "thisweek": {
    "label": "This week",
-   "from": "2026-12-21",
+   "from": "2026-12-22",
    "to": "2026-12-24",
-   "samples": 4,
+   "samples": 3,
    "calls": {
     "Nifty Bank": {
      "bias": "Bullish",
@@ -2194,9 +2277,9 @@
     },
     "Nifty Private Bank": {
      "bias": "Neutral",
-     "score": 0.26,
-     "positive": 0.9,
-     "negative": 0.64,
+     "score": 0.27,
+     "positive": 0.92,
+     "negative": 0.65,
      "rulers": {
       "Jupiter": 0.5,
       "Venus": 0.3,
@@ -2222,31 +2305,30 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.08
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.825,
       "retrograde": -0.25,
       "combustion": -0.3,
-      "Mars aspect": -0.013,
-      "Jupiter aspect": 0.075,
-      "Saturn aspect": -0.075
+      "Jupiter aspect": 0.1,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": []
     },
     "Nifty Financial Services": {
-     "bias": "Neutral",
-     "score": -0.04,
-     "positive": 0.79,
-     "negative": 0.83,
+     "bias": "Stay away",
+     "score": -0.02,
+     "positive": 0.83,
+     "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
       "Mercury": 0.3,
@@ -2272,31 +2354,32 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.11
+       0.15
       ]
      ],
      "factor_cats": {
       "dignity": 0.675,
       "retrograde": -0.25,
       "combustion": -0.45,
-      "Mars aspect": -0.019,
-      "Jupiter aspect": 0.112,
-      "Saturn aspect": -0.112
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
-     "caveats": []
+     "caveats": [
+      "Strong positive and negative factors cancel each other."
+     ]
     },
     "Nifty Capital Markets": {
      "bias": "Bearish",
-     "score": -0.71,
-     "positive": 0.41,
-     "negative": 1.12,
+     "score": -0.68,
+     "positive": 0.47,
+     "negative": 1.15,
      "rulers": {
       "Mercury": 0.5,
       "Jupiter": 0.3,
@@ -2309,16 +2392,16 @@
        -0.75
       ],
       [
-       "Jupiter: friend's sign Leo",
-       0.22
-      ],
-      [
        "Mercury: Jupiter aspect/conjunction",
-       0.19
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.19
+       -0.25
+      ],
+      [
+       "Jupiter: friend's sign Leo",
+       0.22
       ],
       [
        "Jupiter: retrograde",
@@ -2327,28 +2410,27 @@
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.031,
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25,
       "dignity": 0.225,
-      "retrograde": -0.15,
-      "Jupiter aspect": 0.188,
-      "Saturn aspect": -0.188
+      "retrograde": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score -0.71 is only just past the 0.6 line."
+      "Score -0.68 is only just past the 0.6 line."
      ]
     },
     "Nifty IT": {
      "bias": "Bearish",
-     "score": -0.94,
-     "positive": 0.22,
-     "negative": 1.16,
+     "score": -0.9,
+     "positive": 0.3,
+     "negative": 1.2,
      "rulers": {
       "Mercury": 0.6,
       "Rahu": 0.4
@@ -2361,37 +2443,32 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.22
+       0.3
       ],
       [
        "Mercury: Saturn aspect",
-       -0.22
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.04
+       -0.3
       ]
      ],
      "factor_cats": {
       "combustion": -0.9,
-      "Mars aspect": -0.037,
-      "Jupiter aspect": 0.225,
-      "Saturn aspect": -0.225
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.3
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": []
     },
     "Nifty Media": {
-     "bias": "Neutral",
-     "score": -0.02,
-     "positive": 0.75,
-     "negative": 0.77,
+     "bias": "Stay away",
+     "score": 0.0,
+     "positive": 0.8,
+     "negative": 0.8,
      "rulers": {
       "Venus": 0.4,
       "Mercury": 0.4,
@@ -2409,32 +2486,29 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.15
+       0.2
       ],
       [
        "Mercury: Saturn aspect",
-       -0.15
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.03
+       -0.2
       ]
      ],
      "factor_cats": {
       "dignity": 0.6,
       "combustion": -0.6,
-      "Mars aspect": -0.025,
-      "Jupiter aspect": 0.15,
-      "Saturn aspect": -0.15
+      "Jupiter aspect": 0.2,
+      "Saturn aspect": -0.2
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
-     "caveats": []
+     "caveats": [
+      "Strong positive and negative factors cancel each other."
+     ]
     },
     "Nifty Auto": {
      "bias": "Bullish",
@@ -2481,9 +2555,9 @@
     },
     "Nifty FMCG": {
      "bias": "Bullish",
-     "score": 0.67,
-     "positive": 1.18,
-     "negative": 0.51,
+     "score": 0.77,
+     "positive": 1.34,
+     "negative": 0.57,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -2493,7 +2567,7 @@
      "top_factors": [
       [
        "Moon: exalted in Taurus",
-       0.5
+       0.67
       ],
       [
        "Venus: own sign Libra",
@@ -2505,36 +2579,33 @@
       ],
       [
        "Moon: Saturn aspect",
-       -0.12
+       -0.17
       ],
       [
        "Moon: friend's sign Gemini",
-       0.09
+       0.12
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.137,
-      "dignity": 1.044,
+      "dignity": 1.242,
+      "Saturn aspect": -0.267,
       "combustion": -0.3,
-      "Mars aspect": -0.013,
-      "Saturn aspect": -0.2
+      "Jupiter aspect": 0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
-     "caveats": [
-      "Score +0.67 is only just past the 0.6 line."
-     ]
+     "caveats": []
     },
     "Nifty Consumer Durables": {
      "bias": "Bullish",
-     "score": 0.8,
-     "positive": 1.24,
-     "negative": 0.44,
+     "score": 0.85,
+     "positive": 1.32,
+     "negative": 0.47,
      "rulers": {
       "Venus": 0.6,
       "Mercury": 0.2,
@@ -2552,38 +2623,37 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.2
+       0.27
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.08
+       0.1
       ],
       [
        "Mercury: Saturn aspect",
-       -0.08
+       -0.1
       ]
      ],
      "factor_cats": {
-      "dignity": 1.137,
+      "dignity": 1.217,
       "combustion": -0.3,
-      "Mars aspect": -0.013,
       "Jupiter aspect": 0.1,
-      "Saturn aspect": -0.125
+      "Saturn aspect": -0.167
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": []
     },
     "Nifty Pharma": {
      "bias": "Bullish",
-     "score": 0.84,
-     "positive": 1.07,
-     "negative": 0.23,
+     "score": 0.9,
+     "positive": 1.15,
+     "negative": 0.25,
      "rulers": {
       "Ketu": 0.4,
       "Sun": 0.3,
@@ -2592,11 +2662,11 @@
      "eclipse_hits": [],
      "top_factors": [
       [
-       "Ketu: friend's sign Cancer",
-       0.3
+       "Moon: exalted in Taurus",
+       0.4
       ],
       [
-       "Moon: exalted in Taurus",
+       "Ketu: friend's sign Cancer",
        0.3
       ],
       [
@@ -2613,9 +2683,9 @@
       ]
      ],
      "factor_cats": {
-      "dignity": 0.881,
-      "Jupiter aspect": 0.188,
-      "Saturn aspect": -0.225
+      "dignity": 1.0,
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.25
      },
      "next_trigger": {
       "date": "2027-01-15",
@@ -3030,9 +3100,9 @@
     },
     "Nifty India Consumption": {
      "bias": "Bullish",
-     "score": 0.71,
-     "positive": 1.2,
-     "negative": 0.49,
+     "score": 0.8,
+     "positive": 1.33,
+     "negative": 0.53,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -3046,7 +3116,7 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.4
+       0.53
       ],
       [
        "Mercury: combust",
@@ -3054,29 +3124,27 @@
       ],
       [
        "Moon: Saturn aspect",
-       -0.1
+       -0.13
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.08
+       0.1
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.125,
-      "dignity": 1.075,
+      "dignity": 1.233,
+      "Saturn aspect": -0.233,
       "combustion": -0.3,
-      "Mars aspect": -0.013,
-      "Saturn aspect": -0.175
+      "Jupiter aspect": 0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score +0.71 is only just past the 0.6 line.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -3178,9 +3246,9 @@
     },
     "Nifty India Digital": {
      "bias": "Bearish",
-     "score": -0.94,
-     "positive": 0.22,
-     "negative": 1.16,
+     "score": -0.9,
+     "positive": 0.3,
+     "negative": 1.2,
      "rulers": {
       "Mercury": 0.6,
       "Rahu": 0.4
@@ -3193,28 +3261,23 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.22
+       0.3
       ],
       [
        "Mercury: Saturn aspect",
-       -0.22
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.04
+       -0.3
       ]
      ],
      "factor_cats": {
       "combustion": -0.9,
-      "Mars aspect": -0.037,
-      "Jupiter aspect": 0.225,
-      "Saturn aspect": -0.225
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.3
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -3223,9 +3286,9 @@
     },
     "Nifty Mobility": {
      "bias": "Bullish",
-     "score": 0.81,
-     "positive": 1.2,
-     "negative": 0.39,
+     "score": 0.82,
+     "positive": 1.23,
+     "negative": 0.4,
      "rulers": {
       "Venus": 0.5,
       "Mars": 0.3,
@@ -3251,21 +3314,20 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.08
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.975,
-      "Jupiter aspect": 0.225,
+      "Jupiter aspect": 0.25,
       "combustion": -0.3,
-      "Mars aspect": -0.013,
-      "Saturn aspect": -0.075
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -3319,9 +3381,9 @@
     },
     "Nifty India Manufacturing": {
      "bias": "Neutral",
-     "score": 0.09,
-     "positive": 0.58,
-     "negative": 0.49,
+     "score": 0.1,
+     "positive": 0.6,
+     "negative": 0.5,
      "rulers": {
       "Saturn": 0.4,
       "Mars": 0.4,
@@ -3347,21 +3409,21 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.08
+       0.1
       ]
      ],
      "factor_cats": {
-      "Mars aspect": -0.112,
+      "Mars aspect": -0.1,
       "dignity": 0.3,
-      "Jupiter aspect": 0.275,
+      "Jupiter aspect": 0.3,
       "combustion": -0.3,
-      "Saturn aspect": -0.075
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -3420,9 +3482,9 @@
     },
     "Nifty India Tourism": {
      "bias": "Bullish",
-     "score": 0.99,
-     "positive": 1.22,
-     "negative": 0.23,
+     "score": 1.05,
+     "positive": 1.3,
+     "negative": 0.25,
      "rulers": {
       "Venus": 0.4,
       "Jupiter": 0.3,
@@ -3436,7 +3498,7 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.3
+       0.4
       ],
       [
        "Jupiter: friend's sign Leo",
@@ -3448,14 +3510,13 @@
       ],
       [
        "Moon: Saturn aspect",
-       -0.07
+       -0.1
       ]
      ],
      "factor_cats": {
-      "dignity": 1.181,
+      "dignity": 1.3,
       "retrograde": -0.15,
-      "Jupiter aspect": 0.037,
-      "Saturn aspect": -0.075
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -3572,9 +3633,9 @@
     },
     "Nifty Cement": {
      "bias": "Neutral",
-     "score": 0.46,
-     "positive": 0.64,
-     "negative": 0.17,
+     "score": 0.5,
+     "positive": 0.69,
+     "negative": 0.19,
      "rulers": {
       "Saturn": 0.5,
       "Mars": 0.3,
@@ -3583,12 +3644,12 @@
      "eclipse_hits": [],
      "top_factors": [
       [
-       "Mars: friend's sign Leo",
-       0.22
+       "Moon: exalted in Taurus",
+       0.27
       ],
       [
-       "Moon: exalted in Taurus",
-       0.2
+       "Mars: friend's sign Leo",
+       0.22
       ],
       [
        "Mars: Jupiter aspect/conjunction",
@@ -3600,14 +3661,14 @@
       ],
       [
        "Moon: Saturn aspect",
-       -0.05
+       -0.07
       ]
      ],
      "factor_cats": {
       "Mars aspect": -0.125,
-      "dignity": 0.463,
-      "Jupiter aspect": 0.175,
-      "Saturn aspect": -0.05
+      "dignity": 0.542,
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.067
      },
      "next_trigger": {
       "date": "2027-01-11",
@@ -3617,7 +3678,7 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.46 sits just inside Neutral; a small shift would flip it.",
+      "Score +0.50 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -3669,9 +3730,9 @@
     },
     "Nifty Telecommunications": {
      "bias": "Neutral",
-     "score": -0.57,
-     "positive": 0.45,
-     "negative": 1.02,
+     "score": -0.5,
+     "positive": 0.57,
+     "negative": 1.07,
      "rulers": {
       "Mercury": 0.5,
       "Rahu": 0.3,
@@ -3685,45 +3746,44 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.2
+       0.27
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.19
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.19
+       -0.25
       ],
       [
        "Moon: Saturn aspect",
-       -0.05
+       -0.07
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.031,
-      "Jupiter aspect": 0.212,
-      "Saturn aspect": -0.237,
-      "dignity": 0.238
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.317,
+      "dignity": 0.317
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score -0.57 sits just inside Neutral; a small shift would flip it.",
+      "Score -0.50 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Insurance": {
      "bias": "Neutral",
-     "score": 0.39,
-     "positive": 0.77,
-     "negative": 0.38,
+     "score": 0.45,
+     "positive": 0.85,
+     "negative": 0.4,
      "rulers": {
       "Jupiter": 0.5,
       "Moon": 0.3,
@@ -3732,12 +3792,12 @@
      "eclipse_hits": [],
      "top_factors": [
       [
-       "Jupiter: friend's sign Leo",
-       0.38
+       "Moon: exalted in Taurus",
+       0.4
       ],
       [
-       "Moon: exalted in Taurus",
-       0.3
+       "Jupiter: friend's sign Leo",
+       0.38
       ],
       [
        "Jupiter: retrograde",
@@ -3745,19 +3805,18 @@
       ],
       [
        "Moon: Saturn aspect",
-       -0.07
+       -0.1
       ],
       [
        "Moon: friend's sign Gemini",
-       0.06
+       0.07
       ]
      ],
      "factor_cats": {
-      "dignity": 0.731,
+      "dignity": 0.85,
       "retrograde": -0.25,
-      "Jupiter aspect": 0.037,
-      "Mars aspect": -0.05,
-      "Saturn aspect": -0.075
+      "Saturn aspect": -0.1,
+      "Mars aspect": -0.05
      },
      "next_trigger": {
       "date": "2027-01-25",
@@ -3771,10 +3830,10 @@
      ]
     },
     "Nifty NBFC": {
-     "bias": "Neutral",
-     "score": -0.04,
-     "positive": 0.79,
-     "negative": 0.83,
+     "bias": "Stay away",
+     "score": -0.02,
+     "positive": 0.83,
+     "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
       "Mercury": 0.3,
@@ -3800,25 +3859,25 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.11
+       0.15
       ]
      ],
      "factor_cats": {
       "dignity": 0.675,
       "retrograde": -0.25,
       "combustion": -0.45,
-      "Mars aspect": -0.019,
-      "Jupiter aspect": 0.112,
-      "Saturn aspect": -0.112
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
+      "Strong positive and negative factors cancel each other.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -3924,9 +3983,9 @@
     },
     "Nifty Retail": {
      "bias": "Bullish",
-     "score": 0.71,
-     "positive": 1.2,
-     "negative": 0.49,
+     "score": 0.8,
+     "positive": 1.33,
+     "negative": 0.53,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -3940,7 +3999,7 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.4
+       0.53
       ],
       [
        "Mercury: combust",
@@ -3948,37 +4007,35 @@
       ],
       [
        "Moon: Saturn aspect",
-       -0.1
+       -0.13
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.08
+       0.1
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.125,
-      "dignity": 1.075,
+      "dignity": 1.233,
+      "Saturn aspect": -0.233,
       "combustion": -0.3,
-      "Mars aspect": -0.013,
-      "Saturn aspect": -0.175
+      "Jupiter aspect": 0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score +0.71 is only just past the 0.6 line.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Rural": {
      "bias": "Bullish",
-     "score": 0.93,
-     "positive": 1.11,
-     "negative": 0.17,
+     "score": 1.02,
+     "positive": 1.24,
+     "negative": 0.22,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -3988,7 +4045,7 @@
      "top_factors": [
       [
        "Moon: exalted in Taurus",
-       0.5
+       0.67
       ],
       [
        "Venus: own sign Libra",
@@ -3996,22 +4053,21 @@
       ],
       [
        "Moon: Saturn aspect",
-       -0.12
+       -0.17
       ],
       [
        "Moon: friend's sign Gemini",
-       0.09
+       0.12
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.06
+       "Saturn: Mars aspect",
+       -0.05
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.062,
-      "dignity": 1.044,
-      "Mars aspect": -0.05,
-      "Saturn aspect": -0.125
+      "dignity": 1.242,
+      "Saturn aspect": -0.167,
+      "Mars aspect": -0.05
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -4026,9 +4082,9 @@
     },
     "Nifty MNC": {
      "bias": "Neutral",
-     "score": 0.14,
-     "positive": 0.52,
-     "negative": 0.39,
+     "score": 0.15,
+     "positive": 0.55,
+     "negative": 0.4,
      "rulers": {
       "Rahu": 0.5,
       "Venus": 0.3,
@@ -4046,29 +4102,24 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.08
+       0.1
       ],
       [
        "Mercury: Saturn aspect",
-       -0.08
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.01
+       -0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.45,
       "combustion": -0.3,
-      "Mars aspect": -0.013,
-      "Jupiter aspect": 0.075,
-      "Saturn aspect": -0.075
+      "Jupiter aspect": 0.1,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -4117,9 +4168,9 @@
     },
     "Nifty Transportation & Logistics": {
      "bias": "Neutral",
-     "score": -0.19,
-     "positive": 0.49,
-     "negative": 0.68,
+     "score": -0.17,
+     "positive": 0.53,
+     "negative": 0.7,
      "rulers": {
       "Saturn": 0.4,
       "Mercury": 0.3,
@@ -4136,30 +4187,30 @@
        0.22
       ],
       [
-       "Mars: Jupiter aspect/conjunction",
+       "Mercury: Jupiter aspect/conjunction",
        0.15
       ],
       [
-       "Mercury: Jupiter aspect/conjunction",
-       0.11
+       "Mercury: Saturn aspect",
+       -0.15
       ],
       [
-       "Mercury: Saturn aspect",
-       -0.11
+       "Mars: Jupiter aspect/conjunction",
+       0.15
       ]
      ],
      "factor_cats": {
-      "Mars aspect": -0.119,
+      "Mars aspect": -0.1,
       "combustion": -0.45,
-      "dignity": 0.225,
-      "Jupiter aspect": 0.263,
-      "Saturn aspect": -0.112
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.15,
+      "dignity": 0.225
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -4168,9 +4219,9 @@
     },
     "Nifty India Internet": {
      "bias": "Bearish",
-     "score": -0.78,
-     "positive": 0.19,
-     "negative": 0.97,
+     "score": -0.75,
+     "positive": 0.25,
+     "negative": 1.0,
      "rulers": {
       "Mercury": 0.5,
       "Rahu": 0.5
@@ -4183,28 +4234,23 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.19
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.19
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.03
+       -0.25
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.031,
-      "Jupiter aspect": 0.188,
-      "Saturn aspect": -0.188
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -4213,9 +4259,9 @@
     },
     "Nifty Sugar & Ethanol": {
      "bias": "Bullish",
-     "score": 0.8,
-     "positive": 0.97,
-     "negative": 0.17,
+     "score": 0.88,
+     "positive": 1.08,
+     "negative": 0.21,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.3,
@@ -4224,20 +4270,20 @@
      "eclipse_hits": [],
      "top_factors": [
       [
+       "Moon: exalted in Taurus",
+       0.53
+      ],
+      [
        "Venus: own sign Libra",
        0.45
       ],
       [
-       "Moon: exalted in Taurus",
-       0.4
-      ],
-      [
        "Moon: Saturn aspect",
-       -0.1
+       -0.13
       ],
       [
        "Moon: friend's sign Gemini",
-       0.08
+       0.1
       ],
       [
        "Saturn: Mars aspect",
@@ -4245,10 +4291,9 @@
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.05,
-      "dignity": 0.925,
-      "Mars aspect": -0.075,
-      "Saturn aspect": -0.1
+      "dignity": 1.083,
+      "Saturn aspect": -0.133,
+      "Mars aspect": -0.075
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -4263,9 +4308,9 @@
     },
     "Nifty Services Sector": {
      "bias": "Neutral",
-     "score": -0.41,
-     "positive": 0.71,
-     "negative": 1.12,
+     "score": -0.38,
+     "positive": 0.78,
+     "negative": 1.15,
      "rulers": {
       "Mercury": 0.5,
       "Jupiter": 0.3,
@@ -4282,31 +4327,30 @@
        0.3
       ],
       [
-       "Jupiter: friend's sign Leo",
-       0.22
-      ],
-      [
        "Mercury: Jupiter aspect/conjunction",
-       0.19
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.19
+       -0.25
+      ],
+      [
+       "Jupiter: friend's sign Leo",
+       0.22
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.031,
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25,
       "dignity": 0.525,
-      "retrograde": -0.15,
-      "Jupiter aspect": 0.188,
-      "Saturn aspect": -0.188
+      "retrograde": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -6513,9 +6557,9 @@
   },
   "thismonth": {
    "label": "This month",
-   "from": "2026-12-21",
+   "from": "2026-12-22",
    "to": "2026-12-31",
-   "samples": 11,
+   "samples": 10,
    "calls": {
     "Nifty Bank": {
      "bias": "Bullish",
@@ -6606,7 +6650,7 @@
     "Nifty Private Bank": {
      "bias": "Neutral",
      "score": 0.27,
-     "positive": 0.92,
+     "positive": 0.93,
      "negative": 0.65,
      "rulers": {
       "Jupiter": 0.5,
@@ -6633,31 +6677,30 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.09
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.825,
       "retrograde": -0.25,
       "combustion": -0.3,
-      "Mars aspect": -0.005,
-      "Jupiter aspect": 0.091,
-      "Saturn aspect": -0.091
+      "Jupiter aspect": 0.1,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": []
     },
     "Nifty Financial Services": {
      "bias": "Stay away",
-     "score": -0.03,
-     "positive": 0.81,
-     "negative": 0.84,
+     "score": -0.02,
+     "positive": 0.82,
+     "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
       "Mercury": 0.3,
@@ -6683,22 +6726,21 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.14
+       0.15
       ]
      ],
      "factor_cats": {
       "dignity": 0.675,
       "retrograde": -0.25,
       "combustion": -0.45,
-      "Mars aspect": -0.007,
-      "Jupiter aspect": 0.136,
-      "Saturn aspect": -0.136
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -6707,9 +6749,9 @@
     },
     "Nifty Capital Markets": {
      "bias": "Bearish",
-     "score": -0.69,
-     "positive": 0.45,
-     "negative": 1.14,
+     "score": -0.67,
+     "positive": 0.47,
+     "negative": 1.15,
      "rulers": {
       "Mercury": 0.5,
       "Jupiter": 0.3,
@@ -6723,11 +6765,11 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.23
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.23
+       -0.25
       ],
       [
        "Jupiter: friend's sign Leo",
@@ -6740,28 +6782,27 @@
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.011,
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25,
       "dignity": 0.225,
-      "retrograde": -0.15,
-      "Jupiter aspect": 0.227,
-      "Saturn aspect": -0.227
+      "retrograde": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score -0.69 is only just past the 0.6 line."
+      "Score -0.67 is only just past the 0.6 line."
      ]
     },
     "Nifty IT": {
      "bias": "Bearish",
-     "score": -0.91,
-     "positive": 0.27,
-     "negative": 1.19,
+     "score": -0.9,
+     "positive": 0.3,
+     "negative": 1.2,
      "rulers": {
       "Mercury": 0.6,
       "Rahu": 0.4
@@ -6774,37 +6815,32 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.27
+       0.3
       ],
       [
        "Mercury: Saturn aspect",
-       -0.27
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.01
+       -0.3
       ]
      ],
      "factor_cats": {
       "combustion": -0.9,
-      "Mars aspect": -0.014,
-      "Jupiter aspect": 0.273,
-      "Saturn aspect": -0.273
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.3
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": []
     },
     "Nifty Media": {
      "bias": "Neutral",
-     "score": -0.01,
-     "positive": 0.78,
-     "negative": 0.79,
+     "score": 0.0,
+     "positive": 0.8,
+     "negative": 0.8,
      "rulers": {
       "Venus": 0.4,
       "Mercury": 0.4,
@@ -6822,29 +6858,24 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.18
+       0.2
       ],
       [
        "Mercury: Saturn aspect",
-       -0.18
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.01
+       -0.2
       ]
      ],
      "factor_cats": {
       "dignity": 0.6,
       "combustion": -0.6,
-      "Mars aspect": -0.009,
-      "Jupiter aspect": 0.182,
-      "Saturn aspect": -0.182
+      "Jupiter aspect": 0.2,
+      "Saturn aspect": -0.2
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": []
@@ -6894,9 +6925,9 @@
     },
     "Nifty FMCG": {
      "bias": "Neutral",
-     "score": 0.54,
-     "positive": 1.13,
-     "negative": 0.59,
+     "score": 0.56,
+     "positive": 1.18,
+     "negative": 0.61,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -6914,41 +6945,40 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.18
+       0.2
       ],
       [
        "Moon: own sign Cancer",
-       0.14
+       0.15
       ],
       [
        "Moon: Saturn aspect",
-       -0.09
+       -0.1
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.159,
-      "dignity": 0.973,
+      "dignity": 1.025,
+      "Saturn aspect": -0.2,
       "combustion": -0.3,
-      "Mars aspect": -0.005,
-      "Saturn aspect": -0.182,
-      "malefic conjunction": -0.102
+      "Jupiter aspect": 0.15,
+      "malefic conjunction": -0.113
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score +0.54 sits just inside Neutral; a small shift would flip it."
+      "Score +0.56 sits just inside Neutral; a small shift would flip it."
      ]
     },
     "Nifty Consumer Durables": {
      "bias": "Bullish",
-     "score": 0.75,
-     "positive": 1.23,
-     "negative": 0.47,
+     "score": 0.77,
+     "positive": 1.25,
+     "negative": 0.48,
      "rulers": {
       "Venus": 0.6,
       "Mercury": 0.2,
@@ -6966,39 +6996,38 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.09
+       0.1
       ],
       [
        "Mercury: Saturn aspect",
-       -0.09
+       -0.1
       ],
       [
        "Moon: exalted in Taurus",
-       0.07
+       0.08
       ]
      ],
      "factor_cats": {
-      "dignity": 1.109,
+      "dignity": 1.13,
       "combustion": -0.3,
-      "Mars aspect": -0.005,
-      "Jupiter aspect": 0.118,
-      "Saturn aspect": -0.127,
-      "malefic conjunction": -0.041
+      "Jupiter aspect": 0.12,
+      "Saturn aspect": -0.14,
+      "malefic conjunction": -0.045
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": []
     },
     "Nifty Pharma": {
      "bias": "Bullish",
-     "score": 0.76,
-     "positive": 1.03,
-     "negative": 0.27,
+     "score": 0.77,
+     "positive": 1.05,
+     "negative": 0.28,
      "rulers": {
       "Ketu": 0.4,
       "Sun": 0.3,
@@ -7024,14 +7053,14 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.11
+       0.12
       ]
      ],
      "factor_cats": {
-      "dignity": 0.839,
-      "Jupiter aspect": 0.191,
-      "Saturn aspect": -0.205,
-      "malefic conjunction": -0.061
+      "dignity": 0.87,
+      "Jupiter aspect": 0.18,
+      "Saturn aspect": -0.21,
+      "malefic conjunction": -0.067
      },
      "next_trigger": {
       "date": "2027-01-15",
@@ -7446,9 +7475,9 @@
     },
     "Nifty India Consumption": {
      "bias": "Bullish",
-     "score": 0.61,
-     "positive": 1.16,
-     "negative": 0.55,
+     "score": 0.63,
+     "positive": 1.2,
+     "negative": 0.57,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -7466,34 +7495,33 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.15
+       0.16
       ],
       [
        "Moon: own sign Cancer",
-       0.11
+       0.12
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.09
+       0.1
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.145,
-      "dignity": 1.018,
+      "dignity": 1.06,
+      "Saturn aspect": -0.18,
       "combustion": -0.3,
-      "Mars aspect": -0.005,
-      "Saturn aspect": -0.164,
-      "malefic conjunction": -0.082
+      "Jupiter aspect": 0.14,
+      "malefic conjunction": -0.09
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score +0.61 is only just past the 0.6 line.",
+      "Score +0.63 is only just past the 0.6 line.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -7595,9 +7623,9 @@
     },
     "Nifty India Digital": {
      "bias": "Bearish",
-     "score": -0.91,
-     "positive": 0.27,
-     "negative": 1.19,
+     "score": -0.9,
+     "positive": 0.3,
+     "negative": 1.2,
      "rulers": {
       "Mercury": 0.6,
       "Rahu": 0.4
@@ -7610,28 +7638,23 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.27
+       0.3
       ],
       [
        "Mercury: Saturn aspect",
-       -0.27
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.01
+       -0.3
       ]
      ],
      "factor_cats": {
       "combustion": -0.9,
-      "Mars aspect": -0.014,
-      "Jupiter aspect": 0.273,
-      "Saturn aspect": -0.273
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.3
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -7668,21 +7691,20 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.09
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.975,
-      "Jupiter aspect": 0.241,
+      "Jupiter aspect": 0.25,
       "combustion": -0.3,
-      "Mars aspect": -0.005,
-      "Saturn aspect": -0.091
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -7737,7 +7759,7 @@
     "Nifty India Manufacturing": {
      "bias": "Neutral",
      "score": 0.1,
-     "positive": 0.59,
+     "positive": 0.6,
      "negative": 0.5,
      "rulers": {
       "Saturn": 0.4,
@@ -7764,21 +7786,21 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.09
+       0.1
       ]
      ],
      "factor_cats": {
-      "Mars aspect": -0.105,
+      "Mars aspect": -0.1,
       "dignity": 0.3,
-      "Jupiter aspect": 0.291,
+      "Jupiter aspect": 0.3,
       "combustion": -0.3,
-      "Saturn aspect": -0.091
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -7837,9 +7859,9 @@
     },
     "Nifty India Tourism": {
      "bias": "Bullish",
-     "score": 0.91,
-     "positive": 1.18,
-     "negative": 0.27,
+     "score": 0.92,
+     "positive": 1.2,
+     "negative": 0.28,
      "rulers": {
       "Venus": 0.4,
       "Jupiter": 0.3,
@@ -7861,19 +7883,19 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.11
+       0.12
       ],
       [
        "Moon: own sign Cancer",
-       0.08
+       0.09
       ]
      ],
      "factor_cats": {
-      "dignity": 1.139,
+      "dignity": 1.17,
       "retrograde": -0.15,
-      "Jupiter aspect": 0.041,
-      "Saturn aspect": -0.055,
-      "malefic conjunction": -0.061
+      "Saturn aspect": -0.06,
+      "malefic conjunction": -0.067,
+      "Jupiter aspect": 0.03
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -7990,9 +8012,9 @@
     },
     "Nifty Cement": {
      "bias": "Neutral",
-     "score": 0.41,
-     "positive": 0.61,
-     "negative": 0.2,
+     "score": 0.42,
+     "positive": 0.63,
+     "negative": 0.21,
      "rulers": {
       "Saturn": 0.5,
       "Mars": 0.3,
@@ -8014,19 +8036,19 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.07
+       0.08
       ],
       [
        "Moon: own sign Cancer",
-       0.05
+       0.06
       ]
      ],
      "factor_cats": {
       "Mars aspect": -0.125,
-      "dignity": 0.434,
-      "Jupiter aspect": 0.177,
-      "Saturn aspect": -0.036,
-      "malefic conjunction": -0.041
+      "dignity": 0.455,
+      "Jupiter aspect": 0.17,
+      "Saturn aspect": -0.04,
+      "malefic conjunction": -0.045
      },
      "next_trigger": {
       "date": "2027-01-11",
@@ -8086,10 +8108,10 @@
      ]
     },
     "Nifty Telecommunications": {
-     "bias": "Bearish",
-     "score": -0.6,
-     "positive": 0.46,
-     "negative": 1.07,
+     "bias": "Neutral",
+     "score": -0.59,
+     "positive": 0.5,
+     "negative": 1.08,
      "rulers": {
       "Mercury": 0.5,
       "Rahu": 0.3,
@@ -8103,46 +8125,45 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.23
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.23
+       -0.25
       ],
       [
        "Moon: exalted in Taurus",
-       0.07
+       0.08
       ],
       [
        "Moon: own sign Cancer",
-       0.05
+       0.06
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.011,
-      "Jupiter aspect": 0.255,
-      "Saturn aspect": -0.264,
-      "dignity": 0.209,
-      "malefic conjunction": -0.041
+      "Jupiter aspect": 0.27,
+      "Saturn aspect": -0.29,
+      "dignity": 0.23,
+      "malefic conjunction": -0.045
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score -0.60 is only just past the 0.6 line.",
+      "Score -0.59 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Insurance": {
      "bias": "Neutral",
-     "score": 0.31,
-     "positive": 0.73,
-     "negative": 0.42,
+     "score": 0.32,
+     "positive": 0.75,
+     "negative": 0.43,
      "rulers": {
       "Jupiter": 0.5,
       "Moon": 0.3,
@@ -8160,24 +8181,24 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.11
+       0.12
       ],
       [
        "Moon: own sign Cancer",
-       0.08
+       0.09
       ],
       [
        "Moon: Saturn aspect",
-       -0.05
+       -0.06
       ]
      ],
      "factor_cats": {
-      "dignity": 0.689,
+      "dignity": 0.72,
       "retrograde": -0.25,
-      "Jupiter aspect": 0.041,
+      "Saturn aspect": -0.06,
       "Mars aspect": -0.05,
-      "Saturn aspect": -0.055,
-      "malefic conjunction": -0.061
+      "malefic conjunction": -0.067,
+      "Jupiter aspect": 0.03
      },
      "next_trigger": {
       "date": "2027-01-25",
@@ -8192,9 +8213,9 @@
     },
     "Nifty NBFC": {
      "bias": "Stay away",
-     "score": -0.03,
-     "positive": 0.81,
-     "negative": 0.84,
+     "score": -0.02,
+     "positive": 0.82,
+     "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
       "Mercury": 0.3,
@@ -8220,22 +8241,21 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.14
+       0.15
       ]
      ],
      "factor_cats": {
       "dignity": 0.675,
       "retrograde": -0.25,
       "combustion": -0.45,
-      "Mars aspect": -0.007,
-      "Jupiter aspect": 0.136,
-      "Saturn aspect": -0.136
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -8345,9 +8365,9 @@
     },
     "Nifty Retail": {
      "bias": "Bullish",
-     "score": 0.61,
-     "positive": 1.16,
-     "negative": 0.55,
+     "score": 0.63,
+     "positive": 1.2,
+     "negative": 0.57,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -8365,42 +8385,41 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.15
+       0.16
       ],
       [
        "Moon: own sign Cancer",
-       0.11
+       0.12
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.09
+       0.1
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.145,
-      "dignity": 1.018,
+      "dignity": 1.06,
+      "Saturn aspect": -0.18,
       "combustion": -0.3,
-      "Mars aspect": -0.005,
-      "Saturn aspect": -0.164,
-      "malefic conjunction": -0.082
+      "Jupiter aspect": 0.14,
+      "malefic conjunction": -0.09
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score +0.61 is only just past the 0.6 line.",
+      "Score +0.63 is only just past the 0.6 line.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Rural": {
      "bias": "Bullish",
-     "score": 0.8,
-     "positive": 1.04,
-     "negative": 0.24,
+     "score": 0.81,
+     "positive": 1.07,
+     "negative": 0.26,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -8414,27 +8433,27 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.18
+       0.2
       ],
       [
        "Moon: own sign Cancer",
-       0.14
+       0.15
       ],
       [
        "Moon: Saturn aspect",
-       -0.09
+       -0.1
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
+       "Moon: friend's sign Gemini",
        0.07
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.068,
-      "dignity": 0.973,
+      "dignity": 1.025,
+      "Saturn aspect": -0.1,
       "Mars aspect": -0.05,
-      "Saturn aspect": -0.091,
-      "malefic conjunction": -0.102
+      "malefic conjunction": -0.113,
+      "Jupiter aspect": 0.05
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -8450,7 +8469,7 @@
     "Nifty MNC": {
      "bias": "Neutral",
      "score": 0.15,
-     "positive": 0.54,
+     "positive": 0.55,
      "negative": 0.4,
      "rulers": {
       "Rahu": 0.5,
@@ -8469,29 +8488,24 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.09
+       0.1
       ],
       [
        "Mercury: Saturn aspect",
-       -0.09
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.0
+       -0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.45,
       "combustion": -0.3,
-      "Mars aspect": -0.005,
-      "Jupiter aspect": 0.091,
-      "Saturn aspect": -0.091
+      "Jupiter aspect": 0.1,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -8540,9 +8554,9 @@
     },
     "Nifty Transportation & Logistics": {
      "bias": "Neutral",
-     "score": -0.18,
-     "positive": 0.51,
-     "negative": 0.69,
+     "score": -0.17,
+     "positive": 0.53,
+     "negative": 0.7,
      "rulers": {
       "Saturn": 0.4,
       "Mercury": 0.3,
@@ -8559,30 +8573,30 @@
        0.23
       ],
       [
-       "Mars: Jupiter aspect/conjunction",
+       "Mercury: Jupiter aspect/conjunction",
        0.15
       ],
       [
-       "Mercury: Jupiter aspect/conjunction",
-       0.14
+       "Mercury: Saturn aspect",
+       -0.15
       ],
       [
-       "Mercury: Saturn aspect",
-       -0.14
+       "Mars: Jupiter aspect/conjunction",
+       0.15
       ]
      ],
      "factor_cats": {
-      "Mars aspect": -0.107,
+      "Mars aspect": -0.1,
       "combustion": -0.45,
-      "dignity": 0.225,
-      "Jupiter aspect": 0.286,
-      "Saturn aspect": -0.136
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.15,
+      "dignity": 0.225
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -8591,9 +8605,9 @@
     },
     "Nifty India Internet": {
      "bias": "Bearish",
-     "score": -0.76,
-     "positive": 0.23,
-     "negative": 0.99,
+     "score": -0.75,
+     "positive": 0.25,
+     "negative": 1.0,
      "rulers": {
       "Mercury": 0.5,
       "Rahu": 0.5
@@ -8606,28 +8620,23 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.23
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.23
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.01
+       -0.25
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.011,
-      "Jupiter aspect": 0.227,
-      "Saturn aspect": -0.227
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -8636,9 +8645,9 @@
     },
     "Nifty Sugar & Ethanol": {
      "bias": "Bullish",
-     "score": 0.69,
-     "positive": 0.92,
-     "negative": 0.23,
+     "score": 0.7,
+     "positive": 0.95,
+     "negative": 0.24,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.3,
@@ -8652,27 +8661,27 @@
       ],
       [
        "Moon: exalted in Taurus",
-       0.15
+       0.16
       ],
       [
        "Moon: own sign Cancer",
-       0.11
+       0.12
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.08
       ],
       [
        "Saturn: Mars aspect",
        -0.07
-      ],
-      [
-       "Moon: Saturn aspect",
-       -0.07
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.055,
-      "dignity": 0.868,
+      "dignity": 0.91,
+      "Saturn aspect": -0.08,
       "Mars aspect": -0.075,
-      "Saturn aspect": -0.073,
-      "malefic conjunction": -0.082
+      "malefic conjunction": -0.09,
+      "Jupiter aspect": 0.04
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -8682,15 +8691,15 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.69 is only just past the 0.6 line.",
+      "Score +0.70 is only just past the 0.6 line.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Services Sector": {
      "bias": "Neutral",
-     "score": -0.39,
-     "positive": 0.75,
-     "negative": 1.14,
+     "score": -0.38,
+     "positive": 0.78,
+     "negative": 1.15,
      "rulers": {
       "Mercury": 0.5,
       "Jupiter": 0.3,
@@ -8708,11 +8717,11 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.23
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.23
+       -0.25
       ],
       [
        "Jupiter: friend's sign Leo",
@@ -8721,17 +8730,16 @@
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.011,
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25,
       "dignity": 0.525,
-      "retrograde": -0.15,
-      "Jupiter aspect": 0.227,
-      "Saturn aspect": -0.227
+      "retrograde": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -11124,7 +11132,7 @@
   },
   "thisyear": {
    "label": "This year",
-   "from": "2026-12-21",
+   "from": "2026-12-22",
    "to": "2026-12-31",
    "samples": 2,
    "calls": {
@@ -11216,9 +11224,9 @@
     },
     "Nifty Private Bank": {
      "bias": "Neutral",
-     "score": 0.25,
-     "positive": 0.88,
-     "negative": 0.62,
+     "score": 0.27,
+     "positive": 0.92,
+     "negative": 0.65,
      "rulers": {
       "Jupiter": 0.5,
       "Venus": 0.3,
@@ -11244,31 +11252,30 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.05
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.825,
       "retrograde": -0.25,
       "combustion": -0.3,
-      "Mars aspect": -0.025,
-      "Jupiter aspect": 0.05,
-      "Saturn aspect": -0.05
+      "Jupiter aspect": 0.1,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": []
     },
     "Nifty Financial Services": {
-     "bias": "Neutral",
-     "score": -0.06,
-     "positive": 0.75,
-     "negative": 0.81,
+     "bias": "Stay away",
+     "score": -0.02,
+     "positive": 0.83,
+     "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
       "Mercury": 0.3,
@@ -11294,31 +11301,32 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.07
+       0.15
       ]
      ],
      "factor_cats": {
       "dignity": 0.675,
       "retrograde": -0.25,
       "combustion": -0.45,
-      "Mars aspect": -0.037,
-      "Jupiter aspect": 0.075,
-      "Saturn aspect": -0.075
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
-     "caveats": []
+     "caveats": [
+      "Strong positive and negative factors cancel each other."
+     ]
     },
     "Nifty Capital Markets": {
      "bias": "Bearish",
-     "score": -0.74,
-     "positive": 0.35,
-     "negative": 1.09,
+     "score": -0.68,
+     "positive": 0.47,
+     "negative": 1.15,
      "rulers": {
       "Mercury": 0.5,
       "Jupiter": 0.3,
@@ -11331,46 +11339,45 @@
        -0.75
       ],
       [
+       "Mercury: Jupiter aspect/conjunction",
+       0.25
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.25
+      ],
+      [
        "Jupiter: friend's sign Leo",
        0.22
       ],
       [
        "Jupiter: retrograde",
        -0.15
-      ],
-      [
-       "Mercury: Jupiter aspect/conjunction",
-       0.12
-      ],
-      [
-       "Mercury: Saturn aspect",
-       -0.12
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.062,
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25,
       "dignity": 0.225,
-      "retrograde": -0.15,
-      "Jupiter aspect": 0.125,
-      "Saturn aspect": -0.125
+      "retrograde": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score -0.74 is only just past the 0.6 line."
+      "Score -0.68 is only just past the 0.6 line."
      ]
     },
     "Nifty IT": {
      "bias": "Bearish",
-     "score": -0.97,
-     "positive": 0.15,
-     "negative": 1.12,
+     "score": -0.9,
+     "positive": 0.3,
+     "negative": 1.2,
      "rulers": {
       "Mercury": 0.6,
       "Rahu": 0.4
@@ -11383,37 +11390,32 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.15
+       0.3
       ],
       [
        "Mercury: Saturn aspect",
-       -0.15
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.07
+       -0.3
       ]
      ],
      "factor_cats": {
       "combustion": -0.9,
-      "Mars aspect": -0.075,
-      "Jupiter aspect": 0.15,
-      "Saturn aspect": -0.15
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.3
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": []
     },
     "Nifty Media": {
-     "bias": "Neutral",
-     "score": -0.05,
-     "positive": 0.7,
-     "negative": 0.75,
+     "bias": "Stay away",
+     "score": 0.0,
+     "positive": 0.8,
+     "negative": 0.8,
      "rulers": {
       "Venus": 0.4,
       "Mercury": 0.4,
@@ -11431,32 +11433,29 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.1
+       0.2
       ],
       [
        "Mercury: Saturn aspect",
-       -0.1
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.05
+       -0.2
       ]
      ],
      "factor_cats": {
       "dignity": 0.6,
       "combustion": -0.6,
-      "Mars aspect": -0.05,
-      "Jupiter aspect": 0.1,
-      "Saturn aspect": -0.1
+      "Jupiter aspect": 0.2,
+      "Saturn aspect": -0.2
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
-     "caveats": []
+     "caveats": [
+      "Strong positive and negative factors cancel each other."
+     ]
     },
     "Nifty Auto": {
      "bias": "Bullish",
@@ -11502,10 +11501,10 @@
      "caveats": []
     },
     "Nifty FMCG": {
-     "bias": "Neutral",
-     "score": 0.37,
-     "positive": 0.94,
-     "negative": 0.56,
+     "bias": "Bullish",
+     "score": 0.65,
+     "positive": 1.36,
+     "negative": 0.71,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -11514,16 +11513,16 @@
      "eclipse_hits": [],
      "top_factors": [
       [
+       "Moon: exalted in Taurus",
+       0.5
+      ],
+      [
        "Venus: own sign Libra",
        0.45
       ],
       [
        "Mercury: combust",
        -0.3
-      ],
-      [
-       "Moon: Jupiter aspect/conjunction",
-       0.25
       ],
       [
        "Moon: friend's sign Leo",
@@ -11535,27 +11534,28 @@
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.3,
-      "dignity": 0.637,
+      "dignity": 1.137,
+      "Saturn aspect": -0.225,
       "combustion": -0.3,
-      "Mars aspect": -0.025,
-      "malefic conjunction": -0.188,
-      "Saturn aspect": -0.05
+      "Jupiter aspect": 0.225,
+      "malefic conjunction": -0.188
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
-     "caveats": []
+     "caveats": [
+      "Score +0.65 is only just past the 0.6 line."
+     ]
     },
     "Nifty Consumer Durables": {
      "bias": "Bullish",
-     "score": 0.67,
-     "positive": 1.12,
-     "negative": 0.45,
+     "score": 0.8,
+     "positive": 1.32,
+     "negative": 0.53,
      "rulers": {
       "Venus": 0.6,
       "Mercury": 0.2,
@@ -11572,42 +11572,39 @@
        -0.3
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
+       "Moon: exalted in Taurus",
+       0.2
+      ],
+      [
+       "Mercury: Jupiter aspect/conjunction",
        0.1
       ],
       [
-       "Moon: friend's sign Leo",
-       0.08
-      ],
-      [
-       "Moon: conjunct Mars",
-       -0.08
+       "Mercury: Saturn aspect",
+       -0.1
       ]
      ],
      "factor_cats": {
-      "dignity": 0.975,
+      "dignity": 1.175,
       "combustion": -0.3,
-      "Mars aspect": -0.025,
       "Jupiter aspect": 0.15,
-      "Saturn aspect": -0.05,
+      "Saturn aspect": -0.15,
       "malefic conjunction": -0.075
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
-     "caveats": [
-      "Score +0.67 is only just past the 0.6 line."
-     ]
+     "caveats": []
     },
     "Nifty Pharma": {
      "bias": "Bullish",
-     "score": 0.68,
-     "positive": 0.94,
-     "negative": 0.26,
+     "score": 0.82,
+     "positive": 1.16,
+     "negative": 0.34,
      "rulers": {
       "Ketu": 0.4,
       "Sun": 0.3,
@@ -11617,6 +11614,10 @@
      "top_factors": [
       [
        "Ketu: friend's sign Cancer",
+       0.3
+      ],
+      [
+       "Moon: exalted in Taurus",
        0.3
       ],
       [
@@ -11630,16 +11631,12 @@
       [
        "Sun: Saturn aspect",
        -0.15
-      ],
-      [
-       "Moon: Jupiter aspect/conjunction",
-       0.15
       ]
      ],
      "factor_cats": {
-      "dignity": 0.637,
-      "Jupiter aspect": 0.3,
-      "Saturn aspect": -0.15,
+      "dignity": 0.938,
+      "Jupiter aspect": 0.225,
+      "Saturn aspect": -0.225,
       "malefic conjunction": -0.112
      },
      "next_trigger": {
@@ -11649,9 +11646,7 @@
       "text": "Sun enters Capricorn"
      },
      "events_in_window": 0,
-     "caveats": [
-      "Score +0.68 is only just past the 0.6 line."
-     ]
+     "caveats": []
     },
     "Nifty Healthcare Index": {
      "bias": "Bullish",
@@ -12056,10 +12051,10 @@
      "caveats": []
     },
     "Nifty India Consumption": {
-     "bias": "Neutral",
-     "score": 0.47,
-     "positive": 1.0,
-     "negative": 0.53,
+     "bias": "Bullish",
+     "score": 0.7,
+     "positive": 1.35,
+     "negative": 0.65,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -12072,12 +12067,12 @@
        0.6
       ],
       [
-       "Mercury: combust",
-       -0.3
+       "Moon: exalted in Taurus",
+       0.4
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.2
+       "Mercury: combust",
+       -0.3
       ],
       [
        "Moon: friend's sign Leo",
@@ -12089,22 +12084,21 @@
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.25,
-      "dignity": 0.75,
+      "dignity": 1.15,
+      "Saturn aspect": -0.2,
       "combustion": -0.3,
-      "Mars aspect": -0.025,
-      "malefic conjunction": -0.15,
-      "Saturn aspect": -0.05
+      "Jupiter aspect": 0.2,
+      "malefic conjunction": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score +0.47 sits just inside Neutral; a small shift would flip it.",
+      "Score +0.70 is only just past the 0.6 line.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -12206,9 +12200,9 @@
     },
     "Nifty India Digital": {
      "bias": "Bearish",
-     "score": -0.97,
-     "positive": 0.15,
-     "negative": 1.12,
+     "score": -0.9,
+     "positive": 0.3,
+     "negative": 1.2,
      "rulers": {
       "Mercury": 0.6,
       "Rahu": 0.4
@@ -12221,28 +12215,23 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.15
+       0.3
       ],
       [
        "Mercury: Saturn aspect",
-       -0.15
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.07
+       -0.3
       ]
      ],
      "factor_cats": {
       "combustion": -0.9,
-      "Mars aspect": -0.075,
-      "Jupiter aspect": 0.15,
-      "Saturn aspect": -0.15
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.3
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -12251,9 +12240,9 @@
     },
     "Nifty Mobility": {
      "bias": "Bullish",
-     "score": 0.8,
-     "positive": 1.18,
-     "negative": 0.38,
+     "score": 0.82,
+     "positive": 1.23,
+     "negative": 0.4,
      "rulers": {
       "Venus": 0.5,
       "Mars": 0.3,
@@ -12279,21 +12268,20 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.05
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.975,
-      "Jupiter aspect": 0.2,
+      "Jupiter aspect": 0.25,
       "combustion": -0.3,
-      "Mars aspect": -0.025,
-      "Saturn aspect": -0.05
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -12347,9 +12335,9 @@
     },
     "Nifty India Manufacturing": {
      "bias": "Neutral",
-     "score": 0.07,
-     "positive": 0.55,
-     "negative": 0.47,
+     "score": 0.1,
+     "positive": 0.6,
+     "negative": 0.5,
      "rulers": {
       "Saturn": 0.4,
       "Mars": 0.4,
@@ -12375,21 +12363,21 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.05
+       0.1
       ]
      ],
      "factor_cats": {
-      "Mars aspect": -0.125,
+      "Mars aspect": -0.1,
       "dignity": 0.3,
-      "Jupiter aspect": 0.25,
+      "Jupiter aspect": 0.3,
       "combustion": -0.3,
-      "Saturn aspect": -0.05
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -12448,9 +12436,9 @@
     },
     "Nifty India Tourism": {
      "bias": "Bullish",
-     "score": 0.83,
-     "positive": 1.09,
-     "negative": 0.26,
+     "score": 0.98,
+     "positive": 1.31,
+     "negative": 0.34,
      "rulers": {
       "Venus": 0.4,
       "Jupiter": 0.3,
@@ -12463,6 +12451,10 @@
        0.6
       ],
       [
+       "Moon: exalted in Taurus",
+       0.3
+      ],
+      [
        "Jupiter: friend's sign Leo",
        0.22
       ],
@@ -12471,19 +12463,16 @@
        -0.15
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.15
-      ],
-      [
        "Moon: friend's sign Leo",
        0.11
       ]
      ],
      "factor_cats": {
-      "dignity": 0.938,
+      "dignity": 1.238,
       "retrograde": -0.15,
-      "Jupiter aspect": 0.15,
-      "malefic conjunction": -0.112
+      "Saturn aspect": -0.075,
+      "malefic conjunction": -0.112,
+      "Jupiter aspect": 0.075
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -12600,9 +12589,9 @@
     },
     "Nifty Cement": {
      "bias": "Neutral",
-     "score": 0.35,
-     "positive": 0.55,
-     "negative": 0.2,
+     "score": 0.45,
+     "positive": 0.7,
+     "negative": 0.25,
      "rulers": {
       "Saturn": 0.5,
       "Mars": 0.3,
@@ -12615,6 +12604,10 @@
        0.22
       ],
       [
+       "Moon: exalted in Taurus",
+       0.2
+      ],
+      [
        "Mars: Jupiter aspect/conjunction",
        0.15
       ],
@@ -12623,18 +12616,15 @@
        -0.12
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.1
-      ],
-      [
        "Moon: friend's sign Leo",
        0.08
       ]
      ],
      "factor_cats": {
       "Mars aspect": -0.125,
-      "dignity": 0.3,
-      "Jupiter aspect": 0.25,
+      "dignity": 0.5,
+      "Jupiter aspect": 0.2,
+      "Saturn aspect": -0.05,
       "malefic conjunction": -0.075
      },
      "next_trigger": {
@@ -12645,6 +12635,7 @@
      },
      "events_in_window": 0,
      "caveats": [
+      "Score +0.45 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -12695,10 +12686,10 @@
      ]
     },
     "Nifty Telecommunications": {
-     "bias": "Bearish",
-     "score": -0.71,
-     "positive": 0.3,
-     "negative": 1.01,
+     "bias": "Neutral",
+     "score": -0.55,
+     "positive": 0.57,
+     "negative": 1.12,
      "rulers": {
       "Mercury": 0.5,
       "Rahu": 0.3,
@@ -12712,15 +12703,15 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.12
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.12
+       -0.25
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.1
+       "Moon: exalted in Taurus",
+       0.2
       ],
       [
        "Moon: friend's sign Leo",
@@ -12729,29 +12720,28 @@
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.062,
-      "Jupiter aspect": 0.225,
-      "Saturn aspect": -0.125,
-      "dignity": 0.075,
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.3,
+      "dignity": 0.275,
       "malefic conjunction": -0.075
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score -0.71 is only just past the 0.6 line.",
+      "Score -0.55 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Insurance": {
      "bias": "Neutral",
-     "score": 0.23,
-     "positive": 0.64,
-     "negative": 0.41,
+     "score": 0.38,
+     "positive": 0.86,
+     "negative": 0.49,
      "rulers": {
       "Jupiter": 0.5,
       "Moon": 0.3,
@@ -12764,12 +12754,12 @@
        0.38
       ],
       [
-       "Jupiter: retrograde",
-       -0.25
+       "Moon: exalted in Taurus",
+       0.3
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.15
+       "Jupiter: retrograde",
+       -0.25
       ],
       [
        "Moon: friend's sign Leo",
@@ -12781,11 +12771,12 @@
       ]
      ],
      "factor_cats": {
-      "dignity": 0.487,
+      "dignity": 0.788,
       "retrograde": -0.25,
-      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.075,
       "Mars aspect": -0.05,
-      "malefic conjunction": -0.112
+      "malefic conjunction": -0.112,
+      "Jupiter aspect": 0.075
      },
      "next_trigger": {
       "date": "2027-01-25",
@@ -12799,10 +12790,10 @@
      ]
     },
     "Nifty NBFC": {
-     "bias": "Neutral",
-     "score": -0.06,
-     "positive": 0.75,
-     "negative": 0.81,
+     "bias": "Stay away",
+     "score": -0.02,
+     "positive": 0.83,
+     "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
       "Mercury": 0.3,
@@ -12828,25 +12819,25 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.07
+       0.15
       ]
      ],
      "factor_cats": {
       "dignity": 0.675,
       "retrograde": -0.25,
       "combustion": -0.45,
-      "Mars aspect": -0.037,
-      "Jupiter aspect": 0.075,
-      "Saturn aspect": -0.075
+      "Jupiter aspect": 0.15,
+      "Saturn aspect": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
+      "Strong positive and negative factors cancel each other.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -12951,10 +12942,10 @@
      ]
     },
     "Nifty Retail": {
-     "bias": "Neutral",
-     "score": 0.47,
-     "positive": 1.0,
-     "negative": 0.53,
+     "bias": "Bullish",
+     "score": 0.7,
+     "positive": 1.35,
+     "negative": 0.65,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -12967,12 +12958,12 @@
        0.6
       ],
       [
-       "Mercury: combust",
-       -0.3
+       "Moon: exalted in Taurus",
+       0.4
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.2
+       "Mercury: combust",
+       -0.3
       ],
       [
        "Moon: friend's sign Leo",
@@ -12984,30 +12975,29 @@
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.25,
-      "dignity": 0.75,
+      "dignity": 1.15,
+      "Saturn aspect": -0.2,
       "combustion": -0.3,
-      "Mars aspect": -0.025,
-      "malefic conjunction": -0.15,
-      "Saturn aspect": -0.05
+      "Jupiter aspect": 0.2,
+      "malefic conjunction": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
-      "Score +0.47 sits just inside Neutral; a small shift would flip it.",
+      "Score +0.70 is only just past the 0.6 line.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Rural": {
      "bias": "Bullish",
-     "score": 0.65,
-     "positive": 0.89,
-     "negative": 0.24,
+     "score": 0.9,
+     "positive": 1.26,
+     "negative": 0.36,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -13016,12 +13006,12 @@
      "eclipse_hits": [],
      "top_factors": [
       [
-       "Venus: own sign Libra",
-       0.45
+       "Moon: exalted in Taurus",
+       0.5
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.25
+       "Venus: own sign Libra",
+       0.45
       ],
       [
        "Moon: friend's sign Leo",
@@ -13032,15 +13022,16 @@
        -0.19
       ],
       [
-       "Saturn: Mars aspect",
-       -0.05
+       "Moon: Saturn aspect",
+       -0.12
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.25,
-      "dignity": 0.637,
+      "dignity": 1.137,
+      "Saturn aspect": -0.125,
       "Mars aspect": -0.05,
-      "malefic conjunction": -0.188
+      "malefic conjunction": -0.188,
+      "Jupiter aspect": 0.125
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -13050,15 +13041,14 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.65 is only just past the 0.6 line.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty MNC": {
      "bias": "Neutral",
-     "score": 0.12,
-     "positive": 0.5,
-     "negative": 0.38,
+     "score": 0.15,
+     "positive": 0.55,
+     "negative": 0.4,
      "rulers": {
       "Rahu": 0.5,
       "Venus": 0.3,
@@ -13076,29 +13066,24 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.05
+       0.1
       ],
       [
        "Mercury: Saturn aspect",
-       -0.05
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.03
+       -0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.45,
       "combustion": -0.3,
-      "Mars aspect": -0.025,
-      "Jupiter aspect": 0.05,
-      "Saturn aspect": -0.05
+      "Jupiter aspect": 0.1,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -13147,9 +13132,9 @@
     },
     "Nifty Transportation & Logistics": {
      "bias": "Neutral",
-     "score": -0.21,
-     "positive": 0.45,
-     "negative": 0.66,
+     "score": -0.17,
+     "positive": 0.53,
+     "negative": 0.7,
      "rulers": {
       "Saturn": 0.4,
       "Mercury": 0.3,
@@ -13166,30 +13151,30 @@
        0.22
       ],
       [
-       "Mars: Jupiter aspect/conjunction",
+       "Mercury: Jupiter aspect/conjunction",
        0.15
       ],
       [
-       "Saturn: Mars aspect",
-       -0.1
+       "Mercury: Saturn aspect",
+       -0.15
       ],
       [
-       "Mercury: Jupiter aspect/conjunction",
-       0.07
+       "Mars: Jupiter aspect/conjunction",
+       0.15
       ]
      ],
      "factor_cats": {
-      "Mars aspect": -0.138,
+      "Mars aspect": -0.1,
       "combustion": -0.45,
-      "dignity": 0.225,
-      "Jupiter aspect": 0.225,
-      "Saturn aspect": -0.075
+      "Jupiter aspect": 0.3,
+      "Saturn aspect": -0.15,
+      "dignity": 0.225
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -13198,9 +13183,9 @@
     },
     "Nifty India Internet": {
      "bias": "Bearish",
-     "score": -0.81,
-     "positive": 0.12,
-     "negative": 0.94,
+     "score": -0.75,
+     "positive": 0.25,
+     "negative": 1.0,
      "rulers": {
       "Mercury": 0.5,
       "Rahu": 0.5
@@ -13213,28 +13198,23 @@
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
-       0.12
+       0.25
       ],
       [
        "Mercury: Saturn aspect",
-       -0.12
-      ],
-      [
-       "Mercury: Mars aspect",
-       -0.06
+       -0.25
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.062,
-      "Jupiter aspect": 0.125,
-      "Saturn aspect": -0.125
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25
      },
      "next_trigger": {
-      "date": "2026-12-22",
+      "date": "2027-01-10",
       "planet": "Mercury",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Mercury enters Capricorn"
      },
      "events_in_window": 1,
      "caveats": [
@@ -13242,10 +13222,10 @@
      ]
     },
     "Nifty Sugar & Ethanol": {
-     "bias": "Neutral",
-     "score": 0.57,
-     "positive": 0.8,
-     "negative": 0.23,
+     "bias": "Bullish",
+     "score": 0.78,
+     "positive": 1.1,
+     "negative": 0.33,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.3,
@@ -13258,8 +13238,8 @@
        0.45
       ],
       [
-       "Moon: Jupiter aspect/conjunction",
-       0.2
+       "Moon: exalted in Taurus",
+       0.4
       ],
       [
        "Moon: friend's sign Leo",
@@ -13270,15 +13250,16 @@
        -0.15
       ],
       [
-       "Saturn: Mars aspect",
-       -0.07
+       "Moon: Saturn aspect",
+       -0.1
       ]
      ],
      "factor_cats": {
-      "Jupiter aspect": 0.2,
-      "dignity": 0.6,
+      "dignity": 1.0,
+      "Saturn aspect": -0.1,
       "Mars aspect": -0.075,
-      "malefic conjunction": -0.15
+      "malefic conjunction": -0.15,
+      "Jupiter aspect": 0.1
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -13288,15 +13269,14 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.57 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Services Sector": {
      "bias": "Neutral",
-     "score": -0.44,
-     "positive": 0.65,
-     "negative": 1.09,
+     "score": -0.38,
+     "positive": 0.78,
+     "negative": 1.15,
      "rulers": {
       "Mercury": 0.5,
       "Jupiter": 0.3,
@@ -13313,31 +13293,30 @@
        0.3
       ],
       [
+       "Mercury: Jupiter aspect/conjunction",
+       0.25
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.25
+      ],
+      [
        "Jupiter: friend's sign Leo",
        0.22
-      ],
-      [
-       "Jupiter: retrograde",
-       -0.15
-      ],
-      [
-       "Mercury: Jupiter aspect/conjunction",
-       0.12
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Mars aspect": -0.062,
+      "Jupiter aspect": 0.25,
+      "Saturn aspect": -0.25,
       "dignity": 0.525,
-      "retrograde": -0.15,
-      "Jupiter aspect": 0.125,
-      "Saturn aspect": -0.125
+      "retrograde": -0.15
      },
      "next_trigger": {
-      "date": "2026-12-22",
-      "planet": "Mercury",
+      "date": "2027-01-02",
+      "planet": "Venus",
       "kind": "ingress",
-      "text": "Mercury enters Sagittarius"
+      "text": "Venus enters Scorpio"
      },
      "events_in_window": 1,
      "caveats": [
@@ -26382,63 +26361,63 @@
  "snapshot": {
   "Sun": {
    "sign": "Sagittarius",
-   "deg": 5.04,
+   "deg": 6.06,
    "retro": false,
    "combust": false,
    "score": 0.75
   },
   "Moon": {
-   "sign": "Aries",
-   "deg": 24.3,
+   "sign": "Taurus",
+   "deg": 9.06,
    "retro": false,
    "combust": false,
-   "score": 0.5
+   "score": 1.5
   },
   "Mars": {
    "sign": "Leo",
-   "deg": 13.79,
+   "deg": 14.0,
    "retro": false,
    "combust": false,
    "score": 1.25
   },
   "Mercury": {
-   "sign": "Scorpio",
-   "deg": 28.54,
+   "sign": "Sagittarius",
+   "deg": 0.1,
    "retro": false,
    "combust": true,
-   "score": -1.75
+   "score": -1.5
   },
   "Jupiter": {
    "sign": "Leo",
-   "deg": 2.68,
+   "deg": 2.65,
    "retro": true,
    "combust": false,
    "score": 0.25
   },
   "Venus": {
    "sign": "Libra",
-   "deg": 18.92,
+   "deg": 19.82,
    "retro": false,
    "combust": false,
    "score": 1.5
   },
   "Saturn": {
    "sign": "Pisces",
-   "deg": 13.79,
+   "deg": 13.81,
    "retro": false,
    "combust": false,
    "score": -0.25
   },
   "Rahu": {
    "sign": "Capricorn",
-   "deg": 29.18,
+   "deg": 29.13,
    "retro": false,
    "combust": false,
    "score": 0
   },
   "Ketu": {
    "sign": "Cancer",
-   "deg": 29.18,
+   "deg": 29.13,
    "retro": false,
    "combust": false,
    "score": 0.75
