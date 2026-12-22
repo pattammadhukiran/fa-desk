@@ -1,48 +1,48 @@
 {
- "checked": "2026-12-22 03:46",
+ "checked": "2026-12-23 03:06",
  "sources": [
   {
    "id": "rbi_press",
    "name": "RBI press releases",
    "kind": "gov",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 10,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 9
+   "last_ok": "2026-12-23 03:06",
+   "new": 6
   },
   {
    "id": "rbi_notif",
    "name": "RBI notifications",
    "kind": "gov",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 10,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 1
+   "last_ok": "2026-12-23 03:06",
+   "new": 10
   },
   {
    "id": "sebi",
    "name": "SEBI",
    "kind": "gov",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 30,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 7
+   "last_ok": "2026-12-23 03:06",
+   "new": 8
   },
   {
    "id": "pib",
    "name": "PIB (Government of India)",
    "kind": "gov",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": false,
    "items": 0,
    "error": "robots.txt does not allow this address",
@@ -54,59 +54,59 @@
    "name": "US Federal Reserve",
    "kind": "gov",
    "region": "US",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 20,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 1
+   "last_ok": "2026-12-23 03:06",
+   "new": 0
   },
   {
    "id": "ecb",
    "name": "European Central Bank",
    "kind": "gov",
    "region": "Europe",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 15,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 3
+   "last_ok": "2026-12-23 03:06",
+   "new": 0
   },
   {
    "id": "et_markets",
    "name": "Economic Times, Markets",
    "kind": "news",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
-   "items": 50,
+   "items": 49,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 30
+   "last_ok": "2026-12-23 03:06",
+   "new": 25
   },
   {
    "id": "et_economy",
    "name": "Economic Times, Economy",
    "kind": "news",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 50,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 7
+   "last_ok": "2026-12-23 03:06",
+   "new": 5
   },
   {
    "id": "mint_markets",
    "name": "Mint, Markets",
    "kind": "news",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 35,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
+   "last_ok": "2026-12-23 03:06",
    "new": 35
   },
   {
@@ -114,7 +114,7 @@
    "name": "Business Standard, Markets",
    "kind": "news",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": false,
    "items": 0,
    "error": "robots.txt does not allow this address",
@@ -126,23 +126,23 @@
    "name": "Hindu BusinessLine, Markets",
    "kind": "news",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 60,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 60
+   "last_ok": "2026-12-23 03:06",
+   "new": 39
   },
   {
    "id": "mc_business",
    "name": "Moneycontrol, Business",
    "kind": "news",
    "region": "India",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 15,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
+   "last_ok": "2026-12-23 03:06",
    "new": 0
   },
   {
@@ -150,31 +150,31 @@
    "name": "BBC, Business",
    "kind": "news",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
-   "items": 49,
+   "items": 50,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 13
+   "last_ok": "2026-12-23 03:06",
+   "new": 9
   },
   {
    "id": "cnbc_world",
    "name": "CNBC, World markets",
    "kind": "news",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 30,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
-   "new": 26
+   "last_ok": "2026-12-23 03:06",
+   "new": 17
   },
   {
    "id": "gdelt_india",
    "name": "GDELT: India economy and markets",
    "kind": "gdelt",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": false,
    "items": 0,
    "error": "paused since 2026-12-17 12:55: GDELT refused every query (HTTP 429)",
@@ -186,7 +186,7 @@
    "name": "GDELT: crude oil and OPEC",
    "kind": "gdelt",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": false,
    "items": 0,
    "error": "paused since 2026-12-17 12:55: GDELT refused every query (HTTP 429)",
@@ -198,7 +198,7 @@
    "name": "GDELT: Federal Reserve and rates",
    "kind": "gdelt",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": false,
    "items": 0,
    "error": "paused since 2026-12-17 12:55: GDELT refused every query (HTTP 429)",
@@ -210,7 +210,7 @@
    "name": "GDELT: geopolitics and trade",
    "kind": "gdelt",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": false,
    "items": 0,
    "error": "paused since 2026-12-17 12:55: GDELT refused every query (HTTP 429)",
@@ -222,11 +222,11 @@
    "name": "FRED DGS10",
    "kind": "fred",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 400,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
+   "last_ok": "2026-12-23 03:06",
    "new": 0
   },
   {
@@ -234,11 +234,11 @@
    "name": "FRED DFF",
    "kind": "fred",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 400,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
+   "last_ok": "2026-12-23 03:06",
    "new": 0
   },
   {
@@ -246,11 +246,11 @@
    "name": "FRED DCOILBRENTEU",
    "kind": "fred",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 400,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
+   "last_ok": "2026-12-23 03:06",
    "new": 0
   },
   {
@@ -258,11 +258,11 @@
    "name": "FRED DEXINUS",
    "kind": "fred",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 400,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
+   "last_ok": "2026-12-23 03:06",
    "new": 0
   },
   {
@@ -270,11 +270,11 @@
    "name": "FRED DTWEXBGS",
    "kind": "fred",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 400,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
+   "last_ok": "2026-12-23 03:06",
    "new": 0
   },
   {
@@ -282,11 +282,11 @@
    "name": "FRED VIXCLS",
    "kind": "fred",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 400,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
+   "last_ok": "2026-12-23 03:06",
    "new": 0
   },
   {
@@ -294,11 +294,11 @@
    "name": "FRED T10Y2Y",
    "kind": "fred",
    "region": "Global",
-   "checked": "2026-12-22 03:46",
+   "checked": "2026-12-23 03:06",
    "ok": true,
    "items": 400,
    "error": "",
-   "last_ok": "2026-12-22 03:46",
+   "last_ok": "2026-12-23 03:06",
    "new": 0
   }
  ]

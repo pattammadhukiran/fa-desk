@@ -1,98 +1,8 @@
 {
-"run": "2026-12-21",
-"first_trading_day": "2026-12-22",
+"run": "2026-12-22",
+"first_trading_day": "2026-12-23",
 "end": "2030-12-31",
 "impacts": [
-{
-"date": "2026-12-22",
-"planet": "Mercury",
-"kind": "ingress",
-"text": "Mercury enters Sagittarius",
-"planet_before": -1.75,
-"planet_after": -1.5,
-"effect": "Mercury score -1.75 to -1.50. Lifts IT, India Digital, Capital Markets, Telecommunications, India Internet.",
-"sectors": [
-{
-"name": "Nifty IT",
-"w": 0.6,
-"before": -1.05,
-"after": -0.9,
-"delta": 0.15,
-"l0": "Bearish",
-"l1": "Bearish"
-},
-{
-"name": "Nifty India Digital",
-"w": 0.6,
-"before": -1.05,
-"after": -0.9,
-"delta": 0.15,
-"l0": "Bearish",
-"l1": "Bearish"
-},
-{
-"name": "Nifty Capital Markets",
-"w": 0.5,
-"before": -0.8,
-"after": -0.68,
-"delta": 0.12,
-"l0": "Bearish",
-"l1": "Bearish"
-},
-{
-"name": "Nifty Telecommunications",
-"w": 0.5,
-"before": -0.78,
-"after": -0.65,
-"delta": 0.12,
-"l0": "Bearish",
-"l1": "Bearish"
-},
-{
-"name": "Nifty India Internet",
-"w": 0.5,
-"before": -0.88,
-"after": -0.75,
-"delta": 0.12,
-"l0": "Bearish",
-"l1": "Bearish"
-},
-{
-"name": "Nifty Services Sector",
-"w": 0.5,
-"before": -0.5,
-"after": -0.38,
-"delta": 0.12,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Media",
-"w": 0.4,
-"before": -0.1,
-"after": 0.0,
-"delta": 0.1,
-"l0": "Neutral",
-"l1": "Stay away"
-},
-{
-"name": "Nifty Financial Services",
-"w": 0.3,
-"before": -0.1,
-"after": -0.02,
-"delta": 0.08,
-"l0": "Neutral",
-"l1": "Stay away"
-}
-],
-"flips": [
-"Media: Neutral to Stay away",
-"Financial Services: Neutral to Stay away",
-"NBFC: Neutral to Stay away"
-],
-"nifty_delta": 0.03,
-"bank_delta": 0.0
-},
 {
 "date": "2027-01-02",
 "planet": "Venus",
@@ -26217,55 +26127,6 @@
 "Nifty 50": {
 "daily": [
 {
-"from": "2026-12-22",
-"to": "2026-12-22",
-"score": 0.43,
-"pos": 0.86,
-"neg": 0.43,
-"bias": "Neutral",
-"drivers": [
-[
-"Venus",
-0.23
-],
-[
-"Mars",
-0.19
-],
-[
-"Mercury",
--0.18
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.23,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
-},
-{
-"p": "Mars",
-"v": 0.19,
-"planet": 1.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; Jupiter aspect/conjunction +0.5",
-"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
-},
-{
-"p": "Mercury",
-"v": -0.18,
-"planet": -1.5,
-"sign": "Sagittarius",
-"state": "combust -1.5; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
-"role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
-}
-],
-"eclipse": []
-},
-{
 "from": "2026-12-23",
 "to": "2026-12-23",
 "score": 0.43,
@@ -26705,15 +26566,64 @@
 }
 ],
 "eclipse": []
+},
+{
+"from": "2027-01-06",
+"to": "2027-01-06",
+"score": 0.09,
+"pos": 0.56,
+"neg": 0.47,
+"bias": "Neutral",
+"drivers": [
+[
+"Mars",
+0.19
+],
+[
+"Mercury",
+-0.18
+],
+[
+"Sun",
+0.09
+]
+],
+"reasons": [
+{
+"p": "Mars",
+"v": 0.19,
+"planet": 1.25,
+"sign": "Leo",
+"state": "friend's sign Leo +0.75; Jupiter aspect/conjunction +0.5",
+"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
+},
+{
+"p": "Mercury",
+"v": -0.18,
+"planet": -1.5,
+"sign": "Sagittarius",
+"state": "combust -1.5; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
+"role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
+},
+{
+"p": "Sun",
+"v": 0.09,
+"planet": 0.75,
+"sign": "Sagittarius",
+"state": "friend's sign Sagittarius +0.75; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
+"role": "rules part of 7 of 20 sectors (PSU Bank, Pharma, Healthcare, Metal, Energy, PSE, India Defence)"
+}
+],
+"eclipse": []
 }
 ],
 "weekly": [
 {
-"from": "2026-12-22",
+"from": "2026-12-23",
 "to": "2026-12-24",
-"score": 0.42,
-"pos": 0.84,
-"neg": 0.43,
+"score": 0.41,
+"pos": 0.83,
+"neg": 0.42,
 "bias": "Neutral",
 "drivers": [
 [
@@ -29756,43 +29666,6 @@
 "Nifty Bank": {
 "daily": [
 {
-"from": "2026-12-22",
-"to": "2026-12-22",
-"score": 0.75,
-"pos": 1.05,
-"neg": 0.3,
-"bias": "Bullish",
-"drivers": [
-[
-"Venus",
-0.6
-],
-[
-"Jupiter",
-0.15
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.6,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "weight 0.4 in Bank Nifty"
-},
-{
-"p": "Jupiter",
-"v": 0.15,
-"planet": 0.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; retrograde -0.5",
-"role": "weight 0.6 in Bank Nifty"
-}
-],
-"eclipse": []
-},
-{
 "from": "2026-12-23",
 "to": "2026-12-23",
 "score": 0.75,
@@ -30124,11 +29997,48 @@
 }
 ],
 "eclipse": []
+},
+{
+"from": "2027-01-06",
+"to": "2027-01-06",
+"score": 0.05,
+"pos": 0.45,
+"neg": 0.4,
+"bias": "Neutral",
+"drivers": [
+[
+"Jupiter",
+0.15
+],
+[
+"Venus",
+-0.1
+]
+],
+"reasons": [
+{
+"p": "Jupiter",
+"v": 0.15,
+"planet": 0.25,
+"sign": "Leo",
+"state": "friend's sign Leo +0.75; retrograde -0.5",
+"role": "weight 0.6 in Bank Nifty"
+},
+{
+"p": "Venus",
+"v": -0.1,
+"planet": -0.25,
+"sign": "Scorpio",
+"state": "Mars aspect -0.25",
+"role": "weight 0.4 in Bank Nifty"
+}
+],
+"eclipse": []
 }
 ],
 "weekly": [
 {
-"from": "2026-12-22",
+"from": "2026-12-23",
 "to": "2026-12-24",
 "score": 0.75,
 "pos": 1.05,
