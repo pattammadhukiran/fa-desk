@@ -1,6 +1,6 @@
 {
-"run": "2026-12-22",
-"first_trading_day": "2026-12-23",
+"run": "2026-12-23",
+"first_trading_day": "2026-12-24",
 "end": "2030-12-31",
 "impacts": [
 {
@@ -26127,55 +26127,6 @@
 "Nifty 50": {
 "daily": [
 {
-"from": "2026-12-23",
-"to": "2026-12-23",
-"score": 0.43,
-"pos": 0.86,
-"neg": 0.43,
-"bias": "Neutral",
-"drivers": [
-[
-"Venus",
-0.23
-],
-[
-"Mars",
-0.19
-],
-[
-"Mercury",
--0.18
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.23,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
-},
-{
-"p": "Mars",
-"v": 0.19,
-"planet": 1.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; Jupiter aspect/conjunction +0.5",
-"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
-},
-{
-"p": "Mercury",
-"v": -0.18,
-"planet": -1.5,
-"sign": "Sagittarius",
-"state": "combust -1.5; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
-"role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
-}
-],
-"eclipse": []
-},
-{
 "from": "2026-12-24",
 "to": "2026-12-24",
 "score": 0.39,
@@ -26615,15 +26566,64 @@
 }
 ],
 "eclipse": []
+},
+{
+"from": "2027-01-07",
+"to": "2027-01-07",
+"score": 0.02,
+"pos": 0.56,
+"neg": 0.55,
+"bias": "Neutral",
+"drivers": [
+[
+"Mars",
+0.19
+],
+[
+"Mercury",
+-0.18
+],
+[
+"Sun",
+0.09
+]
+],
+"reasons": [
+{
+"p": "Mars",
+"v": 0.19,
+"planet": 1.25,
+"sign": "Leo",
+"state": "friend's sign Leo +0.75; Jupiter aspect/conjunction +0.5",
+"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
+},
+{
+"p": "Mercury",
+"v": -0.18,
+"planet": -1.5,
+"sign": "Sagittarius",
+"state": "combust -1.5; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
+"role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
+},
+{
+"p": "Sun",
+"v": 0.09,
+"planet": 0.75,
+"sign": "Sagittarius",
+"state": "friend's sign Sagittarius +0.75; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
+"role": "rules part of 7 of 20 sectors (PSU Bank, Pharma, Healthcare, Metal, Energy, PSE, India Defence)"
+}
+],
+"eclipse": []
 }
 ],
 "weekly": [
 {
-"from": "2026-12-23",
+"from": "2026-12-24",
 "to": "2026-12-24",
-"score": 0.41,
-"pos": 0.83,
-"neg": 0.42,
+"score": 0.39,
+"pos": 0.8,
+"neg": 0.41,
 "bias": "Neutral",
 "drivers": [
 [
@@ -27258,9 +27258,9 @@
 ],
 "monthly": [
 {
-"from": "2026-12-23",
+"from": "2026-12-25",
 "to": "2026-12-31",
-"score": 0.39,
+"score": 0.38,
 "pos": 0.82,
 "neg": 0.43,
 "bias": "Neutral",
@@ -29666,43 +29666,6 @@
 "Nifty Bank": {
 "daily": [
 {
-"from": "2026-12-23",
-"to": "2026-12-23",
-"score": 0.75,
-"pos": 1.05,
-"neg": 0.3,
-"bias": "Bullish",
-"drivers": [
-[
-"Venus",
-0.6
-],
-[
-"Jupiter",
-0.15
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.6,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "weight 0.4 in Bank Nifty"
-},
-{
-"p": "Jupiter",
-"v": 0.15,
-"planet": 0.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; retrograde -0.5",
-"role": "weight 0.6 in Bank Nifty"
-}
-],
-"eclipse": []
-},
-{
 "from": "2026-12-24",
 "to": "2026-12-24",
 "score": 0.75,
@@ -30034,11 +29997,48 @@
 }
 ],
 "eclipse": []
+},
+{
+"from": "2027-01-07",
+"to": "2027-01-07",
+"score": 0.05,
+"pos": 0.45,
+"neg": 0.4,
+"bias": "Neutral",
+"drivers": [
+[
+"Jupiter",
+0.15
+],
+[
+"Venus",
+-0.1
+]
+],
+"reasons": [
+{
+"p": "Jupiter",
+"v": 0.15,
+"planet": 0.25,
+"sign": "Leo",
+"state": "friend's sign Leo +0.75; retrograde -0.5",
+"role": "weight 0.6 in Bank Nifty"
+},
+{
+"p": "Venus",
+"v": -0.1,
+"planet": -0.25,
+"sign": "Scorpio",
+"state": "Mars aspect -0.25",
+"role": "weight 0.4 in Bank Nifty"
+}
+],
+"eclipse": []
 }
 ],
 "weekly": [
 {
-"from": "2026-12-23",
+"from": "2026-12-24",
 "to": "2026-12-24",
 "score": 0.75,
 "pos": 1.05,
@@ -30521,7 +30521,7 @@
 ],
 "monthly": [
 {
-"from": "2026-12-23",
+"from": "2026-12-25",
 "to": "2026-12-31",
 "score": 0.75,
 "pos": 1.05,

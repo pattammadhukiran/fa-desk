@@ -650,3 +650,18 @@ DAILY 2026-12-22 (data to 2026-12-22) - GitHub run, prices from NSE end-of-day f
 - Nifty Insurance, tomorrow, Astro + price: Neutral -> Bearish
 - Nifty Retail, tomorrow, Astro + price: Bullish -> Neutral
 - Nifty India Internet, tomorrow, Astro + price: Stay away -> Neutral
+
+DAILY 2026-12-23 (data to 2026-12-23) - GitHub run, prices from NSE end-of-day files
+- Nifty PSU Bank, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty Capital Markets, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty Auto, tomorrow, Astro + price: Stay away -> Neutral
+- Nifty FMCG, tomorrow, Astro only: Bullish -> Neutral
+- Nifty FMCG, tomorrow, Astro + price: Stay away -> Neutral
+- Nifty Energy, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty India Manufacturing, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty India Railways PSU, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty Power, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Telecommunications, tomorrow, Astro only: Neutral -> Bearish
+- Nifty Retail, tomorrow, Astro + price: Neutral -> Bullish
+- Nifty Transportation & Logistics, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty India Internet, tomorrow, Astro + price: Neutral -> Stay away

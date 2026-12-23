@@ -1,11 +1,11 @@
-Financial Astrology Desk, 2026-12-22 (NSE data to 2026-12-22)
+Financial Astrology Desk, 2026-12-23 (NSE data to 2026-12-23)
 Both columns Bullish, week: Nifty EV & New Age Automotive, Nifty India Defence, Nifty Pharma
 Both columns Bullish, month: none
 Both columns Bearish, week: Nifty IT, Nifty Telecommunications
 Both columns Bearish, month: Nifty Telecommunications
-Stay away moves: Nifty India Internet tomorrow conf: Stay away to Neutral
+Stay away moves: Nifty Capital Markets tomorrow conf: Neutral to Stay away; Nifty Auto tomorrow conf: Stay away to Neutral; Nifty FMCG tomorrow conf: Stay away to Neutral; Nifty India Internet tomorrow conf: Neutral to Stay away
 Astro triggers in 7 days: none
-Nifty 50 next day: pivot 25,441, R1 25,634, S1 25,272, typical range 25,184 to 25,747
-Nifty Bank next day: pivot 62,538, R1 63,254, S1 62,023, typical range 61,798 to 63,680
-Nifty 50 tomorrow levels from 2026-12-21: High 25,610 stayed below R1; low 25,248 went through S3; closed 25,465, below the pivot.
-Nifty Bank tomorrow levels from 2026-12-21: High 63,054 stayed below R1; low 61,823 went through S2; closed 62,739, below the pivot.
+Nifty 50 next day: pivot 25,455, R1 25,597, S1 25,384, typical range 25,253 to 25,799
+Nifty Bank next day: pivot 62,757, R1 63,262, S1 62,485, typical range 62,077 to 63,904
+Nifty 50 tomorrow levels from 2026-12-22: High 25,526 stayed below R1; low 25,312 held above S1; closed 25,526, above the pivot.
+Nifty Bank tomorrow levels from 2026-12-22: High 63,028 stayed below R1; low 62,251 held above S1; closed 62,990, above the pivot.
