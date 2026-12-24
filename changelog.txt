@@ -665,3 +665,95 @@ DAILY 2026-12-23 (data to 2026-12-23) - GitHub run, prices from NSE end-of-day f
 - Nifty Retail, tomorrow, Astro + price: Neutral -> Bullish
 - Nifty Transportation & Logistics, tomorrow, Astro + price: Bearish -> Neutral
 - Nifty India Internet, tomorrow, Astro + price: Neutral -> Stay away
+
+DAILY 2026-12-24 (data to 2026-12-24) - GitHub run, prices from NSE end-of-day files
+- Nifty Bank, thisweek, Astro + price: Neutral -> Stay away
+- Nifty Bank, week, Astro only: Bullish -> Neutral
+- Nifty Bank, week, Astro + price: Neutral -> Bearish
+- Nifty Private Bank, thisweek, Astro + price: Neutral -> Bearish
+- Nifty Private Bank, week, Astro + price: Neutral -> Bearish
+- Nifty Financial Services, thisweek, Astro only: Neutral -> Stay away
+- Nifty Financial Services, thisweek, Astro + price: Bearish -> Stay away
+- Nifty Financial Services, week, Astro only: Stay away -> Neutral
+- Nifty Financial Services, week, Astro + price: Stay away -> Bearish
+- Nifty Capital Markets, tomorrow, Astro + price: Stay away -> Bearish
+- Nifty Capital Markets, thisweek, Astro + price: Stay away -> Bearish
+- Nifty Capital Markets, week, Astro + price: Stay away -> Bearish
+- Nifty Media, thisweek, Astro only: Neutral -> Stay away
+- Nifty Media, thisweek, Astro + price: Bearish -> Stay away
+- Nifty Media, week, Astro only: Stay away -> Bearish
+- Nifty Media, week, Astro + price: Stay away -> Bearish
+- Nifty Auto, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty Auto, week, Astro only: Bullish -> Neutral
+- Nifty Auto, week, Astro + price: Stay away -> Bearish
+- Nifty FMCG, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty FMCG, thisweek, Astro only: Bullish -> Neutral
+- Nifty FMCG, thisweek, Astro + price: Stay away -> Bearish
+- Nifty FMCG, week, Astro only: Neutral -> Bearish
+- Nifty FMCG, week, Astro + price: Neutral -> Bearish
+- Nifty Consumer Durables, week, Astro only: Bullish -> Bearish
+- Nifty Consumer Durables, week, Astro + price: Stay away -> Bearish
+- Nifty Pharma, week, Astro only: Bullish -> Neutral
+- Nifty Energy, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Realty, week, Astro only: Bullish -> Neutral
+- Nifty Realty, week, Astro + price: Stay away -> Bearish
+- Nifty PSE, thisweek, Astro + price: Neutral -> Bearish
+- Nifty PSE, week, Astro + price: Neutral -> Bearish
+- Nifty Chemicals, thisweek, Astro + price: Bullish -> Bearish
+- Nifty Chemicals, week, Astro + price: Bullish -> Bearish
+- Nifty India Consumption, tomorrow, Astro only: Bullish -> Neutral
+- Nifty India Consumption, tomorrow, Astro + price: Stay away -> Bearish
+- Nifty India Consumption, thisweek, Astro only: Bullish -> Neutral
+- Nifty India Consumption, thisweek, Astro + price: Bullish -> Bearish
+- Nifty India Consumption, week, Astro only: Neutral -> Bearish
+- Nifty India Consumption, week, Astro + price: Neutral -> Bearish
+- Nifty India Digital, thisweek, Astro + price: Neutral -> Bearish
+- Nifty India Digital, week, Astro + price: Neutral -> Bearish
+- Nifty Mobility, week, Astro only: Bullish -> Neutral
+- Nifty Mobility, week, Astro + price: Stay away -> Bearish
+- Nifty Housing, week, Astro only: Bullish -> Neutral
+- Nifty Housing, week, Astro + price: Stay away -> Bearish
+- Nifty India Manufacturing, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty India Manufacturing, thisweek, Astro + price: Bullish -> Neutral
+- Nifty India Manufacturing, week, Astro + price: Bullish -> Neutral
+- Nifty India Railways PSU, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty India Tourism, week, Astro only: Bullish -> Neutral
+- Nifty India Tourism, week, Astro + price: Stay away -> Bearish
+- Nifty Capital Goods, tomorrow, Astro + price: Neutral -> Stay away
+- Nifty Capital Goods, thisweek, Astro + price: Neutral -> Stay away
+- Nifty Capital Goods, week, Astro + price: Neutral -> Stay away
+- Nifty Power, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty Power, thisweek, Astro + price: Bearish -> Neutral
+- Nifty Power, week, Astro + price: Bearish -> Neutral
+- Nifty Telecommunications, thisweek, Astro only: Neutral -> Bearish
+- Nifty NBFC, thisweek, Astro only: Neutral -> Stay away
+- Nifty NBFC, thisweek, Astro + price: Neutral -> Stay away
+- Nifty NBFC, week, Astro only: Stay away -> Neutral
+- Nifty NBFC, week, Astro + price: Stay away -> Neutral
+- Nifty Housing Finance, week, Astro only: Bullish -> Neutral
+- Nifty Housing Finance, week, Astro + price: Stay away -> Neutral
+- Nifty Retail, tomorrow, Astro only: Bullish -> Neutral
+- Nifty Retail, tomorrow, Astro + price: Bullish -> Neutral
+- Nifty Retail, thisweek, Astro only: Bullish -> Neutral
+- Nifty Retail, thisweek, Astro + price: Bullish -> Neutral
+- Nifty Retail, week, Astro only: Neutral -> Bearish
+- Nifty Retail, week, Astro + price: Bullish -> Neutral
+- Nifty Rural, thisweek, Astro only: Bullish -> Neutral
+- Nifty Rural, thisweek, Astro + price: Stay away -> Bearish
+- Nifty Rural, week, Astro only: Neutral -> Bearish
+- Nifty Rural, week, Astro + price: Neutral -> Bearish
+- Nifty EV & New Age Automotive, thisweek, Astro + price: Bullish -> Stay away
+- Nifty EV & New Age Automotive, week, Astro only: Bullish -> Neutral
+- Nifty EV & New Age Automotive, week, Astro + price: Bullish -> Bearish
+- Nifty Transportation & Logistics, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Transportation & Logistics, thisweek, Astro + price: Bullish -> Bearish
+- Nifty Transportation & Logistics, week, Astro + price: Bullish -> Bearish
+- Nifty India Internet, tomorrow, Astro + price: Stay away -> Bearish
+- Nifty India Internet, thisweek, Astro + price: Stay away -> Bearish
+- Nifty India Internet, week, Astro + price: Stay away -> Bearish
+- Nifty Sugar & Ethanol, tomorrow, Astro only: Bullish -> Neutral
+- Nifty Sugar & Ethanol, tomorrow, Astro + price: Stay away -> Neutral
+- Nifty Sugar & Ethanol, thisweek, Astro only: Bullish -> Neutral
+- Nifty Sugar & Ethanol, thisweek, Astro + price: Stay away -> Bearish
+- Nifty Sugar & Ethanol, week, Astro only: Neutral -> Bearish
+- Nifty Services Sector, week, Astro only: Neutral -> Bearish

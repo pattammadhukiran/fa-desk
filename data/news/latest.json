@@ -1,8 +1,2895 @@
 {
-"built": "2026-12-24 01:46",
+"built": "2026-12-25 01:51",
 "keep_days": 14,
-"count": 1198,
+"count": 1339,
 "items": [
+{
+"title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+"link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
+"snippet": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+"source": "SEBI",
+"source_id": "sebi",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+"link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+"snippet": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of…",
+"source": "SEBI",
+"source_id": "sebi",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+"link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-rc9331-of-2026-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106484.html",
+"snippet": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+"source": "SEBI",
+"source_id": "sebi",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+"link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15939-and-15940-of-2026-dated-december-23-2026-against-saket-jalan-pan-abspj5836a-defaulter-in-the-matter-of-orange-rich-finan-_106486.html",
+"snippet": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+"source": "SEBI",
+"source_id": "sebi",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank",
+"Capital Markets"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"recovery"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Oil Steadies With Little Sign of Harm to Hormuz Flows",
+"link": "https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html",
+"published": "2026-12-25 01:28",
+"snippet": "Oil wavered, with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Oil & Gas"
+],
+"themes": [
+"Trade and geopolitics",
+"Commodities"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+"link": "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html",
+"published": "2026-12-25 01:11",
+"snippet": "GLOBAL-MARKETS:Wall Street higher, dollar dips as Trump to sign chip crackdown",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Currency"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Arabica coffee closes down after setting eight-week high",
+"link": "https://www.livemint.com/market/arabica-coffee-closes-down-after-setting-eight-week-high-11798141226456.html",
+"published": "2026-12-25 01:10",
+"snippet": "GLOBAL-SOFTS/ (UPDATE 2):SOFTS-Arabica coffee closes down after setting eight-week high",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+"link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-25 00:46",
+"snippet": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"attack",
+"concerns",
+"shortage",
+"warning"
+],
+"also": []
+},
+{
+"title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+"link": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html",
+"published": "2026-12-25 00:26",
+"snippet": "GLOBAL-FOREX/ (UPDATE 1, GRAPHIC):FOREX-Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Fed and global rates",
+"Currency"
+],
+"bias": "Positive",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Auction of State Government Securities",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+"published": "2026-12-25 00:15",
+"snippet": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹24,800 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Additional Borrowing (Greenshoe) Option (₹ Crore) Tenor (Year) Type of Auction 1. Delhi 500 - Re-issue of 7.95% Delhi…",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+"link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+"published": "2026-12-25 00:14",
+"snippet": "Carlyle-backed Quest Global has filed draft papers with India's market regulator to raise up to Rs 10,766 crore through an initial public offering. The issue comprises a fresh share sale and an offer for sale by existing investors. The engineering services provider plans to use fresh proceeds to…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "RBI Bulletin – December 2026",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+"published": "2026-12-24 23:50",
+"snippet": "Today, the Reserve Bank released the December 2026 issue of its monthly Bulletin. The Bulletin includes three speeches, four articles and current statistics. The four articles are: I. State of the Economy; II. Monetary Indicators and Their Information Content for Policy: Evidence from Pre- and…",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [
+"Rates and RBI"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+"published": "2026-12-24 23:40",
+"snippet": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors also monitored AI chip volatility and…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"optimism"
+],
+"bias_neg": [
+"volatility"
+],
+"also": []
+},
+{
+"title": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?",
+"link": "https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html",
+"published": "2026-12-24 23:22",
+"snippet": "India is set to account for nearly 25% of global IPO listings in 2026, with fundraising hitting record levels. Unlike global markets driven by AI-led mega-listings, India's IPO boom is being fuelled by companies across sectors, according to Redseer.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT",
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+"published": "2026-12-24 22:45",
+"snippet": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (₹ crore) Auction Date Settlement Date 1 91-Day 8,000 December 30, 2026 (Wednesday) December 31, 2026 (Thursday) 2 182-Day 8,000 3 364-Day 7,000…",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [
+"Fed and global rates"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+"published": "2026-12-24 22:35",
+"snippet": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on December 15, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1774",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+"link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+"published": "2026-12-24 22:20",
+"snippet": "RBI/DPSS/2026-27/485 CO.DPSS.POLC.No.S993/02-10-007/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2. Applicability 3. Definitions Chapter – II – Payment System - General…",
+"source": "RBI notifications",
+"source_id": "rbi_notif",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [
+"Rates and RBI"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+"link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+"published": "2026-12-24 22:20",
+"snippet": "RBI/DPSS/2026-27/484 CO.DPSS.POLC.No.S992/02-10-006/2026-27 December 24, 2026 Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2. Applicability 3. Definitions Chapter II –Dispute Resolution and…",
+"source": "RBI notifications",
+"source_id": "rbi_notif",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [
+"Rates and RBI"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+"link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+"published": "2026-12-24 22:20",
+"snippet": "",
+"source": "RBI notifications",
+"source_id": "rbi_notif",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+"link": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
+"published": "2026-12-24 22:11",
+"snippet": "Mumbai-based India Gold Metaverse (IGM) said it never claimed BIS had approved the device for gold testing.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [
+"Commodities"
+],
+"bias": "Positive",
+"bias_pos": [
+"approved"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Sale of Meta smart glasses banned in Netherlands",
+"link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 22:10",
+"snippet": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"banned"
+],
+"also": []
+},
+{
+"title": "RBI sells $23.8 billion net in spot forex market in October",
+"link": "https://www.thehindubusinessline.com/markets/forex/rbi-sells-238-billion-net-in-spot-forex-market-in-october/article71854138.ece",
+"published": "2026-12-24 22:05",
+"snippet": "The central bank’s latest data also showed a decline in its outstanding net forward short position during the month.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [
+"Rates and RBI",
+"Currency"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"decline"
+],
+"also": []
+},
+{
+"title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+"link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+"published": "2026-12-24 22:04",
+"snippet": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
+"link": "https://www.thehindubusinessline.com/economy/agri-business/south-india-tea-output-set-for-a-sharper-decline-in-q1-2027-amid-dry-spell/article71853372.ece",
+"published": "2026-12-24 22:04",
+"snippet": "With both monsoons delivering deficit rains, poor groundwater recharge will impact output in coming months, stakeholders said",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"decline"
+],
+"also": []
+},
+{
+"title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
+"link": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
+"published": "2026-12-24 21:57",
+"snippet": "Non-institutional investors drove Supreet Chemicals’ demand, while retail bids outpaced other categories for Krishna Buildspace and Sagar Defence Engineering on closing day",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"India Defence",
+"Chemicals",
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+"published": "2026-12-24 21:55",
+"snippet": "Reserve Bank of India had invited entries under the captioned scheme vide Press Release dated August 04, 2026 . On evaluation of the entries received, it has been decided to award the book ‘लोक वित्त (सिद्धांत, व्यवहार और समकालीन परिप्रेक्ष्य)’, co-authored by Dr. Sagar Sanwariya, Dr. Kanhaiya Lal…",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Council seeks to reassure people over bank details request",
+"link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 21:14",
+"snippet": "Colchester City Council has been contacting about 15,000 households about banking details.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
+"link": "https://www.livemint.com/market/stock-market-news/us-markets-xerox-shares-pop-172-in-6-sessions-whats-behind-this-explosive-rally-in-nasdaq-listed-stock-explained-11798125384343.html",
+"published": "2026-12-24 21:08",
+"snippet": "Xerox shares surged 172% in six trading sessions. The rally followed reports that global executives were asking staff to print critical information in preparation for potential cyberattacks, while heavy short interest may have amplified gains.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"jump",
+"rally",
+"surged"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Metal company stocks outperform Nifty on better prospects",
+"link": "https://www.thehindubusinessline.com/markets/metal-company-stocks-outperform-nifty-on-better-prospects/article71852433.ece",
+"published": "2026-12-24 21:04",
+"snippet": "The metal index is up 1.38% year-to-date, while Nifty is down 3%. After a 10-year win streak, Nifty fell 867 points to 25,280 on Tuesday, from 26,147 on Jan 1, 2026",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Metal"
+],
+"themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"outperform"
+],
+"bias_neg": [
+"fell"
+],
+"also": []
+},
+{
+"title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+"link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 20:58",
+"snippet": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Government Stock - Full Auction Results",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+"published": "2026-12-24 20:55",
+"snippet": "(Amount in ₹ Crore) Auction Results 6.20% GS 2029* 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount 9,000 12,000 9,000 3,000 II. Competitive Bids Received (i) Number 78 163 235 68 (ii) Amount 14,298.000 22,276.000 22,500.000 7,916.605 III. Cut-off price (₹) / Yield 98.23 96.59…",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+"published": "2026-12-24 20:38",
+"snippet": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including mergers, acquisitions, dividend announcements and…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "ER&D firm Quest Global files papers for ₹10,766-crore IPO",
+"link": "https://www.thehindubusinessline.com/markets/erd-firm-quest-global-files-papers-for-10766-crore-ipo/article71853593.ece",
+"published": "2026-12-24 20:22",
+"snippet": "The proposed IPO comes after the company shifted its domicile from Singapore to India, a development businessline had reported in October this year.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
+"published": "2026-12-24 20:20",
+"snippet": "Wall Street advanced during a shortened pre-Christmas session, with megacap gains lifting all major indexes. An extension of the US-China trade truce supported sentiment, although chip-export restrictions remained an overhang. All S&P 500 sectors rose, while communication services led gains and…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"optimism"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Mahogany Singapore sells ₹186-crore stake in TVS Supply Chain Solutions through bulk deal",
+"link": "https://www.thehindubusinessline.com/markets/mahogany-singapore-sells-186-crore-stake-in-tvs-supply-chain-solutions-through-bulk-deal/article71853158.ece",
+"published": "2026-12-24 20:19",
+"snippet": "Pelican Portfolio Services Pvt Ltd acquired 29.01 lakh shares of TVS SCS worth nearly ₹30 crore",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Auto"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "SEBI proposes wider automated trading curbs to prevent insider trading",
+"link": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-automated-trading-curbs-to-prevent-insider-trading/article71853473.ece",
+"published": "2026-12-24 20:04",
+"snippet": "PAN-based restrictions to cover mergers, acquisitions, fundraisings and other price-sensitive events beyond financial results.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Baanganga Gold, Vardaan Biotech secure SEBI's nod to launch IPOs",
+"link": "https://www.thehindubusinessline.com/markets/baanganga-gold-vardaan-biotech-secure-sebis-nod-to-launch-ipos/article71852595.ece",
+"published": "2026-12-24 19:56",
+"snippet": "The two companies, which filed their preliminary IPO papers in September, obtained SEBIs final observations on December 22-23",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [
+"Commodities"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "US and China agree to extend trade truce by six months",
+"link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 19:55",
+"snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "SEBI proposes wider trading restrictions ahead of mergers, acquisitions, fundraising",
+"link": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-trading-restrictions-ahead-of-mergers-acquisitions-fundraising/article71853024.ece",
+"published": "2026-12-24 19:51",
+"snippet": "The proposed framework would extend pre-trade restrictions to more employees, with phased implementation based on companies’ market capitalisation",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+"link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+"published": "2026-12-24 19:48",
+"snippet": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Media"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
+"link": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html",
+"published": "2026-12-24 19:45",
+"snippet": "Cyient DLM lowered its FY27 revenue growth forecast to 20–25% from 25–30% and EBITDA margin guidance to 7.5–8% from 9–10%, citing raw material shortages and supply chain disruptions. It expects performance to recover in Q4 FY27, supported by a ₹2,813 crore order backlog.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Growth data"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Government Stock - Auction Results: Cut-off",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
+"published": "2026-12-24 19:45",
+"snippet": "6.20% GS 2029* 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount ₹9,000 crore ₹12,000 crore ₹9,000 crore ₹3,000 crore II. Cut off Price (₹) / Implicit Yield at cut-off 98.23/6.9419% 96.59/7.2236% 98.86/7.7269% 97.69/7.6982% III. Amount accepted in the auction ₹2,619.957 crore…",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "SEBI’s FPI disclosure rollback unlikely to undo past forced exits",
+"link": "https://www.thehindubusinessline.com/markets/sebis-fpi-disclosure-rollback-unlikely-to-undo-past-forced-exits/article71852767.ece",
+"published": "2026-12-24 19:35",
+"snippet": "Funds facing compulsory liquidation could get relief, but the restoration of invalid registrations and the treatment of past enforcement cases remain unclear",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "500% return in 5 years: BEL bags ₹1034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
+"link": "https://www.livemint.com/market/stock-market-news/500-return-in-5-years-bel-bags-rs-1034-crore-order-in-less-than-2-weeks-buy-navratna-defence-psu-stock-target-price-11798118834522.html",
+"published": "2026-12-24 19:35",
+"snippet": "Bharat Electronics Limited secured orders worth ₹1,035 crore in under two weeks, supporting its FY27 order-inflow target of ₹25,000 crore. Geojit Financial Services maintained a Buy rating and ₹517 target price, citing strong execution, a robust pipeline and potential QRSAM and NGC awards.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"India Defence",
+"Consumer Durables"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"robust",
+"strong"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Fintech stocks end lower as UPI MDR remains deferred",
+"link": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece",
+"published": "2026-12-24 19:30",
+"snippet": "The proposed charges would apply to merchants and banks, affect about 4% of merchant transactions and remain barred from consumer pass-through",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank",
+"Financial Services"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
+"link": "https://www.livemint.com/market/pulse-of-the-street-benchmarks-extend-weekly-losses-as-foreign-investors-turn-sellers-11798116195176.html",
+"published": "2026-12-24 19:20",
+"snippet": "FMCG and IT stocks dragged benchmarks lower for a second straight week as foreign investors turned net sellers, while elevated crude prices and global yield pressures weighed on sentiment.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"FMCG",
+"Oil & Gas"
+],
+"themes": [
+"Commodities"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"losses"
+],
+"also": []
+},
+{
+"title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+"link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+"published": "2026-12-24 19:13",
+"snippet": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"losses"
+],
+"also": []
+},
+{
+"title": "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+"published": "2026-12-24 19:10",
+"snippet": "",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"optimism"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Broker’s Call: Coromandel International (Buy)",
+"link": "https://www.thehindubusinessline.com/markets/brokers-call-coromandel-international-buy/article71852369.ece",
+"published": "2026-12-24 19:09",
+"snippet": "PL Capital",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Broker’s Call: Honasa Consumer (Buy)",
+"link": "https://www.thehindubusinessline.com/markets/brokers-call-honasa-consumer-buy/article71852340.ece",
+"published": "2026-12-24 19:06",
+"snippet": "Elara Securities",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Giant airship company goes into administration",
+"link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 19:04",
+"snippet": "The company says it has been unable to secure the necessary funding to take it into production.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
+"link": "https://www.livemint.com/market/stock-market-news/gmdc-share-price-today-shares-surge-7-5-on-massive-volume-spike-snap-3-week-losing-streak-what-triggered-rally-11798116443717.html",
+"published": "2026-12-24 18:55",
+"snippet": "GMDC shares rose 7.5% to ₹462 on Thursday, lifting the stock 7% for the holiday-shortened week and ending a three-week losing streak. Trading volumes surged sharply.&nbsp;",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"rally",
+"surge",
+"surged"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should you buy its stock?",
+"link": "https://www.livemint.com/market/stock-market-news/cdsl-hits-20-crore-demat-accounts-milestone-what-does-it-mean-for-investors-and-should-you-buy-its-stock-11798116982210.html",
+"published": "2026-12-24 18:37",
+"snippet": "CDSL share price target: Market experts have shares a positive outlook on CDSL stock, saying 20 crore demat accounts milestone is the reflection of its leadership. Religare Broking has recommended Buy rating on CDSL shares for a target price of ₹1,781.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"milestone"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "TVS Motor completes acquisition of 100% equity shares in STPL Trading and Services Pvt Ltd",
+"link": "https://www.thehindubusinessline.com/markets/tvs-motor-completes-acquisition-of-100-equity-shares-in-stpl-trading-and-services-pvt-ltd/article71852730.ece",
+"published": "2026-12-24 18:25",
+"snippet": "The transaction featured prominently in the ongoing family assets dispute case between Venu Srinivasan and his daughter Lakshmi Venu.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Auto"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
+"link": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
+"published": "2026-12-24 18:24",
+"snippet": "",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?",
+"link": "https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html",
+"published": "2026-12-24 18:18",
+"snippet": "Among the four companies, Coal India was 2026’s dividend king with ₹26.50 per share. NALCO followed with ₹12, Hindustan Zinc with ₹11, and NMDC with ₹3.50.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Metal",
+"Energy"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+"link": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
+"published": "2026-12-24 18:13",
+"snippet": "The rupee ended Friday at 92.93 per dollar, slipping 0.1% on the day and 0.7% over the week. Traders cited firm oil prices, a stronger dollar and corporate demand, including royalty and dividend payments. Holiday-thinned trading amplified modest flows. US inflation and anticipated Federal Reserve…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Oil & Gas"
+],
+"themes": [
+"Rates and RBI",
+"Fed and global rates",
+"Currency"
+],
+"bias": "Mixed",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [
+"fall"
+],
+"also": []
+},
+{
+"title": "Gadgets to detect rhenium in gold not reliable; GoldSense not approved by BIS: Govt",
+"link": "https://www.thehindubusinessline.com/markets/gold/gadgets-to-detect-rhenium-in-gold-not-reliable-goldsense-not-approved-by-bis-govt/article71852393.ece",
+"published": "2026-12-24 18:06",
+"snippet": "Government says BIS-tested methods, not GoldSense, will reliably detect rhenium adulteration; upgrades to labs and new tech to be rolled out in three months",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Commodities"
+],
+"bias": "Positive",
+"bias_pos": [
+"upgrades"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "India bonds post first weekly loss in three on oil spike",
+"link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+"published": "2026-12-24 17:55",
+"snippet": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. Investors weighed crude above $90, record cash shortages and plans for spending. November inflation…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Oil & Gas"
+],
+"themes": [
+"Rates and RBI",
+"Commodities"
+],
+"bias": "Negative",
+"bias_pos": [
+"rally"
+],
+"bias_neg": [
+"concerns",
+"declined",
+"loss"
+],
+"also": []
+},
+{
+"title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
+"link": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
+"published": "2026-12-24 17:52",
+"snippet": "India’s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees. Insurer demand has supported auctions because the securities match long-term…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Financial Services"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
+"link": "https://www.livemint.com/market/stock-market-news/beating-all-odds-nifty-pharma-rallies-over-38-in-2026-emerges-as-top-sectoral-performer-will-the-gains-hold-in-2027-11798111395886.html",
+"published": "2026-12-24 17:50",
+"snippet": "India’s pharmaceutical sector has surged in 2026, supported by stronger domestic demand, steady US generics pricing and defensive investor interest. Kotak Institutional Equities sees continued domestic growth and a major CDMO opportunity.&nbsp;",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank",
+"Pharma"
+],
+"themes": [
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"rallies",
+"surged"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
+"published": "2026-12-24 17:38",
+"snippet": "Fears of AI-powered cyberattacks are reviving investor interest in traditional paper records and microfilm. Xerox shares have more than doubled in four sessions, while Kodak has gained around 43% in two weeks. The optimism has spilled over to Indian paper stocks, including JK Paper, Emami Paper…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gained",
+"optimism",
+"rally"
+],
+"bias_neg": [
+"fears"
+],
+"also": []
+},
+{
+"title": "Stock split: Up to 1000% return in 3 yrs! 2 multibagger stocks to split before 2026 ends - Do you own? Check record date",
+"link": "https://www.livemint.com/market/stock-market-news/stock-split-up-to-1000-return-in-3-yrs-2-multibagger-stocks-to-split-before-2026-ends-do-you-own-check-record-date-11798109318045.html",
+"published": "2026-12-24 17:17",
+"snippet": "SC Agrotech and Hypersoft Technologies have announced stock splits, with record dates of December 29 and 30, 2026, respectively. SC Agrotech’s split is 10:1, while Hypersoft’s is 1:5. Investors must hold the shares by the applicable record date to qualify.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Nifty, Sensex fall 1% as selling hits IT, FMCG before Christmas",
+"link": "https://www.thehindubusinessline.com/markets/nifty-sensex-fall-1-as-selling-hits-it-fmcg-before-christmas/article71852498.ece",
+"published": "2026-12-24 17:12",
+"snippet": "The Nifty fell 245.60 to 25,280.40 and the Sensex dropped 786.13 to 82,179.20 on weekly expiry. For the week, Nifty down 1.74% and Sensex 1,513 points",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"FMCG"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"dropped",
+"fall",
+"fell"
+],
+"also": []
+},
+{
+"title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
+"published": "2026-12-24 16:52",
+"snippet": "Motilal Oswal expects Indian IT companies to report a stable but mixed Q3FY27, with muted discretionary demand and a stronger rupee weighing on margins. HCLTech, LTIMindtree and Tech Mahindra may lead large-cap growth, while Persistent and Coforge are expected to outperform among mid-tier players.…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT",
+"Auto"
+],
+"themes": [
+"Currency",
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"outperform"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
+"link": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
+"published": "2026-12-24 16:51",
+"snippet": "Gold financier stocks, including Muthoot Finance, Manappuram Finance and IIFL Finance, have fallen up to 35% in 2026 amid weakness in gold prices. Should investors use the recent correction to buy these stocks, or is it better to wait?",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Commodities"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"fall",
+"weakness"
+],
+"also": []
+},
+{
+"title": "UJIN Pharma shares end with 9% listing gains",
+"link": "https://www.thehindubusinessline.com/markets/ujin-pharma-shares-end-with-9-listing-gains/article71852474.ece",
+"published": "2026-12-24 16:46",
+"snippet": "The ₹293 crore IPO drew 9.69 times subscription, with NII bids at 16.35 times and retail demand at 4.16 times",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Pharma",
+"Capital Markets"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Carlsberg India shares close 18.54% higher; brokerages initiate coverage with buy calls",
+"link": "https://www.thehindubusinessline.com/markets/carlsberg-india-shares-close-1854-higher-brokerages-initiate-coverage-with-buy-calls/article71852416.ece",
+"published": "2026-12-24 16:46",
+"snippet": "The shares listed at ₹510 on the BSE and ₹509 on the NSE. They subsequently settled at ₹503.80 on both exchanges",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Hotel Polo Towers share price ends 10% below IPO price on debut day",
+"link": "https://www.thehindubusinessline.com/markets/hotel-polo-towers-share-price-ends-10-below-ipo-price-on-debut-day/article71852484.ece",
+"published": "2026-12-24 16:43",
+"snippet": "The ₹418 crore IPO drew 1.09 times subscription, led by qualified institutional buyers, while retail investors subscribed to just 0.35 times",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers",
+"link": "https://www.livemint.com/market/stock-market-news/800-rally-in-7-years-why-is-motilal-oswal-betting-on-this-multibagger-stock-with-20-upside-key-growth-triggers-11798108842688.html",
+"published": "2026-12-24 16:39",
+"snippet": "Motilal Oswal initiated coverage of Poly Medicure with a Buy rating and a ₹2,360 target, citing international sales recovery, product launches and acquisitions. It expects revenue to grow 21% annually through FY29, with cardiology, orthopaedics and dialysis offering additional opportunities.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"rally",
+"recovery"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Sensex today | Stock Market Highlights: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers",
+"link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
+"published": "2026-12-24 16:37",
+"snippet": "Sensex, Nifty, Share Prices Highlights: Persistent inflation concerns, elevated US bond yields and weakness in IT and FMCG stocks triggered broad-based selling across domestic equity markets.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"FMCG"
+],
+"themes": [
+"Rates and RBI"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns",
+"drops",
+"weakness"
+],
+"also": []
+},
+{
+"title": "Rupee falls 21 paise to close at 93.00 against US dollar",
+"link": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-21-paise-to-close-at-9300-against-us-dollar/article71852453.ece",
+"published": "2026-12-24 16:34",
+"snippet": "The rupee opened at 92.81 per USD in the interbank market, trading from a high of 92.71 to a low of 93.00",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Currency"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"falls"
+],
+"also": []
+},
+{
+"title": "Carlsberg Share Price Highlights: Shares settle with 18.5% listing gains",
+"link": "https://www.thehindubusinessline.com/markets/carlsberg-share-price-carlsberg-ipo-listing-live-updates-dec-24/article71848268.ece",
+"published": "2026-12-24 16:30",
+"snippet": "Carlsberg IPO listing today, Carlsberg share price live updates: Stay tuned to businessline for more updates",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
+"link": "https://www.livemint.com/market/stock-market-news/double-dhamaka-shukra-medtech-announces-bonus-issue-and-dividend-payout-stock-rockets-250-in-2026-11798109472803.html",
+"published": "2026-12-24 16:28",
+"snippet": "Shukra Medtech bonus issue, dividend: The board Shukra Medtech has announced a bonus issue in the ratio of 1:1. The record date for bonus is yet to be announced. Additionally, Shukra Medtech has also declared an interim dividend of Re 0.50 per share and set January 11 as the record date.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "APPL Containers stock settles 19% above ₹819 IPO price",
+"link": "https://www.thehindubusinessline.com/markets/stock-markets/appl-containers-stock-settles-19-above-819-ipo-price/article71852441.ece",
+"published": "2026-12-24 16:25",
+"snippet": "The stock listed at ₹865 on the BSE, a 5.62% premium over the IPO issue price of ₹819. On the NSE, the shares began trading at ₹850, marking a premium of 3.79%",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
+"published": "2026-12-24 16:21",
+"snippet": "Four BSE 200 stocks, including Tube Investments of India, NTPC Green Energy, Supreme Industries and Tata Power, touched fresh 52-week lows on Thursday amid a sharp decline in the benchmark Sensex. Tube Investments was the worst performer among the four, falling nearly 10% over the past month.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Energy"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"decline"
+],
+"also": []
+},
+{
+"title": "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next?",
+"link": "https://www.livemint.com/market/uschina-truce-fails-to-ease-trade-war-risks-for-stocks-chip-rare-earth-shares-whipsaw-farm-aerospace-next-11798106979882.html",
+"published": "2026-12-24 16:15",
+"snippet": "While some analysts argue the immediate sell-off in chipmakers may be overdone, they caution that overlooked US giants in agriculture and aerospace could sit directly in Beijing’s line of fire if tensions escalate.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"sell-off"
+],
+"also": []
+},
+{
+"title": "Smallcap stock surges 6% on ₹200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?",
+"link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-surges-up-to-6-percent-on-rs-200-crore-fundraise-capex-us-entry-plans-shares-up-174-ytd-buy-11798103225133.html",
+"published": "2026-12-24 16:03",
+"snippet": "Smallcap stock: Aeroflex Industries shares surged 6% on plans to raise ₹200.53 crore, expand liquid cooling capacity and enter the US market. With the stock already up 175% YTD, should you buy at current levels? Here's what analysts recommend",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Infrastructure"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"expand",
+"surged",
+"surges"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "RVNL dividend: Railway company announces ₹1 payout per share; check record date and payment date",
+"link": "https://www.livemint.com/market/stock-market-news/rvnl-dividend-railway-company-announces-rs-1-payout-per-share-check-record-date-and-payment-date-11798107864781.html",
+"published": "2026-12-24 15:59",
+"snippet": "RVNL has announced an interim dividend of Re 1 per share for its shareholdrers. RVNL dividend 2026 record date is on December 31, while the dividend payout will be done within 30 days of dividend declaration.&nbsp;",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Infrastructure"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "A 10 percentage point tax cut could unlock Rs 60,000 crore in government revenue",
+"link": "https://economictimes.indiatimes.com/news/economy/finance/a-10-percentage-point-tax-cut-could-unlock-rs-60000-crore-in-government-revenue/articleshow/137011236.cms",
+"published": "2026-12-24 15:41",
+"snippet": "TCF says lower taxes in regulated sectors could expand formal markets and raise government revenue. Its model finds a 40 per cent rate could generate more receipts than a 50 per cent rate. Scaling that model across five sectors suggests nearly Rs 60,000 crore in potential fiscal gains. The report…",
+"source": "Economic Times, Economy",
+"source_id": "et_economy",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Fiscal and government"
+],
+"bias": "Positive",
+"bias_pos": [
+"expand",
+"gains"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Chris Mason: How a chart about disposable income helps explain politics now",
+"link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 15:31",
+"snippet": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Result of Underwriting Auction conducted on December 24, 2026",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
+"published": "2026-12-24 15:30",
+"snippet": "In the underwriting auction conducted on December 24, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Primary Dealers as given below: Nomenclature of the Security…",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts",
+"link": "https://www.livemint.com/market/stock-market-news/adani-enterprises-vs-adani-energy-solutions-vs-adani-power-vs-adani-green-energy-best-adani-stock-to-buy-from-experts-11798101903567.html",
+"published": "2026-12-24 15:26",
+"snippet": "Best Adani stock to buy: Experts believe Adani Enterprises shares have a broad risk-reward potential, whereas Adani Power shares stands out on valuation and profitability metrics",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Energy"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy",
+"link": "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html",
+"published": "2026-12-24 15:09",
+"snippet": "PhonePe reported a net profit of ₹201 crore in the first half of FY27, compared with a loss of ₹1,684 crore a year earlier. Revenue rose 24.9% to ₹4,889 crore, while the company reportedly prepared a revised IPO filing ahead of a planned 2027 listing.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Financial Services",
+"Capital Markets"
+],
+"themes": [],
+"bias": "Mixed",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [
+"loss"
+],
+"also": []
+},
+{
+"title": "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar",
+"link": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-tomorrow-for-christmas-check-official-trade-holiday-calendar-11798101622039.html",
+"published": "2026-12-24 14:48",
+"snippet": "Stock market holiday: The Indian stock market will observe its last trading holiday of 2026 on Friday, December 25, on account of Christmas",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Penny stock under ₹10 crashes 95% in 2026; do you own? Hint: It is a tobacco company",
+"link": "https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-10-crashes-95-in-2026-do-you-own-hint-it-is-a-tobacco-company-11798103091402.html",
+"published": "2026-12-24 14:38",
+"snippet": "Going by exchange data, Elitecon International shares have crashed 56% in the past three months and nosedived 85% in six months. In one year, the stock has tumbled 95.95%.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"crashed",
+"crashes",
+"tumbled"
+],
+"also": []
+},
+{
+"title": "Today’s Gold Rate in India December 24: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+"link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-24-2026/article71852075.ece",
+"published": "2026-12-24 14:36",
+"snippet": "22, 24 carat Gold prices up across other cities on December 24",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Commodities"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Today’s Gold Rate in India December 24: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+"link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-24-2026/article71852074.ece",
+"published": "2026-12-24 14:35",
+"snippet": "22, 24 carat Gold prices up across metro cities on December 24",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Commodities"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "₹8.5 per share dividend: Do you own Can Fin Homes shares? Check record date to qualify for cash reward; yield, history",
+"link": "https://www.livemint.com/market/stock-market-news/rs-8-5-per-share-dividend-do-you-own-can-fin-homes-shares-check-record-date-to-qualify-for-cash-reward-yield-history-11798100389197.html",
+"published": "2026-12-24 14:35",
+"snippet": "Can Fin Homes declared an interim dividend of ₹8.50 per share for FY27, with December 29, 2026, set as the record date and payment due by January 20, 2027. The housing finance company reported higher profits and loan assets in H1FY26, while its shares have fallen about 19% in 2026.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Realty"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "IRCON dividend out! Navratna railway PSU declares payout - Check record date, amount, stock return, and other details",
+"link": "https://www.livemint.com/market/stock-market-news/ircon-dividend-out-navratna-railway-psu-declares-payout-check-record-date-amount-stock-return-and-other-details-11798101860310.html",
+"published": "2026-12-24 14:30",
+"snippet": "IRCON International approved an interim dividend of ₹2 per share, equal to 100% of its face value, for FY2026-27. December 31 is the record date, and payment is due within 30 days of declaration.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Infrastructure"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"approved",
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Money Market Operations as on December 23, 2026",
+"link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+"published": "2026-12-24 14:30",
+"snippet": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,88,862.41 6.03 4.80-8.25 I. Call Money 13,564.58 6.15 4.80-6.30 II. Triparty Repo 4,91,382.25 6.00 5.60-6.17 III. Market Repo 1,75,167.38 6.08…",
+"source": "RBI press releases",
+"source_id": "rbi_press",
+"kind": "gov",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Nifty 50 target 2027: Can index hit 36,500 by year-end? Smallcase managers bet on defence, AI, manufacturing and financi",
+"link": "https://www.livemint.com/market/stock-market-news/nifty-50-target-2027-can-index-hit-36-500-by-year-end-smallcase-managers-bet-on-defence-ai-manufacturing-and-financi-11798101332999.html",
+"published": "2026-12-24 14:21",
+"snippet": "Nifty 50 target 2027: Smallcase managers expect corporate earnings growth to drive equity market returns in 2027, with several of them pegging Nifty 50 to hit up to 36,556 in the bull case. Defence, AI, manufacturing and financials have emerged among their preferred investment themes for the year",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT",
+"India Defence"
+],
+"themes": [
+"Growth data"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "OYO Hotels share price zooms 15%, up 31% from IPO level; should you buy more or book profit?",
+"link": "https://www.livemint.com/market/stock-market-news/oyo-hotels-share-price-zooms-15-up-31-from-ipo-level-should-you-buy-more-or-book-profit-11798100836359.html",
+"published": "2026-12-24 14:05",
+"snippet": "OYO Hotel share price today zoomed 15% in intraday trade as its parent Oravel Stays initiated the prepayment process for a minimum of ₹2,500 crore of its borrowings. From the IPO price of ₹13, OYO Hotels shares are currently up more than 30%.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns",
+"link": "https://www.livemint.com/market/stock-market-news/indian-oil-corporation-dividend-2026-psu-stock-announces-interim-payout-heres-amount-record-date-history-returns-11798093424539.html",
+"published": "2026-12-24 14:04",
+"snippet": "Indian Oil Corporation dividend 2026: Indian Oil Corporation has fixed Wednesday, December 30, 2026, as the record date for its interim dividend of ₹3 per equity share for FY27.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Oil & Gas"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"dividend"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Stock under ₹100: Pharma shares crash 92% in 1 year! Hits 5% upper circuit today on this news",
+"link": "https://www.livemint.com/market/stock-market-news/stock-under-rs-100-pharma-shares-crash-92-in-1-year-hits-5-upper-circuit-today-on-this-news-11798098784552.html",
+"published": "2026-12-24 13:53",
+"snippet": "Stock under ₹100: Lord’s Mark Industries shares hit the 5% upper circuit after the company announced the export of AI-based dialysis machines to the US. The stock has crashed over 92% in the past one year",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT",
+"Pharma"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"crash",
+"crashed"
+],
+"also": []
+},
+{
+"title": "Tax hurdles reduce many GIFT City outbound funds to mere pooling vehicles",
+"link": "https://www.livemint.com/market/gift-city-outbound-funds-tax-hurdles-offshore-master-funds-11798086335643.html",
+"published": "2026-12-24 13:48",
+"snippet": "Several such funds channel investments through master funds in tax-friendly jurisdictions, where portfolio decisions are made. This allows investors to avoid capital gains tax on every stock sale, but leaves GIFT City with little of the investment activity and the jobs that come with it.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Auto"
+],
+"themes": [
+"Fiscal and government",
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"gains"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Quick Heal, TechD, TAC Infosec to eMudhra - 6 cybersecurity stocks to benefit as AI-cyberattacks rise | Experts decode",
+"link": "https://www.livemint.com/market/stock-market-news/quick-heal-techd-tac-infosec-to-emudhra-6-cybersecurity-stocks-to-benefit-as-ai-fuels-cyberattacks-experts-decode-11798097748368.html",
+"published": "2026-12-24 13:48",
+"snippet": "Rising AI-led cyberattacks are drawing attention to listed cybersecurity stocks. Experts cite eMudhra and TAC InfoSec as well- positioned for corporate spending, while iValue Infosolutions offers exposure through cybersecurity.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross ₹20: What's behind the rally?",
+"link": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-surge-9-5-to-over-2-month-high-recover-34-from-october-lows-to-cross-rs-20-whats-behind-the-rally-11798097362899.html",
+"published": "2026-12-24 13:48",
+"snippet": "YES Bank shares rose 9.5% on Thursday, topping ₹20 for the first time in over two months as trading volumes surged. The rally extended the bank’s weekly gains to about 8%, while investors also weighed its Supreme Court review petition over the write-off of ₹8,415 crore in AT1 bonds.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gains",
+"rally",
+"surge",
+"surged"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Sensex slumps over 600 points as IT, FMCG stocks drag; Nifty near 25,300",
+"link": "https://www.thehindubusinessline.com/markets/sensex-slumps-over-600-points-as-it-fmcg-stocks-drag-nifty-near-25300/article71851997.ece",
+"published": "2026-12-24 13:29",
+"snippet": "Hindustan Unilever led the Nifty50 losers, falling 2.96 per cent to ₹2,124.20.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"FMCG"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"slumps"
+],
+"also": []
+},
+{
+"title": "Index funds suffer worst year in seven as subdued equity returns, redemptions weigh on flows",
+"link": "https://www.livemint.com/market/stock-market-news/india-index-funds-outflows-2026-weak-equity-market-returns-11798092859730.html",
+"published": "2026-12-24 13:29",
+"snippet": "Geopolitical uncertainties and global economic concerns also encouraged investors to diversify towards gold and silver, leading to some capital rotation away from equities.",
+"source": "Mint, Markets",
+"source_id": "mint_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Commodities"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns"
+],
+"also": []
+},
+{
+"title": "Four IPOs list today: Carlsberg India jumps 20%, Ujin Pharma and APPL Containers gain, Hotel Polo falls 10%",
+"link": "https://www.thehindubusinessline.com/markets/stock-markets/four-ipos-list-today-carlsberg-india-jumps-20-ujin-pharma-and-appl-containers-gain-hotel-polo-falls-10/article71851515.ece",
+"published": "2026-12-24 13:26",
+"snippet": "Carlsberg shares open at ₹510 on BSE after 64.76 times subscription; Hotel Polo Towers opens nearly 10% below issue price",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Pharma",
+"Capital Markets"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gain",
+"jumps"
+],
+"bias_neg": [
+"falls"
+],
+"also": []
+},
+{
+"title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+"link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 13:21",
+"snippet": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Nifty at 27,000–36,556 in 2027, earnings key",
+"link": "https://www.thehindubusinessline.com/markets/nifty-at-2700036556-in-2027-earnings-key/article71852037.ece",
+"published": "2026-12-24 13:19",
+"snippet": "Several base-case estimates place the index between 28,500 and 30,500, while others range from 30,800 to 32,300.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Ionic Wealth sees profits powering markets in 2027",
+"link": "https://www.thehindubusinessline.com/markets/ionic-wealth-sees-profits-powering-markets-in-2027/article71852004.ece",
+"published": "2026-12-24 13:16",
+"snippet": "The firm’s bear and bull cases place the index at about 25,600 and 35,400, respectively and estimates the probability of a flat-to-negative year at about 22%",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Fintech stocks decline as govt says proposed UPI MDR rollout remains deferred",
+"link": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-stocks-decline-as-govt-says-proposed-upi-mdr-rollout-remains-deferred/article71851948.ece",
+"published": "2026-12-24 12:59",
+"snippet": "The market reaction came after Minister of State for Finance Pankaj Chaudhary informed the Rajya Sabha in a written reply that the implementation of the proposed MDR framework had been deferred",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Financial Services"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"decline"
+],
+"also": []
+},
+{
+"title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
+"link": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+"published": "2026-12-24 12:34",
+"snippet": "",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+"link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+"published": "2026-12-24 12:30",
+"source": "European Central Bank",
+"source_id": "ecb",
+"kind": "gov",
+"region": "Europe",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+"link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+"published": "2026-12-24 12:11",
+"snippet": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Almost four out of 10 pints are short measures",
+"link": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 11:55",
+"snippet": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Record numbers juggling two jobs, university says",
+"link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 11:52",
+"snippet": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Growth data"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+"link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+"published": "2026-12-24 11:37",
+"snippet": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Energy",
+"Oil & Gas"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+"link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+"published": "2026-12-24 11:30",
+"snippet": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Scripbox Wealth Managers files IPO papers with Sebi via confidential route",
+"link": "https://www.thehindubusinessline.com/markets/scripbox-wealth-managers-files-ipo-papers-with-sebi-via-confidential-route/article71851624.ece",
+"published": "2026-12-24 11:26",
+"snippet": "The digital wealth management platform has opted for the confidential pre-filing route, keeping details of the proposed issue size and structure undisclosed. Scripbox manages over ₹22,000 crore in assets.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Japan bond yields steady as government plans unchanged debt issuance",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
+"published": "2026-12-24 11:07",
+"snippet": "Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year. The decision eased supply concerns, while BOJ Governor Kazuo Ueda's comments on AI-driven inflation had limited immediate market impact.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [
+"Rates and RBI",
+"Fed and global rates"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"concerns"
+],
+"also": []
+},
+{
+"title": "India bonds hemmed in by debt supply, oil-led caution",
+"link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
+"published": "2026-12-24 10:48",
+"snippet": "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply. New Delhi planned an auction of 330 billion rupees, with demand watched amid banking liquidity deficit. Benchmark 2036 bond yields held near Wednesday's close, up about 2.5 basis points this week. Brent…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank",
+"Oil & Gas"
+],
+"themes": [
+"Rates and RBI",
+"Commodities"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"loss"
+],
+"also": []
+},
+{
+"title": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-is-realloys-stock-surging-china-rare-earth-curbs-trigger-rally/slideshow/137005391.cms",
+"published": "2026-12-24 10:42",
+"snippet": "REalloys shares surged 21% amid renewed US-China trade tensions and concerns over rare-earth export restrictions. Rising demand for alternative supply chains boosted critical-minerals stocks, despite ongoing volatility and uncertainty surrounding global trade policies.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Positive",
+"bias_pos": [
+"boosted",
+"rally",
+"surged"
+],
+"bias_neg": [
+"concerns",
+"volatility"
+],
+"also": []
+},
+{
+"title": "Stocks to watch, Dec 24: NHPC, Horizon Industrial, TVS Supply Chain, Eicher Motors",
+"link": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-24-nhpc-horizon-industrialnephrocarebinny-keystone-realtors-tvs-supply-chain-eicher-motors-xtranet-central-mine-planning-fujiyama-gujarat-alkalies-clean-max/article71851285.ece",
+"published": "2026-12-24 10:36",
+"snippet": "A roundup of portfolio expansions, strategic stakes, and new manufacturing and alliance ventures across energy, real estate, logistics, and mobility as markets digest a flurry of deal activity and capacity additions ahead of year-end.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Auto",
+"Energy",
+"Realty"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Sensex falls 248 points, Nifty slips below 25,450 ahead of Christmas",
+"link": "https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece",
+"published": "2026-12-24 10:35",
+"snippet": "Sensex was at 82,717.77, down 247.56 points, or 0.30%; Nifty was at 25,421.20, down 104.80 points, or 0.41%",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"falls"
+],
+"also": []
+},
+{
+"title": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms",
+"published": "2026-12-24 10:31",
+"snippet": "Nissan shares surged nearly 15% following reports of potential cooperation with Toyota on engine procurement and hybrid technology. The discussions could strengthen Nissan’s product portfolio, reduce costs and support its restructuring efforts.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"surge",
+"surged"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
+"link": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851511.ece",
+"published": "2026-12-24 10:13",
+"snippet": "According to forex traders, the easing of immediate geopolitical concerns surrounding Iran has reduced some of the risk premium in oil prices, while expectations of higher US crude inventories have added to the downward pressure.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Oil & Gas"
+],
+"themes": [
+"Currency",
+"Trade and geopolitics",
+"Commodities"
+],
+"bias": "Mixed",
+"bias_pos": [
+"easing"
+],
+"bias_neg": [
+"concerns"
+],
+"also": [
+"Economic Times, Markets"
+]
+},
+{
+"title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
+"link": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
+"published": "2026-12-24 10:10",
+"snippet": "Brent drops to $89.98 and WTI to $80.88, while US commercial crude inventories rise by 0.8 million barrels in the week ended December 18.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Oil & Gas"
+],
+"themes": [
+"Trade and geopolitics",
+"Commodities"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"drops",
+"fall"
+],
+"also": []
+},
+{
+"title": "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
+"published": "2026-12-24 09:59",
+"snippet": "Emkay sees room for improvement in Indian equities, citing earnings, valuations, corporate and banking balance sheets, and foreign inflows. Its preferred stocks include HDFC Bank, Axis Bank, State Bank of India, Eternal, SBI Funds Management, Vedanta Aluminium Metal, L&T, Adani Ports, Jindal…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank",
+"PSU Bank",
+"Metal",
+"Infrastructure"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"improvement",
+"inflows"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-3-stocks-closed-crossing-above-vwap-do-you-own-any/slideshow/137002421.cms",
+"published": "2026-12-24 09:36",
+"snippet": "Bosch led the list, closing at Rs 3,270 against a VWAP of Rs 3,041.71, a premium of about 7.5%. JBM Auto and BLS International Services followed with premiums of roughly 3.4% and 3.1%, closing at Rs 492.45 and Rs 284.31.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Auto"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Top mergers, demergers and biggest business deals of 2026",
+"link": "https://www.thehindubusinessline.com/companies/top-mergers-demergers-and-biggest-business-deals-of-2026/article71848062.ece",
+"published": "2026-12-24 09:32",
+"snippet": "IPO fundraising touched a record ₹1.97 lakh crore; Biggest IPOs of 2026 includes Jio Platforms, NSE, SBI Funds Management, Manipal Health, Mahanadi Coalfields, Indo-MIM, Fractal Analytics and Turtlemint.",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Bank",
+"PSU Bank",
+"Telecommunications",
+"Capital Markets"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Eternal among 3 stocks flashing White Marubozu pattern",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-3-stocks-flashing-white-marubozu-pattern/slideshow/137002442.cms",
+"published": "2026-12-24 09:24",
+"snippet": "The pattern is represented by a long white (or green) candlestick with no upper shadow and little or no lower shadow.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Carlsberg India debut to set tone for liquor makers’ IPO wave",
+"link": "https://www.thehindubusinessline.com/companies/carlsberg-india-debut-to-set-tone-for-liquor-makers-ipo-wave/article71851396.ece",
+"published": "2026-12-24 09:14",
+"snippet": "$398 million OFS oversubscribed 65 times; company holds 21.9% volume share as premiumisation drives growth in third-largest alcohol market",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Capital Markets"
+],
+"themes": [
+"Growth data"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "JBM Auto among 4 stocks flashing RSI Trending Up signal",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/jbm-auto-among-4-stocks-flashing-rsi-trending-up-signal/slideshow/137001931.cms",
+"published": "2026-12-24 09:12",
+"snippet": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders to assess price momentum and trend strength.",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Auto"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Rare-Earth stocks retreat after US-China trade truce extension",
+"link": "https://www.thehindubusinessline.com/markets/commodities/rare-earth-stocks-retreat-after-us-china-trade-truce-extension/article71851393.ece",
+"published": "2026-12-24 09:05",
+"snippet": "Under the terms, USA will maintain a freeze on high tariffs and China will hold off imposing export controls on rare-earth minerals while moving to bolster purchases of US farm products",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"tariffs"
+],
+"also": []
+},
+{
+"title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+"link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+"published": "2026-12-24 08:50",
+"snippet": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+"source": "BBC, Business",
+"source_id": "bbc_business",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137001494.cms",
+"published": "2026-12-24 08:36",
+"snippet": "Four Nifty500 stocks, including SJVN, Capri Global Capital, TD Power Systems and eClerx Services, gained over 3% and closed above their respective 200-day moving averages (DMA) on December 23, 2026, according to StockEdge technical scan data. The 200-DMA is a key indicator used by traders to…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Energy"
+],
+"themes": [],
+"bias": "Positive",
+"bias_pos": [
+"gained"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Nilesh Shah flags need for a wider investment playbook for 2027",
+"link": "https://economictimes.indiatimes.com/markets/stocks/news/change-your-game-as-pitch-is-changing/articleshow/137001110.cms",
+"published": "2026-12-24 08:16",
+"snippet": "As markets approach 2027, investors are widening portfolios amid changing interest rates, fiscal support and rapid AI adoption. Credit AIFs can offer income and downside protection through contract-based financing tied to corporate cash flows. REITs, InvITs and international funds add…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+"link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms",
+"published": "2026-12-24 07:41",
+"snippet": "Oil prices retreated after Trump ruled out action against Iran, easing immediate supply fears: Brent fell 31 cents to $90.34 a barrel and WTI slipped 11 cents to $81.18. Both had shed over 3% Wednesday. However, Houthi-reported attacks in Saudi Arabia and drone strikes on three tankers near Basra…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"Oil & Gas"
+],
+"themes": [
+"Trade and geopolitics",
+"Commodities"
+],
+"bias": "Negative",
+"bias_pos": [
+"easing"
+],
+"bias_neg": [
+"drop",
+"fears",
+"fell",
+"strikes"
+],
+"also": []
+},
+{
+"title": "Gold subdued as US inflation data fuels Fed rate hike bets",
+"link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
+"published": "2026-12-24 07:39",
+"snippet": "Gold edged lower as persistent inflation strengthened expectations that the Federal Reserve may raise interest rates again next year. Spot prices slipped 0.2% to $3,615.88 an ounce, although February US futures gained 0.4% to $3,630.90. November PCE inflation eased to 3.8% from 3.9%, but stayed…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Rates and RBI",
+"Fed and global rates",
+"Commodities"
+],
+"bias": "Positive",
+"bias_pos": [
+"gained"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Weak opening seen for Indian stocks ahead of holidays",
+"link": "https://www.thehindubusinessline.com/markets/weak-opening-seen-for-indian-stocks-ahead-of-holidays/article71851310.ece",
+"published": "2026-12-24 07:28",
+"snippet": "Global markets remain firm",
+"source": "Hindu BusinessLine, Markets",
+"source_id": "hbl_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"weak"
+],
+"also": []
+},
+{
+"title": "Stock Market Highlights: Sensex settles 786 pts lower post CAS, Nifty below 25,300; TechM, BEL drop 3% each",
+"link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
+"published": "2026-12-24 06:57",
+"snippet": "",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"India Defence"
+],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"drop"
+],
+"also": []
+},
+{
+"title": "Battered Bitcoin braces for $9 billion Christmas expiry",
+"link": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
+"published": "2026-12-24 06:49",
+"snippet": "Bitcoin traders are bracing for heightened volatility as $9 billion in options contracts expire on Christmas Day. With US stock markets closed but crypto trading uninterrupted, price swings could intensify. Bitcoin’s rebound following Anthropic’s research has faded amid ETF outflows and weak…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [],
+"bias": "Negative",
+"bias_pos": [
+"rebound"
+],
+"bias_neg": [
+"contracts",
+"outflows",
+"volatility",
+"weak"
+],
+"also": []
+},
+{
+"title": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms",
+"published": "2026-12-24 06:19",
+"snippet": "Asian markets advanced Thursday after Wall Street gains and a six-month truce between Washington and Beijing. The MSCI Asia Pacific Index climbed, with Japan, South Korea and Australia opening higher. Firm US growth and easing inflation supported sentiment, though traders still expected Federal…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Rates and RBI",
+"Growth data"
+],
+"bias": "Positive",
+"bias_pos": [
+"easing",
+"gain",
+"gains",
+"rebound"
+],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+"link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+"published": "2026-12-24 05:28",
+"snippet": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT",
+"Media"
+],
+"themes": [],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+"link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+"published": "2026-12-24 03:42",
+"snippet": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [
+"IT"
+],
+"themes": [
+"Trade and geopolitics"
+],
+"bias": "Unclear",
+"bias_pos": [],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
+"link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
+"published": "2026-12-24 02:36",
+"snippet": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further Federal Reserve rate hikes in 2027.…",
+"source": "Economic Times, Markets",
+"source_id": "et_markets",
+"kind": "news",
+"region": "India",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Rates and RBI",
+"Fed and global rates",
+"Growth data"
+],
+"bias": "Negative",
+"bias_pos": [],
+"bias_neg": [
+"selloff"
+],
+"also": []
+},
 {
 "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
 "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
@@ -617,6 +3504,26 @@
 "approved",
 "approves"
 ],
+"bias_neg": [],
+"also": []
+},
+{
+"title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+"link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+"published": "2026-12-23 20:46",
+"snippet": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+"source": "CNBC, World markets",
+"source_id": "cnbc_world",
+"kind": "news",
+"region": "Global",
+"first_seen": "2026-12-25 01:51",
+"sectors": [],
+"themes": [
+"Rates and RBI",
+"Fed and global rates"
+],
+"bias": "Unclear",
+"bias_pos": [],
 "bias_neg": [],
 "also": []
 },

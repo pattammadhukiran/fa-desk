@@ -1,11 +1,15 @@
-Financial Astrology Desk, 2026-12-23 (NSE data to 2026-12-23)
-Both columns Bullish, week: Nifty EV & New Age Automotive, Nifty India Defence, Nifty Pharma
+Financial Astrology Desk, 2026-12-24 (NSE data to 2026-12-24)
+This week calls fixed today for 2026-12-28 to 2027-01-01; they stay as they are until the next fixing date.
+Next week calls fixed today for 2027-01-04 to 2027-01-08; they stay as they are until the next fixing date.
+Both columns Bullish, week: Nifty India Defence, Nifty Healthcare Index, Nifty Hospitals
 Both columns Bullish, month: none
-Both columns Bearish, week: Nifty IT, Nifty Telecommunications
+Both columns Bearish, week: Nifty IT, Nifty India Digital, Nifty Rural
 Both columns Bearish, month: Nifty Telecommunications
-Stay away moves: Nifty Capital Markets tomorrow conf: Neutral to Stay away; Nifty Auto tomorrow conf: Stay away to Neutral; Nifty FMCG tomorrow conf: Stay away to Neutral; Nifty India Internet tomorrow conf: Neutral to Stay away
+Stay away moves: Nifty Bank thisweek conf: Neutral to Stay away; Nifty Financial Services thisweek astro: Neutral to Stay away; Nifty Financial Services thisweek conf: Bearish to Stay away; Nifty Financial Services week astro: Stay away to Neutral; Nifty Financial Services week conf: Stay away to Bearish; Nifty Capital Markets tomorrow conf: Stay away to Bearish; Nifty Capital Markets thisweek conf: Stay away to Bearish; Nifty Capital Markets week conf: Stay away to Bearish; Nifty Media thisweek astro: Neutral to Stay away; Nifty Media thisweek conf: Bearish to Stay away; Nifty Media week astro: Stay away to Bearish; Nifty Media week conf: Stay away to Bearish; Nifty Auto tomorrow conf: Neutral to Stay away; Nifty Auto week conf: Stay away to Bearish; Nifty FMCG thisweek conf: Stay away to Bearish; Nifty Consumer Durables week conf: Stay away to Bearish; Nifty Realty week conf: Stay away to Bearish; Nifty India Consumption tomorrow conf: Stay away to Bearish; Nifty Mobility week conf: Stay away to Bearish; Nifty Housing week conf: Stay away to Bearish; Nifty India Tourism week conf: Stay away to Bearish; Nifty Capital Goods tomorrow conf: Neutral to Stay away; Nifty Capital Goods thisweek conf: Neutral to Stay away; Nifty Capital Goods week conf: Neutral to Stay away; Nifty NBFC thisweek astro: Neutral to Stay away; Nifty NBFC thisweek conf: Neutral to Stay away; Nifty NBFC week astro: Stay away to Neutral; Nifty NBFC week conf: Stay away to Neutral; Nifty Housing Finance week conf: Stay away to Neutral; Nifty Rural thisweek conf: Stay away to Bearish; Nifty EV & New Age Automotive thisweek conf: Bullish to Stay away; Nifty India Internet tomorrow conf: Stay away to Bearish; Nifty India Internet thisweek conf: Stay away to Bearish; Nifty India Internet week conf: Stay away to Bearish; Nifty Sugar & Ethanol tomorrow conf: Stay away to Neutral; Nifty Sugar & Ethanol thisweek conf: Stay away to Bearish
 Astro triggers in 7 days: none
-Nifty 50 next day: pivot 25,455, R1 25,597, S1 25,384, typical range 25,253 to 25,799
-Nifty Bank next day: pivot 62,757, R1 63,262, S1 62,485, typical range 62,077 to 63,904
-Nifty 50 tomorrow levels from 2026-12-22: High 25,526 stayed below R1; low 25,312 held above S1; closed 25,526, above the pivot.
-Nifty Bank tomorrow levels from 2026-12-22: High 63,028 stayed below R1; low 62,251 held above S1; closed 62,990, above the pivot.
+Nifty 50 next day: pivot 25,343, R1 25,433, S1 25,190, typical range 25,013 to 25,548
+Nifty Bank next day: pivot 62,960, R1 63,253, S1 62,684, typical range 62,149 to 63,805
+Nifty 50 week levels from 2026-12-18: High 25,761 stayed below R1; low 25,248 went through S1; closed 25,280, below the pivot.
+Nifty Bank week levels from 2026-12-18: High 63,918 stayed below R1; low 61,823 went through S2; closed 62,977, below the pivot.
+Nifty 50 tomorrow levels from 2026-12-23: High 25,496 stayed below R1; low 25,253 went through S1; closed 25,280, below the pivot.
+Nifty Bank tomorrow levels from 2026-12-23: High 63,235 stayed below R1; low 62,666 held above S1; closed 62,977, above the pivot.
