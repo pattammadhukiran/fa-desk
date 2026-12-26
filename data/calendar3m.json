@@ -1,5 +1,5 @@
 {
-"from": "2026-12-25",
+"from": "2026-12-26",
 "days": 91,
 "settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
 "holiday_years_missing": [
@@ -2257,8 +2257,8 @@
 "scored_d5": 70,
 "hits_d5": 39
 },
-"asof": "2026-12-25 01:52",
-"history_from": "2026-09-24",
+"asof": "2026-12-26 16:02",
+"history_from": "2026-09-25",
 "history": [
 {
 "ist": "2026-12-24 06:58",
