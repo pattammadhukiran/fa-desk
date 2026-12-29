@@ -1,5 +1,5 @@
 {
-"from": "2026-12-26",
+"from": "2026-12-29",
 "days": 91,
 "settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
 "holiday_years_missing": [
@@ -2254,11 +2254,11 @@
 }
 },
 "validation": {
-"scored_d5": 70,
-"hits_d5": 39
+"scored_d5": 66,
+"hits_d5": 36
 },
-"asof": "2026-12-26 16:02",
-"history_from": "2026-09-25",
+"asof": "2026-12-29 05:31",
+"history_from": "2026-09-28",
 "history": [
 {
 "ist": "2026-12-24 06:58",
@@ -5655,214 +5655,6 @@
 "session": "2026-10-05",
 "d1": 1.8,
 "d5": 2.45
-}
-}
-},
-{
-"ist": "2026-09-26 22:19",
-"date": "2026-09-26",
-"kind": "full_moon",
-"b1": "Moon",
-"b2": "Sun",
-"text": "Full moon (Purnima)",
-"pos": "9\u00b023' Pisces",
-"nak": "Uttara Bhadrapada",
-"tier": 2,
-"lore": [
-"FMCG",
-"Chemicals",
-"Pharma",
-"Oil & Gas"
-],
-"first_session": "2026-09-28",
-"timing": "weekend",
-"evidence": "full_moon",
-"expect": {
-"FMCG": {
-"label": "Neutral",
-"score": 0.35,
-"push": 0.0,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-},
-"Chemicals": {
-"label": "Neutral",
-"score": 0.32,
-"push": 0.0,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-},
-"Pharma": {
-"label": "Neutral",
-"score": 0.08,
-"push": 0.0,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-},
-"Oil & Gas": {
-"label": "Neutral",
-"score": -0.2,
-"push": 0.0,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-}
-},
-"expect_sky": "2026-09-27",
-"movers": [],
-"measure_from": "2026-09-28",
-"move": {
-"nifty_50": {
-"session": "2026-09-28",
-"d1": -1.56,
-"d5": -2.53
-},
-"nifty_bank": {
-"session": "2026-09-28",
-"d1": -1.99,
-"d5": -1.56
-}
-},
-"sector_move": {
-"FMCG": {
-"session": "2026-09-28",
-"d1": -1.47,
-"d5": -2.96
-},
-"Chemicals": {
-"session": "2026-09-28",
-"d1": -1.56,
-"d5": -3.98
-},
-"Pharma": {
-"session": "2026-09-28",
-"d1": -0.89,
-"d5": -3.28
-},
-"Oil & Gas": {
-"session": "2026-09-28",
-"d1": -1.86,
-"d5": -3.24
-}
-}
-},
-{
-"ist": "2026-09-26 12:38",
-"date": "2026-09-26",
-"kind": "ingress",
-"b1": "Mercury",
-"b2": "",
-"text": "Mercury enters Libra (Tula)",
-"pos": "0\u00b000' Libra",
-"nak": "Chitra",
-"tier": 3,
-"lore": [
-"IT",
-"Media",
-"Financial Services",
-"Auto",
-"Consumer Durables"
-],
-"first_session": "2026-09-28",
-"timing": "weekend",
-"evidence": null,
-"sign_from": "Virgo",
-"sign_to": "Libra",
-"expect": {
-"IT": {
-"label": "Bullish",
-"score": 0.8,
-"push": -0.6,
-"why": "",
-"rel_d1": 1.3,
-"hit_d1": true,
-"rel_d5": 3.03,
-"hit_d5": true
-},
-"Media": {
-"label": "Bullish",
-"score": 0.95,
-"push": -0.4,
-"why": "",
-"rel_d1": 0.82,
-"hit_d1": true,
-"rel_d5": 3.17,
-"hit_d5": true
-},
-"Financial Services": {
-"label": "Bullish",
-"score": 1.4,
-"push": -0.3,
-"why": "",
-"rel_d1": -0.13,
-"hit_d1": false,
-"rel_d5": 0.78,
-"hit_d5": true
-},
-"Auto": {
-"label": "Stay away",
-"score": 0.18,
-"push": 0.0,
-"why": "",
-"hit_d1": null,
-"hit_d5": null
-},
-"Consumer Durables": {
-"label": "Bullish",
-"score": 0.8,
-"push": -0.2,
-"why": "",
-"rel_d1": 1.26,
-"hit_d1": true,
-"rel_d5": -2.18,
-"hit_d5": false
-}
-},
-"expect_sky": "2026-09-27",
-"movers": [
-"Mercury"
-],
-"measure_from": "2026-09-28",
-"move": {
-"nifty_50": {
-"session": "2026-09-28",
-"d1": -1.56,
-"d5": -2.53
-},
-"nifty_bank": {
-"session": "2026-09-28",
-"d1": -1.99,
-"d5": -1.56
-}
-},
-"sector_move": {
-"IT": {
-"session": "2026-09-28",
-"d1": -0.26,
-"d5": 0.5
-},
-"Media": {
-"session": "2026-09-28",
-"d1": -0.74,
-"d5": 0.64
-},
-"Financial Services": {
-"session": "2026-09-28",
-"d1": -1.69,
-"d5": -1.75
-},
-"Auto": {
-"session": "2026-09-28",
-"d1": -1.64,
-"d5": -5.73
-},
-"Consumer Durables": {
-"session": "2026-09-28",
-"d1": -0.3,
-"d5": -4.71
 }
 }
 }

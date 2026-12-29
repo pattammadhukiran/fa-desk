@@ -757,3 +757,10 @@ DAILY 2026-12-24 (data to 2026-12-24) - GitHub run, prices from NSE end-of-day f
 - Nifty Sugar & Ethanol, thisweek, Astro + price: Stay away -> Bearish
 - Nifty Sugar & Ethanol, week, Astro only: Neutral -> Bearish
 - Nifty Services Sector, week, Astro only: Neutral -> Bearish
+
+DAILY 2026-12-28 (data to 2026-12-28) - GitHub run, prices from NSE end-of-day files
+- Nifty PSU Bank, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Private Bank, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty Housing Finance, tomorrow, Astro + price: Stay away -> Neutral
+- Nifty Hospitals, tomorrow, Astro + price: Bullish -> Neutral
+- Nifty Sugar & Ethanol, tomorrow, Astro + price: Neutral -> Bearish

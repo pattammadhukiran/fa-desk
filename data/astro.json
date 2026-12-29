@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-24",
- "first_trading_day": "2026-12-28",
+ "asof": "2026-12-28",
+ "first_trading_day": "2026-12-29",
  "ayanamsa": "Lahiri",
  "node": "mean",
  "ephemeris": "Swiss Ephemeris (Moshier), positions at 09:15 IST",
  "horizons": {
   "tomorrow": {
    "label": "Tomorrow",
-   "from": "2026-12-28",
-   "to": "2026-12-28",
+   "from": "2026-12-29",
+   "to": "2026-12-29",
    "samples": 1,
    "calls": {
     "Nifty Bank": {
@@ -2209,9 +2209,9 @@
   },
   "thisweek": {
    "label": "This week",
-   "from": "2026-12-28",
+   "from": "2026-12-29",
    "to": "2027-01-01",
-   "samples": 5,
+   "samples": 4,
    "calls": {
     "Nifty Bank": {
      "bias": "Bullish",
@@ -2272,7 +2272,7 @@
       ],
       [
        "Sun: friend's sign Sagittarius",
-       0.23
+       0.22
       ],
       [
        "Sun: Jupiter aspect/conjunction",
@@ -2302,7 +2302,7 @@
     "Nifty Private Bank": {
      "bias": "Neutral",
      "score": 0.27,
-     "positive": 0.93,
+     "positive": 0.92,
      "negative": 0.65,
      "rulers": {
       "Jupiter": 0.5,
@@ -2351,7 +2351,7 @@
     "Nifty Financial Services": {
      "bias": "Stay away",
      "score": -0.02,
-     "positive": 0.82,
+     "positive": 0.83,
      "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
@@ -2425,7 +2425,7 @@
       ],
       [
        "Jupiter: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Jupiter: retrograde",
@@ -2552,7 +2552,7 @@
       ],
       [
        "Mars: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Mars: Jupiter aspect/conjunction",
@@ -2579,9 +2579,9 @@
     },
     "Nifty FMCG": {
      "bias": "Neutral",
-     "score": 0.3,
-     "positive": 0.95,
-     "negative": 0.65,
+     "score": 0.27,
+     "positive": 0.89,
+     "negative": 0.62,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -2598,24 +2598,24 @@
        -0.3
       ],
       [
-       "Moon: friend's sign Leo",
-       0.15
-      ],
-      [
-       "Moon: conjunct Mars",
-       -0.15
-      ],
-      [
        "Moon: friend's sign Virgo",
-       0.15
+       0.19
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.12
+      ],
+      [
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
       ]
      ],
      "factor_cats": {
-      "dignity": 0.75,
-      "malefic conjunction": -0.15,
-      "Jupiter aspect": 0.2,
+      "dignity": 0.731,
+      "malefic conjunction": -0.094,
+      "Jupiter aspect": 0.162,
       "combustion": -0.3,
-      "Saturn aspect": -0.2
+      "Saturn aspect": -0.225
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -2628,9 +2628,9 @@
     },
     "Nifty Consumer Durables": {
      "bias": "Bullish",
-     "score": 0.66,
-     "positive": 1.16,
-     "negative": 0.5,
+     "score": 0.65,
+     "positive": 1.14,
+     "negative": 0.49,
      "rulers": {
       "Venus": 0.6,
       "Mercury": 0.2,
@@ -2655,16 +2655,16 @@
        -0.1
       ],
       [
-       "Moon: friend's sign Leo",
-       0.06
+       "Moon: friend's sign Virgo",
+       0.08
       ]
      ],
      "factor_cats": {
-      "dignity": 1.02,
+      "dignity": 1.012,
       "combustion": -0.3,
-      "Jupiter aspect": 0.14,
-      "Saturn aspect": -0.14,
-      "malefic conjunction": -0.06
+      "Jupiter aspect": 0.125,
+      "Saturn aspect": -0.15,
+      "malefic conjunction": -0.038
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -2674,14 +2674,14 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.66 is only just past the 0.6 line."
+      "Score +0.65 is only just past the 0.6 line."
      ]
     },
     "Nifty Pharma": {
      "bias": "Bullish",
-     "score": 0.61,
-     "positive": 0.92,
-     "negative": 0.3,
+     "score": 0.6,
+     "positive": 0.88,
+     "negative": 0.28,
      "rulers": {
       "Ketu": 0.4,
       "Sun": 0.3,
@@ -2695,7 +2695,7 @@
       ],
       [
        "Sun: friend's sign Sagittarius",
-       0.23
+       0.22
       ],
       [
        "Sun: Jupiter aspect/conjunction",
@@ -2706,15 +2706,15 @@
        -0.15
       ],
       [
-       "Moon: friend's sign Leo",
-       0.09
+       "Moon: friend's sign Virgo",
+       0.11
       ]
      ],
      "factor_cats": {
-      "dignity": 0.705,
-      "Jupiter aspect": 0.21,
-      "Saturn aspect": -0.21,
-      "malefic conjunction": -0.09
+      "dignity": 0.694,
+      "Jupiter aspect": 0.188,
+      "Saturn aspect": -0.225,
+      "malefic conjunction": -0.056
      },
      "next_trigger": {
       "date": "2027-01-15",
@@ -2724,7 +2724,7 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.61 is only just past the 0.6 line."
+      "Score +0.60 is only just past the 0.6 line."
      ]
     },
     "Nifty Healthcare Index": {
@@ -2745,11 +2745,11 @@
       ],
       [
        "Jupiter: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Ketu: friend's sign Cancer",
-       0.23
+       0.22
       ],
       [
        "Sun: Jupiter aspect/conjunction",
@@ -2891,7 +2891,7 @@
      "top_factors": [
       [
        "Mars: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Mars: Jupiter aspect/conjunction",
@@ -3131,9 +3131,9 @@
     },
     "Nifty India Consumption": {
      "bias": "Neutral",
-     "score": 0.42,
-     "positive": 1.02,
-     "negative": 0.6,
+     "score": 0.4,
+     "positive": 0.98,
+     "negative": 0.57,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -3150,24 +3150,24 @@
        -0.3
       ],
       [
-       "Moon: friend's sign Leo",
-       0.12
-      ],
-      [
-       "Moon: conjunct Mars",
-       -0.12
-      ],
-      [
        "Moon: friend's sign Virgo",
-       0.12
+       0.15
+      ],
+      [
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.1
       ]
      ],
      "factor_cats": {
-      "dignity": 0.84,
-      "malefic conjunction": -0.12,
-      "Jupiter aspect": 0.18,
+      "dignity": 0.825,
+      "malefic conjunction": -0.075,
+      "Jupiter aspect": 0.15,
       "combustion": -0.3,
-      "Saturn aspect": -0.18
+      "Saturn aspect": -0.2
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -3338,7 +3338,7 @@
       ],
       [
        "Mars: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Mars: Jupiter aspect/conjunction",
@@ -3476,7 +3476,7 @@
      "top_factors": [
       [
        "Sun: friend's sign Sagittarius",
-       0.23
+       0.22
       ],
       [
        "Mars: friend's sign Leo",
@@ -3514,9 +3514,9 @@
     },
     "Nifty India Tourism": {
      "bias": "Bullish",
-     "score": 0.77,
-     "positive": 1.06,
-     "negative": 0.3,
+     "score": 0.75,
+     "positive": 1.03,
+     "negative": 0.28,
      "rulers": {
       "Venus": 0.4,
       "Jupiter": 0.3,
@@ -3530,27 +3530,27 @@
       ],
       [
        "Jupiter: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Jupiter: retrograde",
        -0.15
       ],
       [
-       "Moon: friend's sign Leo",
-       0.09
+       "Moon: friend's sign Virgo",
+       0.11
       ],
       [
-       "Moon: conjunct Mars",
-       -0.09
+       "Moon: Saturn aspect",
+       -0.07
       ]
      ],
      "factor_cats": {
-      "dignity": 1.005,
+      "dignity": 0.994,
       "retrograde": -0.15,
-      "malefic conjunction": -0.09,
-      "Jupiter aspect": 0.06,
-      "Saturn aspect": -0.06
+      "malefic conjunction": -0.056,
+      "Jupiter aspect": 0.037,
+      "Saturn aspect": -0.075
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -3667,9 +3667,9 @@
     },
     "Nifty Cement": {
      "bias": "Neutral",
-     "score": 0.31,
-     "positive": 0.53,
-     "negative": 0.23,
+     "score": 0.3,
+     "positive": 0.51,
+     "negative": 0.21,
      "rulers": {
       "Saturn": 0.5,
       "Mars": 0.3,
@@ -3679,7 +3679,7 @@
      "top_factors": [
       [
        "Mars: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Mars: Jupiter aspect/conjunction",
@@ -3690,20 +3690,20 @@
        -0.12
       ],
       [
-       "Moon: friend's sign Leo",
-       0.06
+       "Moon: friend's sign Virgo",
+       0.08
       ],
       [
-       "Moon: conjunct Mars",
-       -0.06
+       "Moon: Saturn aspect",
+       -0.05
       ]
      ],
      "factor_cats": {
       "Mars aspect": -0.125,
-      "dignity": 0.345,
-      "Jupiter aspect": 0.19,
-      "malefic conjunction": -0.06,
-      "Saturn aspect": -0.04
+      "dignity": 0.338,
+      "Jupiter aspect": 0.175,
+      "malefic conjunction": -0.038,
+      "Saturn aspect": -0.05
      },
      "next_trigger": {
       "date": "2027-01-11",
@@ -3734,7 +3734,7 @@
       ],
       [
        "Mars: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Mars: Jupiter aspect/conjunction",
@@ -3764,9 +3764,9 @@
     },
     "Nifty Telecommunications": {
      "bias": "Bearish",
-     "score": -0.69,
-     "positive": 0.41,
-     "negative": 1.1,
+     "score": -0.7,
+     "positive": 0.39,
+     "negative": 1.09,
      "rulers": {
       "Mercury": 0.5,
       "Rahu": 0.3,
@@ -3787,20 +3787,20 @@
        -0.25
       ],
       [
-       "Moon: friend's sign Leo",
-       0.06
+       "Moon: friend's sign Virgo",
+       0.08
       ],
       [
-       "Moon: conjunct Mars",
-       -0.06
+       "Moon: Saturn aspect",
+       -0.05
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Jupiter aspect": 0.29,
-      "Saturn aspect": -0.29,
-      "dignity": 0.12,
-      "malefic conjunction": -0.06
+      "Jupiter aspect": 0.275,
+      "Saturn aspect": -0.3,
+      "dignity": 0.113,
+      "malefic conjunction": -0.038
      },
      "next_trigger": {
       "date": "2027-01-10",
@@ -3810,15 +3810,15 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score -0.69 is only just past the 0.6 line.",
+      "Score -0.70 is only just past the 0.6 line.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
     "Nifty Insurance": {
      "bias": "Neutral",
-     "score": 0.17,
-     "positive": 0.61,
-     "negative": 0.45,
+     "score": 0.15,
+     "positive": 0.58,
+     "negative": 0.43,
      "rulers": {
       "Jupiter": 0.5,
       "Moon": 0.3,
@@ -3835,25 +3835,25 @@
        -0.25
       ],
       [
-       "Moon: friend's sign Leo",
-       0.09
-      ],
-      [
-       "Moon: conjunct Mars",
-       -0.09
-      ],
-      [
        "Moon: friend's sign Virgo",
-       0.09
+       0.11
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.07
+      ],
+      [
+       "Moon: friend's sign Leo",
+       0.06
       ]
      ],
      "factor_cats": {
-      "dignity": 0.555,
+      "dignity": 0.544,
       "retrograde": -0.25,
-      "malefic conjunction": -0.09,
-      "Jupiter aspect": 0.06,
+      "malefic conjunction": -0.056,
+      "Jupiter aspect": 0.037,
       "Mars aspect": -0.05,
-      "Saturn aspect": -0.06
+      "Saturn aspect": -0.075
      },
      "next_trigger": {
       "date": "2027-01-25",
@@ -3869,7 +3869,7 @@
     "Nifty NBFC": {
      "bias": "Stay away",
      "score": -0.02,
-     "positive": 0.82,
+     "positive": 0.83,
      "negative": 0.85,
      "rulers": {
       "Jupiter": 0.5,
@@ -3920,7 +3920,7 @@
     },
     "Nifty Housing Finance": {
      "bias": "Bullish",
-     "score": 0.93,
+     "score": 0.92,
      "positive": 1.12,
      "negative": 0.2,
      "rulers": {
@@ -3940,7 +3940,7 @@
       ],
       [
        "Mars: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Jupiter: retrograde",
@@ -3985,11 +3985,11 @@
       ],
       [
        "Jupiter: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Ketu: friend's sign Cancer",
-       0.23
+       0.22
       ],
       [
        "Sun: Jupiter aspect/conjunction",
@@ -4020,9 +4020,9 @@
     },
     "Nifty Retail": {
      "bias": "Neutral",
-     "score": 0.42,
-     "positive": 1.02,
-     "negative": 0.6,
+     "score": 0.4,
+     "positive": 0.98,
+     "negative": 0.57,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -4039,24 +4039,24 @@
        -0.3
       ],
       [
-       "Moon: friend's sign Leo",
-       0.12
-      ],
-      [
-       "Moon: conjunct Mars",
-       -0.12
-      ],
-      [
        "Moon: friend's sign Virgo",
-       0.12
+       0.15
+      ],
+      [
+       "Mercury: Jupiter aspect/conjunction",
+       0.1
+      ],
+      [
+       "Mercury: Saturn aspect",
+       -0.1
       ]
      ],
      "factor_cats": {
-      "dignity": 0.84,
-      "malefic conjunction": -0.12,
-      "Jupiter aspect": 0.18,
+      "dignity": 0.825,
+      "malefic conjunction": -0.075,
+      "Jupiter aspect": 0.15,
       "combustion": -0.3,
-      "Saturn aspect": -0.18
+      "Saturn aspect": -0.2
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -4071,9 +4071,9 @@
     },
     "Nifty Rural": {
      "bias": "Neutral",
-     "score": 0.55,
-     "positive": 0.85,
-     "negative": 0.3,
+     "score": 0.52,
+     "positive": 0.79,
+     "negative": 0.27,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -4086,28 +4086,28 @@
        0.45
       ],
       [
+       "Moon: friend's sign Virgo",
+       0.19
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.12
+      ],
+      [
        "Moon: friend's sign Leo",
-       0.15
+       0.09
       ],
       [
        "Moon: conjunct Mars",
-       -0.15
-      ],
-      [
-       "Moon: friend's sign Virgo",
-       0.15
-      ],
-      [
-       "Moon: Jupiter aspect/conjunction",
-       0.1
+       -0.09
       ]
      ],
      "factor_cats": {
-      "dignity": 0.75,
-      "malefic conjunction": -0.15,
-      "Jupiter aspect": 0.1,
+      "dignity": 0.731,
+      "malefic conjunction": -0.094,
+      "Jupiter aspect": 0.062,
       "Mars aspect": -0.05,
-      "Saturn aspect": -0.1
+      "Saturn aspect": -0.125
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -4117,7 +4117,7 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.55 sits just inside Neutral; a small shift would flip it.",
+      "Score +0.52 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -4169,8 +4169,8 @@
     },
     "Nifty EV & New Age Automotive": {
      "bias": "Bullish",
-     "score": 0.97,
-     "positive": 0.97,
+     "score": 0.98,
+     "positive": 0.98,
      "negative": 0.0,
      "rulers": {
       "Venus": 0.4,
@@ -4185,7 +4185,7 @@
       ],
       [
        "Mars: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Mars: Jupiter aspect/conjunction",
@@ -4225,7 +4225,7 @@
       ],
       [
        "Mars: friend's sign Leo",
-       0.23
+       0.22
       ],
       [
        "Mercury: Jupiter aspect/conjunction",
@@ -4300,9 +4300,9 @@
     },
     "Nifty Sugar & Ethanol": {
      "bias": "Neutral",
-     "score": 0.49,
-     "positive": 0.77,
-     "negative": 0.28,
+     "score": 0.47,
+     "positive": 0.73,
+     "negative": 0.25,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.3,
@@ -4315,28 +4315,28 @@
        0.45
       ],
       [
+       "Moon: friend's sign Virgo",
+       0.15
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.1
+      ],
+      [
        "Moon: friend's sign Leo",
-       0.12
+       0.08
       ],
       [
        "Moon: conjunct Mars",
-       -0.12
-      ],
-      [
-       "Moon: friend's sign Virgo",
-       0.12
-      ],
-      [
-       "Moon: Jupiter aspect/conjunction",
-       0.08
+       -0.08
       ]
      ],
      "factor_cats": {
-      "dignity": 0.69,
-      "malefic conjunction": -0.12,
-      "Jupiter aspect": 0.08,
+      "dignity": 0.675,
+      "malefic conjunction": -0.075,
+      "Jupiter aspect": 0.05,
       "Mars aspect": -0.075,
-      "Saturn aspect": -0.08
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -4346,7 +4346,7 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.49 sits just inside Neutral; a small shift would flip it.",
+      "Score +0.47 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -4380,7 +4380,7 @@
       ],
       [
        "Jupiter: friend's sign Leo",
-       0.23
+       0.22
       ]
      ],
      "factor_cats": {
@@ -6604,9 +6604,9 @@
   },
   "thismonth": {
    "label": "This month",
-   "from": "2026-12-28",
+   "from": "2026-12-29",
    "to": "2026-12-31",
-   "samples": 4,
+   "samples": 3,
    "calls": {
     "Nifty Bank": {
      "bias": "Bullish",
@@ -6974,9 +6974,9 @@
     },
     "Nifty FMCG": {
      "bias": "Neutral",
-     "score": 0.34,
-     "positive": 1.05,
-     "negative": 0.71,
+     "score": 0.32,
+     "positive": 1.01,
+     "negative": 0.69,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -6993,24 +6993,24 @@
        -0.3
       ],
       [
-       "Moon: friend's sign Leo",
-       0.19
-      ],
-      [
-       "Moon: conjunct Mars",
-       -0.19
-      ],
-      [
        "Moon: friend's sign Virgo",
-       0.19
+       0.25
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.17
+      ],
+      [
+       "Moon: friend's sign Leo",
+       0.12
       ]
      ],
      "factor_cats": {
       "dignity": 0.825,
-      "malefic conjunction": -0.188,
-      "Jupiter aspect": 0.225,
+      "malefic conjunction": -0.125,
+      "Jupiter aspect": 0.183,
       "combustion": -0.3,
-      "Saturn aspect": -0.225
+      "Saturn aspect": -0.267
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -7024,8 +7024,8 @@
     "Nifty Consumer Durables": {
      "bias": "Bullish",
      "score": 0.67,
-     "positive": 1.2,
-     "negative": 0.53,
+     "positive": 1.18,
+     "negative": 0.52,
      "rulers": {
       "Venus": 0.6,
       "Mercury": 0.2,
@@ -7050,16 +7050,16 @@
        -0.1
       ],
       [
-       "Moon: friend's sign Leo",
-       0.08
+       "Moon: friend's sign Virgo",
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 1.05,
       "combustion": -0.3,
-      "Jupiter aspect": 0.15,
-      "Saturn aspect": -0.15,
-      "malefic conjunction": -0.075
+      "Jupiter aspect": 0.133,
+      "Saturn aspect": -0.167,
+      "malefic conjunction": -0.05
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -7074,9 +7074,9 @@
     },
     "Nifty Pharma": {
      "bias": "Bullish",
-     "score": 0.64,
-     "positive": 0.97,
-     "negative": 0.34,
+     "score": 0.62,
+     "positive": 0.95,
+     "negative": 0.33,
      "rulers": {
       "Ketu": 0.4,
       "Sun": 0.3,
@@ -7101,15 +7101,15 @@
        -0.15
       ],
       [
-       "Moon: friend's sign Leo",
-       0.11
+       "Moon: friend's sign Virgo",
+       0.15
       ]
      ],
      "factor_cats": {
       "dignity": 0.75,
-      "Jupiter aspect": 0.225,
-      "Saturn aspect": -0.225,
-      "malefic conjunction": -0.112
+      "Jupiter aspect": 0.2,
+      "Saturn aspect": -0.25,
+      "malefic conjunction": -0.075
      },
      "next_trigger": {
       "date": "2027-01-15",
@@ -7119,7 +7119,7 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.64 is only just past the 0.6 line."
+      "Score +0.62 is only just past the 0.6 line."
      ]
     },
     "Nifty Healthcare Index": {
@@ -7526,9 +7526,9 @@
     },
     "Nifty India Consumption": {
      "bias": "Neutral",
-     "score": 0.45,
-     "positive": 1.1,
-     "negative": 0.65,
+     "score": 0.43,
+     "positive": 1.07,
+     "negative": 0.63,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -7545,24 +7545,24 @@
        -0.3
       ],
       [
-       "Moon: friend's sign Leo",
-       0.15
-      ],
-      [
-       "Moon: conjunct Mars",
-       -0.15
-      ],
-      [
        "Moon: friend's sign Virgo",
-       0.15
+       0.2
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.13
+      ],
+      [
+       "Moon: friend's sign Leo",
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.9,
-      "malefic conjunction": -0.15,
-      "Jupiter aspect": 0.2,
+      "malefic conjunction": -0.1,
+      "Jupiter aspect": 0.167,
       "combustion": -0.3,
-      "Saturn aspect": -0.2
+      "Saturn aspect": -0.233
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -7909,9 +7909,9 @@
     },
     "Nifty India Tourism": {
      "bias": "Bullish",
-     "score": 0.79,
-     "positive": 1.12,
-     "negative": 0.34,
+     "score": 0.78,
+     "positive": 1.1,
+     "negative": 0.33,
      "rulers": {
       "Venus": 0.4,
       "Jupiter": 0.3,
@@ -7932,20 +7932,20 @@
        -0.15
       ],
       [
-       "Moon: friend's sign Leo",
-       0.11
+       "Moon: friend's sign Virgo",
+       0.15
       ],
       [
-       "Moon: conjunct Mars",
-       -0.11
+       "Moon: Saturn aspect",
+       -0.1
       ]
      ],
      "factor_cats": {
       "dignity": 1.05,
       "retrograde": -0.15,
-      "malefic conjunction": -0.112,
-      "Jupiter aspect": 0.075,
-      "Saturn aspect": -0.075
+      "malefic conjunction": -0.075,
+      "Jupiter aspect": 0.05,
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -8062,9 +8062,9 @@
     },
     "Nifty Cement": {
      "bias": "Neutral",
-     "score": 0.33,
-     "positive": 0.57,
-     "negative": 0.25,
+     "score": 0.32,
+     "positive": 0.56,
+     "negative": 0.24,
      "rulers": {
       "Saturn": 0.5,
       "Mars": 0.3,
@@ -8085,20 +8085,20 @@
        -0.12
       ],
       [
-       "Moon: friend's sign Leo",
-       0.08
+       "Moon: friend's sign Virgo",
+       0.1
       ],
       [
-       "Moon: conjunct Mars",
-       -0.08
+       "Moon: Saturn aspect",
+       -0.07
       ]
      ],
      "factor_cats": {
       "Mars aspect": -0.125,
       "dignity": 0.375,
-      "Jupiter aspect": 0.2,
-      "malefic conjunction": -0.075,
-      "Saturn aspect": -0.05
+      "Jupiter aspect": 0.183,
+      "malefic conjunction": -0.05,
+      "Saturn aspect": -0.067
      },
      "next_trigger": {
       "date": "2027-01-11",
@@ -8160,7 +8160,7 @@
     "Nifty Telecommunications": {
      "bias": "Bearish",
      "score": -0.68,
-     "positive": 0.45,
+     "positive": 0.43,
      "negative": 1.12,
      "rulers": {
       "Mercury": 0.5,
@@ -8182,20 +8182,20 @@
        -0.25
       ],
       [
-       "Moon: friend's sign Leo",
-       0.08
+       "Moon: friend's sign Virgo",
+       0.1
       ],
       [
-       "Moon: conjunct Mars",
-       -0.08
+       "Moon: Saturn aspect",
+       -0.07
       ]
      ],
      "factor_cats": {
       "combustion": -0.75,
-      "Jupiter aspect": 0.3,
-      "Saturn aspect": -0.3,
+      "Jupiter aspect": 0.283,
+      "Saturn aspect": -0.317,
       "dignity": 0.15,
-      "malefic conjunction": -0.075
+      "malefic conjunction": -0.05
      },
      "next_trigger": {
       "date": "2027-01-10",
@@ -8211,9 +8211,9 @@
     },
     "Nifty Insurance": {
      "bias": "Neutral",
-     "score": 0.19,
-     "positive": 0.68,
-     "negative": 0.49,
+     "score": 0.18,
+     "positive": 0.65,
+     "negative": 0.48,
      "rulers": {
       "Jupiter": 0.5,
       "Moon": 0.3,
@@ -8230,25 +8230,25 @@
        -0.25
       ],
       [
-       "Moon: friend's sign Leo",
-       0.11
-      ],
-      [
-       "Moon: conjunct Mars",
-       -0.11
-      ],
-      [
        "Moon: friend's sign Virgo",
-       0.11
+       0.15
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.1
+      ],
+      [
+       "Moon: friend's sign Leo",
+       0.07
       ]
      ],
      "factor_cats": {
       "dignity": 0.6,
       "retrograde": -0.25,
-      "malefic conjunction": -0.112,
-      "Jupiter aspect": 0.075,
+      "malefic conjunction": -0.075,
+      "Jupiter aspect": 0.05,
       "Mars aspect": -0.05,
-      "Saturn aspect": -0.075
+      "Saturn aspect": -0.1
      },
      "next_trigger": {
       "date": "2027-01-25",
@@ -8415,9 +8415,9 @@
     },
     "Nifty Retail": {
      "bias": "Neutral",
-     "score": 0.45,
-     "positive": 1.1,
-     "negative": 0.65,
+     "score": 0.43,
+     "positive": 1.07,
+     "negative": 0.63,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.4,
@@ -8434,24 +8434,24 @@
        -0.3
       ],
       [
-       "Moon: friend's sign Leo",
-       0.15
-      ],
-      [
-       "Moon: conjunct Mars",
-       -0.15
-      ],
-      [
        "Moon: friend's sign Virgo",
-       0.15
+       0.2
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.13
+      ],
+      [
+       "Moon: friend's sign Leo",
+       0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.9,
-      "malefic conjunction": -0.15,
-      "Jupiter aspect": 0.2,
+      "malefic conjunction": -0.1,
+      "Jupiter aspect": 0.167,
       "combustion": -0.3,
-      "Saturn aspect": -0.2
+      "Saturn aspect": -0.233
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -8466,9 +8466,9 @@
     },
     "Nifty Rural": {
      "bias": "Neutral",
-     "score": 0.59,
-     "positive": 0.95,
-     "negative": 0.36,
+     "score": 0.57,
+     "positive": 0.91,
+     "negative": 0.34,
      "rulers": {
       "Moon": 0.5,
       "Venus": 0.3,
@@ -8481,28 +8481,28 @@
        0.45
       ],
       [
+       "Moon: friend's sign Virgo",
+       0.25
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.17
+      ],
+      [
        "Moon: friend's sign Leo",
-       0.19
+       0.12
       ],
       [
        "Moon: conjunct Mars",
-       -0.19
-      ],
-      [
-       "Moon: friend's sign Virgo",
-       0.19
-      ],
-      [
-       "Moon: Jupiter aspect/conjunction",
-       0.12
+       -0.12
       ]
      ],
      "factor_cats": {
       "dignity": 0.825,
-      "malefic conjunction": -0.188,
-      "Jupiter aspect": 0.125,
+      "malefic conjunction": -0.125,
+      "Jupiter aspect": 0.083,
       "Mars aspect": -0.05,
-      "Saturn aspect": -0.125
+      "Saturn aspect": -0.167
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -8512,7 +8512,7 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.59 sits just inside Neutral; a small shift would flip it.",
+      "Score +0.57 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -8695,9 +8695,9 @@
     },
     "Nifty Sugar & Ethanol": {
      "bias": "Neutral",
-     "score": 0.52,
-     "positive": 0.85,
-     "negative": 0.33,
+     "score": 0.51,
+     "positive": 0.82,
+     "negative": 0.31,
      "rulers": {
       "Moon": 0.4,
       "Venus": 0.3,
@@ -8710,28 +8710,28 @@
        0.45
       ],
       [
+       "Moon: friend's sign Virgo",
+       0.2
+      ],
+      [
+       "Moon: Saturn aspect",
+       -0.13
+      ],
+      [
        "Moon: friend's sign Leo",
-       0.15
+       0.1
       ],
       [
        "Moon: conjunct Mars",
-       -0.15
-      ],
-      [
-       "Moon: friend's sign Virgo",
-       0.15
-      ],
-      [
-       "Moon: Jupiter aspect/conjunction",
-       0.1
+       -0.1
       ]
      ],
      "factor_cats": {
       "dignity": 0.75,
-      "malefic conjunction": -0.15,
-      "Jupiter aspect": 0.1,
+      "malefic conjunction": -0.1,
+      "Jupiter aspect": 0.067,
       "Mars aspect": -0.075,
-      "Saturn aspect": -0.1
+      "Saturn aspect": -0.133
      },
      "next_trigger": {
       "date": "2027-01-02",
@@ -8741,7 +8741,7 @@
      },
      "events_in_window": 0,
      "caveats": [
-      "Score +0.52 sits just inside Neutral; a small shift would flip it.",
+      "Score +0.51 sits just inside Neutral; a small shift would flip it.",
       "Theme ruler map is new in v0.2 and untested."
      ]
     },
@@ -11182,7 +11182,7 @@
   },
   "thisyear": {
    "label": "This year",
-   "from": "2026-12-28",
+   "from": "2026-12-29",
    "to": "2026-12-31",
    "samples": 1,
    "calls": {
@@ -26328,12 +26328,6 @@
  ],
  "moon_ingress": [
   {
-   "date": "2026-12-28",
-   "planet": "Moon",
-   "kind": "ingress",
-   "text": "Moon enters Leo"
-  },
-  {
    "date": "2026-12-30",
    "planet": "Moon",
    "kind": "ingress",
@@ -26398,68 +26392,74 @@
    "planet": "Moon",
    "kind": "ingress",
    "text": "Moon enters Cancer"
+  },
+  {
+   "date": "2027-01-24",
+   "planet": "Moon",
+   "kind": "ingress",
+   "text": "Moon enters Leo"
   }
  ],
  "snapshot": {
   "Sun": {
    "sign": "Sagittarius",
-   "deg": 12.17,
+   "deg": 13.19,
    "retro": false,
    "combust": false,
    "score": 0.75
   },
   "Moon": {
    "sign": "Leo",
-   "deg": 9.04,
+   "deg": 22.98,
    "retro": false,
    "combust": false,
    "score": 0.5
   },
   "Mars": {
    "sign": "Leo",
-   "deg": 15.11,
+   "deg": 15.26,
    "retro": false,
    "combust": false,
    "score": 1.25
   },
   "Mercury": {
    "sign": "Sagittarius",
-   "deg": 9.54,
+   "deg": 11.13,
    "retro": false,
    "combust": true,
    "score": -1.5
   },
   "Jupiter": {
    "sign": "Leo",
-   "deg": 2.42,
+   "deg": 2.37,
    "retro": true,
    "combust": false,
    "score": 0.25
   },
   "Venus": {
    "sign": "Libra",
-   "deg": 25.47,
+   "deg": 26.44,
    "retro": false,
    "combust": false,
    "score": 1.5
   },
   "Saturn": {
    "sign": "Pisces",
-   "deg": 13.96,
+   "deg": 13.99,
    "retro": false,
    "combust": false,
    "score": -0.25
   },
   "Rahu": {
    "sign": "Capricorn",
-   "deg": 28.81,
+   "deg": 28.76,
    "retro": false,
    "combust": false,
    "score": 0
   },
   "Ketu": {
    "sign": "Cancer",
-   "deg": 28.81,
+   "deg": 28.76,
    "retro": false,
    "combust": false,
    "score": 0.75

@@ -1,0 +1,753 @@
+{
+"run": "2026-12-28",
+"data_date": "2026-12-28",
+"bench_close": 25390.65,
+"calls": {
+"Nifty Bank": {
+"close": 63391.75,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.75,
+"conf": "Stay away",
+"cats": {
+"dignity": 1.05,
+"retrograde": -0.3
+}
+}
+},
+"Nifty PSU Bank": {
+"close": 9262.0,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.3,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.6,
+"retrograde": -0.25,
+"Jupiter aspect": 0.15,
+"Saturn aspect": -0.15,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty Private Bank": {
+"close": 31448.8,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.27,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.825,
+"retrograde": -0.25,
+"combustion": -0.3,
+"Jupiter aspect": 0.1,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty Financial Services": {
+"close": 28386.05,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Stay away",
+"score": -0.02,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.675,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Jupiter aspect": 0.15,
+"Saturn aspect": -0.15
+}
+}
+},
+"Nifty Capital Markets": {
+"close": 6043.95,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bearish",
+"score": -0.68,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.25,
+"dignity": 0.225,
+"retrograde": -0.15
+}
+}
+},
+"Nifty IT": {
+"close": 31871.55,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bearish",
+"score": -0.9,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.9,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3
+}
+}
+},
+"Nifty Media": {
+"close": 1566.7,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Stay away",
+"score": 0.0,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.6,
+"combustion": -0.6,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2
+}
+}
+},
+"Nifty Auto": {
+"close": 27983.05,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 1.07,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"Jupiter aspect": 0.15,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty FMCG": {
+"close": 47714.0,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.4,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.825,
+"malefic conjunction": -0.375,
+"Jupiter aspect": 0.35,
+"combustion": -0.3,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty Consumer Durables": {
+"close": 37374.4,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.7,
+"conf": "Stay away",
+"cats": {
+"dignity": 1.05,
+"combustion": -0.3,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.1,
+"malefic conjunction": -0.15
+}
+}
+},
+"Nifty Pharma": {
+"close": 31530.6,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.68,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.15,
+"malefic conjunction": -0.225
+}
+}
+},
+"Nifty Healthcare Index": {
+"close": 19170.05,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.6,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2,
+"retrograde": -0.15
+}
+}
+},
+"Nifty Metal": {
+"close": 11385.4,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.7,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty Energy": {
+"close": 36210.45,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Saturn aspect": -0.25,
+"Mars aspect": -0.075
+}
+}
+},
+"Nifty Oil & Gas": {
+"close": 10972.9,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.25,
+"conf": "Neutral",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.225,
+"Jupiter aspect": 0.15
+}
+}
+},
+"Nifty Realty": {
+"close": 924.05,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 1.02,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.825,
+"Jupiter aspect": 0.25,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty Infrastructure": {
+"close": 9168.55,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.5,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"Jupiter aspect": 0.25
+}
+}
+},
+"Nifty PSE": {
+"close": 9511.35,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3,
+"Mars aspect": -0.1
+}
+}
+},
+"Nifty India Defence": {
+"close": 9767.35,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.85,
+"conf": "Bullish",
+"cats": {
+"dignity": 0.6,
+"Jupiter aspect": 0.4,
+"Saturn aspect": -0.1,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty Chemicals": {
+"close": 28784.15,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.17,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.075,
+"dignity": 0.15,
+"Jupiter aspect": 0.1
+}
+}
+},
+"Nifty India Consumption": {
+"close": 12184.9,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.5,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.9,
+"malefic conjunction": -0.3,
+"Jupiter aspect": 0.3,
+"combustion": -0.3,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty CPSE": {
+"close": 6222.4,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3,
+"Mars aspect": -0.1
+}
+}
+},
+"Nifty Commodities": {
+"close": 9029.5,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.1,
+"dignity": 0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty India Digital": {
+"close": 8740.85,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bearish",
+"score": -0.9,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.9,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.3
+}
+}
+},
+"Nifty Mobility": {
+"close": 23417.6,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.82,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.975,
+"Jupiter aspect": 0.25,
+"combustion": -0.3,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty Housing": {
+"close": 11856.7,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.88,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Mars aspect": -0.075
+}
+}
+},
+"Nifty India Manufacturing": {
+"close": 16037.4,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.1,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.1,
+"dignity": 0.3,
+"Jupiter aspect": 0.3,
+"combustion": -0.3,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty India Railways PSU": {
+"close": 2450.8,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.15
+}
+}
+},
+"Nifty India Tourism": {
+"close": 8209.3,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.83,
+"conf": "Stay away",
+"cats": {
+"dignity": 1.05,
+"retrograde": -0.15,
+"malefic conjunction": -0.225,
+"Jupiter aspect": 0.15
+}
+}
+},
+"Nifty Capital Goods": {
+"close": 15643.74,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.7,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty Power": {
+"close": 7866.64,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.525,
+"Jupiter aspect": 0.35,
+"Saturn aspect": -0.25,
+"Mars aspect": -0.075
+}
+}
+},
+"Nifty Cement": {
+"close": 13319.0,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.35,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"Jupiter aspect": 0.25,
+"malefic conjunction": -0.15
+}
+}
+},
+"Nifty Construction": {
+"close": 10975.13,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.55,
+"conf": "Neutral",
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.525,
+"Jupiter aspect": 0.15
+}
+}
+},
+"Nifty Telecommunications": {
+"close": 3401.94,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bearish",
+"score": -0.65,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Jupiter aspect": 0.35,
+"Saturn aspect": -0.25,
+"dignity": 0.15,
+"malefic conjunction": -0.15
+}
+}
+},
+"Nifty Insurance": {
+"close": 1832.78,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.23,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.6,
+"retrograde": -0.25,
+"malefic conjunction": -0.225,
+"Jupiter aspect": 0.15,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty NBFC": {
+"close": 51998.41,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Stay away",
+"score": -0.02,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.675,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Jupiter aspect": 0.15,
+"Saturn aspect": -0.15
+}
+}
+},
+"Nifty Housing Finance": {
+"close": 664.09,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.92,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.975,
+"retrograde": -0.2,
+"Jupiter aspect": 0.15
+}
+}
+},
+"Nifty Hospitals": {
+"close": 4707.64,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.6,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.75,
+"Jupiter aspect": 0.2,
+"Saturn aspect": -0.2,
+"retrograde": -0.15
+}
+}
+},
+"Nifty Retail": {
+"close": 3242.87,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.5,
+"conf": "Neutral",
+"cats": {
+"dignity": 0.9,
+"malefic conjunction": -0.3,
+"Jupiter aspect": 0.3,
+"combustion": -0.3,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty Rural": {
+"close": 14979.75,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.65,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.825,
+"malefic conjunction": -0.375,
+"Jupiter aspect": 0.25,
+"Mars aspect": -0.05
+}
+}
+},
+"Nifty MNC": {
+"close": 30136.8,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.15,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.45,
+"combustion": -0.3,
+"Jupiter aspect": 0.1,
+"Saturn aspect": -0.1
+}
+}
+},
+"Nifty EV & New Age Automotive": {
+"close": 3202.15,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bullish",
+"score": 0.98,
+"conf": "Stay away",
+"cats": {
+"dignity": 0.825,
+"Jupiter aspect": 0.15
+}
+}
+},
+"Nifty Transportation & Logistics": {
+"close": 26386.65,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": -0.17,
+"conf": "Bearish",
+"cats": {
+"Mars aspect": -0.1,
+"combustion": -0.45,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.15,
+"dignity": 0.225
+}
+}
+},
+"Nifty India Internet": {
+"close": 1487.7,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Bearish",
+"score": -0.75,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.25
+}
+}
+},
+"Nifty Sugar & Ethanol": {
+"close": 2264.71,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.57,
+"conf": "Bearish",
+"cats": {
+"dignity": 0.75,
+"malefic conjunction": -0.3,
+"Jupiter aspect": 0.2,
+"Mars aspect": -0.075
+}
+}
+},
+"Nifty Services Sector": {
+"close": 32865.85,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": -0.38,
+"conf": "Bearish",
+"cats": {
+"combustion": -0.75,
+"Jupiter aspect": 0.25,
+"Saturn aspect": -0.25,
+"dignity": 0.525,
+"retrograde": -0.15
+}
+}
+},
+"Nifty 50": {
+"close": 25390.65,
+"tomorrow": {
+"from": "2026-12-29",
+"to": "2026-12-29",
+"astro": "Neutral",
+"score": 0.38,
+"conf": "Bearish",
+"cats": {}
+}
+}
+}
+}
