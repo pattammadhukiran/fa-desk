@@ -764,3 +764,14 @@ DAILY 2026-12-28 (data to 2026-12-28) - GitHub run, prices from NSE end-of-day f
 - Nifty Housing Finance, tomorrow, Astro + price: Stay away -> Neutral
 - Nifty Hospitals, tomorrow, Astro + price: Bullish -> Neutral
 - Nifty Sugar & Ethanol, tomorrow, Astro + price: Neutral -> Bearish
+
+DAILY 2026-12-29 (data to 2026-12-29) - GitHub run, prices from NSE end-of-day files
+- Nifty PSU Bank, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty India Defence, tomorrow, Astro + price: Bullish -> Stay away
+- Nifty CPSE, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Construction, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Insurance, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty Hospitals, tomorrow, Astro + price: Neutral -> Bullish
+- Nifty Rural, tomorrow, Astro only: Bullish -> Neutral
+- Nifty Rural, tomorrow, Astro + price: Stay away -> Bearish
+- Nifty India Internet, tomorrow, Astro + price: Bearish -> Neutral

@@ -1,5 +1,5 @@
 {
-"from": "2026-12-29",
+"from": "2026-12-30",
 "days": 91,
 "settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
 "holiday_years_missing": [
@@ -2254,11 +2254,11 @@
 }
 },
 "validation": {
-"scored_d5": 66,
-"hits_d5": 36
+"scored_d5": 68,
+"hits_d5": 38
 },
-"asof": "2026-12-29 05:31",
-"history_from": "2026-09-28",
+"asof": "2026-12-30 03:09",
+"history_from": "2026-09-29",
 "history": [
 {
 "ist": "2026-12-24 06:58",
@@ -2382,7 +2382,8 @@
 "why": "",
 "rel_d1": 0.47,
 "hit_d1": false,
-"hit_d5": null
+"rel_d5": -1.89,
+"hit_d5": true
 },
 "Media": {
 "label": "Stay away",
@@ -2407,7 +2408,8 @@
 "why": "",
 "rel_d1": 0.11,
 "hit_d1": true,
-"hit_d5": null
+"rel_d5": 1.04,
+"hit_d5": true
 },
 "PSU Bank": {
 "label": "Neutral",
@@ -2427,39 +2429,39 @@
 "nifty_50": {
 "session": "2026-12-22",
 "d1": -0.38,
-"d5": null
+"d5": -1.13
 },
 "nifty_bank": {
 "session": "2026-12-22",
 "d1": -0.27,
-"d5": null
+"d5": -0.09
 }
 },
 "sector_move": {
 "IT": {
 "session": "2026-12-22",
 "d1": 0.09,
-"d5": null
+"d5": -3.02
 },
 "Media": {
 "session": "2026-12-22",
 "d1": -2.4,
-"d5": null
+"d5": -4.46
 },
 "Financial Services": {
 "session": "2026-12-22",
 "d1": -0.66,
-"d5": null
+"d5": -0.6
 },
 "Bank": {
 "session": "2026-12-22",
 "d1": -0.27,
-"d5": null
+"d5": -0.09
 },
 "PSU Bank": {
 "session": "2026-12-22",
 "d1": 0.01,
-"d5": null
+"d5": -0.42
 }
 }
 },
