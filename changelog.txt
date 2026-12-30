@@ -775,3 +775,11 @@ DAILY 2026-12-29 (data to 2026-12-29) - GitHub run, prices from NSE end-of-day f
 - Nifty Rural, tomorrow, Astro only: Bullish -> Neutral
 - Nifty Rural, tomorrow, Astro + price: Stay away -> Bearish
 - Nifty India Internet, tomorrow, Astro + price: Bearish -> Neutral
+
+DAILY 2026-12-30 (data to 2026-12-30) - GitHub run, prices from NSE end-of-day files
+- Nifty PSU Bank, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Private Bank, tomorrow, Astro + price: Neutral -> Bearish
+- Nifty Pharma, tomorrow, Astro + price: Bullish -> Neutral
+- Nifty Healthcare Index, tomorrow, Astro + price: Bullish -> Neutral
+- Nifty Retail, tomorrow, Astro + price: Neutral -> Bullish
+- Nifty India Internet, tomorrow, Astro + price: Neutral -> Stay away
