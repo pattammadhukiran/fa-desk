@@ -1,5 +1,5 @@
 {
-"from": "2026-12-31",
+"from": "2027-01-01",
 "days": 91,
 "settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
 "holiday_years_missing": [
@@ -1996,6 +1996,56 @@
 "movers": [
 "Sun"
 ]
+},
+{
+"ist": "2027-04-01 19:38",
+"date": "2027-04-01",
+"kind": "station_direct",
+"b1": "Mars",
+"b2": "",
+"text": "Mars turns direct",
+"pos": "26\u00b041' Cancer",
+"nak": "Ashlesha",
+"tier": 1,
+"lore": [
+"Metal",
+"Realty",
+"India Defence",
+"Infrastructure"
+],
+"first_session": "2027-04-02",
+"timing": "after close",
+"evidence": null,
+"expect": {
+"Metal": {
+"label": "Bearish",
+"score": -1.32,
+"push": 0.25,
+"why": ""
+},
+"Realty": {
+"label": "Bearish",
+"score": -1.18,
+"push": 0.25,
+"why": ""
+},
+"India Defence": {
+"label": "Bearish",
+"score": -1.45,
+"push": 0.3,
+"why": ""
+},
+"Infrastructure": {
+"label": "Bearish",
+"score": -1.62,
+"push": 0.25,
+"why": ""
+}
+},
+"expect_sky": "2027-04-02",
+"movers": [
+"Mars"
+]
 }
 ],
 "evidence": {
@@ -2254,11 +2304,11 @@
 }
 },
 "validation": {
-"scored_d5": 68,
+"scored_d5": 69,
 "hits_d5": 38
 },
-"asof": "2026-12-31 02:28",
-"history_from": "2026-09-30",
+"asof": "2027-01-01 02:38",
+"history_from": "2026-10-01",
 "history": [
 {
 "ist": "2026-12-24 06:58",
@@ -2303,7 +2353,8 @@
 "why": "",
 "rel_d1": -1.42,
 "hit_d1": true,
-"hit_d5": null
+"rel_d5": 0.06,
+"hit_d5": false
 },
 "Media": {
 "label": "Stay away",
@@ -2321,34 +2372,34 @@
 "nifty_50": {
 "session": "2026-12-24",
 "d1": -0.96,
-"d5": null
+"d5": -0.85
 },
 "nifty_bank": {
 "session": "2026-12-24",
 "d1": -0.02,
-"d5": null
+"d5": -0.05
 }
 },
 "sector_move": {
 "FMCG": {
 "session": "2026-12-24",
 "d1": -2.09,
-"d5": null
+"d5": -2.85
 },
 "Chemicals": {
 "session": "2026-12-24",
 "d1": -0.31,
-"d5": null
+"d5": -1.32
 },
 "IT": {
 "session": "2026-12-24",
 "d1": -2.38,
-"d5": null
+"d5": -0.79
 },
 "Media": {
 "session": "2026-12-24",
 "d1": -0.46,
-"d5": null
+"d5": -3.38
 }
 }
 },

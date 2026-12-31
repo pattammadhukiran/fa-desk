@@ -783,3 +783,271 @@ DAILY 2026-12-30 (data to 2026-12-30) - GitHub run, prices from NSE end-of-day f
 - Nifty Healthcare Index, tomorrow, Astro + price: Bullish -> Neutral
 - Nifty Retail, tomorrow, Astro + price: Neutral -> Bullish
 - Nifty India Internet, tomorrow, Astro + price: Neutral -> Stay away
+
+DAILY 2026-12-31 (data to 2026-12-31) - GitHub run, prices from NSE end-of-day files
+- Nifty Bank, thismonth, Astro only: Bullish -> Neutral
+- Nifty Bank, thismonth, Astro + price: Bullish -> Neutral
+- Nifty Bank, month, Astro only: Neutral -> Stay away
+- Nifty Bank, month, Astro + price: Bullish -> Stay away
+- Nifty Bank, thisyear, Astro only: Bullish -> Stay away
+- Nifty Bank, thisyear, Astro + price: Bullish -> Stay away
+- Nifty Bank, 12m, Astro only: Stay away -> Neutral
+- Nifty Bank, 12m, Astro + price: Stay away -> Bullish
+- Nifty Bank, year2, Astro only: Neutral -> Bearish
+- Nifty Bank, year3, Astro only: Bearish -> Neutral
+- Nifty Bank, years4_5, Astro only: Neutral -> Stay away
+- Nifty Bank, years4_5, Astro + price: No price view -> Stay away
+- Nifty PSU Bank, month, Astro only: Neutral -> Stay away
+- Nifty PSU Bank, month, Astro + price: Neutral -> Stay away
+- Nifty PSU Bank, thisyear, Astro only: Neutral -> Stay away
+- Nifty PSU Bank, thisyear, Astro + price: Bullish -> Stay away
+- Nifty PSU Bank, 12m, Astro only: Stay away -> Bearish
+- Nifty PSU Bank, 12m, Astro + price: Stay away -> Neutral
+- Nifty PSU Bank, year3, Astro only: Bearish -> Neutral
+- Nifty PSU Bank, years4_5, Astro only: Neutral -> Stay away
+- Nifty PSU Bank, years4_5, Astro + price: No price view -> Stay away
+- Nifty Private Bank, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty Private Bank, thismonth, Astro + price: Bullish -> Neutral
+- Nifty Private Bank, month, Astro only: Neutral -> Stay away
+- Nifty Private Bank, month, Astro + price: Bullish -> Stay away
+- Nifty Private Bank, thisyear, Astro only: Neutral -> Stay away
+- Nifty Private Bank, thisyear, Astro + price: Bullish -> Stay away
+- Nifty Private Bank, 12m, Astro only: Stay away -> Neutral
+- Nifty Private Bank, 12m, Astro + price: Stay away -> Bullish
+- Nifty Private Bank, year2, Astro only: Neutral -> Bearish
+- Nifty Private Bank, year3, Astro only: Bearish -> Neutral
+- Nifty Financial Services, thismonth, Astro + price: Bullish -> Neutral
+- Nifty Financial Services, month, Astro only: Neutral -> Stay away
+- Nifty Financial Services, month, Astro + price: Bullish -> Stay away
+- Nifty Financial Services, thisyear, Astro only: Neutral -> Stay away
+- Nifty Financial Services, thisyear, Astro + price: Bullish -> Stay away
+- Nifty Financial Services, 12m, Astro only: Stay away -> Neutral
+- Nifty Financial Services, 12m, Astro + price: Stay away -> Bullish
+- Nifty Financial Services, year2, Astro only: Neutral -> Bearish
+- Nifty Financial Services, year3, Astro only: Bearish -> Neutral
+- Nifty Capital Markets, thismonth, Astro only: Bearish -> Neutral
+- Nifty Capital Markets, thismonth, Astro + price: Stay away -> Neutral
+- Nifty Capital Markets, month, Astro only: Neutral -> Stay away
+- Nifty Capital Markets, month, Astro + price: Bullish -> Stay away
+- Nifty Capital Markets, thisyear, Astro only: Bearish -> Neutral
+- Nifty Capital Markets, thisyear, Astro + price: Stay away -> Bullish
+- Nifty Capital Markets, year2, Astro only: Neutral -> Bearish
+- Nifty Capital Markets, years4_5, Astro only: Bearish -> Neutral
+- Nifty IT, thismonth, Astro + price: Stay away -> Bearish
+- Nifty IT, month, Astro only: Bearish -> Stay away
+- Nifty IT, thisyear, Astro only: Bearish -> Neutral
+- Nifty IT, thisyear, Astro + price: Neutral -> Bullish
+- Nifty IT, 12m, Astro + price: Neutral -> Bullish
+- Nifty IT, year3, Astro only: Neutral -> Bearish
+- Nifty IT, years4_5, Astro only: Bearish -> Neutral
+- Nifty Media, month, Astro only: Neutral -> Stay away
+- Nifty Media, month, Astro + price: Bearish -> Stay away
+- Nifty Media, year3, Astro only: Neutral -> Bearish
+- Nifty Media, years4_5, Astro only: Bearish -> Neutral
+- Nifty Auto, thismonth, Astro only: Bullish -> Neutral
+- Nifty Auto, thismonth, Astro + price: Bullish -> Neutral
+- Nifty Auto, month, Astro + price: Bullish -> Neutral
+- Nifty Auto, thisyear, Astro only: Bullish -> Neutral
+- Nifty FMCG, thismonth, Astro + price: Bullish -> Bearish
+- Nifty FMCG, month, Astro only: Neutral -> Stay away
+- Nifty FMCG, month, Astro + price: Bullish -> Stay away
+- Nifty FMCG, thisyear, Astro + price: Neutral -> Bearish
+- Nifty FMCG, 12m, Astro + price: Neutral -> Bearish
+- Nifty Consumer Durables, tomorrow, Astro only: Bullish -> Neutral
+- Nifty Consumer Durables, tomorrow, Astro + price: Stay away -> Bearish
+- Nifty Consumer Durables, thismonth, Astro only: Bullish -> Neutral
+- Nifty Consumer Durables, thismonth, Astro + price: Bullish -> Bearish
+- Nifty Consumer Durables, month, Astro + price: Neutral -> Bearish
+- Nifty Consumer Durables, thisyear, Astro only: Bullish -> Neutral
+- Nifty Consumer Durables, thisyear, Astro + price: Bullish -> Neutral
+- Nifty Consumer Durables, 12m, Astro + price: Bullish -> Neutral
+- Nifty Pharma, tomorrow, Astro only: Bullish -> Neutral
+- Nifty Pharma, thismonth, Astro only: Bullish -> Neutral
+- Nifty Pharma, month, Astro only: Neutral -> Stay away
+- Nifty Pharma, month, Astro + price: Bullish -> Stay away
+- Nifty Pharma, thisyear, Astro only: Bullish -> Neutral
+- Nifty Pharma, year3, Astro only: Neutral -> Bearish
+- Nifty Healthcare Index, month, Astro only: Neutral -> Stay away
+- Nifty Healthcare Index, month, Astro + price: Bullish -> Stay away
+- Nifty Healthcare Index, thisyear, Astro only: Bullish -> Neutral
+- Nifty Healthcare Index, year2, Astro only: Neutral -> Bearish
+- Nifty Metal, thismonth, Astro only: Bullish -> Neutral
+- Nifty Metal, thismonth, Astro + price: Stay away -> Bearish
+- Nifty Metal, month, Astro only: Neutral -> Stay away
+- Nifty Metal, month, Astro + price: Bearish -> Stay away
+- Nifty Metal, thisyear, Astro only: Bullish -> Neutral
+- Nifty Metal, thisyear, Astro + price: Stay away -> Bearish
+- Nifty Metal, 12m, Astro only: Neutral -> Bearish
+- Nifty Metal, year2, Astro only: Bearish -> Neutral
+- Nifty Energy, month, Astro only: Neutral -> Stay away
+- Nifty Energy, month, Astro + price: Bearish -> Stay away
+- Nifty Energy, 12m, Astro only: Neutral -> Bearish
+- Nifty Energy, year3, Astro only: Bearish -> Neutral
+- Nifty Oil & Gas, thismonth, Astro + price: Bearish -> Neutral
+- Nifty Oil & Gas, month, Astro + price: Bearish -> Neutral
+- Nifty Oil & Gas, 12m, Astro only: Neutral -> Bearish
+- Nifty Realty, thismonth, Astro only: Bullish -> Neutral
+- Nifty Realty, thismonth, Astro + price: Bullish -> Neutral
+- Nifty Realty, month, Astro only: Neutral -> Stay away
+- Nifty Realty, month, Astro + price: Bullish -> Stay away
+- Nifty Realty, thisyear, Astro only: Bullish -> Neutral
+- Nifty Infrastructure, thismonth, Astro + price: Neutral -> Bearish
+- Nifty Infrastructure, month, Astro only: Neutral -> Stay away
+- Nifty Infrastructure, month, Astro + price: Neutral -> Stay away
+- Nifty Infrastructure, thisyear, Astro + price: Neutral -> Bearish
+- Nifty Infrastructure, 12m, Astro only: Neutral -> Bearish
+- Nifty Infrastructure, 12m, Astro + price: Neutral -> Bearish
+- Nifty Infrastructure, year3, Astro only: Bearish -> Neutral
+- Nifty PSE, month, Astro only: Neutral -> Stay away
+- Nifty PSE, month, Astro + price: Neutral -> Stay away
+- Nifty PSE, 12m, Astro only: Neutral -> Bearish
+- Nifty PSE, year3, Astro only: Bearish -> Neutral
+- Nifty India Defence, thismonth, Astro only: Bullish -> Neutral
+- Nifty India Defence, month, Astro only: Neutral -> Stay away
+- Nifty India Defence, month, Astro + price: Bullish -> Stay away
+- Nifty India Defence, thisyear, Astro only: Bullish -> Neutral
+- Nifty India Defence, 12m, Astro only: Neutral -> Bearish
+- Nifty India Defence, 12m, Astro + price: Bullish -> Stay away
+- Nifty India Defence, year2, Astro only: Bearish -> Neutral
+- Nifty Chemicals, thismonth, Astro + price: Bullish -> Neutral
+- Nifty Chemicals, month, Astro only: Neutral -> Stay away
+- Nifty Chemicals, month, Astro + price: Bullish -> Stay away
+- Nifty Chemicals, 12m, Astro only: Neutral -> Bearish
+- Nifty Chemicals, years4_5, Astro only: Bearish -> Neutral
+- Nifty India Consumption, thismonth, Astro + price: Bullish -> Neutral
+- Nifty India Consumption, month, Astro only: Neutral -> Stay away
+- Nifty India Consumption, month, Astro + price: Bullish -> Stay away
+- Nifty CPSE, tomorrow, Astro + price: Bearish -> Neutral
+- Nifty CPSE, month, Astro only: Neutral -> Stay away
+- Nifty CPSE, month, Astro + price: Neutral -> Stay away
+- Nifty CPSE, 12m, Astro only: Neutral -> Bearish
+- Nifty CPSE, year3, Astro only: Bearish -> Neutral
+- Nifty Commodities, thismonth, Astro + price: Bearish -> Neutral
+- Nifty Commodities, month, Astro only: Neutral -> Stay away
+- Nifty Commodities, month, Astro + price: Bearish -> Stay away
+- Nifty Commodities, 12m, Astro only: Neutral -> Bearish
+- Nifty Commodities, year3, Astro only: Bearish -> Neutral
+- Nifty India Digital, thismonth, Astro + price: Stay away -> Neutral
+- Nifty India Digital, month, Astro only: Bearish -> Stay away
+- Nifty India Digital, thisyear, Astro only: Bearish -> Neutral
+- Nifty India Digital, thisyear, Astro + price: Stay away -> Bullish
+- Nifty India Digital, year3, Astro only: Neutral -> Bearish
+- Nifty India Digital, years4_5, Astro only: Bearish -> Neutral
+- Nifty Mobility, thismonth, Astro only: Bullish -> Neutral
+- Nifty Mobility, thismonth, Astro + price: Bullish -> Neutral
+- Nifty Mobility, month, Astro + price: Bullish -> Neutral
+- Nifty Mobility, thisyear, Astro only: Bullish -> Neutral
+- Nifty Mobility, 12m, Astro only: Neutral -> Stay away
+- Nifty Mobility, 12m, Astro + price: Bullish -> Stay away
+- Nifty Mobility, year2, Astro only: Stay away -> Neutral
+- Nifty Mobility, year2, Astro + price: Stay away -> No price view
+- Nifty Housing, thismonth, Astro only: Bullish -> Neutral
+- Nifty Housing, thismonth, Astro + price: Neutral -> Bearish
+- Nifty Housing, month, Astro only: Neutral -> Stay away
+- Nifty Housing, month, Astro + price: Neutral -> Stay away
+- Nifty Housing, thisyear, Astro only: Bullish -> Neutral
+- Nifty Housing, 12m, Astro only: Neutral -> Bearish
+- Nifty Housing, 12m, Astro + price: Bullish -> Stay away
+- Nifty Housing, year3, Astro only: Bearish -> Neutral
+- Nifty India Manufacturing, thismonth, Astro + price: Bullish -> Neutral
+- Nifty India Manufacturing, month, Astro only: Neutral -> Stay away
+- Nifty India Manufacturing, month, Astro + price: Bullish -> Stay away
+- Nifty India Manufacturing, 12m, Astro only: Neutral -> Bearish
+- Nifty India Manufacturing, 12m, Astro + price: Bullish -> Stay away
+- Nifty India Manufacturing, year3, Astro only: Bearish -> Neutral
+- Nifty India Railways PSU, 12m, Astro only: Neutral -> Bearish
+- Nifty India Railways PSU, year3, Astro only: Bearish -> Neutral
+- Nifty India Tourism, thismonth, Astro only: Bullish -> Neutral
+- Nifty India Tourism, thisyear, Astro only: Bullish -> Neutral
+- Nifty India Tourism, thisyear, Astro + price: Bullish -> Neutral
+- Nifty India Tourism, 12m, Astro + price: Bullish -> Neutral
+- Nifty Capital Goods, thismonth, Astro only: Bullish -> Neutral
+- Nifty Capital Goods, thismonth, Astro + price: Stay away -> Bearish
+- Nifty Capital Goods, month, Astro only: Neutral -> Stay away
+- Nifty Capital Goods, month, Astro + price: Bearish -> Stay away
+- Nifty Capital Goods, thisyear, Astro only: Bullish -> Neutral
+- Nifty Capital Goods, 12m, Astro only: Neutral -> Bearish
+- Nifty Capital Goods, year2, Astro only: Bearish -> Neutral
+- Nifty Power, month, Astro only: Neutral -> Stay away
+- Nifty Power, month, Astro + price: Bearish -> Stay away
+- Nifty Power, 12m, Astro only: Neutral -> Bearish
+- Nifty Power, year3, Astro only: Bearish -> Neutral
+- Nifty Cement, 12m, Astro only: Neutral -> Bearish
+- Nifty Cement, year3, Astro only: Bearish -> Neutral
+- Nifty Construction, 12m, Astro only: Neutral -> Bearish
+- Nifty Construction, year3, Astro only: Bearish -> Neutral
+- Nifty Telecommunications, month, Astro only: Bearish -> Stay away
+- Nifty Telecommunications, month, Astro + price: Bearish -> Stay away
+- Nifty Telecommunications, thisyear, Astro only: Bearish -> Neutral
+- Nifty Telecommunications, year3, Astro only: Neutral -> Bearish
+- Nifty Telecommunications, years4_5, Astro only: Bearish -> Neutral
+- Nifty Insurance, month, Astro only: Neutral -> Stay away
+- Nifty Insurance, month, Astro + price: Neutral -> Stay away
+- Nifty Insurance, 12m, Astro only: Neutral -> Bearish
+- Nifty Insurance, year3, Astro only: Bearish -> Neutral
+- Nifty Insurance, years4_5, Astro only: Neutral -> Stay away
+- Nifty Insurance, years4_5, Astro + price: No price view -> Stay away
+- Nifty NBFC, month, Astro only: Neutral -> Stay away
+- Nifty NBFC, month, Astro + price: Bearish -> Stay away
+- Nifty NBFC, thisyear, Astro only: Neutral -> Stay away
+- Nifty NBFC, thisyear, Astro + price: Neutral -> Stay away
+- Nifty NBFC, 12m, Astro only: Stay away -> Neutral
+- Nifty NBFC, 12m, Astro + price: Stay away -> Neutral
+- Nifty NBFC, year2, Astro only: Neutral -> Bearish
+- Nifty NBFC, year3, Astro only: Bearish -> Neutral
+- Nifty Housing Finance, thismonth, Astro only: Bullish -> Neutral
+- Nifty Housing Finance, thismonth, Astro + price: Stay away -> Bearish
+- Nifty Housing Finance, month, Astro only: Neutral -> Stay away
+- Nifty Housing Finance, month, Astro + price: Bearish -> Stay away
+- Nifty Housing Finance, thisyear, Astro only: Bullish -> Neutral
+- Nifty Housing Finance, year2, Astro only: Neutral -> Bearish
+- Nifty Housing Finance, year3, Astro only: Bearish -> Neutral
+- Nifty Hospitals, month, Astro only: Neutral -> Stay away
+- Nifty Hospitals, month, Astro + price: Bullish -> Stay away
+- Nifty Hospitals, thisyear, Astro only: Bullish -> Neutral
+- Nifty Hospitals, year2, Astro only: Neutral -> Bearish
+- Nifty Retail, month, Astro only: Neutral -> Stay away
+- Nifty Retail, month, Astro + price: Bullish -> Stay away
+- Nifty Rural, thismonth, Astro only: Bullish -> Neutral
+- Nifty Rural, thismonth, Astro + price: Neutral -> Bearish
+- Nifty Rural, month, Astro only: Neutral -> Stay away
+- Nifty Rural, month, Astro + price: Neutral -> Stay away
+- Nifty Rural, thisyear, Astro + price: Neutral -> Bearish
+- Nifty Rural, 12m, Astro + price: Neutral -> Bearish
+- Nifty MNC, thismonth, Astro + price: Bullish -> Bearish
+- Nifty MNC, month, Astro only: Neutral -> Stay away
+- Nifty MNC, month, Astro + price: Bullish -> Stay away
+- Nifty MNC, thisyear, Astro + price: Neutral -> Bearish
+- Nifty MNC, 12m, Astro + price: Neutral -> Bearish
+- Nifty MNC, year3, Astro only: Neutral -> Bearish
+- Nifty MNC, years4_5, Astro only: Bearish -> Neutral
+- Nifty EV & New Age Automotive, thismonth, Astro only: Bullish -> Neutral
+- Nifty EV & New Age Automotive, thismonth, Astro + price: Bullish -> Neutral
+- Nifty EV & New Age Automotive, month, Astro + price: Bullish -> Neutral
+- Nifty EV & New Age Automotive, thisyear, Astro only: Bullish -> Neutral
+- Nifty EV & New Age Automotive, thisyear, Astro + price: Bullish -> Neutral
+- Nifty EV & New Age Automotive, year3, Astro only: Neutral -> Bearish
+- Nifty Transportation & Logistics, thismonth, Astro + price: Bullish -> Neutral
+- Nifty Transportation & Logistics, month, Astro + price: Bullish -> Neutral
+- Nifty Transportation & Logistics, 12m, Astro only: Neutral -> Bearish
+- Nifty Transportation & Logistics, 12m, Astro + price: Bullish -> Stay away
+- Nifty Transportation & Logistics, year3, Astro only: Bearish -> Neutral
+- Nifty India Internet, thismonth, Astro only: Bearish -> Neutral
+- Nifty India Internet, thismonth, Astro + price: Stay away -> Bullish
+- Nifty India Internet, month, Astro only: Neutral -> Stay away
+- Nifty India Internet, month, Astro + price: Bullish -> Stay away
+- Nifty India Internet, thisyear, Astro only: Bearish -> Neutral
+- Nifty India Internet, thisyear, Astro + price: Stay away -> Bullish
+- Nifty India Internet, year3, Astro only: Neutral -> Bearish
+- Nifty India Internet, years4_5, Astro only: Bearish -> Neutral
+- Nifty Sugar & Ethanol, thismonth, Astro + price: Neutral -> Bearish
+- Nifty Sugar & Ethanol, month, Astro only: Neutral -> Stay away
+- Nifty Sugar & Ethanol, month, Astro + price: Neutral -> Stay away
+- Nifty Services Sector, month, Astro only: Neutral -> Stay away
+- Nifty Services Sector, month, Astro + price: Neutral -> Stay away
+- Nifty Services Sector, thisyear, Astro only: Neutral -> Stay away
+- Nifty Services Sector, thisyear, Astro + price: Bullish -> Stay away
+- Nifty Services Sector, 12m, Astro only: Stay away -> Neutral
+- Nifty Services Sector, 12m, Astro + price: Stay away -> Bullish
+- Nifty Services Sector, year2, Astro only: Neutral -> Bearish
+- Nifty Services Sector, year3, Astro only: Bearish -> Neutral

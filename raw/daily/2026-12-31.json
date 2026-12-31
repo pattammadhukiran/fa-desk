@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-31",
+ "breadth": {
+  "source": "NSE equity bhavcopy (series EQ, BE, BZ)",
+  "total_stocks": 3029,
+  "advances": 1967,
+  "declines": 1021,
+  "unchanged": 41,
+  "ad_ratio": 1.93
+ },
+ "vix": {
+  "source": "NSE index bhavcopy",
+  "close": 13.37,
+  "pct_change": -0.17,
+  "high_52w": 28.9075,
+  "low_52w": 8.72
+ },
+ "source": "nsearchives.nseindia.com end-of-day files",
+ "missing": []
+}
