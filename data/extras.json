@@ -1,107 +1,8 @@
 {
-"run": "2026-12-31",
-"first_trading_day": "2027-01-01",
+"run": "2027-01-01",
+"first_trading_day": "2027-01-04",
 "end": "2030-12-31",
 "impacts": [
-{
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio",
-"planet_before": 1.5,
-"planet_after": -0.25,
-"effect": "Venus score +1.50 to -0.25. Weighs on Consumer Durables, Auto, Mobility, Bank, Media.",
-"sectors": [
-{
-"name": "Nifty Consumer Durables",
-"w": 0.6,
-"before": 0.6,
-"after": -0.45,
-"delta": -1.05,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Auto",
-"w": 0.5,
-"before": 1.07,
-"after": 0.2,
-"delta": -0.88,
-"l0": "Bullish",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Mobility",
-"w": 0.5,
-"before": 0.82,
-"after": -0.05,
-"delta": -0.88,
-"l0": "Bullish",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Bank",
-"w": 0.4,
-"before": 0.75,
-"after": 0.05,
-"delta": -0.7,
-"l0": "Bullish",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Media",
-"w": 0.4,
-"before": 0.0,
-"after": -0.7,
-"delta": -0.7,
-"l0": "Stay away",
-"l1": "Bearish"
-},
-{
-"name": "Nifty India Consumption",
-"w": 0.4,
-"before": 0.3,
-"after": -0.4,
-"delta": -0.7,
-"l0": "Neutral",
-"l1": "Neutral"
-},
-{
-"name": "Nifty India Tourism",
-"w": 0.4,
-"before": 0.68,
-"after": -0.03,
-"delta": -0.7,
-"l0": "Bullish",
-"l1": "Neutral"
-},
-{
-"name": "Nifty Retail",
-"w": 0.4,
-"before": 0.3,
-"after": -0.4,
-"delta": -0.7,
-"l0": "Neutral",
-"l1": "Neutral"
-}
-],
-"flips": [
-"Auto: Bullish to Neutral",
-"Mobility: Bullish to Neutral",
-"Bank: Bullish to Neutral",
-"Media: Stay away to Bearish",
-"India Tourism: Bullish to Neutral",
-"EV & New Age Automotive: Bullish to Neutral",
-"Housing: Bullish to Neutral",
-"Realty: Bullish to Neutral",
-"Housing Finance: Bullish to Neutral",
-"Financial Services: Stay away to Neutral",
-"NBFC: Stay away to Neutral",
-"Services Sector: Neutral to Bearish"
-],
-"nifty_delta": -0.26,
-"bank_delta": -0.7
-},
 {
 "date": "2027-01-10",
 "planet": "Mercury",
@@ -26127,55 +26028,6 @@
 "Nifty 50": {
 "daily": [
 {
-"from": "2027-01-01",
-"to": "2027-01-01",
-"score": 0.35,
-"pos": 0.76,
-"neg": 0.41,
-"bias": "Neutral",
-"drivers": [
-[
-"Venus",
-0.23
-],
-[
-"Mars",
-0.19
-],
-[
-"Mercury",
--0.18
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.23,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
-},
-{
-"p": "Mars",
-"v": 0.19,
-"planet": 1.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; Jupiter aspect/conjunction +0.5",
-"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
-},
-{
-"p": "Mercury",
-"v": -0.18,
-"planet": -1.5,
-"sign": "Sagittarius",
-"state": "combust -1.5; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
-"role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
-}
-],
-"eclipse": []
-},
-{
 "from": "2027-01-04",
 "to": "2027-01-04",
 "score": -0.02,
@@ -26615,58 +26467,58 @@
 }
 ],
 "eclipse": []
-}
-],
-"weekly": [
+},
 {
-"from": "2027-01-01",
-"to": "2027-01-01",
-"score": 0.35,
-"pos": 0.76,
-"neg": 0.41,
+"from": "2027-01-15",
+"to": "2027-01-15",
+"score": -0.22,
+"pos": 0.32,
+"neg": 0.55,
 "bias": "Neutral",
 "drivers": [
 [
-"Venus",
-0.23
+"Mercury",
+-0.18
 ],
 [
 "Mars",
-0.19
+0.12
 ],
 [
-"Mercury",
--0.18
+"Sun",
+-0.09
 ]
 ],
 "reasons": [
 {
-"p": "Venus",
-"v": 0.23,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
-},
-{
-"p": "Mars",
-"v": 0.19,
-"planet": 1.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; Jupiter aspect/conjunction +0.5",
-"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
-},
-{
 "p": "Mercury",
 "v": -0.18,
 "planet": -1.5,
-"sign": "Sagittarius",
-"state": "combust -1.5; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
+"sign": "Capricorn",
+"state": "combust -1.5",
 "role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
+},
+{
+"p": "Mars",
+"v": 0.12,
+"planet": 0.75,
+"sign": "Leo",
+"state": "friend's sign Leo +0.75; retrograde -0.5; Jupiter aspect/conjunction +0.5",
+"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
+},
+{
+"p": "Sun",
+"v": -0.09,
+"planet": -0.75,
+"sign": "Capricorn",
+"state": "enemy's sign Capricorn -0.75",
+"role": "rules part of 7 of 20 sectors (PSU Bank, Pharma, Healthcare, Metal, Energy, PSE, India Defence)"
 }
 ],
 "eclipse": []
-},
+}
+],
+"weekly": [
 {
 "from": "2027-01-04",
 "to": "2027-01-08",
@@ -27254,15 +27106,64 @@
 }
 ],
 "eclipse": []
+},
+{
+"from": "2027-03-29",
+"to": "2027-04-02",
+"score": -0.41,
+"pos": 0.78,
+"neg": 1.2,
+"bias": "Neutral",
+"drivers": [
+[
+"Mars",
+-0.41
+],
+[
+"Saturn",
+-0.16
+],
+[
+"Venus",
+0.08
+]
+],
+"reasons": [
+{
+"p": "Mars",
+"v": -0.41,
+"planet": -2.75,
+"sign": "Cancer",
+"state": "debilitated in Cancer -2; retrograde -0.5; conjunct Ketu -0.75; Jupiter aspect/conjunction +0.5",
+"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
+},
+{
+"p": "Saturn",
+"v": -0.16,
+"planet": -1.0,
+"sign": "Pisces",
+"state": "combust -1.5; Jupiter aspect/conjunction +0.5",
+"role": "rules part of 10 of 20 sectors (PSU Bank, Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, PSE, India Defence, Chemicals)"
+},
+{
+"p": "Venus",
+"v": 0.08,
+"planet": 0.5,
+"sign": "Aquarius",
+"state": "friend's sign Aquarius +0.75; Mars aspect -0.25",
+"role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
+}
+],
+"eclipse": []
 }
 ],
 "monthly": [
 {
-"from": "2027-01-01",
+"from": "2027-01-05",
 "to": "2027-01-31",
-"score": 0.03,
-"pos": 0.54,
-"neg": 0.52,
+"score": -0.0,
+"pos": 0.53,
+"neg": 0.53,
 "bias": "Neutral",
 "drivers": [
 [
@@ -27271,7 +27172,7 @@
 ],
 [
 "Mars",
-0.12
+0.11
 ],
 [
 "Jupiter",
@@ -27289,7 +27190,7 @@
 },
 {
 "p": "Mars",
-"v": 0.12,
+"v": 0.11,
 "planet": 0.75,
 "sign": "Leo",
 "state": "friend's sign Leo +0.75; retrograde -0.5; Jupiter aspect/conjunction +0.5",
@@ -29617,43 +29518,6 @@
 "Nifty Bank": {
 "daily": [
 {
-"from": "2027-01-01",
-"to": "2027-01-01",
-"score": 0.75,
-"pos": 1.05,
-"neg": 0.3,
-"bias": "Bullish",
-"drivers": [
-[
-"Venus",
-0.6
-],
-[
-"Jupiter",
-0.15
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.6,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "weight 0.4 in Bank Nifty"
-},
-{
-"p": "Jupiter",
-"v": 0.15,
-"planet": 0.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; retrograde -0.5",
-"role": "weight 0.6 in Bank Nifty"
-}
-],
-"eclipse": []
-},
-{
 "from": "2027-01-04",
 "to": "2027-01-04",
 "score": 0.05,
@@ -29985,35 +29849,25 @@
 }
 ],
 "eclipse": []
-}
-],
-"weekly": [
+},
 {
-"from": "2027-01-01",
-"to": "2027-01-01",
-"score": 0.75,
-"pos": 1.05,
-"neg": 0.3,
-"bias": "Bullish",
+"from": "2027-01-15",
+"to": "2027-01-15",
+"score": 0.05,
+"pos": 0.45,
+"neg": 0.4,
+"bias": "Neutral",
 "drivers": [
-[
-"Venus",
-0.6
-],
 [
 "Jupiter",
 0.15
+],
+[
+"Venus",
+-0.1
 ]
 ],
 "reasons": [
-{
-"p": "Venus",
-"v": 0.6,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "weight 0.4 in Bank Nifty"
-},
 {
 "p": "Jupiter",
 "v": 0.15,
@@ -30021,10 +29875,20 @@
 "sign": "Leo",
 "state": "friend's sign Leo +0.75; retrograde -0.5",
 "role": "weight 0.6 in Bank Nifty"
+},
+{
+"p": "Venus",
+"v": -0.1,
+"planet": -0.25,
+"sign": "Scorpio",
+"state": "Mars aspect -0.25",
+"role": "weight 0.4 in Bank Nifty"
 }
 ],
 "eclipse": []
-},
+}
+],
+"weekly": [
 {
 "from": "2027-01-04",
 "to": "2027-01-08",
@@ -30468,30 +30332,67 @@
 }
 ],
 "eclipse": []
+},
+{
+"from": "2027-03-29",
+"to": "2027-04-02",
+"score": 0.2,
+"pos": 1.5,
+"neg": 1.3,
+"bias": "Stay away",
+"drivers": [
+[
+"Venus",
+0.2
+],
+[
+"Jupiter",
+0.0
+]
+],
+"reasons": [
+{
+"p": "Venus",
+"v": 0.2,
+"planet": 0.5,
+"sign": "Aquarius",
+"state": "friend's sign Aquarius +0.75; Mars aspect -0.25",
+"role": "weight 0.4 in Bank Nifty"
+},
+{
+"p": "Jupiter",
+"v": 0.0,
+"planet": 0.0,
+"sign": "Cancer",
+"state": "exalted in Cancer +2; retrograde -0.5; conjunct Mars -0.75; conjunct Ketu -0.75",
+"role": "weight 0.6 in Bank Nifty"
+}
+],
+"eclipse": []
 }
 ],
 "monthly": [
 {
-"from": "2027-01-01",
+"from": "2027-01-05",
 "to": "2027-01-31",
-"score": 0.2,
+"score": 0.17,
 "pos": 0.71,
-"neg": 0.51,
+"neg": 0.54,
 "bias": "Neutral",
 "drivers": [
 [
 "Jupiter",
-0.22
+0.24
 ],
 [
 "Venus",
--0.02
+-0.06
 ]
 ],
 "reasons": [
 {
 "p": "Jupiter",
-"v": 0.22,
+"v": 0.24,
 "planet": 0.25,
 "sign": "Leo",
 "state": "friend's sign Leo +0.75; retrograde -0.5",
@@ -30499,7 +30400,7 @@
 },
 {
 "p": "Venus",
-"v": -0.02,
+"v": -0.06,
 "planet": -0.25,
 "sign": "Scorpio",
 "state": "Mars aspect -0.25",

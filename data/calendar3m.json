@@ -1,135 +1,11 @@
 {
-"from": "2027-01-01",
+"from": "2027-01-02",
 "days": 91,
 "settings": "pyswisseph Moshier, sidereal Lahiri, mean node, geocentric, times in IST",
 "holiday_years_missing": [
 "2027"
 ],
 "events": [
-{
-"ist": "2027-01-01 22:37",
-"date": "2027-01-01",
-"kind": "conjunction",
-"b1": "Sun",
-"b2": "Mercury",
-"text": "Sun conjunct Mercury (superior)",
-"pos": "16\u00b048' Sagittarius",
-"nak": "Purva Ashadha",
-"tier": 2,
-"lore": [
-"PSE",
-"CPSE",
-"Energy",
-"IT",
-"Media",
-"Financial Services"
-],
-"first_session": "2027-01-04",
-"timing": "after close",
-"evidence": null,
-"expect": {
-"PSE": {
-"label": "Neutral",
-"score": 0.35,
-"push": 0.0,
-"why": ""
-},
-"CPSE": {
-"label": "Neutral",
-"score": 0.35,
-"push": 0.0,
-"why": ""
-},
-"Energy": {
-"label": "Neutral",
-"score": 0.55,
-"push": 0.0,
-"why": ""
-},
-"IT": {
-"label": "Bearish",
-"score": -0.9,
-"push": 0.0,
-"why": ""
-},
-"Media": {
-"label": "Bearish",
-"score": -0.7,
-"push": 0.0,
-"why": ""
-},
-"Financial Services": {
-"label": "Neutral",
-"score": -0.37,
-"push": 0.0,
-"why": ""
-}
-},
-"expect_sky": "2027-01-02",
-"movers": [
-"Sun",
-"Mercury"
-]
-},
-{
-"ist": "2027-01-01 23:22",
-"date": "2027-01-01",
-"kind": "ingress",
-"b1": "Venus",
-"b2": "",
-"text": "Venus enters Scorpio (Vrishchika)",
-"pos": "0\u00b000' Scorpio",
-"nak": "Vishakha",
-"tier": 3,
-"lore": [
-"Auto",
-"Consumer Durables",
-"FMCG",
-"Chemicals",
-"Financial Services"
-],
-"first_session": "2027-01-04",
-"timing": "after close",
-"evidence": null,
-"sign_from": "Libra",
-"sign_to": "Scorpio",
-"expect": {
-"Auto": {
-"label": "Neutral",
-"score": 0.2,
-"push": -0.88,
-"why": ""
-},
-"Consumer Durables": {
-"label": "Neutral",
-"score": -0.45,
-"push": -1.05,
-"why": ""
-},
-"FMCG": {
-"label": "Neutral",
-"score": -0.38,
-"push": -0.52,
-"why": ""
-},
-"Chemicals": {
-"label": "Neutral",
-"score": 0.17,
-"push": 0.0,
-"why": ""
-},
-"Financial Services": {
-"label": "Neutral",
-"score": -0.37,
-"push": -0.35,
-"why": ""
-}
-},
-"expect_sky": "2027-01-02",
-"movers": [
-"Venus"
-]
-},
 {
 "ist": "2027-01-08 01:54",
 "date": "2027-01-08",
@@ -2307,9 +2183,240 @@
 "scored_d5": 69,
 "hits_d5": 38
 },
-"asof": "2027-01-01 02:38",
-"history_from": "2026-10-01",
+"asof": "2027-01-02 03:01",
+"history_from": "2026-10-02",
 "history": [
+{
+"ist": "2027-01-01 23:22",
+"date": "2027-01-01",
+"kind": "ingress",
+"b1": "Venus",
+"b2": "",
+"text": "Venus enters Scorpio (Vrishchika)",
+"pos": "0\u00b000' Scorpio",
+"nak": "Vishakha",
+"tier": 3,
+"lore": [
+"Auto",
+"Consumer Durables",
+"FMCG",
+"Chemicals",
+"Financial Services"
+],
+"first_session": "2027-01-04",
+"timing": "after close",
+"evidence": null,
+"sign_from": "Libra",
+"sign_to": "Scorpio",
+"expect": {
+"Auto": {
+"label": "Neutral",
+"score": 0.2,
+"push": -0.88,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Consumer Durables": {
+"label": "Neutral",
+"score": -0.45,
+"push": -1.05,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"FMCG": {
+"label": "Neutral",
+"score": -0.38,
+"push": -0.52,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Chemicals": {
+"label": "Neutral",
+"score": 0.17,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.37,
+"push": -0.35,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2027-01-02",
+"movers": [
+"Venus"
+],
+"measure_from": "2027-01-04",
+"move": {
+"nifty_50": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"nifty_bank": {
+"session": null,
+"d1": null,
+"d5": null
+}
+},
+"sector_move": {
+"Auto": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"Consumer Durables": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"FMCG": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"Chemicals": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"Financial Services": {
+"session": null,
+"d1": null,
+"d5": null
+}
+}
+},
+{
+"ist": "2027-01-01 22:37",
+"date": "2027-01-01",
+"kind": "conjunction",
+"b1": "Sun",
+"b2": "Mercury",
+"text": "Sun conjunct Mercury (superior)",
+"pos": "16\u00b048' Sagittarius",
+"nak": "Purva Ashadha",
+"tier": 2,
+"lore": [
+"PSE",
+"CPSE",
+"Energy",
+"IT",
+"Media",
+"Financial Services"
+],
+"first_session": "2027-01-04",
+"timing": "after close",
+"evidence": null,
+"expect": {
+"PSE": {
+"label": "Neutral",
+"score": 0.35,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"CPSE": {
+"label": "Neutral",
+"score": 0.35,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Energy": {
+"label": "Neutral",
+"score": 0.55,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"IT": {
+"label": "Bearish",
+"score": -0.9,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Media": {
+"label": "Bearish",
+"score": -0.7,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+},
+"Financial Services": {
+"label": "Neutral",
+"score": -0.37,
+"push": 0.0,
+"why": "",
+"hit_d1": null,
+"hit_d5": null
+}
+},
+"expect_sky": "2027-01-02",
+"movers": [
+"Sun",
+"Mercury"
+],
+"measure_from": "2027-01-04",
+"move": {
+"nifty_50": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"nifty_bank": {
+"session": null,
+"d1": null,
+"d5": null
+}
+},
+"sector_move": {
+"PSE": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"CPSE": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"Energy": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"IT": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"Media": {
+"session": null,
+"d1": null,
+"d5": null
+},
+"Financial Services": {
+"session": null,
+"d1": null,
+"d5": null
+}
+}
+},
 {
 "ist": "2026-12-24 06:58",
 "date": "2026-12-24",

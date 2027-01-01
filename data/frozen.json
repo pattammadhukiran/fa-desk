@@ -1,3417 +1,10 @@
 {
 "thisweek": {
-"fixed_on": "2026-12-24",
-"data_date": "2026-12-24",
+"fixed_on": "2027-01-01",
+"data_date": "2027-01-01",
 "interim": false,
 "meta": {
 "label": "This week",
-"from": "2026-12-28",
-"to": "2027-01-01"
-},
-"rows": {
-"Nifty Bank": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.75,
-"pos": 1.05,
-"neg": 0.3,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.5824,
-"rs": 0.0031,
-"vol": {
-"ratio": 0.7255,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.6
-],
-[
-"Jupiter: friend's sign Leo",
-0.45
-],
-[
-"Jupiter: retrograde",
--0.3
-]
-],
-"cats": {
-"dignity": 1.05,
-"retrograde": -0.3
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": []
-},
-"Nifty PSU Bank": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.3,
-"pos": 0.75,
-"neg": 0.45,
-"conf": "Bearish",
-"why": "price-led",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.7814,
-"rs": -0.0404,
-"vol": {
-"ratio": 0.5142,
-"label": "thin"
-},
-"top": [
-[
-"Jupiter: friend's sign Leo",
-0.38
-],
-[
-"Jupiter: retrograde",
--0.25
-],
-[
-"Sun: friend's sign Sagittarius",
-0.23
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.15
-],
-[
-"Sun: Saturn aspect",
--0.15
-]
-],
-"cats": {
-"dignity": 0.6,
-"retrograde": -0.25,
-"Jupiter aspect": 0.15,
-"Saturn aspect": -0.15,
-"Mars aspect": -0.05
-},
-"trigger": {
-"date": "2027-01-15",
-"planet": "Sun",
-"kind": "ingress",
-"text": "Sun enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty Private Bank": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.27,
-"pos": 0.93,
-"neg": 0.65,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 0.3788,
-"rs": 0.0107,
-"vol": {
-"ratio": 0.8025,
-"label": "normal"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.45
-],
-[
-"Jupiter: friend's sign Leo",
-0.38
-],
-[
-"Mercury: combust",
--0.3
-],
-[
-"Jupiter: retrograde",
--0.25
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.1
-]
-],
-"cats": {
-"dignity": 0.825,
-"retrograde": -0.25,
-"combustion": -0.3,
-"Jupiter aspect": 0.1,
-"Saturn aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty Financial Services": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Stay away",
-"score": -0.02,
-"pos": 0.82,
-"neg": 0.85,
-"conf": "Stay away",
-"why": "astro Stay away",
-"P": -2.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 0.7737,
-"rs": 0.0083,
-"vol": {
-"ratio": 0.6114,
-"label": "thin"
-},
-"top": [
-[
-"Mercury: combust",
--0.45
-],
-[
-"Jupiter: friend's sign Leo",
-0.38
-],
-[
-"Venus: own sign Libra",
-0.3
-],
-[
-"Jupiter: retrograde",
--0.25
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.15
-]
-],
-"cats": {
-"dignity": 0.675,
-"retrograde": -0.25,
-"combustion": -0.45,
-"Jupiter aspect": 0.15,
-"Saturn aspect": -0.15
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Strong positive and negative factors cancel each other."
-]
-},
-"Nifty Capital Markets": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bearish",
-"score": -0.68,
-"pos": 0.47,
-"neg": 1.15,
-"conf": "Bearish",
-"why": "astro and price agree",
-"P": -1.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
-0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 1.5545,
-"rs": 0.0143,
-"vol": {
-"ratio": 0.4207,
-"label": "thin"
-},
-"top": [
-[
-"Mercury: combust",
--0.75
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Mercury: Saturn aspect",
--0.25
-],
-[
-"Jupiter: friend's sign Leo",
-0.23
-],
-[
-"Jupiter: retrograde",
--0.15
-]
-],
-"cats": {
-"combustion": -0.75,
-"Jupiter aspect": 0.25,
-"Saturn aspect": -0.25,
-"dignity": 0.225,
-"retrograde": -0.15
-},
-"trigger": {
-"date": "2027-01-10",
-"planet": "Mercury",
-"kind": "ingress",
-"text": "Mercury enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Score -0.68 is only just past the 0.6 line.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
-},
-"Nifty IT": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bearish",
-"score": -0.9,
-"pos": 0.3,
-"neg": 1.2,
-"conf": "Bearish",
-"why": "astro and price agree",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.3667,
-"rs": -0.0674,
-"vol": {
-"ratio": 0.5541,
-"label": "thin"
-},
-"top": [
-[
-"Mercury: combust",
--0.9
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.3
-],
-[
-"Mercury: Saturn aspect",
--0.3
-]
-],
-"cats": {
-"combustion": -0.9,
-"Jupiter aspect": 0.3,
-"Saturn aspect": -0.3
-},
-"trigger": {
-"date": "2027-01-10",
-"planet": "Mercury",
-"kind": "ingress",
-"text": "Mercury enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
-},
-"Nifty Media": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Stay away",
-"score": 0.0,
-"pos": 0.8,
-"neg": 0.8,
-"conf": "Stay away",
-"why": "astro Stay away",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.4239,
-"rs": -0.0183,
-"vol": {
-"ratio": 1.1073,
-"label": "normal"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.6
-],
-[
-"Mercury: combust",
--0.6
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.2
-],
-[
-"Mercury: Saturn aspect",
--0.2
-]
-],
-"cats": {
-"dignity": 0.6,
-"combustion": -0.6,
-"Jupiter aspect": 0.2,
-"Saturn aspect": -0.2
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Strong positive and negative factors cancel each other."
-]
-},
-"Nifty Auto": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 1.07,
-"pos": 1.12,
-"neg": 0.05,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -2.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 0.5192,
-"rs": 0.0059,
-"vol": {
-"ratio": 0.8846,
-"label": "normal"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.75
-],
-[
-"Mars: friend's sign Leo",
-0.23
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.15
-],
-[
-"Saturn: Mars aspect",
--0.05
-]
-],
-"cats": {
-"dignity": 0.975,
-"Jupiter aspect": 0.15,
-"Mars aspect": -0.05
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": []
-},
-"Nifty FMCG": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.3,
-"pos": 0.95,
-"neg": 0.65,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
-0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 1.2723,
-"rs": -0.0127,
-"vol": {
-"ratio": 0.7941,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.45
-],
-[
-"Mercury: combust",
--0.3
-],
-[
-"Moon: friend's sign Leo",
-0.15
-],
-[
-"Moon: conjunct Mars",
--0.15
-],
-[
-"Moon: friend's sign Virgo",
-0.15
-]
-],
-"cats": {
-"dignity": 0.75,
-"malefic conjunction": -0.15,
-"Jupiter aspect": 0.2,
-"combustion": -0.3,
-"Saturn aspect": -0.2
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty Consumer Durables": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.66,
-"pos": 1.16,
-"neg": 0.5,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.3716,
-"rs": -0.0081,
-"vol": {
-"ratio": 0.5906,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.9
-],
-[
-"Mercury: combust",
--0.3
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.1
-],
-[
-"Mercury: Saturn aspect",
--0.1
-],
-[
-"Moon: friend's sign Leo",
-0.06
-]
-],
-"cats": {
-"dignity": 1.02,
-"combustion": -0.3,
-"Jupiter aspect": 0.14,
-"Saturn aspect": -0.14,
-"malefic conjunction": -0.06
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Score +0.66 is only just past the 0.6 line."
-]
-},
-"Nifty Pharma": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.61,
-"pos": 0.92,
-"neg": 0.3,
-"conf": "Bullish",
-"why": "astro and price agree",
-"P": 3.0,
-"pstate": "up",
-"pcomp": [
-[
-"close vs 20DMA",
-1
-],
-[
-"TRL 5-bar",
-1
-],
-[
-"up/down vol 10d",
-0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 1.8224,
-"rs": 0.0573,
-"vol": {
-"ratio": 0.7369,
-"label": "thin"
-},
-"top": [
-[
-"Ketu: friend's sign Cancer",
-0.3
-],
-[
-"Sun: friend's sign Sagittarius",
-0.23
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.15
-],
-[
-"Sun: Saturn aspect",
--0.15
-],
-[
-"Moon: friend's sign Leo",
-0.09
-]
-],
-"cats": {
-"dignity": 0.705,
-"Jupiter aspect": 0.21,
-"Saturn aspect": -0.21,
-"malefic conjunction": -0.09
-},
-"trigger": {
-"date": "2027-01-15",
-"planet": "Sun",
-"kind": "ingress",
-"text": "Sun enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Score +0.61 is only just past the 0.6 line.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
-},
-"Nifty Healthcare Index": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.6,
-"pos": 0.95,
-"neg": 0.35,
-"conf": "Bullish",
-"why": "astro and price agree",
-"P": 3.0,
-"pstate": "up",
-"pcomp": [
-[
-"close vs 20DMA",
-1
-],
-[
-"TRL 5-bar",
-1
-],
-[
-"up/down vol 10d",
-0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 2.4594,
-"rs": 0.0542,
-"vol": {
-"ratio": 0.7919,
-"label": "thin"
-},
-"top": [
-[
-"Sun: friend's sign Sagittarius",
-0.3
-],
-[
-"Jupiter: friend's sign Leo",
-0.23
-],
-[
-"Ketu: friend's sign Cancer",
-0.23
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.2
-],
-[
-"Sun: Saturn aspect",
--0.2
-]
-],
-"cats": {
-"dignity": 0.75,
-"Jupiter aspect": 0.2,
-"Saturn aspect": -0.2,
-"retrograde": -0.15
-},
-"trigger": {
-"date": "2027-01-15",
-"planet": "Sun",
-"kind": "ingress",
-"text": "Sun enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Score +0.60 is only just past the 0.6 line.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
-},
-"Nifty Metal": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.7,
-"pos": 0.88,
-"neg": 0.17,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.8098,
-"rs": -0.0114,
-"vol": {
-"ratio": 0.4362,
-"label": "thin"
-},
-"top": [
-[
-"Mars: friend's sign Leo",
-0.38
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Sun: friend's sign Sagittarius",
-0.15
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.1
-],
-[
-"Sun: Saturn aspect",
--0.1
-]
-],
-"cats": {
-"dignity": 0.525,
-"Jupiter aspect": 0.35,
-"Mars aspect": -0.075,
-"Saturn aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Score +0.70 is only just past the 0.6 line."
-]
-},
-"Nifty Energy": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.55,
-"pos": 0.88,
-"neg": 0.33,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.4162,
-"rs": -0.0014,
-"vol": {
-"ratio": 0.7077,
-"label": "thin"
-},
-"top": [
-[
-"Sun: friend's sign Sagittarius",
-0.38
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Sun: Saturn aspect",
--0.25
-],
-[
-"Mars: friend's sign Leo",
-0.15
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.1
-]
-],
-"cats": {
-"dignity": 0.525,
-"Jupiter aspect": 0.35,
-"Saturn aspect": -0.25,
-"Mars aspect": -0.075
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Score +0.55 sits just inside Neutral; a small shift would flip it.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty Oil & Gas": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.25,
-"pos": 0.38,
-"neg": 0.12,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
-0.0
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.9364,
-"rs": -0.0051,
-"vol": {
-"ratio": 0.6623,
-"label": "thin"
-},
-"top": [
-[
-"Mars: friend's sign Leo",
-0.23
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.15
-],
-[
-"Saturn: Mars aspect",
--0.12
-]
-],
-"cats": {
-"Mars aspect": -0.125,
-"dignity": 0.225,
-"Jupiter aspect": 0.15
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty Realty": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 1.02,
-"pos": 1.07,
-"neg": 0.05,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.4478,
-"rs": -0.0046,
-"vol": {
-"ratio": 0.5075,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.45
-],
-[
-"Mars: friend's sign Leo",
-0.38
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Saturn: Mars aspect",
--0.05
-]
-],
-"cats": {
-"dignity": 0.825,
-"Jupiter aspect": 0.25,
-"Mars aspect": -0.05
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": []
-},
-"Nifty Infrastructure": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.5,
-"pos": 0.62,
-"neg": 0.12,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.6351,
-"rs": -0.0028,
-"vol": {
-"ratio": 0.7277,
-"label": "thin"
-},
-"top": [
-[
-"Mars: friend's sign Leo",
-0.38
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Saturn: Mars aspect",
--0.12
-]
-],
-"cats": {
-"Mars aspect": -0.125,
-"dignity": 0.375,
-"Jupiter aspect": 0.25
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Score +0.50 sits just inside Neutral; a small shift would flip it.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty PSE": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.35,
-"pos": 0.75,
-"neg": 0.4,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 0.5156,
-"rs": 0.0117,
-"vol": {
-"ratio": 0.7404,
-"label": "thin"
-},
-"top": [
-[
-"Sun: friend's sign Sagittarius",
-0.45
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.3
-],
-[
-"Sun: Saturn aspect",
--0.3
-],
-[
-"Saturn: Mars aspect",
--0.1
-]
-],
-"cats": {
-"dignity": 0.45,
-"Jupiter aspect": 0.3,
-"Saturn aspect": -0.3,
-"Mars aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-15",
-"planet": "Sun",
-"kind": "ingress",
-"text": "Sun enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty India Defence": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.85,
-"pos": 1.0,
-"neg": 0.15,
-"conf": "Bullish",
-"why": "astro and price agree",
-"P": 2.5,
-"pstate": "up",
-"pcomp": [
-[
-"close vs 20DMA",
-1
-],
-[
-"TRL 5-bar",
-1
-],
-[
-"up/down vol 10d",
-0.0
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 0.8335,
-"rs": 0.0177,
-"vol": {
-"ratio": 0.6637,
-"label": "thin"
-},
-"top": [
-[
-"Mars: friend's sign Leo",
-0.45
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.3
-],
-[
-"Sun: friend's sign Sagittarius",
-0.15
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.1
-],
-[
-"Sun: Saturn aspect",
--0.1
-]
-],
-"cats": {
-"dignity": 0.6,
-"Jupiter aspect": 0.4,
-"Saturn aspect": -0.1,
-"Mars aspect": -0.05
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
-},
-"Nifty Chemicals": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.17,
-"pos": 0.25,
-"neg": 0.07,
-"conf": "Bearish",
-"why": "price-led",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.2693,
-"rs": -0.0196,
-"vol": {
-"ratio": 1.6317,
-"label": "strong"
-},
-"top": [
-[
-"Mars: friend's sign Leo",
-0.15
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.1
-],
-[
-"Saturn: Mars aspect",
--0.07
-]
-],
-"cats": {
-"Mars aspect": -0.075,
-"dignity": 0.15,
-"Jupiter aspect": 0.1
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty India Consumption": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.42,
-"pos": 1.02,
-"neg": 0.6,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.6102,
-"rs": 0.0024,
-"vol": {
-"ratio": 0.7717,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.6
-],
-[
-"Mercury: combust",
--0.3
-],
-[
-"Moon: friend's sign Leo",
-0.12
-],
-[
-"Moon: conjunct Mars",
--0.12
-],
-[
-"Moon: friend's sign Virgo",
-0.12
-]
-],
-"cats": {
-"dignity": 0.84,
-"malefic conjunction": -0.12,
-"Jupiter aspect": 0.18,
-"combustion": -0.3,
-"Saturn aspect": -0.18
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty CPSE": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.35,
-"pos": 0.75,
-"neg": 0.4,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 0.8302,
-"rs": 0.0111,
-"vol": {
-"ratio": 0.9099,
-"label": "normal"
-},
-"top": [
-[
-"Sun: friend's sign Sagittarius",
-0.45
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.3
-],
-[
-"Sun: Saturn aspect",
--0.3
-],
-[
-"Saturn: Mars aspect",
--0.1
-]
-],
-"cats": {
-"dignity": 0.45,
-"Jupiter aspect": 0.3,
-"Saturn aspect": -0.3,
-"Mars aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-15",
-"planet": "Sun",
-"kind": "ingress",
-"text": "Sun enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty Commodities": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.55,
-"pos": 0.75,
-"neg": 0.2,
-"conf": "Bearish",
-"why": "price-led",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.8267,
-"rs": -0.0073,
-"vol": {
-"ratio": 0.6212,
-"label": "thin"
-},
-"top": [
-[
-"Mars: friend's sign Leo",
-0.3
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.2
-],
-[
-"Sun: friend's sign Sagittarius",
-0.15
-],
-[
-"Saturn: Mars aspect",
--0.1
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.1
-]
-],
-"cats": {
-"Mars aspect": -0.1,
-"dignity": 0.45,
-"Jupiter aspect": 0.3,
-"Saturn aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Score +0.55 sits just inside Neutral; a small shift would flip it.",
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty India Digital": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bearish",
-"score": -0.9,
-"pos": 0.3,
-"neg": 1.2,
-"conf": "Bearish",
-"why": "astro and price agree",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.3128,
-"rs": -0.0331,
-"vol": {
-"ratio": 0.6485,
-"label": "thin"
-},
-"top": [
-[
-"Mercury: combust",
--0.9
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.3
-],
-[
-"Mercury: Saturn aspect",
--0.3
-]
-],
-"cats": {
-"combustion": -0.9,
-"Jupiter aspect": 0.3,
-"Saturn aspect": -0.3
-},
-"trigger": {
-"date": "2027-01-10",
-"planet": "Mercury",
-"kind": "ingress",
-"text": "Mercury enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
-},
-"Nifty Mobility": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.82,
-"pos": 1.23,
-"neg": 0.4,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.5031,
-"rs": -0.0018,
-"vol": {
-"ratio": 0.7253,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.75
-],
-[
-"Mercury: combust",
--0.3
-],
-[
-"Mars: friend's sign Leo",
-0.23
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.15
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.1
-]
-],
-"cats": {
-"dignity": 0.975,
-"Jupiter aspect": 0.25,
-"combustion": -0.3,
-"Saturn aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Housing": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.88,
-"pos": 0.95,
-"neg": 0.07,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -2.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
-0.0
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.9101,
-"rs": 0.0013,
-"vol": {
-"ratio": 0.7128,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.45
-],
-[
-"Mars: friend's sign Leo",
-0.3
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.2
-],
-[
-"Saturn: Mars aspect",
--0.07
-]
-],
-"cats": {
-"dignity": 0.75,
-"Jupiter aspect": 0.2,
-"Mars aspect": -0.075
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty India Manufacturing": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.1,
-"pos": 0.6,
-"neg": 0.5,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": -1.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
-0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 1.5409,
-"rs": 0.0088,
-"vol": {
-"ratio": 0.701,
-"label": "thin"
-},
-"top": [
-[
-"Mars: friend's sign Leo",
-0.3
-],
-[
-"Mercury: combust",
--0.3
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.2
-],
-[
-"Saturn: Mars aspect",
--0.1
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.1
-]
-],
-"cats": {
-"Mars aspect": -0.1,
-"dignity": 0.3,
-"Jupiter aspect": 0.3,
-"combustion": -0.3,
-"Saturn aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-10",
-"planet": "Mercury",
-"kind": "ingress",
-"text": "Mercury enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty India Railways PSU": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.35,
-"pos": 0.62,
-"neg": 0.28,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.7867,
-"rs": -0.0033,
-"vol": {
-"ratio": 0.7766,
-"label": "thin"
-},
-"top": [
-[
-"Sun: friend's sign Sagittarius",
-0.23
-],
-[
-"Mars: friend's sign Leo",
-0.15
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.15
-],
-[
-"Sun: Saturn aspect",
--0.15
-],
-[
-"Saturn: Mars aspect",
--0.12
-]
-],
-"cats": {
-"Mars aspect": -0.125,
-"dignity": 0.375,
-"Jupiter aspect": 0.25,
-"Saturn aspect": -0.15
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty India Tourism": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.77,
-"pos": 1.06,
-"neg": 0.3,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.1819,
-"rs": -0.0187,
-"vol": {
-"ratio": 0.8796,
-"label": "normal"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.6
-],
-[
-"Jupiter: friend's sign Leo",
-0.23
-],
-[
-"Jupiter: retrograde",
--0.15
-],
-[
-"Moon: friend's sign Leo",
-0.09
-],
-[
-"Moon: conjunct Mars",
--0.09
-]
-],
-"cats": {
-"dignity": 1.005,
-"retrograde": -0.15,
-"malefic conjunction": -0.09,
-"Jupiter aspect": 0.06,
-"Saturn aspect": -0.06
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Capital Goods": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.7,
-"pos": 0.88,
-"neg": 0.17,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -1.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
-0.0
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.9257,
-"rs": -0.0032,
-"vol": {
-"ratio": 0.663,
-"label": "thin"
-},
-"top": [
-[
-"Mars: friend's sign Leo",
-0.38
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Sun: friend's sign Sagittarius",
-0.15
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.1
-],
-[
-"Sun: Saturn aspect",
--0.1
-]
-],
-"cats": {
-"dignity": 0.525,
-"Jupiter aspect": 0.35,
-"Mars aspect": -0.075,
-"Saturn aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Score +0.70 is only just past the 0.6 line.",
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Power": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.55,
-"pos": 0.88,
-"neg": 0.33,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": -1.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.4349,
-"rs": 0.0049,
-"vol": {
-"ratio": 0.7395,
-"label": "thin"
-},
-"top": [
-[
-"Sun: friend's sign Sagittarius",
-0.38
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Sun: Saturn aspect",
--0.25
-],
-[
-"Mars: friend's sign Leo",
-0.15
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.1
-]
-],
-"cats": {
-"dignity": 0.525,
-"Jupiter aspect": 0.35,
-"Saturn aspect": -0.25,
-"Mars aspect": -0.075
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Score +0.55 sits just inside Neutral; a small shift would flip it.",
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Cement": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.31,
-"pos": 0.53,
-"neg": 0.23,
-"conf": "Bearish",
-"why": "price-led",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.3139,
-"rs": -0.038,
-"vol": {
-"ratio": 0.9093,
-"label": "normal"
-},
-"top": [
-[
-"Mars: friend's sign Leo",
-0.23
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.15
-],
-[
-"Saturn: Mars aspect",
--0.12
-],
-[
-"Moon: friend's sign Leo",
-0.06
-],
-[
-"Moon: conjunct Mars",
--0.06
-]
-],
-"cats": {
-"Mars aspect": -0.125,
-"dignity": 0.345,
-"Jupiter aspect": 0.19,
-"malefic conjunction": -0.06,
-"Saturn aspect": -0.04
-},
-"trigger": {
-"date": "2027-01-11",
-"planet": "Mars",
-"kind": "station",
-"text": "Mars turns retrograde"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty Construction": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.55,
-"pos": 0.68,
-"neg": 0.12,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": -1.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 0.6633,
-"rs": 0.0132,
-"vol": {
-"ratio": 0.794,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.3
-],
-[
-"Mars: friend's sign Leo",
-0.23
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.15
-],
-[
-"Saturn: Mars aspect",
--0.12
-]
-],
-"cats": {
-"Mars aspect": -0.125,
-"dignity": 0.525,
-"Jupiter aspect": 0.15
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Score +0.55 sits just inside Neutral; a small shift would flip it.",
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Telecommunications": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bearish",
-"score": -0.69,
-"pos": 0.41,
-"neg": 1.1,
-"conf": "Bearish",
-"why": "astro and price agree",
-"P": -2.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.136,
-"rs": -0.0264,
-"vol": {
-"ratio": 0.7864,
-"label": "thin"
-},
-"top": [
-[
-"Mercury: combust",
--0.75
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Mercury: Saturn aspect",
--0.25
-],
-[
-"Moon: friend's sign Leo",
-0.06
-],
-[
-"Moon: conjunct Mars",
--0.06
-]
-],
-"cats": {
-"combustion": -0.75,
-"Jupiter aspect": 0.29,
-"Saturn aspect": -0.29,
-"dignity": 0.12,
-"malefic conjunction": -0.06
-},
-"trigger": {
-"date": "2027-01-10",
-"planet": "Mercury",
-"kind": "ingress",
-"text": "Mercury enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Score -0.69 is only just past the 0.6 line.",
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
-},
-"Nifty Insurance": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.17,
-"pos": 0.61,
-"neg": 0.45,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": -1.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 0.7373,
-"rs": 0.0109,
-"vol": {
-"ratio": 0.3395,
-"label": "thin"
-},
-"top": [
-[
-"Jupiter: friend's sign Leo",
-0.38
-],
-[
-"Jupiter: retrograde",
--0.25
-],
-[
-"Moon: friend's sign Leo",
-0.09
-],
-[
-"Moon: conjunct Mars",
--0.09
-],
-[
-"Moon: friend's sign Virgo",
-0.09
-]
-],
-"cats": {
-"dignity": 0.555,
-"retrograde": -0.25,
-"malefic conjunction": -0.09,
-"Jupiter aspect": 0.06,
-"Mars aspect": -0.05,
-"Saturn aspect": -0.06
-},
-"trigger": {
-"date": "2027-01-25",
-"planet": "Jupiter",
-"kind": "ingress",
-"text": "Jupiter enters Cancer"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty NBFC": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Stay away",
-"score": -0.02,
-"pos": 0.82,
-"neg": 0.85,
-"conf": "Stay away",
-"why": "astro Stay away",
-"P": -1.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.7208,
-"rs": -0.0046,
-"vol": {
-"ratio": 0.8987,
-"label": "normal"
-},
-"top": [
-[
-"Mercury: combust",
--0.45
-],
-[
-"Jupiter: friend's sign Leo",
-0.38
-],
-[
-"Venus: own sign Libra",
-0.3
-],
-[
-"Jupiter: retrograde",
--0.25
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.15
-]
-],
-"cats": {
-"dignity": 0.675,
-"retrograde": -0.25,
-"combustion": -0.45,
-"Jupiter aspect": 0.15,
-"Saturn aspect": -0.15
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Strong positive and negative factors cancel each other.",
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Housing Finance": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.93,
-"pos": 1.12,
-"neg": 0.2,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -1.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.482,
-"rs": -0.0016,
-"vol": {
-"ratio": 1.5673,
-"label": "strong"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.45
-],
-[
-"Jupiter: friend's sign Leo",
-0.3
-],
-[
-"Mars: friend's sign Leo",
-0.23
-],
-[
-"Jupiter: retrograde",
--0.2
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.15
-]
-],
-"cats": {
-"dignity": 0.975,
-"retrograde": -0.2,
-"Jupiter aspect": 0.15
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Hospitals": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.6,
-"pos": 0.95,
-"neg": 0.35,
-"conf": "Bullish",
-"why": "astro and price agree",
-"P": 2.0,
-"pstate": "up",
-"pcomp": [
-[
-"close vs 20DMA",
-1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
-0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 1.5943,
-"rs": 0.0453,
-"vol": {
-"ratio": 0.8528,
-"label": "normal"
-},
-"top": [
-[
-"Sun: friend's sign Sagittarius",
-0.3
-],
-[
-"Jupiter: friend's sign Leo",
-0.23
-],
-[
-"Ketu: friend's sign Cancer",
-0.23
-],
-[
-"Sun: Jupiter aspect/conjunction",
-0.2
-],
-[
-"Sun: Saturn aspect",
--0.2
-]
-],
-"cats": {
-"dignity": 0.75,
-"Jupiter aspect": 0.2,
-"Saturn aspect": -0.2,
-"retrograde": -0.15
-},
-"trigger": {
-"date": "2027-01-15",
-"planet": "Sun",
-"kind": "ingress",
-"text": "Sun enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Score +0.60 is only just past the 0.6 line.",
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Retail": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.42,
-"pos": 1.02,
-"neg": 0.6,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": 0.0,
-"pstate": "mixed",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
-0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 1.6153,
-"rs": 0.0052,
-"vol": {
-"ratio": 0.4588,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.6
-],
-[
-"Mercury: combust",
--0.3
-],
-[
-"Moon: friend's sign Leo",
-0.12
-],
-[
-"Moon: conjunct Mars",
--0.12
-],
-[
-"Moon: friend's sign Virgo",
-0.12
-]
-],
-"cats": {
-"dignity": 0.84,
-"malefic conjunction": -0.12,
-"Jupiter aspect": 0.18,
-"combustion": -0.3,
-"Saturn aspect": -0.18
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Rural": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.55,
-"pos": 0.85,
-"neg": 0.3,
-"conf": "Bearish",
-"why": "price-led",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.7523,
-"rs": -0.0056,
-"vol": {
-"ratio": 0.6157,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.45
-],
-[
-"Moon: friend's sign Leo",
-0.15
-],
-[
-"Moon: conjunct Mars",
--0.15
-],
-[
-"Moon: friend's sign Virgo",
-0.15
-],
-[
-"Moon: Jupiter aspect/conjunction",
-0.1
-]
-],
-"cats": {
-"dignity": 0.75,
-"malefic conjunction": -0.15,
-"Jupiter aspect": 0.1,
-"Mars aspect": -0.05,
-"Saturn aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Score +0.55 sits just inside Neutral; a small shift would flip it.",
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty MNC": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.15,
-"pos": 0.55,
-"neg": 0.4,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
-0.0
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.8736,
-"rs": -0.0144,
-"vol": {
-"ratio": 0.9394,
-"label": "normal"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.45
-],
-[
-"Mercury: combust",
--0.3
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.1
-],
-[
-"Mercury: Saturn aspect",
--0.1
-]
-],
-"cats": {
-"dignity": 0.45,
-"combustion": -0.3,
-"Jupiter aspect": 0.1,
-"Saturn aspect": -0.1
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty EV & New Age Automotive": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bullish",
-"score": 0.97,
-"pos": 0.97,
-"neg": 0.0,
-"conf": "Stay away",
-"why": "astro against the price trend",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.7887,
-"rs": -0.002,
-"vol": {
-"ratio": 0.7359,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.6
-],
-[
-"Mars: friend's sign Leo",
-0.23
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.15
-]
-],
-"cats": {
-"dignity": 0.825,
-"Jupiter aspect": 0.15
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested."
-]
-},
-"Nifty Transportation & Logistics": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": -0.17,
-"pos": 0.53,
-"neg": 0.7,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.5,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
-0.0
-]
-],
-"updown": 0.4943,
-"rs": 0.0022,
-"vol": {
-"ratio": 0.7477,
-"label": "thin"
-},
-"top": [
-[
-"Mercury: combust",
--0.45
-],
-[
-"Mars: friend's sign Leo",
-0.23
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.15
-],
-[
-"Mercury: Saturn aspect",
--0.15
-],
-[
-"Mars: Jupiter aspect/conjunction",
-0.15
-]
-],
-"cats": {
-"Mars aspect": -0.1,
-"combustion": -0.45,
-"Jupiter aspect": 0.3,
-"Saturn aspect": -0.15,
-"dignity": 0.225
-},
-"trigger": {
-"date": "2027-01-10",
-"planet": "Mercury",
-"kind": "ingress",
-"text": "Mercury enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty India Internet": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Bearish",
-"score": -0.75,
-"pos": 0.25,
-"neg": 1.0,
-"conf": "Bearish",
-"why": "astro and price agree",
-"P": -1.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
-0.5
-],
-[
-"RS 10d",
-0.5
-]
-],
-"updown": 1.404,
-"rs": 0.006,
-"vol": {
-"ratio": 0.5807,
-"label": "thin"
-},
-"top": [
-[
-"Mercury: combust",
--0.75
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Mercury: Saturn aspect",
--0.25
-]
-],
-"cats": {
-"combustion": -0.75,
-"Jupiter aspect": 0.25,
-"Saturn aspect": -0.25
-},
-"trigger": {
-"date": "2027-01-10",
-"planet": "Mercury",
-"kind": "ingress",
-"text": "Mercury enters Capricorn"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
-},
-"Nifty Sugar & Ethanol": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": 0.49,
-"pos": 0.77,
-"neg": 0.28,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
-0
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.3876,
-"rs": -0.0522,
-"vol": {
-"ratio": 0.2444,
-"label": "thin"
-},
-"top": [
-[
-"Venus: own sign Libra",
-0.45
-],
-[
-"Moon: friend's sign Leo",
-0.12
-],
-[
-"Moon: conjunct Mars",
--0.12
-],
-[
-"Moon: friend's sign Virgo",
-0.12
-],
-[
-"Moon: Jupiter aspect/conjunction",
-0.08
-]
-],
-"cats": {
-"dignity": 0.69,
-"malefic conjunction": -0.12,
-"Jupiter aspect": 0.08,
-"Mars aspect": -0.075,
-"Saturn aspect": -0.08
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Score +0.49 sits just inside Neutral; a small shift would flip it.",
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-},
-"Nifty Services Sector": {
-"from": "2026-12-28",
-"to": "2027-01-01",
-"astro": "Neutral",
-"score": -0.38,
-"pos": 0.78,
-"neg": 1.15,
-"conf": "Bearish",
-"why": "price-led",
-"P": -3.0,
-"pstate": "down",
-"pcomp": [
-[
-"close vs 20DMA",
--1
-],
-[
-"TRL 5-bar",
--1
-],
-[
-"up/down vol 10d",
--0.5
-],
-[
-"RS 10d",
--0.5
-]
-],
-"updown": 0.3573,
-"rs": -0.0168,
-"vol": {
-"ratio": 0.6115,
-"label": "thin"
-},
-"top": [
-[
-"Mercury: combust",
--0.75
-],
-[
-"Venus: own sign Libra",
-0.3
-],
-[
-"Mercury: Jupiter aspect/conjunction",
-0.25
-],
-[
-"Mercury: Saturn aspect",
--0.25
-],
-[
-"Jupiter: friend's sign Leo",
-0.23
-]
-],
-"cats": {
-"combustion": -0.75,
-"Jupiter aspect": 0.25,
-"Saturn aspect": -0.25,
-"dignity": 0.525,
-"retrograde": -0.15
-},
-"trigger": {
-"date": "2027-01-02",
-"planet": "Venus",
-"kind": "ingress",
-"text": "Venus enters Scorpio"
-},
-"ecl": [],
-"caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
-}
-},
-"close": {
-"Nifty Bank": 62977.1,
-"Nifty PSU Bank": 9227.85,
-"Nifty Private Bank": 31260.45,
-"Nifty Financial Services": 28273.35,
-"Nifty Capital Markets": 6071.4,
-"Nifty IT": 31582.5,
-"Nifty Media": 1588.5,
-"Nifty Auto": 27921.15,
-"Nifty FMCG": 47574.65,
-"Nifty Consumer Durables": 37282.8,
-"Nifty Pharma": 31476.7,
-"Nifty Healthcare Index": 19085.25,
-"Nifty Metal": 11410.95,
-"Nifty Energy": 36057.3,
-"Nifty Oil & Gas": 10952.85,
-"Nifty Realty": 915.75,
-"Nifty Infrastructure": 9126.8,
-"Nifty PSE": 9478.3,
-"Nifty India Defence": 9779.5,
-"Nifty Chemicals": 28736.65,
-"Nifty India Consumption": 12139.0,
-"Nifty CPSE": 6190.7,
-"Nifty Commodities": 9009.85,
-"Nifty India Digital": 8702.75,
-"Nifty Mobility": 23338.75,
-"Nifty Housing": 11815.85,
-"Nifty India Manufacturing": 15997.2,
-"Nifty India Railways PSU": 2458.15,
-"Nifty India Tourism": 8163.0,
-"Nifty Capital Goods": 15599.01,
-"Nifty Power": 7853.1,
-"Nifty Cement": 13233.25,
-"Nifty Construction": 11012.57,
-"Nifty Telecommunications": 3393.89,
-"Nifty Insurance": 1829.94,
-"Nifty NBFC": 51954.52,
-"Nifty Housing Finance": 663.09,
-"Nifty Hospitals": 4667.85,
-"Nifty Retail": 3228.7,
-"Nifty Rural": 14934.95,
-"Nifty MNC": 30126.85,
-"Nifty EV & New Age Automotive": 3201.7,
-"Nifty Transportation & Logistics": 26276.25,
-"Nifty India Internet": 1484.0,
-"Nifty Sugar & Ethanol": 2275.57,
-"Nifty Services Sector": 32645.75
-},
-"bench_close": 25280.4
-},
-"week": {
-"fixed_on": "2026-12-24",
-"data_date": "2026-12-24",
-"interim": false,
-"meta": {
-"label": "Next week",
 "from": "2027-01-04",
 "to": "2027-01-08"
 },
@@ -3425,7 +18,7 @@
 "neg": 0.4,
 "conf": "Bearish",
 "why": "price-led",
-"P": -2.5,
+"P": -2.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -3438,17 +31,17 @@
 ],
 [
 "up/down vol 10d",
--0.5
+0.0
 ],
 [
 "RS 10d",
 0.0
 ]
 ],
-"updown": 0.5824,
-"rs": 0.0031,
+"updown": 0.9208,
+"rs": 0.0033,
 "vol": {
-"ratio": 0.7255,
+"ratio": 0.4889,
 "label": "thin"
 },
 "top": [
@@ -3491,7 +84,7 @@
 "neg": 0.45,
 "conf": "Bearish",
 "why": "price-led",
-"P": -3.0,
+"P": -2.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -3504,17 +97,17 @@
 ],
 [
 "up/down vol 10d",
--0.5
+0.5
 ],
 [
 "RS 10d",
 -0.5
 ]
 ],
-"updown": 0.7814,
-"rs": -0.0404,
+"updown": 1.2045,
+"rs": -0.0117,
 "vol": {
-"ratio": 0.5142,
+"ratio": 0.3905,
 "label": "thin"
 },
 "top": [
@@ -3580,18 +173,18 @@
 ],
 [
 "up/down vol 10d",
--0.5
+0.0
 ],
 [
 "RS 10d",
-0.5
+0.0
 ]
 ],
-"updown": 0.3788,
-"rs": 0.0107,
+"updown": 0.8908,
+"rs": 0.0032,
 "vol": {
-"ratio": 0.8025,
-"label": "normal"
+"ratio": 0.4952,
+"label": "thin"
 },
 "top": [
 [
@@ -3631,6 +224,7 @@
 },
 "ecl": [],
 "caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -3643,7 +237,7 @@
 "neg": 0.9,
 "conf": "Bearish",
 "why": "price-led",
-"P": -2.0,
+"P": -2.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -3660,13 +254,13 @@
 ],
 [
 "RS 10d",
-0.5
+0.0
 ]
 ],
-"updown": 0.7737,
-"rs": 0.0083,
+"updown": 0.7843,
+"rs": 0.0016,
 "vol": {
-"ratio": 0.6114,
+"ratio": 0.4986,
 "label": "thin"
 },
 "top": [
@@ -3718,14 +312,14 @@
 "score": -0.68,
 "pos": 0.47,
 "neg": 1.15,
-"conf": "Bearish",
-"why": "astro and price agree",
-"P": -1.0,
-"pstate": "down",
+"conf": "Neutral",
+"why": "price mixed",
+"P": 0.5,
+"pstate": "mixed",
 "pcomp": [
 [
 "close vs 20DMA",
--1
+1
 ],
 [
 "TRL 5-bar",
@@ -3733,17 +327,17 @@
 ],
 [
 "up/down vol 10d",
-0.5
+0.0
 ],
 [
 "RS 10d",
 0.5
 ]
 ],
-"updown": 1.5545,
-"rs": 0.0143,
+"updown": 1.1544,
+"rs": 0.0256,
 "vol": {
-"ratio": 0.4207,
+"ratio": 0.7259,
 "label": "thin"
 },
 "top": [
@@ -3783,8 +377,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.68 is only just past the 0.6 line.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
+"Score -0.68 is only just past the 0.6 line."
 ]
 },
 "Nifty IT": {
@@ -3796,7 +389,7 @@
 "neg": 1.2,
 "conf": "Bearish",
 "why": "astro and price agree",
-"P": -3.0,
+"P": -2.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -3809,17 +402,17 @@
 ],
 [
 "up/down vol 10d",
--0.5
+0.0
 ],
 [
 "RS 10d",
--0.5
+0.0
 ]
 ],
-"updown": 0.3667,
-"rs": -0.0674,
+"updown": 1.1551,
+"rs": 0.0035,
 "vol": {
-"ratio": 0.5541,
+"ratio": 0.3771,
 "label": "thin"
 },
 "top": [
@@ -3881,11 +474,11 @@
 -0.5
 ]
 ],
-"updown": 0.4239,
-"rs": -0.0183,
+"updown": 0.1945,
+"rs": -0.0458,
 "vol": {
-"ratio": 1.1073,
-"label": "normal"
+"ratio": 0.4483,
+"label": "thin"
 },
 "top": [
 [
@@ -3919,7 +512,8 @@
 },
 "ecl": [],
 "caveats": [
-"Score -0.70 is only just past the 0.6 line."
+"Score -0.70 is only just past the 0.6 line.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation"
 ]
 },
 "Nifty Auto": {
@@ -3929,14 +523,14 @@
 "score": 0.2,
 "pos": 0.38,
 "neg": 0.17,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.0,
-"pstate": "down",
+"conf": "Neutral",
+"why": "neither side strong",
+"P": 0.0,
+"pstate": "mixed",
 "pcomp": [
 [
 "close vs 20DMA",
--1
+1
 ],
 [
 "TRL 5-bar",
@@ -3951,10 +545,10 @@
 0.5
 ]
 ],
-"updown": 0.5192,
-"rs": 0.0059,
+"updown": 0.5435,
+"rs": 0.0093,
 "vol": {
-"ratio": 0.8846,
+"ratio": 0.9475,
 "label": "normal"
 },
 "top": [
@@ -3987,9 +581,7 @@
 "text": "Mars turns retrograde"
 },
 "ecl": [],
-"caveats": [
-"Price-led: astro was Neutral, the label comes from price alone"
-]
+"caveats": []
 },
 "Nifty FMCG": {
 "from": "2027-01-04",
@@ -4000,7 +592,7 @@
 "neg": 1.38,
 "conf": "Bearish",
 "why": "astro and price agree",
-"P": -2.0,
+"P": -2.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -4013,18 +605,18 @@
 ],
 [
 "up/down vol 10d",
-0.5
+0.0
 ],
 [
 "RS 10d",
 -0.5
 ]
 ],
-"updown": 1.2723,
-"rs": -0.0127,
+"updown": 1.0196,
+"rs": -0.0154,
 "vol": {
-"ratio": 0.7941,
-"label": "thin"
+"ratio": 0.9932,
+"label": "normal"
 },
 "top": [
 [
@@ -4062,9 +654,7 @@
 "text": "Mercury enters Capricorn"
 },
 "ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
+"caveats": []
 },
 "Nifty Consumer Durables": {
 "from": "2027-01-04",
@@ -4095,10 +685,10 @@
 -0.5
 ]
 ],
-"updown": 0.3716,
-"rs": -0.0081,
+"updown": 0.4491,
+"rs": -0.026,
 "vol": {
-"ratio": 0.5906,
+"ratio": 0.3721,
 "label": "thin"
 },
 "top": [
@@ -4148,10 +738,10 @@
 "score": 0.08,
 "pos": 0.77,
 "neg": 0.69,
-"conf": "Bullish",
-"why": "price-led",
-"P": 3.0,
-"pstate": "up",
+"conf": "Neutral",
+"why": "neither side strong",
+"P": 0.5,
+"pstate": "mixed",
 "pcomp": [
 [
 "close vs 20DMA",
@@ -4159,21 +749,21 @@
 ],
 [
 "TRL 5-bar",
-1
+-1
 ],
 [
 "up/down vol 10d",
-0.5
+0.0
 ],
 [
 "RS 10d",
 0.5
 ]
 ],
-"updown": 1.8224,
-"rs": 0.0573,
+"updown": 0.9597,
+"rs": 0.0144,
 "vol": {
-"ratio": 0.7369,
+"ratio": 0.4862,
 "label": "thin"
 },
 "top": [
@@ -4212,10 +802,7 @@
 "text": "Sun enters Capricorn"
 },
 "ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
+"caveats": []
 },
 "Nifty Healthcare Index": {
 "from": "2027-01-04",
@@ -4224,10 +811,10 @@
 "score": 0.6,
 "pos": 0.95,
 "neg": 0.35,
-"conf": "Bullish",
-"why": "astro and price agree",
-"P": 3.0,
-"pstate": "up",
+"conf": "Neutral",
+"why": "price mixed",
+"P": 0.5,
+"pstate": "mixed",
 "pcomp": [
 [
 "close vs 20DMA",
@@ -4235,21 +822,21 @@
 ],
 [
 "TRL 5-bar",
-1
+-1
 ],
 [
 "up/down vol 10d",
-0.5
+0.0
 ],
 [
 "RS 10d",
 0.5
 ]
 ],
-"updown": 2.4594,
-"rs": 0.0542,
+"updown": 1.0178,
+"rs": 0.0149,
 "vol": {
-"ratio": 0.7919,
+"ratio": 0.445,
 "label": "thin"
 },
 "top": [
@@ -4288,8 +875,7 @@
 },
 "ecl": [],
 "caveats": [
-"Score +0.60 is only just past the 0.6 line.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
+"Score +0.60 is only just past the 0.6 line."
 ]
 },
 "Nifty Metal": {
@@ -4321,10 +907,10 @@
 -0.5
 ]
 ],
-"updown": 0.8098,
-"rs": -0.0114,
+"updown": 0.6511,
+"rs": -0.0181,
 "vol": {
-"ratio": 0.4362,
+"ratio": 0.3463,
 "label": "thin"
 },
 "top": [
@@ -4395,10 +981,10 @@
 0.0
 ]
 ],
-"updown": 0.4162,
-"rs": -0.0014,
+"updown": 0.6757,
+"rs": -0.0007,
 "vol": {
-"ratio": 0.7077,
+"ratio": 0.4299,
 "label": "thin"
 },
 "top": [
@@ -4449,9 +1035,9 @@
 "score": 0.25,
 "pos": 0.38,
 "neg": 0.12,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.5,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": -1.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -4464,17 +1050,17 @@
 ],
 [
 "up/down vol 10d",
-0.0
+0.5
 ],
 [
 "RS 10d",
--0.5
+0.5
 ]
 ],
-"updown": 0.9364,
-"rs": -0.0051,
+"updown": 1.6316,
+"rs": 0.0129,
 "vol": {
-"ratio": 0.6623,
+"ratio": 0.5223,
 "label": "thin"
 },
 "top": [
@@ -4503,10 +1089,7 @@
 "text": "Mars turns retrograde"
 },
 "ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
-"Price-led: astro was Neutral, the label comes from price alone"
-]
+"caveats": []
 },
 "Nifty Realty": {
 "from": "2027-01-04",
@@ -4530,17 +1113,17 @@
 ],
 [
 "up/down vol 10d",
--0.5
+0.0
 ],
 [
 "RS 10d",
-0.0
+-0.5
 ]
 ],
-"updown": 0.4478,
-"rs": -0.0046,
+"updown": 0.8521,
+"rs": -0.0078,
 "vol": {
-"ratio": 0.5075,
+"ratio": 0.4165,
 "label": "thin"
 },
 "top": [
@@ -4588,7 +1171,7 @@
 "neg": 0.12,
 "conf": "Bearish",
 "why": "price-led",
-"P": -2.5,
+"P": -3.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -4605,13 +1188,13 @@
 ],
 [
 "RS 10d",
-0.0
+-0.5
 ]
 ],
-"updown": 0.6351,
-"rs": -0.0028,
+"updown": 0.4242,
+"rs": -0.0068,
 "vol": {
-"ratio": 0.7277,
+"ratio": 0.3723,
 "label": "thin"
 },
 "top": [
@@ -4655,7 +1238,7 @@
 "neg": 0.4,
 "conf": "Bearish",
 "why": "price-led",
-"P": -2.0,
+"P": -2.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -4672,13 +1255,13 @@
 ],
 [
 "RS 10d",
-0.5
+0.0
 ]
 ],
-"updown": 0.5156,
-"rs": 0.0117,
+"updown": 0.4045,
+"rs": 0.0029,
 "vol": {
-"ratio": 0.7404,
+"ratio": 0.5203,
 "label": "thin"
 },
 "top": [
@@ -4724,32 +1307,32 @@
 "score": 0.85,
 "pos": 1.0,
 "neg": 0.15,
-"conf": "Bullish",
-"why": "astro and price agree",
-"P": 2.5,
-"pstate": "up",
+"conf": "Stay away",
+"why": "astro against the price trend",
+"P": -2.5,
+"pstate": "down",
 "pcomp": [
 [
 "close vs 20DMA",
-1
+-1
 ],
 [
 "TRL 5-bar",
-1
+-1
 ],
 [
 "up/down vol 10d",
-0.0
+-0.5
 ],
 [
 "RS 10d",
-0.5
+0.0
 ]
 ],
-"updown": 0.8335,
-"rs": 0.0177,
+"updown": 0.7951,
+"rs": -0.0011,
 "vol": {
-"ratio": 0.6637,
+"ratio": 0.4121,
 "label": "thin"
 },
 "top": [
@@ -4787,9 +1370,7 @@
 "text": "Mars turns retrograde"
 },
 "ecl": [],
-"caveats": [
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
-]
+"caveats": []
 },
 "Nifty Chemicals": {
 "from": "2027-01-04",
@@ -4820,11 +1401,11 @@
 -0.5
 ]
 ],
-"updown": 0.2693,
-"rs": -0.0196,
+"updown": 0.4261,
+"rs": -0.0177,
 "vol": {
-"ratio": 1.6317,
-"label": "strong"
+"ratio": 0.3428,
+"label": "thin"
 },
 "top": [
 [
@@ -4853,6 +1434,7 @@
 },
 "ecl": [],
 "caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -4885,10 +1467,10 @@
 0.0
 ]
 ],
-"updown": 0.6102,
-"rs": 0.0024,
+"updown": 0.4559,
+"rs": 0.0025,
 "vol": {
-"ratio": 0.7717,
+"ratio": 0.7223,
 "label": "thin"
 },
 "top": [
@@ -4939,9 +1521,9 @@
 "score": 0.35,
 "pos": 0.75,
 "neg": 0.4,
-"conf": "Bearish",
-"why": "price-led",
-"P": -2.0,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": -1.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -4954,18 +1536,18 @@
 ],
 [
 "up/down vol 10d",
--0.5
+0.5
 ],
 [
 "RS 10d",
 0.5
 ]
 ],
-"updown": 0.8302,
-"rs": 0.0111,
+"updown": 1.2452,
+"rs": 0.0076,
 "vol": {
-"ratio": 0.9099,
-"label": "normal"
+"ratio": 0.4343,
+"label": "thin"
 },
 "top": [
 [
@@ -4999,8 +1581,7 @@
 },
 "ecl": [],
 "caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Price-led: astro was Neutral, the label comes from price alone"
+"Theme ruler map is new in v0.2 and untested."
 ]
 },
 "Nifty Commodities": {
@@ -5012,7 +1593,7 @@
 "neg": 0.2,
 "conf": "Bearish",
 "why": "price-led",
-"P": -3.0,
+"P": -2.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -5029,13 +1610,13 @@
 ],
 [
 "RS 10d",
--0.5
+0.0
 ]
 ],
-"updown": 0.8267,
-"rs": -0.0073,
+"updown": 0.7281,
+"rs": -0.0032,
 "vol": {
-"ratio": 0.6212,
+"ratio": 0.4213,
 "label": "thin"
 },
 "top": [
@@ -5089,7 +1670,7 @@
 "neg": 1.2,
 "conf": "Bearish",
 "why": "astro and price agree",
-"P": -3.0,
+"P": -2.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -5102,17 +1683,17 @@
 ],
 [
 "up/down vol 10d",
--0.5
+0.0
 ],
 [
 "RS 10d",
--0.5
+0.0
 ]
 ],
-"updown": 0.3128,
-"rs": -0.0331,
+"updown": 1.0765,
+"rs": 0.0047,
 "vol": {
-"ratio": 0.6485,
+"ratio": 0.6054,
 "label": "thin"
 },
 "top": [
@@ -5175,11 +1756,11 @@
 0.0
 ]
 ],
-"updown": 0.5031,
-"rs": -0.0018,
+"updown": 0.3439,
+"rs": 0.0011,
 "vol": {
-"ratio": 0.7253,
-"label": "thin"
+"ratio": 0.803,
+"label": "normal"
 },
 "top": [
 [
@@ -5219,7 +1800,6 @@
 "ecl": [],
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -5232,7 +1812,7 @@
 "neg": 0.15,
 "conf": "Bearish",
 "why": "price-led",
-"P": -2.0,
+"P": -2.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -5249,13 +1829,13 @@
 ],
 [
 "RS 10d",
-0.0
+-0.5
 ]
 ],
-"updown": 0.9101,
-"rs": 0.0013,
+"updown": 0.856,
+"rs": -0.0095,
 "vol": {
-"ratio": 0.7128,
+"ratio": 0.4405,
 "label": "thin"
 },
 "top": [
@@ -5301,9 +1881,9 @@
 "score": 0.1,
 "pos": 0.6,
 "neg": 0.5,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": -1.0,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -5316,17 +1896,17 @@
 ],
 [
 "up/down vol 10d",
-0.5
+-0.5
 ],
 [
 "RS 10d",
-0.5
+0.0
 ]
 ],
-"updown": 1.5409,
-"rs": 0.0088,
+"updown": 0.7874,
+"rs": -0.0037,
 "vol": {
-"ratio": 0.701,
+"ratio": 0.5618,
 "label": "thin"
 },
 "top": [
@@ -5366,7 +1946,9 @@
 },
 "ecl": [],
 "caveats": [
-"Theme ruler map is new in v0.2 and untested."
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
 "Nifty India Railways PSU": {
@@ -5378,7 +1960,7 @@
 "neg": 0.28,
 "conf": "Bearish",
 "why": "price-led",
-"P": -2.5,
+"P": -3.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -5395,13 +1977,13 @@
 ],
 [
 "RS 10d",
-0.0
+-0.5
 ]
 ],
-"updown": 0.7867,
-"rs": -0.0033,
+"updown": 0.3396,
+"rs": -0.0236,
 "vol": {
-"ratio": 0.7766,
+"ratio": 0.5978,
 "label": "thin"
 },
 "top": [
@@ -5474,11 +2056,11 @@
 -0.5
 ]
 ],
-"updown": 0.1819,
-"rs": -0.0187,
+"updown": 0.8256,
+"rs": -0.0105,
 "vol": {
-"ratio": 0.8796,
-"label": "normal"
+"ratio": 0.4436,
+"label": "thin"
 },
 "top": [
 [
@@ -5520,6 +2102,7 @@
 "caveats": [
 "Score -0.47 sits just inside Neutral; a small shift would flip it.",
 "Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -5532,7 +2115,7 @@
 "neg": 0.17,
 "conf": "Stay away",
 "why": "astro against the price trend",
-"P": -1.0,
+"P": -2.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -5545,17 +2128,17 @@
 ],
 [
 "up/down vol 10d",
-0.0
+-0.5
 ],
 [
 "RS 10d",
-0.0
+-0.5
 ]
 ],
-"updown": 0.9257,
-"rs": -0.0032,
+"updown": 0.7701,
+"rs": -0.026,
 "vol": {
-"ratio": 0.663,
+"ratio": 0.492,
 "label": "thin"
 },
 "top": [
@@ -5607,7 +2190,7 @@
 "neg": 0.33,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": -1.5,
+"P": -1.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -5624,13 +2207,13 @@
 ],
 [
 "RS 10d",
-0.0
+0.5
 ]
 ],
-"updown": 0.4349,
-"rs": 0.0049,
+"updown": 0.4328,
+"rs": 0.0057,
 "vol": {
-"ratio": 0.7395,
+"ratio": 0.2951,
 "label": "thin"
 },
 "top": [
@@ -5702,11 +2285,11 @@
 -0.5
 ]
 ],
-"updown": 0.3139,
-"rs": -0.038,
+"updown": 0.383,
+"rs": -0.0196,
 "vol": {
-"ratio": 0.9093,
-"label": "normal"
+"ratio": 0.7124,
+"label": "thin"
 },
 "top": [
 [
@@ -5746,6 +2329,7 @@
 "ecl": [],
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -5756,9 +2340,9 @@
 "score": 0.2,
 "pos": 0.38,
 "neg": 0.17,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": -1.0,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -5775,13 +2359,13 @@
 ],
 [
 "RS 10d",
-0.5
+-0.5
 ]
 ],
-"updown": 0.6633,
-"rs": 0.0132,
+"updown": 0.3702,
+"rs": -0.0133,
 "vol": {
-"ratio": 0.794,
+"ratio": 0.5296,
 "label": "thin"
 },
 "top": [
@@ -5815,7 +2399,9 @@
 },
 "ecl": [],
 "caveats": [
-"Theme ruler map is new in v0.2 and untested."
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
 "Nifty Telecommunications": {
@@ -5847,10 +2433,10 @@
 -0.5
 ]
 ],
-"updown": 0.136,
-"rs": -0.0264,
+"updown": 0.4221,
+"rs": -0.0335,
 "vol": {
-"ratio": 0.7864,
+"ratio": 0.3605,
 "label": "thin"
 },
 "top": [
@@ -5901,9 +2487,9 @@
 "score": -0.38,
 "pos": 0.46,
 "neg": 0.84,
-"conf": "Neutral",
-"why": "neither side strong",
-"P": -1.0,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.0,
 "pstate": "down",
 "pcomp": [
 [
@@ -5920,13 +2506,13 @@
 ],
 [
 "RS 10d",
-0.5
+-0.5
 ]
 ],
-"updown": 0.7373,
-"rs": 0.0109,
+"updown": 0.411,
+"rs": -0.0177,
 "vol": {
-"ratio": 0.3395,
+"ratio": 0.5066,
 "label": "thin"
 },
 "top": [
@@ -5967,7 +2553,9 @@
 },
 "ecl": [],
 "caveats": [
-"Theme ruler map is new in v0.2 and untested."
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
 "Nifty NBFC": {
@@ -5979,8 +2567,8 @@
 "neg": 0.9,
 "conf": "Neutral",
 "why": "neither side strong",
-"P": -1.5,
-"pstate": "down",
+"P": -0.5,
+"pstate": "mixed",
 "pcomp": [
 [
 "close vs 20DMA",
@@ -5992,18 +2580,18 @@
 ],
 [
 "up/down vol 10d",
--0.5
+0.0
 ],
 [
 "RS 10d",
-0.0
+0.5
 ]
 ],
-"updown": 0.7208,
-"rs": -0.0046,
+"updown": 0.9951,
+"rs": 0.0109,
 "vol": {
-"ratio": 0.8987,
-"label": "normal"
+"ratio": 0.4613,
+"label": "thin"
 },
 "top": [
 [
@@ -6075,11 +2663,11 @@
 0.0
 ]
 ],
-"updown": 0.482,
-"rs": -0.0016,
+"updown": 0.6659,
+"rs": 0.0034,
 "vol": {
-"ratio": 1.5673,
-"label": "strong"
+"ratio": 0.8589,
+"label": "normal"
 },
 "top": [
 [
@@ -6129,7 +2717,7 @@
 "neg": 0.35,
 "conf": "Bullish",
 "why": "astro and price agree",
-"P": 2.0,
+"P": 1.0,
 "pstate": "up",
 "pcomp": [
 [
@@ -6142,18 +2730,18 @@
 ],
 [
 "up/down vol 10d",
-0.5
+-0.5
 ],
 [
 "RS 10d",
 0.5
 ]
 ],
-"updown": 1.5943,
-"rs": 0.0453,
+"updown": 0.4386,
+"rs": 0.0148,
 "vol": {
-"ratio": 0.8528,
-"label": "normal"
+"ratio": 0.2601,
+"label": "thin"
 },
 "top": [
 [
@@ -6192,7 +2780,8 @@
 "ecl": [],
 "caveats": [
 "Score +0.60 is only just past the 0.6 line.",
-"Theme ruler map is new in v0.2 and untested."
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation"
 ]
 },
 "Nifty Retail": {
@@ -6202,14 +2791,14 @@
 "score": -1.0,
 "pos": 0.22,
 "neg": 1.22,
-"conf": "Neutral",
-"why": "price mixed",
-"P": 0.0,
-"pstate": "mixed",
+"conf": "Stay away",
+"why": "astro against the price trend",
+"P": 2.0,
+"pstate": "up",
 "pcomp": [
 [
 "close vs 20DMA",
--1
+1
 ],
 [
 "TRL 5-bar",
@@ -6224,11 +2813,11 @@
 0.5
 ]
 ],
-"updown": 1.6153,
-"rs": 0.0052,
+"updown": 1.9431,
+"rs": 0.0221,
 "vol": {
-"ratio": 0.4588,
-"label": "thin"
+"ratio": 0.978,
+"label": "normal"
 },
 "top": [
 [
@@ -6299,10 +2888,10 @@
 -0.5
 ]
 ],
-"updown": 0.7523,
-"rs": -0.0056,
+"updown": 0.81,
+"rs": -0.006,
 "vol": {
-"ratio": 0.6157,
+"ratio": 0.6048,
 "label": "thin"
 },
 "top": [
@@ -6375,11 +2964,11 @@
 -0.5
 ]
 ],
-"updown": 0.8736,
-"rs": -0.0144,
+"updown": 1.116,
+"rs": -0.013,
 "vol": {
-"ratio": 0.9394,
-"label": "normal"
+"ratio": 0.5553,
+"label": "thin"
 },
 "top": [
 [
@@ -6414,6 +3003,7 @@
 "ecl": [],
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -6446,10 +3036,10 @@
 0.0
 ]
 ],
-"updown": 0.7887,
-"rs": -0.002,
+"updown": 0.6143,
+"rs": 0.0031,
 "vol": {
-"ratio": 0.7359,
+"ratio": 0.7414,
 "label": "thin"
 },
 "top": [
@@ -6513,11 +3103,11 @@
 0.0
 ]
 ],
-"updown": 0.4943,
-"rs": 0.0022,
+"updown": 0.3588,
+"rs": 0.003,
 "vol": {
-"ratio": 0.7477,
-"label": "thin"
+"ratio": 0.8365,
+"label": "normal"
 },
 "top": [
 [
@@ -6557,7 +3147,6 @@
 "ecl": [],
 "caveats": [
 "Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation",
 "Price-led: astro was Neutral, the label comes from price alone"
 ]
 },
@@ -6568,14 +3157,14 @@
 "score": -0.75,
 "pos": 0.25,
 "neg": 1.0,
-"conf": "Bearish",
-"why": "astro and price agree",
-"P": -1.0,
-"pstate": "down",
+"conf": "Stay away",
+"why": "astro against the price trend",
+"P": 1.0,
+"pstate": "up",
 "pcomp": [
 [
 "close vs 20DMA",
--1
+1
 ],
 [
 "TRL 5-bar",
@@ -6590,11 +3179,11 @@
 0.5
 ]
 ],
-"updown": 1.404,
-"rs": 0.006,
+"updown": 2.5943,
+"rs": 0.0249,
 "vol": {
-"ratio": 0.5807,
-"label": "thin"
+"ratio": 0.8041,
+"label": "normal"
 },
 "top": [
 [
@@ -6623,8 +3212,7 @@
 },
 "ecl": [],
 "caveats": [
-"Theme ruler map is new in v0.2 and untested.",
-"Turnover thin (below 0.8x its 20-day average): weak confirmation"
+"Theme ruler map is new in v0.2 and untested."
 ]
 },
 "Nifty Sugar & Ethanol": {
@@ -6636,7 +3224,7 @@
 "neg": 0.87,
 "conf": "Bearish",
 "why": "astro and price agree",
-"P": -2.0,
+"P": -1.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -6649,17 +3237,17 @@
 ],
 [
 "up/down vol 10d",
--0.5
+0.0
 ],
 [
 "RS 10d",
 -0.5
 ]
 ],
-"updown": 0.3876,
-"rs": -0.0522,
+"updown": 1.1087,
+"rs": -0.011,
 "vol": {
-"ratio": 0.2444,
+"ratio": 0.6309,
 "label": "thin"
 },
 "top": [
@@ -6712,7 +3300,7 @@
 "neg": 1.2,
 "conf": "Bearish",
 "why": "astro and price agree",
-"P": -3.0,
+"P": -2.5,
 "pstate": "down",
 "pcomp": [
 [
@@ -6729,13 +3317,13 @@
 ],
 [
 "RS 10d",
--0.5
+0.0
 ]
 ],
-"updown": 0.3573,
-"rs": -0.0168,
+"updown": 0.4928,
+"rs": 0.0002,
 "vol": {
-"ratio": 0.6115,
+"ratio": 0.4279,
 "label": "thin"
 },
 "top": [
@@ -6783,54 +3371,3447 @@
 }
 },
 "close": {
-"Nifty Bank": 62977.1,
-"Nifty PSU Bank": 9227.85,
-"Nifty Private Bank": 31260.45,
-"Nifty Financial Services": 28273.35,
-"Nifty Capital Markets": 6071.4,
-"Nifty IT": 31582.5,
-"Nifty Media": 1588.5,
-"Nifty Auto": 27921.15,
-"Nifty FMCG": 47574.65,
-"Nifty Consumer Durables": 37282.8,
-"Nifty Pharma": 31476.7,
-"Nifty Healthcare Index": 19085.25,
-"Nifty Metal": 11410.95,
-"Nifty Energy": 36057.3,
-"Nifty Oil & Gas": 10952.85,
-"Nifty Realty": 915.75,
-"Nifty Infrastructure": 9126.8,
-"Nifty PSE": 9478.3,
-"Nifty India Defence": 9779.5,
-"Nifty Chemicals": 28736.65,
-"Nifty India Consumption": 12139.0,
-"Nifty CPSE": 6190.7,
-"Nifty Commodities": 9009.85,
-"Nifty India Digital": 8702.75,
-"Nifty Mobility": 23338.75,
-"Nifty Housing": 11815.85,
-"Nifty India Manufacturing": 15997.2,
-"Nifty India Railways PSU": 2458.15,
-"Nifty India Tourism": 8163.0,
-"Nifty Capital Goods": 15599.01,
-"Nifty Power": 7853.1,
-"Nifty Cement": 13233.25,
-"Nifty Construction": 11012.57,
-"Nifty Telecommunications": 3393.89,
-"Nifty Insurance": 1829.94,
-"Nifty NBFC": 51954.52,
-"Nifty Housing Finance": 663.09,
-"Nifty Hospitals": 4667.85,
-"Nifty Retail": 3228.7,
-"Nifty Rural": 14934.95,
-"Nifty MNC": 30126.85,
-"Nifty EV & New Age Automotive": 3201.7,
-"Nifty Transportation & Logistics": 26276.25,
-"Nifty India Internet": 1484.0,
-"Nifty Sugar & Ethanol": 2275.57,
-"Nifty Services Sector": 32645.75
+"Nifty Bank": 62838.0,
+"Nifty PSU Bank": 9036.3,
+"Nifty Private Bank": 31374.75,
+"Nifty Financial Services": 28169.05,
+"Nifty Capital Markets": 6137.6,
+"Nifty IT": 31888.05,
+"Nifty Media": 1536.95,
+"Nifty Auto": 28273.25,
+"Nifty FMCG": 47397.25,
+"Nifty Consumer Durables": 36450.55,
+"Nifty Pharma": 31212.9,
+"Nifty Healthcare Index": 19023.05,
+"Nifty Metal": 11207.75,
+"Nifty Energy": 35879.95,
+"Nifty Oil & Gas": 10916.1,
+"Nifty Realty": 925.5,
+"Nifty Infrastructure": 9132.45,
+"Nifty PSE": 9382.75,
+"Nifty India Defence": 9603.35,
+"Nifty Chemicals": 28490.25,
+"Nifty India Consumption": 12253.15,
+"Nifty CPSE": 6188.75,
+"Nifty Commodities": 8970.15,
+"Nifty India Digital": 8806.85,
+"Nifty Mobility": 23496.2,
+"Nifty Housing": 11745.35,
+"Nifty India Manufacturing": 15911.05,
+"Nifty India Railways PSU": 2395.4,
+"Nifty India Tourism": 8245.6,
+"Nifty Capital Goods": 15311.59,
+"Nifty Power": 7874.38,
+"Nifty Cement": 13165.65,
+"Nifty Construction": 10712.3,
+"Nifty Telecommunications": 3324.37,
+"Nifty Insurance": 1805.45,
+"Nifty NBFC": 52042.9,
+"Nifty Housing Finance": 658.6,
+"Nifty Hospitals": 4692.68,
+"Nifty Retail": 3303.17,
+"Nifty Rural": 14910.9,
+"Nifty MNC": 30015.5,
+"Nifty EV & New Age Automotive": 3223.35,
+"Nifty Transportation & Logistics": 26517.45,
+"Nifty India Internet": 1520.45,
+"Nifty Sugar & Ethanol": 2265.5,
+"Nifty Services Sector": 32804.15
 },
-"bench_close": 25280.4
+"bench_close": 25275.5
+},
+"week": {
+"fixed_on": "2027-01-01",
+"data_date": "2027-01-01",
+"interim": false,
+"meta": {
+"label": "Next week",
+"from": "2027-01-11",
+"to": "2027-01-15"
+},
+"rows": {
+"Nifty Bank": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.05,
+"pos": 0.45,
+"neg": 0.4,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.9208,
+"rs": 0.0033,
+"vol": {
+"ratio": 0.4889,
+"label": "thin"
+},
+"top": [
+[
+"Jupiter: friend's sign Leo",
+0.45
+],
+[
+"Jupiter: retrograde",
+-0.3
+],
+[
+"Venus: Mars aspect",
+-0.1
+]
+],
+"cats": {
+"dignity": 0.45,
+"retrograde": -0.3,
+"Mars aspect": -0.1
+},
+"trigger": {
+"date": "2027-01-25",
+"planet": "Jupiter",
+"kind": "ingress",
+"text": "Jupiter enters Cancer"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty PSU Bank": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.21,
+"pos": 0.68,
+"neg": 0.47,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 1.2045,
+"rs": -0.0117,
+"vol": {
+"ratio": 0.3905,
+"label": "thin"
+},
+"top": [
+[
+"Jupiter: friend's sign Leo",
+0.38
+],
+[
+"Jupiter: retrograde",
+-0.25
+],
+[
+"Sun: friend's sign Sagittarius",
+0.18
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.12
+],
+[
+"Sun: Saturn aspect",
+-0.12
+]
+],
+"cats": {
+"dignity": 0.51,
+"retrograde": -0.25,
+"Jupiter aspect": 0.12,
+"Saturn aspect": -0.12,
+"Mars aspect": -0.05
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Private Bank": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.25,
+"pos": 0.38,
+"neg": 0.62,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.8908,
+"rs": 0.0032,
+"vol": {
+"ratio": 0.4952,
+"label": "thin"
+},
+"top": [
+[
+"Jupiter: friend's sign Leo",
+0.38
+],
+[
+"Mercury: combust",
+-0.3
+],
+[
+"Jupiter: retrograde",
+-0.25
+],
+[
+"Venus: Mars aspect",
+-0.07
+]
+],
+"cats": {
+"dignity": 0.375,
+"retrograde": -0.25,
+"Mars aspect": -0.075,
+"combustion": -0.3
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Financial Services": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.37,
+"pos": 0.38,
+"neg": 0.75,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.7843,
+"rs": 0.0016,
+"vol": {
+"ratio": 0.4986,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.45
+],
+[
+"Jupiter: friend's sign Leo",
+0.38
+],
+[
+"Jupiter: retrograde",
+-0.25
+],
+[
+"Venus: Mars aspect",
+-0.05
+]
+],
+"cats": {
+"dignity": 0.375,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Mars aspect": -0.05
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Capital Markets": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Bearish",
+"score": -0.68,
+"pos": 0.23,
+"neg": 0.9,
+"conf": "Neutral",
+"why": "price mixed",
+"P": 0.5,
+"pstate": "mixed",
+"pcomp": [
+[
+"close vs 20DMA",
+1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 1.1544,
+"rs": 0.0256,
+"vol": {
+"ratio": 0.7259,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.75
+],
+[
+"Jupiter: friend's sign Leo",
+0.23
+],
+[
+"Jupiter: retrograde",
+-0.15
+]
+],
+"cats": {
+"combustion": -0.75,
+"dignity": 0.225,
+"retrograde": -0.15
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Score -0.68 is only just past the 0.6 line."
+]
+},
+"Nifty IT": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Bearish",
+"score": -0.9,
+"pos": 0.0,
+"neg": 0.9,
+"conf": "Bearish",
+"why": "astro and price agree",
+"P": -2.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 1.1551,
+"rs": 0.0035,
+"vol": {
+"ratio": 0.3771,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.9
+]
+],
+"cats": {
+"combustion": -0.9
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation"
+]
+},
+"Nifty Media": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Bearish",
+"score": -0.7,
+"pos": 0.0,
+"neg": 0.7,
+"conf": "Bearish",
+"why": "astro and price agree",
+"P": -3.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.1945,
+"rs": -0.0458,
+"vol": {
+"ratio": 0.4483,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.6
+],
+[
+"Venus: Mars aspect",
+-0.1
+]
+],
+"cats": {
+"Mars aspect": -0.1,
+"combustion": -0.6
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Score -0.70 is only just past the 0.6 line.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation"
+]
+},
+"Nifty Auto": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.05,
+"pos": 0.38,
+"neg": 0.33,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": 0.0,
+"pstate": "mixed",
+"pcomp": [
+[
+"close vs 20DMA",
+1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 0.5435,
+"rs": 0.0093,
+"vol": {
+"ratio": 0.9475,
+"label": "normal"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.23
+],
+[
+"Mars: retrograde",
+-0.15
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.15
+],
+[
+"Venus: Mars aspect",
+-0.12
+],
+[
+"Saturn: Mars aspect",
+-0.05
+]
+],
+"cats": {
+"Mars aspect": -0.175,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Jupiter aspect": 0.15
+},
+"trigger": {
+"date": "2027-01-30",
+"planet": "Venus",
+"kind": "ingress",
+"text": "Venus enters Sagittarius"
+},
+"ecl": [],
+"caveats": []
+},
+"Nifty FMCG": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.5,
+"pos": 0.15,
+"neg": 0.65,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 1.0196,
+"rs": -0.0154,
+"vol": {
+"ratio": 0.9932,
+"label": "normal"
+},
+"top": [
+[
+"Mercury: combust",
+-0.3
+],
+[
+"Moon: Jupiter aspect/conjunction",
+0.15
+],
+[
+"Moon: conjunct Saturn",
+-0.15
+],
+[
+"Moon: Mars aspect",
+-0.12
+],
+[
+"Venus: Mars aspect",
+-0.07
+]
+],
+"cats": {
+"Jupiter aspect": 0.15,
+"Mars aspect": -0.2,
+"combustion": -0.3,
+"malefic conjunction": -0.15
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Score -0.50 sits just inside Neutral; a small shift would flip it.",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Consumer Durables": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.5,
+"pos": 0.06,
+"neg": 0.56,
+"conf": "Bearish",
+"why": "price-led",
+"P": -3.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.4491,
+"rs": -0.026,
+"vol": {
+"ratio": 0.3721,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.3
+],
+[
+"Venus: Mars aspect",
+-0.15
+],
+[
+"Moon: Jupiter aspect/conjunction",
+0.06
+],
+[
+"Moon: conjunct Saturn",
+-0.06
+],
+[
+"Moon: Mars aspect",
+-0.05
+]
+],
+"cats": {
+"Mars aspect": -0.2,
+"combustion": -0.3,
+"Jupiter aspect": 0.06,
+"malefic conjunction": -0.06
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Score -0.50 sits just inside Neutral; a small shift would flip it.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Pharma": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.36,
+"pos": 0.69,
+"neg": 0.33,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": 0.5,
+"pstate": "mixed",
+"pcomp": [
+[
+"close vs 20DMA",
+1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 0.9597,
+"rs": 0.0144,
+"vol": {
+"ratio": 0.4862,
+"label": "thin"
+},
+"top": [
+[
+"Ketu: friend's sign Cancer",
+0.3
+],
+[
+"Sun: friend's sign Sagittarius",
+0.18
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.12
+],
+[
+"Sun: Saturn aspect",
+-0.12
+],
+[
+"Moon: Jupiter aspect/conjunction",
+0.09
+]
+],
+"cats": {
+"dignity": 0.435,
+"Jupiter aspect": 0.21,
+"Saturn aspect": -0.12,
+"Mars aspect": -0.075,
+"malefic conjunction": -0.09
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": []
+},
+"Nifty Healthcare Index": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.48,
+"pos": 0.85,
+"neg": 0.37,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": 0.5,
+"pstate": "mixed",
+"pcomp": [
+[
+"close vs 20DMA",
+1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 1.0178,
+"rs": 0.0149,
+"vol": {
+"ratio": 0.445,
+"label": "thin"
+},
+"top": [
+[
+"Sun: friend's sign Sagittarius",
+0.24
+],
+[
+"Jupiter: friend's sign Leo",
+0.23
+],
+[
+"Ketu: friend's sign Cancer",
+0.23
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.16
+],
+[
+"Sun: Saturn aspect",
+-0.16
+]
+],
+"cats": {
+"dignity": 0.63,
+"Jupiter aspect": 0.16,
+"Saturn aspect": -0.16,
+"retrograde": -0.15
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Score +0.48 sits just inside Neutral; a small shift would flip it."
+]
+},
+"Nifty Metal": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.39,
+"pos": 0.82,
+"neg": 0.44,
+"conf": "Bearish",
+"why": "price-led",
+"P": -3.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.6511,
+"rs": -0.0181,
+"vol": {
+"ratio": 0.3463,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.38
+],
+[
+"Mars: retrograde",
+-0.25
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.25
+],
+[
+"Sun: friend's sign Sagittarius",
+0.12
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.08
+]
+],
+"cats": {
+"dignity": 0.465,
+"retrograde": -0.25,
+"Jupiter aspect": 0.33,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.08
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Energy": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.3,
+"pos": 0.75,
+"neg": 0.45,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.6757,
+"rs": -0.0007,
+"vol": {
+"ratio": 0.4299,
+"label": "thin"
+},
+"top": [
+[
+"Sun: friend's sign Sagittarius",
+0.3
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.2
+],
+[
+"Sun: Saturn aspect",
+-0.2
+],
+[
+"Mars: friend's sign Leo",
+0.15
+],
+[
+"Mars: retrograde",
+-0.1
+]
+],
+"cats": {
+"dignity": 0.375,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.2,
+"Mars aspect": -0.075,
+"retrograde": -0.1
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Oil & Gas": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.1,
+"pos": 0.38,
+"neg": 0.28,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": -1.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.5
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 1.6316,
+"rs": 0.0129,
+"vol": {
+"ratio": 0.5223,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.23
+],
+[
+"Mars: retrograde",
+-0.15
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.15
+],
+[
+"Saturn: Mars aspect",
+-0.12
+]
+],
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Jupiter aspect": 0.15
+},
+"trigger": {
+"date": "2027-02-06",
+"kind": "eclipse",
+"planet": "Sun",
+"text": "Solar eclipse in Capricorn 23.4 deg",
+"lon": 293.39,
+"type": "solar"
+},
+"ecl": [],
+"caveats": []
+},
+"Nifty Realty": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.25,
+"pos": 0.62,
+"neg": 0.38,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.8521,
+"rs": -0.0078,
+"vol": {
+"ratio": 0.4165,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.38
+],
+[
+"Mars: retrograde",
+-0.25
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.25
+],
+[
+"Venus: Mars aspect",
+-0.07
+],
+[
+"Saturn: Mars aspect",
+-0.05
+]
+],
+"cats": {
+"dignity": 0.375,
+"retrograde": -0.25,
+"Jupiter aspect": 0.25,
+"Mars aspect": -0.125
+},
+"trigger": {
+"date": "2027-01-30",
+"planet": "Venus",
+"kind": "ingress",
+"text": "Venus enters Sagittarius"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Infrastructure": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.25,
+"pos": 0.62,
+"neg": 0.38,
+"conf": "Bearish",
+"why": "price-led",
+"P": -3.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.4242,
+"rs": -0.0068,
+"vol": {
+"ratio": 0.3723,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.38
+],
+[
+"Mars: retrograde",
+-0.25
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.25
+],
+[
+"Saturn: Mars aspect",
+-0.12
+]
+],
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.375,
+"retrograde": -0.25,
+"Jupiter aspect": 0.25
+},
+"trigger": {
+"date": "2027-02-06",
+"kind": "eclipse",
+"planet": "Sun",
+"text": "Solar eclipse in Capricorn 23.4 deg",
+"lon": 293.39,
+"type": "solar"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty PSE": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.17,
+"pos": 0.6,
+"neg": 0.43,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.4045,
+"rs": 0.0029,
+"vol": {
+"ratio": 0.5203,
+"label": "thin"
+},
+"top": [
+[
+"Sun: friend's sign Sagittarius",
+0.36
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.24
+],
+[
+"Sun: Saturn aspect",
+-0.24
+],
+[
+"Saturn: Mars aspect",
+-0.1
+],
+[
+"Sun: enemy's sign Capricorn",
+-0.09
+]
+],
+"cats": {
+"dignity": 0.27,
+"Jupiter aspect": 0.24,
+"Saturn aspect": -0.24,
+"Mars aspect": -0.1
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty India Defence": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.49,
+"pos": 0.95,
+"neg": 0.46,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.7951,
+"rs": -0.0011,
+"vol": {
+"ratio": 0.4121,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.45
+],
+[
+"Mars: retrograde",
+-0.3
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.3
+],
+[
+"Sun: friend's sign Sagittarius",
+0.12
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.08
+]
+],
+"cats": {
+"dignity": 0.54,
+"retrograde": -0.3,
+"Jupiter aspect": 0.38,
+"Saturn aspect": -0.08,
+"Mars aspect": -0.05
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Score +0.49 sits just inside Neutral; a small shift would flip it.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Chemicals": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.08,
+"pos": 0.25,
+"neg": 0.17,
+"conf": "Bearish",
+"why": "price-led",
+"P": -3.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.4261,
+"rs": -0.0177,
+"vol": {
+"ratio": 0.3428,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.15
+],
+[
+"Mars: retrograde",
+-0.1
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.1
+],
+[
+"Saturn: Mars aspect",
+-0.07
+]
+],
+"cats": {
+"Mars aspect": -0.075,
+"dignity": 0.15,
+"retrograde": -0.1,
+"Jupiter aspect": 0.1
+},
+"trigger": {
+"date": "2027-02-06",
+"kind": "eclipse",
+"planet": "Sun",
+"text": "Solar eclipse in Capricorn 23.4 deg",
+"lon": 293.39,
+"type": "solar"
+},
+"ecl": [],
+"caveats": [
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty India Consumption": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.5,
+"pos": 0.12,
+"neg": 0.62,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.4559,
+"rs": 0.0025,
+"vol": {
+"ratio": 0.7223,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.3
+],
+[
+"Moon: Jupiter aspect/conjunction",
+0.12
+],
+[
+"Moon: conjunct Saturn",
+-0.12
+],
+[
+"Moon: Mars aspect",
+-0.1
+],
+[
+"Venus: Mars aspect",
+-0.1
+]
+],
+"cats": {
+"Jupiter aspect": 0.12,
+"Mars aspect": -0.2,
+"combustion": -0.3,
+"malefic conjunction": -0.12
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Score -0.50 sits just inside Neutral; a small shift would flip it.",
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty CPSE": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.17,
+"pos": 0.6,
+"neg": 0.43,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": -1.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.5
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 1.2452,
+"rs": 0.0076,
+"vol": {
+"ratio": 0.4343,
+"label": "thin"
+},
+"top": [
+[
+"Sun: friend's sign Sagittarius",
+0.36
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.24
+],
+[
+"Sun: Saturn aspect",
+-0.24
+],
+[
+"Saturn: Mars aspect",
+-0.1
+],
+[
+"Sun: enemy's sign Capricorn",
+-0.09
+]
+],
+"cats": {
+"dignity": 0.27,
+"Jupiter aspect": 0.24,
+"Saturn aspect": -0.24,
+"Mars aspect": -0.1
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested."
+]
+},
+"Nifty Commodities": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.29,
+"pos": 0.7,
+"neg": 0.41,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.7281,
+"rs": -0.0032,
+"vol": {
+"ratio": 0.4213,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.3
+],
+[
+"Mars: retrograde",
+-0.2
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.2
+],
+[
+"Sun: friend's sign Sagittarius",
+0.12
+],
+[
+"Saturn: Mars aspect",
+-0.1
+]
+],
+"cats": {
+"Mars aspect": -0.1,
+"dignity": 0.39,
+"retrograde": -0.2,
+"Jupiter aspect": 0.28,
+"Saturn aspect": -0.08
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty India Digital": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Bearish",
+"score": -0.9,
+"pos": 0.0,
+"neg": 0.9,
+"conf": "Bearish",
+"why": "astro and price agree",
+"P": -2.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 1.0765,
+"rs": 0.0047,
+"vol": {
+"ratio": 0.6054,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.9
+]
+],
+"cats": {
+"combustion": -0.9
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation"
+]
+},
+"Nifty Mobility": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.2,
+"pos": 0.38,
+"neg": 0.58,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.3439,
+"rs": 0.0011,
+"vol": {
+"ratio": 0.803,
+"label": "normal"
+},
+"top": [
+[
+"Mercury: combust",
+-0.3
+],
+[
+"Mars: friend's sign Leo",
+0.23
+],
+[
+"Mars: retrograde",
+-0.15
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.15
+],
+[
+"Venus: Mars aspect",
+-0.12
+]
+],
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Jupiter aspect": 0.15,
+"combustion": -0.3
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Housing": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.15,
+"pos": 0.5,
+"neg": 0.35,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.856,
+"rs": -0.0095,
+"vol": {
+"ratio": 0.4405,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.3
+],
+[
+"Mars: retrograde",
+-0.2
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.2
+],
+[
+"Venus: Mars aspect",
+-0.07
+],
+[
+"Saturn: Mars aspect",
+-0.07
+]
+],
+"cats": {
+"dignity": 0.3,
+"retrograde": -0.2,
+"Jupiter aspect": 0.2,
+"Mars aspect": -0.15
+},
+"trigger": {
+"date": "2027-01-30",
+"planet": "Venus",
+"kind": "ingress",
+"text": "Venus enters Sagittarius"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty India Manufacturing": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.1,
+"pos": 0.5,
+"neg": 0.6,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.7874,
+"rs": -0.0037,
+"vol": {
+"ratio": 0.5618,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.3
+],
+[
+"Mercury: combust",
+-0.3
+],
+[
+"Mars: retrograde",
+-0.2
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.2
+],
+[
+"Saturn: Mars aspect",
+-0.1
+]
+],
+"cats": {
+"Mars aspect": -0.1,
+"dignity": 0.3,
+"retrograde": -0.2,
+"Jupiter aspect": 0.2,
+"combustion": -0.3
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty India Railways PSU": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.16,
+"pos": 0.55,
+"neg": 0.39,
+"conf": "Bearish",
+"why": "price-led",
+"P": -3.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.3396,
+"rs": -0.0236,
+"vol": {
+"ratio": 0.5978,
+"label": "thin"
+},
+"top": [
+[
+"Sun: friend's sign Sagittarius",
+0.18
+],
+[
+"Mars: friend's sign Leo",
+0.15
+],
+[
+"Saturn: Mars aspect",
+-0.12
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.12
+],
+[
+"Sun: Saturn aspect",
+-0.12
+]
+],
+"cats": {
+"Mars aspect": -0.125,
+"dignity": 0.285,
+"Jupiter aspect": 0.22,
+"Saturn aspect": -0.12,
+"retrograde": -0.1
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty India Tourism": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.1,
+"pos": 0.32,
+"neg": 0.41,
+"conf": "Bearish",
+"why": "price-led",
+"P": -3.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.8256,
+"rs": -0.0105,
+"vol": {
+"ratio": 0.4436,
+"label": "thin"
+},
+"top": [
+[
+"Jupiter: friend's sign Leo",
+0.23
+],
+[
+"Jupiter: retrograde",
+-0.15
+],
+[
+"Venus: Mars aspect",
+-0.1
+],
+[
+"Moon: Jupiter aspect/conjunction",
+0.09
+],
+[
+"Moon: conjunct Saturn",
+-0.09
+]
+],
+"cats": {
+"Mars aspect": -0.175,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Jupiter aspect": 0.09,
+"malefic conjunction": -0.09
+},
+"trigger": {
+"date": "2027-01-25",
+"planet": "Jupiter",
+"kind": "ingress",
+"text": "Jupiter enters Cancer"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Capital Goods": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.39,
+"pos": 0.82,
+"neg": 0.44,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.7701,
+"rs": -0.026,
+"vol": {
+"ratio": 0.492,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.38
+],
+[
+"Mars: retrograde",
+-0.25
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.25
+],
+[
+"Sun: friend's sign Sagittarius",
+0.12
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.08
+]
+],
+"cats": {
+"dignity": 0.465,
+"retrograde": -0.25,
+"Jupiter aspect": 0.33,
+"Mars aspect": -0.075,
+"Saturn aspect": -0.08
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Power": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.3,
+"pos": 0.75,
+"neg": 0.45,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": -1.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 0.4328,
+"rs": 0.0057,
+"vol": {
+"ratio": 0.2951,
+"label": "thin"
+},
+"top": [
+[
+"Sun: friend's sign Sagittarius",
+0.3
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.2
+],
+[
+"Sun: Saturn aspect",
+-0.2
+],
+[
+"Mars: friend's sign Leo",
+0.15
+],
+[
+"Mars: retrograde",
+-0.1
+]
+],
+"cats": {
+"dignity": 0.375,
+"Jupiter aspect": 0.3,
+"Saturn aspect": -0.2,
+"Mars aspect": -0.075,
+"retrograde": -0.1
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested."
+]
+},
+"Nifty Cement": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.05,
+"pos": 0.43,
+"neg": 0.39,
+"conf": "Bearish",
+"why": "price-led",
+"P": -3.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.383,
+"rs": -0.0196,
+"vol": {
+"ratio": 0.7124,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.23
+],
+[
+"Mars: retrograde",
+-0.15
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.15
+],
+[
+"Saturn: Mars aspect",
+-0.12
+],
+[
+"Moon: Jupiter aspect/conjunction",
+0.06
+]
+],
+"cats": {
+"Mars aspect": -0.175,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Jupiter aspect": 0.21,
+"malefic conjunction": -0.06
+},
+"trigger": {
+"date": "2027-02-06",
+"kind": "eclipse",
+"planet": "Sun",
+"text": "Solar eclipse in Capricorn 23.4 deg",
+"lon": 293.39,
+"type": "solar"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Construction": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.05,
+"pos": 0.38,
+"neg": 0.33,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.3702,
+"rs": -0.0133,
+"vol": {
+"ratio": 0.5296,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.23
+],
+[
+"Mars: retrograde",
+-0.15
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.15
+],
+[
+"Saturn: Mars aspect",
+-0.12
+],
+[
+"Venus: Mars aspect",
+-0.05
+]
+],
+"cats": {
+"Mars aspect": -0.175,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Jupiter aspect": 0.15
+},
+"trigger": {
+"date": "2027-01-30",
+"planet": "Venus",
+"kind": "ingress",
+"text": "Venus enters Sagittarius"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Telecommunications": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Bearish",
+"score": -0.8,
+"pos": 0.06,
+"neg": 0.86,
+"conf": "Bearish",
+"why": "astro and price agree",
+"P": -2.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.4221,
+"rs": -0.0335,
+"vol": {
+"ratio": 0.3605,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.75
+],
+[
+"Moon: Jupiter aspect/conjunction",
+0.06
+],
+[
+"Moon: conjunct Saturn",
+-0.06
+],
+[
+"Moon: Mars aspect",
+-0.05
+]
+],
+"cats": {
+"combustion": -0.75,
+"Jupiter aspect": 0.06,
+"Mars aspect": -0.05,
+"malefic conjunction": -0.06
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation"
+]
+},
+"Nifty Insurance": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.0,
+"pos": 0.47,
+"neg": 0.47,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.411,
+"rs": -0.0177,
+"vol": {
+"ratio": 0.5066,
+"label": "thin"
+},
+"top": [
+[
+"Jupiter: friend's sign Leo",
+0.38
+],
+[
+"Jupiter: retrograde",
+-0.25
+],
+[
+"Moon: Jupiter aspect/conjunction",
+0.09
+],
+[
+"Moon: conjunct Saturn",
+-0.09
+],
+[
+"Moon: Mars aspect",
+-0.07
+]
+],
+"cats": {
+"dignity": 0.375,
+"retrograde": -0.25,
+"Jupiter aspect": 0.09,
+"Mars aspect": -0.125,
+"malefic conjunction": -0.09
+},
+"trigger": {
+"date": "2027-01-25",
+"planet": "Jupiter",
+"kind": "ingress",
+"text": "Jupiter enters Cancer"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty NBFC": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.37,
+"pos": 0.38,
+"neg": 0.75,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": -0.5,
+"pstate": "mixed",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 0.9951,
+"rs": 0.0109,
+"vol": {
+"ratio": 0.4613,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.45
+],
+[
+"Jupiter: friend's sign Leo",
+0.38
+],
+[
+"Jupiter: retrograde",
+-0.25
+],
+[
+"Venus: Mars aspect",
+-0.05
+]
+],
+"cats": {
+"dignity": 0.375,
+"retrograde": -0.25,
+"combustion": -0.45,
+"Mars aspect": -0.05
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested."
+]
+},
+"Nifty Housing Finance": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.25,
+"pos": 0.68,
+"neg": 0.42,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": -1.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.6659,
+"rs": 0.0034,
+"vol": {
+"ratio": 0.8589,
+"label": "normal"
+},
+"top": [
+[
+"Jupiter: friend's sign Leo",
+0.3
+],
+[
+"Mars: friend's sign Leo",
+0.23
+],
+[
+"Jupiter: retrograde",
+-0.2
+],
+[
+"Mars: retrograde",
+-0.15
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.15
+]
+],
+"cats": {
+"dignity": 0.525,
+"retrograde": -0.35,
+"Jupiter aspect": 0.15,
+"Mars aspect": -0.075
+},
+"trigger": {
+"date": "2027-01-25",
+"planet": "Jupiter",
+"kind": "ingress",
+"text": "Jupiter enters Cancer"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested."
+]
+},
+"Nifty Hospitals": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.48,
+"pos": 0.85,
+"neg": 0.37,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": 1.0,
+"pstate": "up",
+"pcomp": [
+[
+"close vs 20DMA",
+1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 0.4386,
+"rs": 0.0148,
+"vol": {
+"ratio": 0.2601,
+"label": "thin"
+},
+"top": [
+[
+"Sun: friend's sign Sagittarius",
+0.24
+],
+[
+"Jupiter: friend's sign Leo",
+0.23
+],
+[
+"Ketu: friend's sign Cancer",
+0.23
+],
+[
+"Sun: Jupiter aspect/conjunction",
+0.16
+],
+[
+"Sun: Saturn aspect",
+-0.16
+]
+],
+"cats": {
+"dignity": 0.63,
+"Jupiter aspect": 0.16,
+"Saturn aspect": -0.16,
+"retrograde": -0.15
+},
+"trigger": {
+"date": "2027-01-15",
+"planet": "Sun",
+"kind": "ingress",
+"text": "Sun enters Capricorn"
+},
+"ecl": [],
+"caveats": [
+"Score +0.48 sits just inside Neutral; a small shift would flip it.",
+"Theme ruler map is new in v0.2 and untested."
+]
+},
+"Nifty Retail": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.5,
+"pos": 0.12,
+"neg": 0.62,
+"conf": "Bullish",
+"why": "price-led",
+"P": 2.0,
+"pstate": "up",
+"pcomp": [
+[
+"close vs 20DMA",
+1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+0.5
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 1.9431,
+"rs": 0.0221,
+"vol": {
+"ratio": 0.978,
+"label": "normal"
+},
+"top": [
+[
+"Mercury: combust",
+-0.3
+],
+[
+"Moon: Jupiter aspect/conjunction",
+0.12
+],
+[
+"Moon: conjunct Saturn",
+-0.12
+],
+[
+"Moon: Mars aspect",
+-0.1
+],
+[
+"Venus: Mars aspect",
+-0.1
+]
+],
+"cats": {
+"Jupiter aspect": 0.12,
+"Mars aspect": -0.2,
+"combustion": -0.3,
+"malefic conjunction": -0.12
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Score -0.50 sits just inside Neutral; a small shift would flip it.",
+"Theme ruler map is new in v0.2 and untested.",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Rural": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.25,
+"pos": 0.15,
+"neg": 0.4,
+"conf": "Bearish",
+"why": "price-led",
+"P": -3.0,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 0.81,
+"rs": -0.006,
+"vol": {
+"ratio": 0.6048,
+"label": "thin"
+},
+"top": [
+[
+"Moon: Jupiter aspect/conjunction",
+0.15
+],
+[
+"Moon: conjunct Saturn",
+-0.15
+],
+[
+"Moon: Mars aspect",
+-0.12
+],
+[
+"Venus: Mars aspect",
+-0.07
+],
+[
+"Saturn: Mars aspect",
+-0.05
+]
+],
+"cats": {
+"Jupiter aspect": 0.15,
+"Mars aspect": -0.25,
+"malefic conjunction": -0.15
+},
+"trigger": {
+"date": "2027-01-30",
+"planet": "Venus",
+"kind": "ingress",
+"text": "Venus enters Sagittarius"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty MNC": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.38,
+"pos": 0.0,
+"neg": 0.38,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 1.116,
+"rs": -0.013,
+"vol": {
+"ratio": 0.5553,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.3
+],
+[
+"Venus: Mars aspect",
+-0.07
+]
+],
+"cats": {
+"Mars aspect": -0.075,
+"combustion": -0.3
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty EV & New Age Automotive": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": 0.12,
+"pos": 0.38,
+"neg": 0.25,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.6143,
+"rs": 0.0031,
+"vol": {
+"ratio": 0.7414,
+"label": "thin"
+},
+"top": [
+[
+"Mars: friend's sign Leo",
+0.23
+],
+[
+"Mars: retrograde",
+-0.15
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.15
+],
+[
+"Venus: Mars aspect",
+-0.1
+]
+],
+"cats": {
+"Mars aspect": -0.1,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Jupiter aspect": 0.15
+},
+"trigger": {
+"date": "2027-01-30",
+"planet": "Venus",
+"kind": "ingress",
+"text": "Venus enters Sagittarius"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty Transportation & Logistics": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.32,
+"pos": 0.38,
+"neg": 0.7,
+"conf": "Bearish",
+"why": "price-led",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.3588,
+"rs": 0.003,
+"vol": {
+"ratio": 0.8365,
+"label": "normal"
+},
+"top": [
+[
+"Mercury: combust",
+-0.45
+],
+[
+"Mars: friend's sign Leo",
+0.23
+],
+[
+"Mars: retrograde",
+-0.15
+],
+[
+"Mars: Jupiter aspect/conjunction",
+0.15
+],
+[
+"Saturn: Mars aspect",
+-0.1
+]
+],
+"cats": {
+"Mars aspect": -0.1,
+"combustion": -0.45,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Jupiter aspect": 0.15
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested.",
+"Price-led: astro was Neutral, the label comes from price alone"
+]
+},
+"Nifty India Internet": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Bearish",
+"score": -0.75,
+"pos": 0.0,
+"neg": 0.75,
+"conf": "Stay away",
+"why": "astro against the price trend",
+"P": 1.0,
+"pstate": "up",
+"pcomp": [
+[
+"close vs 20DMA",
+1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+0.5
+],
+[
+"RS 10d",
+0.5
+]
+],
+"updown": 2.5943,
+"rs": 0.0249,
+"vol": {
+"ratio": 0.8041,
+"label": "normal"
+},
+"top": [
+[
+"Mercury: combust",
+-0.75
+]
+],
+"cats": {
+"combustion": -0.75
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested."
+]
+},
+"Nifty Sugar & Ethanol": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Neutral",
+"score": -0.25,
+"pos": 0.12,
+"neg": 0.37,
+"conf": "Neutral",
+"why": "neither side strong",
+"P": -1.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+0
+],
+[
+"up/down vol 10d",
+0.0
+],
+[
+"RS 10d",
+-0.5
+]
+],
+"updown": 1.1087,
+"rs": -0.011,
+"vol": {
+"ratio": 0.6309,
+"label": "thin"
+},
+"top": [
+[
+"Moon: Jupiter aspect/conjunction",
+0.12
+],
+[
+"Moon: conjunct Saturn",
+-0.12
+],
+[
+"Moon: Mars aspect",
+-0.1
+],
+[
+"Venus: Mars aspect",
+-0.07
+],
+[
+"Saturn: Mars aspect",
+-0.07
+]
+],
+"cats": {
+"Jupiter aspect": 0.12,
+"Mars aspect": -0.25,
+"malefic conjunction": -0.12
+},
+"trigger": {
+"date": "2027-01-30",
+"planet": "Venus",
+"kind": "ingress",
+"text": "Venus enters Sagittarius"
+},
+"ecl": [],
+"caveats": [
+"Theme ruler map is new in v0.2 and untested."
+]
+},
+"Nifty Services Sector": {
+"from": "2027-01-11",
+"to": "2027-01-15",
+"astro": "Bearish",
+"score": -0.73,
+"pos": 0.23,
+"neg": 0.95,
+"conf": "Bearish",
+"why": "astro and price agree",
+"P": -2.5,
+"pstate": "down",
+"pcomp": [
+[
+"close vs 20DMA",
+-1
+],
+[
+"TRL 5-bar",
+-1
+],
+[
+"up/down vol 10d",
+-0.5
+],
+[
+"RS 10d",
+0.0
+]
+],
+"updown": 0.4928,
+"rs": 0.0002,
+"vol": {
+"ratio": 0.4279,
+"label": "thin"
+},
+"top": [
+[
+"Mercury: combust",
+-0.75
+],
+[
+"Jupiter: friend's sign Leo",
+0.23
+],
+[
+"Jupiter: retrograde",
+-0.15
+],
+[
+"Venus: Mars aspect",
+-0.05
+]
+],
+"cats": {
+"combustion": -0.75,
+"dignity": 0.225,
+"retrograde": -0.15,
+"Mars aspect": -0.05
+},
+"trigger": {
+"date": "2027-01-24",
+"planet": "Mercury",
+"kind": "combustion",
+"text": "Mercury leaves combustion"
+},
+"ecl": [],
+"caveats": [
+"Score -0.73 is only just past the 0.6 line.",
+"Theme ruler map is new in v0.2 and untested.",
+"Turnover thin (below 0.8x its 20-day average): weak confirmation"
+]
+}
+},
+"close": {
+"Nifty Bank": 62838.0,
+"Nifty PSU Bank": 9036.3,
+"Nifty Private Bank": 31374.75,
+"Nifty Financial Services": 28169.05,
+"Nifty Capital Markets": 6137.6,
+"Nifty IT": 31888.05,
+"Nifty Media": 1536.95,
+"Nifty Auto": 28273.25,
+"Nifty FMCG": 47397.25,
+"Nifty Consumer Durables": 36450.55,
+"Nifty Pharma": 31212.9,
+"Nifty Healthcare Index": 19023.05,
+"Nifty Metal": 11207.75,
+"Nifty Energy": 35879.95,
+"Nifty Oil & Gas": 10916.1,
+"Nifty Realty": 925.5,
+"Nifty Infrastructure": 9132.45,
+"Nifty PSE": 9382.75,
+"Nifty India Defence": 9603.35,
+"Nifty Chemicals": 28490.25,
+"Nifty India Consumption": 12253.15,
+"Nifty CPSE": 6188.75,
+"Nifty Commodities": 8970.15,
+"Nifty India Digital": 8806.85,
+"Nifty Mobility": 23496.2,
+"Nifty Housing": 11745.35,
+"Nifty India Manufacturing": 15911.05,
+"Nifty India Railways PSU": 2395.4,
+"Nifty India Tourism": 8245.6,
+"Nifty Capital Goods": 15311.59,
+"Nifty Power": 7874.38,
+"Nifty Cement": 13165.65,
+"Nifty Construction": 10712.3,
+"Nifty Telecommunications": 3324.37,
+"Nifty Insurance": 1805.45,
+"Nifty NBFC": 52042.9,
+"Nifty Housing Finance": 658.6,
+"Nifty Hospitals": 4692.68,
+"Nifty Retail": 3303.17,
+"Nifty Rural": 14910.9,
+"Nifty MNC": 30015.5,
+"Nifty EV & New Age Automotive": 3223.35,
+"Nifty Transportation & Logistics": 26517.45,
+"Nifty India Internet": 1520.45,
+"Nifty Sugar & Ethanol": 2265.5,
+"Nifty Services Sector": 32804.15
+},
+"bench_close": 25275.5
 },
 "thismonth": {
 "fixed_on": "2026-12-31",
@@ -30350,64 +30331,10 @@
 "idx": {
 "Nifty 50": {
 "weekly": {
-"fixed_on": "2026-12-24",
+"fixed_on": "2027-01-01",
 "interim": false,
 "ver": 8,
 "rows": [
-{
-"from": "2026-12-28",
-"to": "2027-01-01",
-"score": 0.37,
-"pos": 0.8,
-"neg": 0.43,
-"bias": "Neutral",
-"drivers": [
-[
-"Venus",
-0.23
-],
-[
-"Mars",
-0.19
-],
-[
-"Mercury",
--0.18
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.23,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
-},
-{
-"p": "Mars",
-"v": 0.19,
-"planet": 1.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; Jupiter aspect/conjunction +0.5",
-"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
-},
-{
-"p": "Mercury",
-"v": -0.18,
-"planet": -1.5,
-"sign": "Sagittarius",
-"state": "combust -1.5; Jupiter aspect/conjunction +0.5; Saturn aspect -0.5",
-"role": "rules part of 7 of 20 sectors (Private Bank, Financial Services, Capital Markets, IT, Media, FMCG, Consumer Durables)"
-}
-],
-"eclipse": [],
-"conf": "Bearish",
-"why": "price-led",
-"pstate": "down",
-"P": -2.5,
-"ph": "week"
-},
 {
 "from": "2027-01-04",
 "to": "2027-01-08",
@@ -30618,11 +30545,11 @@
 }
 ],
 "eclipse": [],
-"conf": "Neutral",
-"why": "neither side strong",
-"pstate": "mixed",
-"P": 0.5,
-"ph": "month"
+"conf": "Bearish",
+"why": "price-led",
+"pstate": "down",
+"P": -2.5,
+"ph": "week"
 },
 {
 "from": "2027-02-01",
@@ -31047,6 +30974,60 @@
 "sign": "Pisces",
 "state": "combust -1.5; Jupiter aspect/conjunction +0.5",
 "role": "rules part of 10 of 20 sectors (PSU Bank, Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, PSE, India Defence, Chemicals)"
+}
+],
+"eclipse": [],
+"conf": "Neutral",
+"why": "neither side strong",
+"pstate": "mixed",
+"P": 0.5,
+"ph": "month"
+},
+{
+"from": "2027-03-29",
+"to": "2027-04-02",
+"score": -0.41,
+"pos": 0.78,
+"neg": 1.2,
+"bias": "Neutral",
+"drivers": [
+[
+"Mars",
+-0.41
+],
+[
+"Saturn",
+-0.16
+],
+[
+"Venus",
+0.08
+]
+],
+"reasons": [
+{
+"p": "Mars",
+"v": -0.41,
+"planet": -2.75,
+"sign": "Cancer",
+"state": "debilitated in Cancer -2; retrograde -0.5; conjunct Ketu -0.75; Jupiter aspect/conjunction +0.5",
+"role": "rules part of 8 of 20 sectors (Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, India Defence, Chemicals)"
+},
+{
+"p": "Saturn",
+"v": -0.16,
+"planet": -1.0,
+"sign": "Pisces",
+"state": "combust -1.5; Jupiter aspect/conjunction +0.5",
+"role": "rules part of 10 of 20 sectors (PSU Bank, Auto, Metal, Energy, Oil & Gas, Realty, Infrastructure, PSE, India Defence, Chemicals)"
+},
+{
+"p": "Venus",
+"v": 0.08,
+"planet": 0.5,
+"sign": "Aquarius",
+"state": "friend's sign Aquarius +0.75; Mars aspect -0.25",
+"role": "rules part of 8 of 20 sectors (Bank, Private Bank, Financial Services, Media, Auto, FMCG, Consumer Durables, Realty)"
 }
 ],
 "eclipse": [],
@@ -33660,52 +33641,10 @@
 },
 "Nifty Bank": {
 "weekly": {
-"fixed_on": "2026-12-24",
+"fixed_on": "2027-01-01",
 "interim": false,
 "ver": 8,
 "rows": [
-{
-"from": "2026-12-28",
-"to": "2027-01-01",
-"score": 0.75,
-"pos": 1.05,
-"neg": 0.3,
-"bias": "Bullish",
-"drivers": [
-[
-"Venus",
-0.6
-],
-[
-"Jupiter",
-0.15
-]
-],
-"reasons": [
-{
-"p": "Venus",
-"v": 0.6,
-"planet": 1.5,
-"sign": "Libra",
-"state": "own sign Libra +1.5",
-"role": "weight 0.4 in Bank Nifty"
-},
-{
-"p": "Jupiter",
-"v": 0.15,
-"planet": 0.25,
-"sign": "Leo",
-"state": "friend's sign Leo +0.75; retrograde -0.5",
-"role": "weight 0.6 in Bank Nifty"
-}
-],
-"eclipse": [],
-"conf": "Stay away",
-"why": "astro against the price trend",
-"pstate": "down",
-"P": -2.5,
-"ph": "week"
-},
 {
 "from": "2027-01-04",
 "to": "2027-01-08",
@@ -33745,7 +33684,7 @@
 "conf": "Bearish",
 "why": "price-led",
 "pstate": "down",
-"P": -2.5,
+"P": -2.0,
 "ph": "week"
 },
 {
@@ -33787,7 +33726,7 @@
 "conf": "Bearish",
 "why": "price-led",
 "pstate": "down",
-"P": -2.5,
+"P": -2.0,
 "ph": "week"
 },
 {
@@ -33829,7 +33768,7 @@
 "conf": "Bearish",
 "why": "price-led",
 "pstate": "down",
-"P": -2.5,
+"P": -2.0,
 "ph": "week"
 },
 {
@@ -33870,9 +33809,9 @@
 "eclipse": [],
 "conf": "Stay away",
 "why": "astro Stay away",
-"pstate": "mixed",
-"P": 0.0,
-"ph": "month"
+"pstate": "down",
+"P": -2.0,
+"ph": "week"
 },
 {
 "from": "2027-02-01",
@@ -33913,7 +33852,7 @@
 "conf": "Stay away",
 "why": "astro Stay away",
 "pstate": "mixed",
-"P": 0.0,
+"P": 0.5,
 "ph": "month"
 },
 {
@@ -33955,7 +33894,7 @@
 "conf": "Stay away",
 "why": "astro Stay away",
 "pstate": "mixed",
-"P": 0.0,
+"P": 0.5,
 "ph": "month"
 },
 {
@@ -33997,7 +33936,7 @@
 "conf": "Stay away",
 "why": "astro Stay away",
 "pstate": "mixed",
-"P": 0.0,
+"P": 0.5,
 "ph": "month"
 },
 {
@@ -34039,7 +33978,7 @@
 "conf": "Stay away",
 "why": "astro Stay away",
 "pstate": "mixed",
-"P": 0.0,
+"P": 0.5,
 "ph": "month"
 },
 {
@@ -34081,7 +34020,7 @@
 "conf": "Neutral",
 "why": "price mixed",
 "pstate": "mixed",
-"P": 0.0,
+"P": 0.5,
 "ph": "month"
 },
 {
@@ -34123,7 +34062,7 @@
 "conf": "Stay away",
 "why": "astro Stay away",
 "pstate": "mixed",
-"P": 0.0,
+"P": 0.5,
 "ph": "month"
 },
 {
@@ -34165,7 +34104,7 @@
 "conf": "Stay away",
 "why": "astro Stay away",
 "pstate": "mixed",
-"P": 0.0,
+"P": 0.5,
 "ph": "month"
 },
 {
@@ -34207,7 +34146,49 @@
 "conf": "Stay away",
 "why": "astro Stay away",
 "pstate": "mixed",
-"P": 0.0,
+"P": 0.5,
+"ph": "month"
+},
+{
+"from": "2027-03-29",
+"to": "2027-04-02",
+"score": 0.2,
+"pos": 1.5,
+"neg": 1.3,
+"bias": "Stay away",
+"drivers": [
+[
+"Venus",
+0.2
+],
+[
+"Jupiter",
+0.0
+]
+],
+"reasons": [
+{
+"p": "Venus",
+"v": 0.2,
+"planet": 0.5,
+"sign": "Aquarius",
+"state": "friend's sign Aquarius +0.75; Mars aspect -0.25",
+"role": "weight 0.4 in Bank Nifty"
+},
+{
+"p": "Jupiter",
+"v": 0.0,
+"planet": 0.0,
+"sign": "Cancer",
+"state": "exalted in Cancer +2; retrograde -0.5; conjunct Mars -0.75; conjunct Ketu -0.75",
+"role": "weight 0.6 in Bank Nifty"
+}
+],
+"eclipse": [],
+"conf": "Stay away",
+"why": "astro Stay away",
+"pstate": "mixed",
+"P": 0.5,
 "ph": "month"
 }
 ]

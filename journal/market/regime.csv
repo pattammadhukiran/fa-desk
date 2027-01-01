@@ -21,3 +21,5 @@ date,instrument,score,regime,missing,calc_version
 2026-12-30,Nifty Bank,54.5,Neutral,,dd-regime-1.0
 2026-12-31,Nifty 50,64.5,Neutral,,dd-regime-1.0
 2026-12-31,Nifty Bank,64.5,Neutral,,dd-regime-1.0
+2027-01-01,Nifty 50,60.0,Neutral,,dd-regime-1.0
+2027-01-01,Nifty Bank,60.0,Neutral,,dd-regime-1.0
